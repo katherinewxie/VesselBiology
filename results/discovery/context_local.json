@@ -1,0 +1,3670 @@
+{
+  "bootstrap": {
+    "atlas_seed": 989230,
+    "donor_draws": 20000,
+    "wall_seed": 583492
+  },
+  "checks": {
+    "atlas_frc": {
+      "base": {
+        "adjacent": {
+          "delta": 0.1897134326800868,
+          "far": 0.04608345076522667,
+          "far_interval": [
+            0.010851674433828635,
+            0.09655738167450799
+          ],
+          "interval": [
+            0.13662590194014382,
+            0.23932182009357314
+          ],
+          "matched_far": 698,
+          "matched_near": 813,
+          "near": 0.23579688344531347,
+          "near_interval": [
+            0.16147369641598888,
+            0.3107541266321695
+          ],
+          "strata": 155
+        },
+        "delta": 0.10163266985033996,
+        "donors_in_scope": 9,
+        "interval": [
+          0.039055928827529285,
+          0.1645867262313869
+        ],
+        "minimum_joint_weight": 5,
+        "n": 7,
+        "negative": 1,
+        "positive": 6,
+        "remote": {
+          "delta": 0.29134610253042675,
+          "far": 0.046051397393331035,
+          "far_interval": [
+            0.0025739173397494593,
+            0.11125364831856631
+          ],
+          "interval": [
+            0.24640925275478184,
+            0.3454084252446142
+          ],
+          "matched_far": 290,
+          "matched_near": 406,
+          "near": 0.3373974999237578,
+          "near_interval": [
+            0.26074716745487614,
+            0.45052445848943723
+          ],
+          "strata": 94
+        },
+        "samples": 9,
+        "samples_in_scope": 22,
+        "shift_um": 0,
+        "support": {
+          "below_floor": 12,
+          "included": 9,
+          "no_joint_tile": 1
+        },
+        "threshold_um": 150,
+        "ties": 0,
+        "tiles": 81,
+        "tiles_before_floor": 116,
+        "values": [
+          {
+            "adjacent": {
+              "delta": 0.13731526572917652,
+              "far": 0.038778454389241726,
+              "near": 0.17609372011841823
+            },
+            "delta": 0.17574415013084954,
+            "donor": "X01",
+            "remote": {
+              "delta": 0.31305941586002606,
+              "far": 0.010039298934160813,
+              "near": 0.3230987147941869
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 18
+          },
+          {
+            "adjacent": {
+              "delta": 0.16010286445777447,
+              "far": 0.0,
+              "near": 0.16010286445777447
+            },
+            "delta": 0.06230133118655036,
+            "donor": "X02",
+            "remote": {
+              "delta": 0.22240419564432484,
+              "far": 0.0,
+              "near": 0.22240419564432484
+            },
+            "samples": 2,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 0,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 12
+          },
+          {
+            "adjacent": {
+              "delta": 0.2892021493423506,
+              "far": 0.061572849625278266,
+              "near": 0.35077499896762887
+            },
+            "delta": 0.00447285436110835,
+            "donor": "X03",
+            "remote": {
+              "delta": 0.29367500370345895,
+              "far": 0.007978122444085401,
+              "near": 0.30165312614754436
+            },
+            "samples": 2,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 1,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 21
+          },
+          {
+            "adjacent": {
+              "delta": 0.06706055363939588,
+              "far": 0.0,
+              "near": 0.06706055363939588
+            },
+            "delta": 0.15986896354632757,
+            "donor": "X06",
+            "remote": {
+              "delta": 0.22692951718572343,
+              "far": 0.0,
+              "near": 0.22692951718572343
+            },
+            "samples": 1,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 6
+          },
+          {
+            "adjacent": {
+              "delta": 0.19946847484053623,
+              "far": 0.18425199082366647,
+              "near": 0.3837204656642027
+            },
+            "delta": 0.22630760157491045,
+            "donor": "X07",
+            "remote": {
+              "delta": 0.4257760764154467,
+              "far": 0.23219693946036613,
+              "near": 0.6579730158758128
+            },
+            "samples": 1,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 9
+          },
+          {
+            "adjacent": {
+              "delta": 0.21822490774778608,
+              "far": 0.037980860518400224,
+              "near": 0.2562057682661863
+            },
+            "delta": 0.1050315864811614,
+            "donor": "X08",
+            "remote": {
+              "delta": 0.3232564942289475,
+              "far": 0.0,
+              "near": 0.3232564942289475
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 5
+          },
+          {
+            "adjacent": {
+              "delta": 0.25661981300358766,
+              "far": 0.0,
+              "near": 0.25661981300358766
+            },
+            "delta": -0.02229779832852785,
+            "donor": "X10",
+            "remote": {
+              "delta": 0.2343220146750598,
+              "far": 0.07214542091470492,
+              "near": 0.30646743558976475
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 10
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X11",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X12",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          }
+        ]
+      },
+      "cut100": {
+        "adjacent": {
+          "delta": 0.13991454429275935,
+          "far": 0.014101525824270843,
+          "far_interval": [
+            0.005442783021509088,
+            0.02468580925951164
+          ],
+          "interval": [
+            0.10049415477859112,
+            0.18833136763092326
+          ],
+          "matched_far": 1382,
+          "matched_near": 1592,
+          "near": 0.15401607011703017,
+          "near_interval": [
+            0.115524019661673,
+            0.20240863750437083
+          ],
+          "strata": 299
+        },
+        "delta": 0.08182989215541635,
+        "donors_in_scope": 9,
+        "interval": [
+          0.022389113832701577,
+          0.14147040989072684
+        ],
+        "minimum_joint_weight": 5,
+        "n": 8,
+        "negative": 1,
+        "positive": 7,
+        "remote": {
+          "delta": 0.2217444364481757,
+          "far": 0.0434439659571004,
+          "far_interval": [
+            0.02143755833194413,
+            0.07344316280623533
+          ],
+          "interval": [
+            0.18450566885305236,
+            0.2654509999935356
+          ],
+          "matched_far": 1009,
+          "matched_near": 1372,
+          "near": 0.26518840240527614,
+          "near_interval": [
+            0.21624427538434227,
+            0.3348726817280587
+          ],
+          "strata": 209
+        },
+        "samples": 17,
+        "samples_in_scope": 22,
+        "shift_um": 0,
+        "support": {
+          "below_floor": 4,
+          "included": 17,
+          "no_joint_tile": 1
+        },
+        "threshold_um": 100,
+        "ties": 0,
+        "tiles": 198,
+        "tiles_before_floor": 208,
+        "values": [
+          {
+            "adjacent": {
+              "delta": 0.17689482154578295,
+              "far": 0.004218200535300123,
+              "near": 0.18111302208108307
+            },
+            "delta": 0.037886575505077305,
+            "donor": "X01",
+            "remote": {
+              "delta": 0.21478139705086025,
+              "far": 0.037014038898077785,
+              "near": 0.25179543594893805
+            },
+            "samples": 2,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 0,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 33
+          },
+          {
+            "adjacent": {
+              "delta": 0.11273539038020834,
+              "far": 0.0,
+              "near": 0.11273539038020834
+            },
+            "delta": 0.05111078021697789,
+            "donor": "X02",
+            "remote": {
+              "delta": 0.16384617059718623,
+              "far": 0.03054975070934996,
+              "near": 0.19439592130653618
+            },
+            "samples": 2,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 0,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 33
+          },
+          {
+            "adjacent": {
+              "delta": 0.2843956675662994,
+              "far": 0.01826036378909732,
+              "near": 0.3026560313553967
+            },
+            "delta": -0.08206495211987946,
+            "donor": "X03",
+            "remote": {
+              "delta": 0.20233071544641992,
+              "far": 0.05531065417175774,
+              "near": 0.25764136961817763
+            },
+            "samples": 2,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 1,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 30
+          },
+          {
+            "adjacent": {
+              "delta": 0.0658317714436467,
+              "far": 0.010388013802801887,
+              "near": 0.07621978524644858
+            },
+            "delta": 0.07473003540681793,
+            "donor": "X06",
+            "remote": {
+              "delta": 0.14056180685046463,
+              "far": 0.041839127923519966,
+              "near": 0.18240093477398464
+            },
+            "samples": 3,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 0,
+              "included": 3,
+              "no_joint_tile": 0
+            },
+            "tiles": 27
+          },
+          {
+            "adjacent": {
+              "delta": 0.11137471377027779,
+              "far": 0.04448152038021665,
+              "near": 0.15585623415049443
+            },
+            "delta": 0.23666628693514138,
+            "donor": "X07",
+            "remote": {
+              "delta": 0.34804100070541927,
+              "far": 0.13845618286064834,
+              "near": 0.4864971835660676
+            },
+            "samples": 3,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 0,
+              "included": 3,
+              "no_joint_tile": 0
+            },
+            "tiles": 34
+          },
+          {
+            "adjacent": {
+              "delta": 0.12465534492402616,
+              "far": 0.010746258788080184,
+              "near": 0.13540160371210636
+            },
+            "delta": 0.13414639446616017,
+            "donor": "X08",
+            "remote": {
+              "delta": 0.2588017393901863,
+              "far": 0.024541406626344412,
+              "near": 0.28334314601653077
+            },
+            "samples": 2,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 0,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 21
+          },
+          {
+            "adjacent": {
+              "delta": 0.08145627816502043,
+              "far": 0.024717849298670574,
+              "near": 0.10617412746369101
+            },
+            "delta": 0.13686311927319827,
+            "donor": "X10",
+            "remote": {
+              "delta": 0.2183193974382187,
+              "far": 0.019840566467105025,
+              "near": 0.23815996390532373
+            },
+            "samples": 2,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 0,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 16
+          },
+          {
+            "adjacent": {
+              "delta": 0.16197236654681296,
+              "far": 0.0,
+              "near": 0.16197236654681296
+            },
+            "delta": 0.06530089755983737,
+            "donor": "X11",
+            "remote": {
+              "delta": 0.22727326410665033,
+              "far": 0.0,
+              "near": 0.22727326410665033
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 4
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X12",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          }
+        ]
+      },
+      "cut200": {
+        "adjacent": {
+          "delta": 0.3613183099301223,
+          "far": 0.13427391536945205,
+          "far_interval": null,
+          "interval": null,
+          "matched_far": 58,
+          "matched_near": 57,
+          "near": 0.49559222529957436,
+          "near_interval": null,
+          "strata": 7
+        },
+        "delta": 0.1882592906495954,
+        "donors_in_scope": 9,
+        "interval": null,
+        "minimum_joint_weight": 5,
+        "n": 1,
+        "negative": 0,
+        "positive": 1,
+        "remote": {
+          "delta": 0.5495776005797177,
+          "far": 0.19425501798525385,
+          "far_interval": null,
+          "interval": null,
+          "matched_far": 24,
+          "matched_near": 29,
+          "near": 0.7438326185649715,
+          "near_interval": null,
+          "strata": 6
+        },
+        "samples": 1,
+        "samples_in_scope": 22,
+        "shift_um": 0,
+        "support": {
+          "below_floor": 16,
+          "included": 1,
+          "no_joint_tile": 5
+        },
+        "threshold_um": 200,
+        "ties": 0,
+        "tiles": 6,
+        "tiles_before_floor": 49,
+        "values": [
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X01",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X02",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X03",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 3,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X06",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 1,
+              "included": 0,
+              "no_joint_tile": 2
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": 0.3613183099301223,
+              "far": 0.13427391536945205,
+              "near": 0.49559222529957436
+            },
+            "delta": 0.1882592906495954,
+            "donor": "X07",
+            "remote": {
+              "delta": 0.5495776005797177,
+              "far": 0.19425501798525385,
+              "near": 0.7438326185649715
+            },
+            "samples": 1,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 1
+            },
+            "tiles": 6
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X08",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X10",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X11",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X12",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 1,
+              "included": 0,
+              "no_joint_tile": 2
+            },
+            "tiles": 0
+          }
+        ]
+      },
+      "mass1": {
+        "adjacent": {
+          "delta": 0.20061491183177152,
+          "far": 0.022679058763660657,
+          "far_interval": [
+            0.00834793758549853,
+            0.04056154376306903
+          ],
+          "interval": [
+            0.1302398059375438,
+            0.2705764584554333
+          ],
+          "matched_far": 852,
+          "matched_near": 1012,
+          "near": 0.22329397059543216,
+          "near_interval": [
+            0.1478108627601111,
+            0.2957967249313077
+          ],
+          "strata": 203
+        },
+        "delta": 0.10358503702326605,
+        "donors_in_scope": 9,
+        "interval": [
+          0.02868951823753233,
+          0.17892808589100656
+        ],
+        "minimum_joint_weight": 1,
+        "n": 8,
+        "negative": 2,
+        "positive": 6,
+        "remote": {
+          "delta": 0.30419994885503754,
+          "far": 0.024940441842576586,
+          "far_interval": [
+            0.0037412551202053767,
+            0.050702674965198764
+          ],
+          "interval": [
+            0.21562956454197746,
+            0.39595000624101573
+          ],
+          "matched_far": 376,
+          "matched_near": 549,
+          "near": 0.32914039069761414,
+          "near_interval": [
+            0.23518685537205405,
+            0.4278036006314222
+          ],
+          "strata": 127
+        },
+        "samples": 16,
+        "samples_in_scope": 22,
+        "shift_um": 0,
+        "support": {
+          "below_floor": 5,
+          "included": 16,
+          "no_joint_tile": 1
+        },
+        "threshold_um": 150,
+        "ties": 0,
+        "tiles": 110,
+        "tiles_before_floor": 116,
+        "values": [
+          {
+            "adjacent": {
+              "delta": 0.12597327073773262,
+              "far": 0.019389227194620863,
+              "near": 0.14536249793235348
+            },
+            "delta": 0.1774234397119099,
+            "donor": "X01",
+            "remote": {
+              "delta": 0.30339671044964256,
+              "far": 0.005019649467080407,
+              "near": 0.30841635991672295
+            },
+            "samples": 2,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 0,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 25
+          },
+          {
+            "adjacent": {
+              "delta": 0.16010286445777447,
+              "far": 0.0,
+              "near": 0.16010286445777447
+            },
+            "delta": 0.06230133118655036,
+            "donor": "X02",
+            "remote": {
+              "delta": 0.22240419564432484,
+              "far": 0.0,
+              "near": 0.22240419564432484
+            },
+            "samples": 2,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 0,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 12
+          },
+          {
+            "adjacent": {
+              "delta": 0.33922688752612434,
+              "far": 0.04104856641685218,
+              "near": 0.38027545394297646
+            },
+            "delta": 0.1560666337452793,
+            "donor": "X03",
+            "remote": {
+              "delta": 0.4952935212714036,
+              "far": 0.005318748296056934,
+              "near": 0.5006122695674605
+            },
+            "samples": 3,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 0,
+              "included": 3,
+              "no_joint_tile": 0
+            },
+            "tiles": 23
+          },
+          {
+            "adjacent": {
+              "delta": 0.03353027681969794,
+              "far": 0.0,
+              "near": 0.03353027681969794
+            },
+            "delta": 0.1323181869275354,
+            "donor": "X06",
+            "remote": {
+              "delta": 0.16584846374723333,
+              "far": 0.0,
+              "near": 0.16584846374723333
+            },
+            "samples": 2,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 1,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 8
+          },
+          {
+            "adjacent": {
+              "delta": 0.14270914548246982,
+              "far": 0.0732016060730241,
+              "near": 0.2159107515554939
+            },
+            "delta": 0.2913786937467405,
+            "donor": "X07",
+            "remote": {
+              "delta": 0.4340878392292103,
+              "far": 0.09212932456820781,
+              "near": 0.5262171637974181
+            },
+            "samples": 3,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 0,
+              "included": 3,
+              "no_joint_tile": 0
+            },
+            "tiles": 18
+          },
+          {
+            "adjacent": {
+              "delta": 0.35090110078571024,
+              "far": 0.018990430259200112,
+              "near": 0.36989153104491035
+            },
+            "delta": 0.10330122701423297,
+            "donor": "X08",
+            "remote": {
+              "delta": 0.4542023277999432,
+              "far": 0.0,
+              "near": 0.4542023277999432
+            },
+            "samples": 2,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 0,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 8
+          },
+          {
+            "adjacent": {
+              "delta": 0.25661981300358766,
+              "far": 0.0,
+              "near": 0.25661981300358766
+            },
+            "delta": -0.02229779832852785,
+            "donor": "X10",
+            "remote": {
+              "delta": 0.2343220146750598,
+              "far": 0.07214542091470492,
+              "near": 0.30646743558976475
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 10
+          },
+          {
+            "adjacent": {
+              "delta": 0.19585593584107505,
+              "far": 0.028802640165588013,
+              "near": 0.22465857600666306
+            },
+            "delta": -0.07181141781759227,
+            "donor": "X11",
+            "remote": {
+              "delta": 0.12404451802348278,
+              "far": 0.024910391494562607,
+              "near": 0.14895490951804538
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 6
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X12",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          }
+        ]
+      },
+      "shift125": {
+        "adjacent": {
+          "delta": 0.17716498023570987,
+          "far": 0.04973894727132318,
+          "far_interval": [
+            0.014973841371165891,
+            0.08450405317148048
+          ],
+          "interval": [
+            0.1303664929992522,
+            0.2434891931207681
+          ],
+          "matched_far": 564,
+          "matched_near": 635,
+          "near": 0.22690392750703303,
+          "near_interval": [
+            0.16394472411936611,
+            0.3111171401818788
+          ],
+          "strata": 122
+        },
+        "delta": 0.13724457504940793,
+        "donors_in_scope": 9,
+        "interval": [
+          0.10921127859759831,
+          0.1730945269950516
+        ],
+        "minimum_joint_weight": 5,
+        "n": 5,
+        "negative": 0,
+        "positive": 5,
+        "remote": {
+          "delta": 0.3144095552851177,
+          "far": 0.09579346833778198,
+          "far_interval": [
+            0.014435581656500543,
+            0.2285990525007647
+          ],
+          "interval": [
+            0.27367314729548464,
+            0.37604150573792594
+          ],
+          "matched_far": 327,
+          "matched_near": 322,
+          "near": 0.41020302362289973,
+          "near_interval": [
+            0.29162325954767276,
+            0.6056329045114234
+          ],
+          "strata": 86
+        },
+        "samples": 6,
+        "samples_in_scope": 22,
+        "shift_um": 125,
+        "support": {
+          "below_floor": 15,
+          "included": 6,
+          "no_joint_tile": 1
+        },
+        "threshold_um": 150,
+        "ties": 0,
+        "tiles": 70,
+        "tiles_before_floor": 121,
+        "values": [
+          {
+            "adjacent": {
+              "delta": 0.10806579924835119,
+              "far": 0.08727908203853713,
+              "near": 0.19534488128688832
+            },
+            "delta": 0.20268500768059522,
+            "donor": "X01",
+            "remote": {
+              "delta": 0.3107508069289464,
+              "far": 0.026085609253310642,
+              "near": 0.33683641618225707
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 22
+          },
+          {
+            "adjacent": {
+              "delta": 0.13871824729797858,
+              "far": 0.0,
+              "near": 0.13871824729797858
+            },
+            "delta": 0.13512008816430995,
+            "donor": "X02",
+            "remote": {
+              "delta": 0.27383833546228853,
+              "far": 0.023046149514596038,
+              "near": 0.2968844849768846
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 8
+          },
+          {
+            "adjacent": {
+              "delta": 0.16381753362560375,
+              "far": 0.07486920685582946,
+              "near": 0.23868674048143318
+            },
+            "delta": 0.12229752376916242,
+            "donor": "X03",
+            "remote": {
+              "delta": 0.28611505739476617,
+              "far": 0.07325574312959302,
+              "near": 0.3593708005243592
+            },
+            "samples": 2,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 1,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 21
+          },
+          {
+            "adjacent": {
+              "delta": 0.17347112235699255,
+              "far": 0.0,
+              "near": 0.17347112235699255
+            },
+            "delta": 0.09381588172204744,
+            "donor": "X06",
+            "remote": {
+              "delta": 0.26728700407904,
+              "far": 0.0,
+              "near": 0.26728700407904
+            },
+            "samples": 1,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 7
+          },
+          {
+            "adjacent": {
+              "delta": 0.30175219864962316,
+              "far": 0.08654644746224932,
+              "near": 0.3882986461118725
+            },
+            "delta": 0.1323043739109246,
+            "donor": "X07",
+            "remote": {
+              "delta": 0.43405657256054775,
+              "far": 0.35657983979141017,
+              "near": 0.7906364123519579
+            },
+            "samples": 1,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 12
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X08",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X10",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X11",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "X12",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          }
+        ]
+      }
+    },
+    "wall_ccl": {
+      "base": {
+        "adjacent": {
+          "delta": 0.17583316324954332,
+          "far": 0.008540097256120463,
+          "far_interval": [
+            0.0,
+            0.017080194512240927
+          ],
+          "interval": [
+            0.1612018576663324,
+            0.19046446883275422
+          ],
+          "matched_far": 70,
+          "matched_near": 115,
+          "near": 0.18437326050566377,
+          "near_interval": [
+            0.17828205217857335,
+            0.19046446883275422
+          ],
+          "strata": 22
+        },
+        "delta": -0.15623851730433724,
+        "donors_in_scope": 8,
+        "interval": [
+          -0.22597934757037838,
+          -0.08649768703829613
+        ],
+        "minimum_joint_weight": 5,
+        "n": 2,
+        "negative": 2,
+        "positive": 0,
+        "remote": {
+          "delta": 0.01959464594520606,
+          "far": 0.11434210665319827,
+          "far_interval": [
+            0.05791253451806689,
+            0.17077167878832966
+          ],
+          "interval": [
+            -0.035514878737624156,
+            0.07470417062803628
+          ],
+          "matched_far": 57,
+          "matched_near": 103,
+          "near": 0.13393675259840432,
+          "near_interval": [
+            0.13261670514610316,
+            0.1352568000507055
+          ],
+          "strata": 20
+        },
+        "samples": 2,
+        "samples_in_scope": 20,
+        "shift_um": 0,
+        "support": {
+          "below_floor": 14,
+          "included": 2,
+          "no_joint_tile": 4
+        },
+        "threshold_um": 150,
+        "ties": 0,
+        "tiles": 20,
+        "tiles_before_floor": 71,
+        "values": [
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D1",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D2",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 3,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D3",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D4",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D5",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 1,
+            "support": {
+              "below_floor": 1,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": 0.1612018576663324,
+              "far": 0.017080194512240927,
+              "near": 0.17828205217857335
+            },
+            "delta": -0.08649768703829613,
+            "donor": "D6",
+            "remote": {
+              "delta": 0.07470417062803628,
+              "far": 0.05791253451806689,
+              "near": 0.13261670514610316
+            },
+            "samples": 1,
+            "samples_in_scope": 4,
+            "support": {
+              "below_floor": 3,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 11
+          },
+          {
+            "adjacent": {
+              "delta": 0.19046446883275422,
+              "far": 0.0,
+              "near": 0.19046446883275422
+            },
+            "delta": -0.22597934757037838,
+            "donor": "D7",
+            "remote": {
+              "delta": -0.035514878737624156,
+              "far": 0.17077167878832966,
+              "near": 0.1352568000507055
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 0,
+              "included": 1,
+              "no_joint_tile": 1
+            },
+            "tiles": 9
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D8",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          }
+        ]
+      },
+      "cut100": {
+        "adjacent": {
+          "delta": null,
+          "far": null,
+          "far_interval": null,
+          "interval": null,
+          "matched_far": 0,
+          "matched_near": 0,
+          "near": null,
+          "near_interval": null,
+          "strata": 0
+        },
+        "delta": null,
+        "donors_in_scope": 8,
+        "interval": null,
+        "minimum_joint_weight": 5,
+        "n": 0,
+        "negative": 0,
+        "positive": 0,
+        "remote": {
+          "delta": null,
+          "far": null,
+          "far_interval": null,
+          "interval": null,
+          "matched_far": 0,
+          "matched_near": 0,
+          "near": null,
+          "near_interval": null,
+          "strata": 0
+        },
+        "samples": 0,
+        "samples_in_scope": 20,
+        "shift_um": 0,
+        "support": {
+          "below_floor": 18,
+          "included": 0,
+          "no_joint_tile": 2
+        },
+        "threshold_um": 100,
+        "ties": 0,
+        "tiles": 0,
+        "tiles_before_floor": 84,
+        "values": [
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D1",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 3,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D2",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 3,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D3",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D4",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D5",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 1,
+            "support": {
+              "below_floor": 1,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D6",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 4,
+            "support": {
+              "below_floor": 4,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D7",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D8",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          }
+        ]
+      },
+      "cut200": {
+        "adjacent": {
+          "delta": null,
+          "far": null,
+          "far_interval": null,
+          "interval": null,
+          "matched_far": 0,
+          "matched_near": 0,
+          "near": null,
+          "near_interval": null,
+          "strata": 0
+        },
+        "delta": null,
+        "donors_in_scope": 8,
+        "interval": null,
+        "minimum_joint_weight": 5,
+        "n": 0,
+        "negative": 0,
+        "positive": 0,
+        "remote": {
+          "delta": null,
+          "far": null,
+          "far_interval": null,
+          "interval": null,
+          "matched_far": 0,
+          "matched_near": 0,
+          "near": null,
+          "near_interval": null,
+          "strata": 0
+        },
+        "samples": 0,
+        "samples_in_scope": 20,
+        "shift_um": 0,
+        "support": {
+          "below_floor": 16,
+          "included": 0,
+          "no_joint_tile": 4
+        },
+        "threshold_um": 200,
+        "ties": 0,
+        "tiles": 0,
+        "tiles_before_floor": 38,
+        "values": [
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D1",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 3,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D2",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 3,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D3",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D4",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D5",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 1,
+            "support": {
+              "below_floor": 0,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D6",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 4,
+            "support": {
+              "below_floor": 4,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D7",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D8",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          }
+        ]
+      },
+      "mass1": {
+        "adjacent": {
+          "delta": 0.1682644706959274,
+          "far": 0.12887519948290857,
+          "far_interval": [
+            0.0,
+            0.38499891325708374
+          ],
+          "interval": [
+            -0.02031517873923362,
+            0.3296057923093295
+          ],
+          "matched_far": 206,
+          "matched_near": 362,
+          "near": 0.297139670178836,
+          "near_interval": [
+            0.1700441008320058,
+            0.43212694235447197
+          ],
+          "strata": 77
+        },
+        "delta": 0.002081719646507651,
+        "donors_in_scope": 8,
+        "interval": [
+          -0.21682688323826124,
+          0.25798348389495934
+        ],
+        "minimum_joint_weight": 1,
+        "n": 7,
+        "negative": 4,
+        "positive": 3,
+        "remote": {
+          "delta": 0.17034619034243503,
+          "far": 0.14284550199511364,
+          "far_interval": [
+            0.023221270830694033,
+            0.32620352016377374
+          ],
+          "interval": [
+            0.06036453580711627,
+            0.29520494322441915
+          ],
+          "matched_far": 174,
+          "matched_near": 275,
+          "near": 0.31319169233754873,
+          "near_interval": [
+            0.12679315907766253,
+            0.5692231884547467
+          ],
+          "strata": 66
+        },
+        "samples": 13,
+        "samples_in_scope": 20,
+        "shift_um": 0,
+        "support": {
+          "below_floor": 3,
+          "included": 13,
+          "no_joint_tile": 4
+        },
+        "threshold_um": 150,
+        "ties": 0,
+        "tiles": 66,
+        "tiles_before_floor": 71,
+        "values": [
+          {
+            "adjacent": {
+              "delta": 0.23684580236220498,
+              "far": 0.0,
+              "near": 0.23684580236220498
+            },
+            "delta": 0.21755497113696987,
+            "donor": "D1",
+            "remote": {
+              "delta": 0.45440077349917485,
+              "far": 0.0,
+              "near": 0.45440077349917485
+            },
+            "samples": 2,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 0,
+              "included": 2,
+              "no_joint_tile": 1
+            },
+            "tiles": 10
+          },
+          {
+            "adjacent": {
+              "delta": 0.17955901706097563,
+              "far": 0.0,
+              "near": 0.17955901706097563
+            },
+            "delta": -0.02153665945253228,
+            "donor": "D2",
+            "remote": {
+              "delta": 0.15802235760844333,
+              "far": 0.0,
+              "near": 0.15802235760844333
+            },
+            "samples": 3,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 0,
+              "included": 3,
+              "no_joint_tile": 0
+            },
+            "tiles": 16
+          },
+          {
+            "adjacent": {
+              "delta": 0.3509989505133525,
+              "far": 0.0,
+              "near": 0.3509989505133525
+            },
+            "delta": -0.21849697180366504,
+            "donor": "D3",
+            "remote": {
+              "delta": 0.13250197870968747,
+              "far": 0.16254889581485824,
+              "near": 0.2950508745245457
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 0,
+              "included": 1,
+              "no_joint_tile": 1
+            },
+            "tiles": 4
+          },
+          {
+            "adjacent": {
+              "delta": 0.039429106301201916,
+              "far": 0.0,
+              "near": 0.039429106301201916
+            },
+            "delta": 0.010328063269968511,
+            "donor": "D4",
+            "remote": {
+              "delta": 0.04975716957117043,
+              "far": 0.0,
+              "near": 0.04975716957117043
+            },
+            "samples": 2,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 0,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 9
+          },
+          {
+            "adjacent": {
+              "delta": -0.31318000275444147,
+              "far": 0.8964329982096131,
+              "near": 0.5832529954551716
+            },
+            "delta": 0.6658862415645227,
+            "donor": "D5",
+            "remote": {
+              "delta": 0.35270623881008123,
+              "far": 0.6472937611899188,
+              "near": 1.0
+            },
+            "samples": 1,
+            "samples_in_scope": 1,
+            "support": {
+              "below_floor": 0,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 2
+          },
+          {
+            "adjacent": {
+              "delta": 0.4937339525554441,
+              "far": 0.005693398170746975,
+              "near": 0.4994273507261911
+            },
+            "delta": -0.41318425961933186,
+            "donor": "D6",
+            "remote": {
+              "delta": 0.08054969293611226,
+              "far": 0.019304178172688962,
+              "near": 0.09985387110880121
+            },
+            "samples": 3,
+            "samples_in_scope": 4,
+            "support": {
+              "below_floor": 1,
+              "included": 3,
+              "no_joint_tile": 0
+            },
+            "tiles": 16
+          },
+          {
+            "adjacent": {
+              "delta": 0.19046446883275422,
+              "far": 0.0,
+              "near": 0.19046446883275422
+            },
+            "delta": -0.22597934757037838,
+            "donor": "D7",
+            "remote": {
+              "delta": -0.035514878737624156,
+              "far": 0.17077167878832966,
+              "near": 0.1352568000507055
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 0,
+              "included": 1,
+              "no_joint_tile": 1
+            },
+            "tiles": 9
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D8",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          }
+        ]
+      },
+      "shift125": {
+        "adjacent": {
+          "delta": null,
+          "far": null,
+          "far_interval": null,
+          "interval": null,
+          "matched_far": 0,
+          "matched_near": 0,
+          "near": null,
+          "near_interval": null,
+          "strata": 0
+        },
+        "delta": null,
+        "donors_in_scope": 8,
+        "interval": null,
+        "minimum_joint_weight": 5,
+        "n": 0,
+        "negative": 0,
+        "positive": 0,
+        "remote": {
+          "delta": null,
+          "far": null,
+          "far_interval": null,
+          "interval": null,
+          "matched_far": 0,
+          "matched_near": 0,
+          "near": null,
+          "near_interval": null,
+          "strata": 0
+        },
+        "samples": 0,
+        "samples_in_scope": 20,
+        "shift_um": 125,
+        "support": {
+          "below_floor": 18,
+          "included": 0,
+          "no_joint_tile": 2
+        },
+        "threshold_um": 150,
+        "ties": 0,
+        "tiles": 0,
+        "tiles_before_floor": 68,
+        "values": [
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D1",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 3,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D2",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 3,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D3",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D4",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D5",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 1,
+            "support": {
+              "below_floor": 1,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D6",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 4,
+            "support": {
+              "below_floor": 4,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D7",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D8",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          }
+        ]
+      }
+    },
+    "wall_frc": {
+      "base": {
+        "adjacent": {
+          "delta": 0.24931875654147087,
+          "far": 0.03245309443885098,
+          "far_interval": [
+            0.013056163371464839,
+            0.05185002550623713
+          ],
+          "interval": [
+            0.17335526820292527,
+            0.35538005174809406
+          ],
+          "matched_far": 370,
+          "matched_near": 509,
+          "near": 0.28177185098032187,
+          "near_interval": [
+            0.2066992264804125,
+            0.3860928418337193
+          ],
+          "strata": 88
+        },
+        "delta": 0.03788512444521216,
+        "donors_in_scope": 8,
+        "interval": [
+          -0.04203392314553953,
+          0.11507818795020745
+        ],
+        "minimum_joint_weight": 5,
+        "n": 6,
+        "negative": 3,
+        "positive": 3,
+        "remote": {
+          "delta": 0.287203880986683,
+          "far": 0.043320095143533945,
+          "far_interval": [
+            0.007120016325456364,
+            0.0874824138476387
+          ],
+          "interval": [
+            0.21116885169851696,
+            0.35887613791222733
+          ],
+          "matched_far": 294,
+          "matched_near": 303,
+          "near": 0.33052397613021695,
+          "near_interval": [
+            0.2820926023973614,
+            0.37874061501758555
+          ],
+          "strata": 69
+        },
+        "samples": 7,
+        "samples_in_scope": 20,
+        "shift_um": 0,
+        "support": {
+          "below_floor": 13,
+          "included": 7,
+          "no_joint_tile": 0
+        },
+        "threshold_um": 150,
+        "ties": 0,
+        "tiles": 67,
+        "tiles_before_floor": 117,
+        "values": [
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D1",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 3,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": 0.22134677339350045,
+              "far": 0.0327580589419986,
+              "near": 0.2541048323354991
+            },
+            "delta": 0.1047756889921635,
+            "donor": "D2",
+            "remote": {
+              "delta": 0.32612246238566395,
+              "far": 0.0,
+              "near": 0.32612246238566395
+            },
+            "samples": 2,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 1,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 16
+          },
+          {
+            "adjacent": {
+              "delta": 0.4986348043413321,
+              "far": 0.031532653064298075,
+              "near": 0.5301674574056302
+            },
+            "delta": -0.10053880061283782,
+            "donor": "D3",
+            "remote": {
+              "delta": 0.3980960037284943,
+              "far": 0.022333357924946826,
+              "near": 0.42042936165344114
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 11
+          },
+          {
+            "adjacent": {
+              "delta": 0.26808141643838274,
+              "far": 0.007023134111246173,
+              "near": 0.2751045505496289
+            },
+            "delta": -0.051967208879908355,
+            "donor": "D4",
+            "remote": {
+              "delta": 0.21611420755847438,
+              "far": 0.02038674002779136,
+              "near": 0.23650094758626575
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 8
+          },
+          {
+            "adjacent": {
+              "delta": 0.19691425432716864,
+              "far": 0.06926638556610014,
+              "near": 0.2661806398932688
+            },
+            "delta": 0.18514163624865831,
+            "donor": "D5",
+            "remote": {
+              "delta": 0.38205589057582695,
+              "far": 0.0,
+              "near": 0.38205589057582695
+            },
+            "samples": 1,
+            "samples_in_scope": 1,
+            "support": {
+              "below_floor": 0,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 7
+          },
+          {
+            "adjacent": {
+              "delta": 0.1713802266990167,
+              "far": 0.0,
+              "near": 0.1713802266990167
+            },
+            "delta": 0.09545034978004086,
+            "donor": "D6",
+            "remote": {
+              "delta": 0.26683057647905756,
+              "far": 0.07452014678225559,
+              "near": 0.34135072326131316
+            },
+            "samples": 1,
+            "samples_in_scope": 4,
+            "support": {
+              "below_floor": 3,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 13
+          },
+          {
+            "adjacent": {
+              "delta": 0.1395550640494245,
+              "far": 0.0541383349494629,
+              "near": 0.1936933989988874
+            },
+            "delta": -0.005550918856843556,
+            "donor": "D7",
+            "remote": {
+              "delta": 0.13400414519258094,
+              "far": 0.14268032612620993,
+              "near": 0.27668447131879087
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 12
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D8",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 3,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          }
+        ]
+      },
+      "cut100": {
+        "adjacent": {
+          "delta": 0.13759669654462817,
+          "far": 0.03904176125963587,
+          "far_interval": [
+            0.01242346835882383,
+            0.07385800376253181
+          ],
+          "interval": [
+            0.07162778500739489,
+            0.20465356801863238
+          ],
+          "matched_far": 468,
+          "matched_near": 558,
+          "near": 0.176638457804264,
+          "near_interval": [
+            0.10388012094535178,
+            0.2534132366612976
+          ],
+          "strata": 152
+        },
+        "delta": 0.1390725909821443,
+        "donors_in_scope": 8,
+        "interval": [
+          0.08086044215863063,
+          0.20438125639850385
+        ],
+        "minimum_joint_weight": 5,
+        "n": 7,
+        "negative": 0,
+        "positive": 7,
+        "remote": {
+          "delta": 0.27666928752677244,
+          "far": 0.04178839005492589,
+          "far_interval": [
+            0.015175176901065273,
+            0.07563581402759227
+          ],
+          "interval": [
+            0.19011124765597553,
+            0.3672267741157321
+          ],
+          "matched_far": 434,
+          "matched_near": 580,
+          "near": 0.31845767758169835,
+          "near_interval": [
+            0.2548064267448281,
+            0.39769827937974195
+          ],
+          "strata": 140
+        },
+        "samples": 10,
+        "samples_in_scope": 20,
+        "shift_um": 0,
+        "support": {
+          "below_floor": 10,
+          "included": 10,
+          "no_joint_tile": 0
+        },
+        "threshold_um": 100,
+        "ties": 0,
+        "tiles": 103,
+        "tiles_before_floor": 144,
+        "values": [
+          {
+            "adjacent": {
+              "delta": 0.20452521221210967,
+              "far": 0.024673976212215343,
+              "near": 0.22919918842432502
+            },
+            "delta": 0.17287887482229783,
+            "donor": "D1",
+            "remote": {
+              "delta": 0.37740408703440753,
+              "far": 0.011308003145545574,
+              "near": 0.3887120901799531
+            },
+            "samples": 2,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 1,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 20
+          },
+          {
+            "adjacent": {
+              "delta": 0.16405498911905392,
+              "far": 0.0,
+              "near": 0.16405498911905392
+            },
+            "delta": 0.08407393051635453,
+            "donor": "D2",
+            "remote": {
+              "delta": 0.24812891963540848,
+              "far": 0.018461021478348872,
+              "near": 0.26658994111375733
+            },
+            "samples": 3,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 0,
+              "included": 3,
+              "no_joint_tile": 0
+            },
+            "tiles": 26
+          },
+          {
+            "adjacent": {
+              "delta": 0.281489782319336,
+              "far": 0.022656090172326577,
+              "near": 0.3041458724916626
+            },
+            "delta": 0.022823219756972046,
+            "donor": "D3",
+            "remote": {
+              "delta": 0.30431300207630807,
+              "far": 0.014114230932598273,
+              "near": 0.31842723300890635
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 13
+          },
+          {
+            "adjacent": {
+              "delta": 0.0760047656140129,
+              "far": 0.0157136500435562,
+              "near": 0.0917184156575691
+            },
+            "delta": 0.18431808744377756,
+            "donor": "D4",
+            "remote": {
+              "delta": 0.26032285305779046,
+              "far": 0.00845000400339735,
+              "near": 0.2687728570611878
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 11
+          },
+          {
+            "adjacent": {
+              "delta": 0.19102794549217936,
+              "far": 0.13241336901476317,
+              "near": 0.3234413145069425
+            },
+            "delta": 0.2946710392882972,
+            "donor": "D5",
+            "remote": {
+              "delta": 0.4856989847804765,
+              "far": 0.036215622294636075,
+              "near": 0.5219146070751126
+            },
+            "samples": 1,
+            "samples_in_scope": 1,
+            "support": {
+              "below_floor": 0,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 7
+          },
+          {
+            "adjacent": {
+              "delta": 0.017576698706629527,
+              "far": 0.010224798080001268,
+              "near": 0.027801496786630797
+            },
+            "delta": 0.1450874873630117,
+            "donor": "D6",
+            "remote": {
+              "delta": 0.16266418606964123,
+              "far": 0.07068031583855841,
+              "near": 0.23334450190819964
+            },
+            "samples": 1,
+            "samples_in_scope": 4,
+            "support": {
+              "below_floor": 3,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 12
+          },
+          {
+            "adjacent": {
+              "delta": 0.028497482349075717,
+              "far": 0.06761044529458854,
+              "near": 0.09610792764366426
+            },
+            "delta": 0.06965549768429928,
+            "donor": "D7",
+            "remote": {
+              "delta": 0.098152980033375,
+              "far": 0.13328953269139668,
+              "near": 0.23144251272477168
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 14
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D8",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 3,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          }
+        ]
+      },
+      "cut200": {
+        "adjacent": {
+          "delta": 0.3254937970463724,
+          "far": 0.17328507895002299,
+          "far_interval": null,
+          "interval": null,
+          "matched_far": 46,
+          "matched_near": 59,
+          "near": 0.49877887599639537,
+          "near_interval": null,
+          "strata": 15
+        },
+        "delta": -0.06025088940243262,
+        "donors_in_scope": 8,
+        "interval": null,
+        "minimum_joint_weight": 5,
+        "n": 1,
+        "negative": 1,
+        "positive": 0,
+        "remote": {
+          "delta": 0.26524290764393976,
+          "far": 0.016403678133737703,
+          "far_interval": null,
+          "interval": null,
+          "matched_far": 22,
+          "matched_near": 29,
+          "near": 0.2816465857776775,
+          "near_interval": null,
+          "strata": 9
+        },
+        "samples": 1,
+        "samples_in_scope": 20,
+        "shift_um": 0,
+        "support": {
+          "below_floor": 18,
+          "included": 1,
+          "no_joint_tile": 1
+        },
+        "threshold_um": 200,
+        "ties": 0,
+        "tiles": 8,
+        "tiles_before_floor": 80,
+        "values": [
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D1",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 3,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": 0.3254937970463724,
+              "far": 0.17328507895002299,
+              "near": 0.49877887599639537
+            },
+            "delta": -0.06025088940243262,
+            "donor": "D2",
+            "remote": {
+              "delta": 0.26524290764393976,
+              "far": 0.016403678133737703,
+              "near": 0.2816465857776775
+            },
+            "samples": 1,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 8
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D3",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 0,
+              "no_joint_tile": 1
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D4",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D5",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 1,
+            "support": {
+              "below_floor": 1,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D6",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 4,
+            "support": {
+              "below_floor": 4,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D7",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 2,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          },
+          {
+            "adjacent": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "delta": null,
+            "donor": "D8",
+            "remote": {
+              "delta": null,
+              "far": null,
+              "near": null
+            },
+            "samples": 0,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 3,
+              "included": 0,
+              "no_joint_tile": 0
+            },
+            "tiles": 0
+          }
+        ]
+      },
+      "mass1": {
+        "adjacent": {
+          "delta": 0.21159116072998904,
+          "far": 0.03869352521133326,
+          "far_interval": [
+            0.014817369487735396,
+            0.06724347466169173
+          ],
+          "interval": [
+            0.10639161982637221,
+            0.3165749801962374
+          ],
+          "matched_far": 570,
+          "matched_near": 788,
+          "near": 0.25028468594132236,
+          "near_interval": [
+            0.16672900657039424,
+            0.346372042533193
+          ],
+          "strata": 143
+        },
+        "delta": 0.09430795698582538,
+        "donors_in_scope": 8,
+        "interval": [
+          0.005063556915840147,
+          0.18077993269044232
+        ],
+        "minimum_joint_weight": 1,
+        "n": 8,
+        "negative": 3,
+        "positive": 5,
+        "remote": {
+          "delta": 0.30589911771581446,
+          "far": 0.04135070597056072,
+          "far_interval": [
+            0.016973313406586747,
+            0.07385085045176867
+          ],
+          "interval": [
+            0.22332062088871377,
+            0.3897267622173669
+          ],
+          "matched_far": 454,
+          "matched_near": 529,
+          "near": 0.34724982368637514,
+          "near_interval": [
+            0.27758918597931725,
+            0.4201189122921132
+          ],
+          "strata": 114
+        },
+        "samples": 16,
+        "samples_in_scope": 20,
+        "shift_um": 0,
+        "support": {
+          "below_floor": 4,
+          "included": 16,
+          "no_joint_tile": 0
+        },
+        "threshold_um": 150,
+        "ties": 0,
+        "tiles": 112,
+        "tiles_before_floor": 117,
+        "values": [
+          {
+            "adjacent": {
+              "delta": 0.2893177659525372,
+              "far": 0.008869982509736073,
+              "near": 0.2981877484622733
+            },
+            "delta": 0.22338731415207155,
+            "donor": "D1",
+            "remote": {
+              "delta": 0.5127050801046088,
+              "far": 0.022987863679872083,
+              "near": 0.5356929437844808
+            },
+            "samples": 3,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 0,
+              "included": 3,
+              "no_joint_tile": 0
+            },
+            "tiles": 16
+          },
+          {
+            "adjacent": {
+              "delta": 0.20435960316262824,
+              "far": 0.0218387059613324,
+              "near": 0.22619830912396063
+            },
+            "delta": 0.08370041925243112,
+            "donor": "D2",
+            "remote": {
+              "delta": 0.28806002241505935,
+              "far": 0.03015509521595836,
+              "near": 0.31821511763101773
+            },
+            "samples": 3,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 0,
+              "included": 3,
+              "no_joint_tile": 0
+            },
+            "tiles": 21
+          },
+          {
+            "adjacent": {
+              "delta": 0.4986348043413321,
+              "far": 0.031532653064298075,
+              "near": 0.5301674574056302
+            },
+            "delta": -0.10053880061283782,
+            "donor": "D3",
+            "remote": {
+              "delta": 0.3980960037284943,
+              "far": 0.022333357924946826,
+              "near": 0.42042936165344114
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 11
+          },
+          {
+            "adjacent": {
+              "delta": 0.2657738897845936,
+              "far": 0.0035115670556230866,
+              "near": 0.26928545684021665
+            },
+            "delta": -0.06322452432875325,
+            "donor": "D4",
+            "remote": {
+              "delta": 0.20254936545584032,
+              "far": 0.01019337001389568,
+              "near": 0.212742735469736
+            },
+            "samples": 2,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 0,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 13
+          },
+          {
+            "adjacent": {
+              "delta": 0.19691425432716864,
+              "far": 0.06926638556610014,
+              "near": 0.2661806398932688
+            },
+            "delta": 0.18514163624865831,
+            "donor": "D5",
+            "remote": {
+              "delta": 0.38205589057582695,
+              "far": 0.0,
+              "near": 0.38205589057582695
+            },
+            "samples": 1,
+            "samples_in_scope": 1,
+            "support": {
+              "below_floor": 0,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 7
+          },
+          {
+            "adjacent": {
+              "delta": 0.17305190255178454,
+              "far": 0.0,
+              "near": 0.17305190255178454
+            },
+            "delta": 0.1734087385390224,
+            "donor": "D6",
+            "remote": {
+              "delta": 0.346460641090807,
+              "far": 0.06392444204868156,
+              "near": 0.4103850831394885
+            },
+            "samples": 2,
+            "samples_in_scope": 4,
+            "support": {
+              "below_floor": 2,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 18
+          },
+          {
+            "adjacent": {
+              "delta": 0.1395550640494245,
+              "far": 0.0541383349494629,
+              "near": 0.1936933989988874
+            },
+            "delta": -0.005550918856843556,
+            "donor": "D7",
+            "remote": {
+              "delta": 0.13400414519258094,
+              "far": 0.14268032612620993,
+              "near": 0.27668447131879087
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 12
+          },
+          {
+            "adjacent": {
+              "delta": -0.0748779983295564,
+              "far": 0.12039057258411341,
+              "near": 0.045512574254557035
+            },
+            "delta": 0.25813979149285426,
+            "donor": "D8",
+            "remote": {
+              "delta": 0.1832617931632979,
+              "far": 0.03853119275492129,
+              "near": 0.2217929859182192
+            },
+            "samples": 3,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 0,
+              "included": 3,
+              "no_joint_tile": 0
+            },
+            "tiles": 14
+          }
+        ]
+      },
+      "shift125": {
+        "adjacent": {
+          "delta": 0.2003110028223291,
+          "far": 0.02060784444070188,
+          "far_interval": [
+            0.008694836731007302,
+            0.031114165481787776
+          ],
+          "interval": [
+            0.12040297061487096,
+            0.27768888277082227
+          ],
+          "matched_far": 413,
+          "matched_near": 554,
+          "near": 0.22091884726303102,
+          "near_interval": [
+            0.13545180359761172,
+            0.3043200736604277
+          ],
+          "strata": 98
+        },
+        "delta": 0.10479734852360748,
+        "donors_in_scope": 8,
+        "interval": [
+          0.031046268036551555,
+          0.183046782145187
+        ],
+        "minimum_joint_weight": 5,
+        "n": 8,
+        "negative": 2,
+        "positive": 6,
+        "remote": {
+          "delta": 0.3051083513459366,
+          "far": 0.0470260031322538,
+          "far_interval": [
+            0.01334850132293688,
+            0.08771694096186497
+          ],
+          "interval": [
+            0.25074433390526696,
+            0.35675202506330145
+          ],
+          "matched_far": 361,
+          "matched_near": 468,
+          "near": 0.3521343544781904,
+          "near_interval": [
+            0.28657992670749877,
+            0.408324798594306
+          ],
+          "strata": 87
+        },
+        "samples": 10,
+        "samples_in_scope": 20,
+        "shift_um": 125,
+        "support": {
+          "below_floor": 10,
+          "included": 10,
+          "no_joint_tile": 0
+        },
+        "threshold_um": 150,
+        "ties": 0,
+        "tiles": 85,
+        "tiles_before_floor": 127,
+        "values": [
+          {
+            "adjacent": {
+              "delta": 0.28907976673971947,
+              "far": 0.025428079885388238,
+              "near": 0.3145078466251077
+            },
+            "delta": 0.1102484289438597,
+            "donor": "D1",
+            "remote": {
+              "delta": 0.39932819568357913,
+              "far": 0.017626146836008307,
+              "near": 0.41695434251958746
+            },
+            "samples": 2,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 1,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 14
+          },
+          {
+            "adjacent": {
+              "delta": 0.21087913454639765,
+              "far": 0.0,
+              "near": 0.21087913454639765
+            },
+            "delta": 0.1868326857835725,
+            "donor": "D2",
+            "remote": {
+              "delta": 0.39771182032997016,
+              "far": 0.018625771668422043,
+              "near": 0.4163375919983922
+            },
+            "samples": 1,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 2,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 9
+          },
+          {
+            "adjacent": {
+              "delta": 0.3597077423649941,
+              "far": 0.036111688448335476,
+              "near": 0.39581943081332954
+            },
+            "delta": -0.04265347520767271,
+            "donor": "D3",
+            "remote": {
+              "delta": 0.3170542671573214,
+              "far": 0.0,
+              "near": 0.3170542671573214
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 11
+          },
+          {
+            "adjacent": {
+              "delta": 0.1332286068613647,
+              "far": 0.0,
+              "near": 0.1332286068613647
+            },
+            "delta": 0.03519918745629799,
+            "donor": "D4",
+            "remote": {
+              "delta": 0.1684277943176627,
+              "far": 0.0,
+              "near": 0.1684277943176627
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 9
+          },
+          {
+            "adjacent": {
+              "delta": 0.32110946912365523,
+              "far": 0.032303422530653964,
+              "near": 0.35341289165430917
+            },
+            "delta": -0.008485755823215202,
+            "donor": "D5",
+            "remote": {
+              "delta": 0.31262371330044003,
+              "far": 0.13376249931716966,
+              "near": 0.4463862126176097
+            },
+            "samples": 1,
+            "samples_in_scope": 1,
+            "support": {
+              "below_floor": 0,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 8
+          },
+          {
+            "adjacent": {
+              "delta": 0.009779606272145275,
+              "far": 0.0,
+              "near": 0.009779606272145275
+            },
+            "delta": 0.21951817492796635,
+            "donor": "D6",
+            "remote": {
+              "delta": 0.22929778120011163,
+              "far": 0.03299000180352147,
+              "near": 0.2622877830036331
+            },
+            "samples": 1,
+            "samples_in_scope": 4,
+            "support": {
+              "below_floor": 3,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 8
+          },
+          {
+            "adjacent": {
+              "delta": 0.20130952381242084,
+              "far": 0.03376429334383292,
+              "near": 0.23507381715625375
+            },
+            "delta": 0.04796628179886306,
+            "donor": "D7",
+            "remote": {
+              "delta": 0.2492758056112839,
+              "far": 0.1409111290374944,
+              "near": 0.3901869346487783
+            },
+            "samples": 1,
+            "samples_in_scope": 2,
+            "support": {
+              "below_floor": 1,
+              "included": 1,
+              "no_joint_tile": 0
+            },
+            "tiles": 11
+          },
+          {
+            "adjacent": {
+              "delta": 0.0773941728579358,
+              "far": 0.037255271317404456,
+              "near": 0.11464944417534026
+            },
+            "delta": 0.2897532603091882,
+            "donor": "D8",
+            "remote": {
+              "delta": 0.36714743316712395,
+              "far": 0.03229247639541454,
+              "near": 0.3994399095625385
+            },
+            "samples": 2,
+            "samples_in_scope": 3,
+            "support": {
+              "below_floor": 1,
+              "included": 2,
+              "no_joint_tile": 0
+            },
+            "tiles": 15
+          }
+        ]
+      }
+    }
+  },
+  "contrast": "Remote minus adjacent difference in near-minus-far fractions, paired within tiles",
+  "digest": "ad113cc10b7e23bdf83f20797b6c337774cd448b7353a873577426a31fba3a8a",
+  "grid_um": 250,
+  "post_hoc": true,
+  "scope": "post hoc joint-tile sensitivity, descriptive only",
+  "sources": {
+    "discovery/atlas.py": "91829980d49bd031bf707ace8556431b6adc563037f2a5739aeccc801611f6d0",
+    "discovery/atlas_context.py": "b241bc02ce45f919d7f1c225104ac9d55e4f87b816bb22cd0f7c703c754db53c",
+    "discovery/atlas_data.py": "e03772b454054167eb93868504776298a4159a997400a7d7d46b31bd8c4e04b4",
+    "discovery/atlas_position.py": "2241802852eccb1da71e407982c1b9465358d127f4e4c006f398be44932f74c0",
+    "discovery/atlas_stats.py": "7d8b332ad441a47c2f340334ed680616554f0ffe3234e1484c9dfc8719069c72",
+    "discovery/context.py": "0524dae8fca33d68d313d39f6f5e5e48d31d95e118f8ddf4465131682117797e",
+    "discovery/context_local.py": "56019ec293f7120e11f03c3321cbfc8da575988f1cd86ff4fb21dfd319f6ff43",
+    "discovery/core.py": "0c5d1e27cd1bb3e3a03830e88285dfedc9620ee5a789d0ed7d95e3f18e49fbfb",
+    "discovery/stats.py": "736a6e604bf8cc0f946d3143657b2be6fd85402e5fe11e9a13f2f1b3c00f5196",
+    "results/discovery/atlas_context.json": "20e9bedabc4a303c34d62131490560b44a86c19ed8e15698840b9ead9eebc927",
+    "results/discovery/context.json": "e7e937c36f34fbd95b164ac0324be33e76519726609dddb9f092e484a2906deb"
+  },
+  "status": "verified",
+  "weights": "a*b/(a+b) within each epithelial bin; same formula for paired side totals per tile"
+}

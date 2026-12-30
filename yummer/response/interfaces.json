@@ -1,0 +1,20 @@
+{
+  "study": "yummer-response-interfaces-1",
+  "timing": "Exploratory follow-up after observing the 50 micrometre reach and division contrasts. Set before measuring shared mask edges. Does greater regional reach extend to immediately adjacent tumor segments, including those with division markers?",
+  "unit": "One post-treatment section per label. Both centroids must lie inside the fixed tumor region. Edges can cross the region boundary. Segment adjacency is a geometric proxy, with no direct measurement of immune recognition, physical contact or killing.",
+  "primary": "Distinct pairs with at least five shared horizontal or vertical native pixel sides. This amounts to 1.0625 micrometres along the raster, not a Euclidean membrane length. A T-marker site can include a mixed segment. Require exclusive tumor marker evidence on the other side. Compare both fractions with any such neighbor and counts of distinct segments. A tumor segment is counted once no matter how many T sites border it.",
+  "pixel_size": 0.2125,
+  "sides": [5, 1, 15],
+  "radius_um": [12, 50],
+  "lineages": ["all_T", "exclusive_T", "CD8_T", "reference"],
+  "cycle": "Original division rule, at least three molecules in at least two of the 12 division genes. Report the share among adjacent tumor-like cells and among all tumor-like cells. Compare adjacency for division-positive cells and remaining cells. Count both directions. No identity is eligible for both roles within a comparison.",
+  "context": "For each T site, compare composition of all immediately adjacent region cells with all other centroids within 30 micrometres, excluding self and immediate neighbors. Use equal site weights and the same sites in both measurements. Tumor and myeloid are exclusive, and nearby means all remaining eligible neighbors. Report each group separately. This describes local opportunity without implying directional preference.",
+  "near_um": 30,
+  "null": "Hold segmentation, T locations and local division totals fixed. Reassign the binary division marker rule among tumor segments within squares, non-division RNA depth and area bins, using the exact hypergeometric expectation and a central 95 percent reference span from random draws. All adjacent origins stay in the denominator, including non-exchangeable cells. Compare a shifted grid, a finer grid, a coarser grid and additional control for the number of native neighbors. No between-mouse interval or inference.",
+  "grids_um": [200, 100, 400],
+  "depth_bins": [250, 500, 750, 1000, 1500],
+  "area_bins_um2": [50, 80, 120, 180],
+  "degree_bins": [3, 5, 7, 9],
+  "draws": 9999,
+  "seed": 460904
+}

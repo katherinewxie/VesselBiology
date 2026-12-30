@@ -1,0 +1,9 @@
+{
+  "scope": "Post hoc specificity check for the two reported radial gradients. No further significance tests. The earlier neighbor analysis showed both T cells and macrophages are more common near F3 at fixed profile and radial band. Check if the immune mixture differs, conditioning on the existence of neighbors. Keep null and contradictory results.",
+  "exposure": "F3 versus other atlas fibroblasts within 40 µm of one A profile. Second measurement uses CCL19 detection in RNA-defined fibroblasts excluding atlas immune calls. Additional donors use F3 at up to 45 µm of the same endothelial center, using the ordering analysis restrictions.",
+  "estimand": "Within a 30 µm disk about each fibroblast, consider only cells assigned to its own landmark within the vascular neighborhood. Record any T cell, any macrophage and any of the two. Among disks with either cell, compute the T share of the T+macrophage count. Also compute T share of all immune neighbors for disks with an immune cell. Each eligible fibroblast contributes once per endpoint. Exclude the focal cell. Neighbor cells can recur across disks.",
+  "matching": "Overlap weights by landmark and 10 µm distance band. Retain a sample if total weight >=1. Average eligible samples within each donor then donors equally. Report 95% percentile intervals resampling donor vectors only. Conditional shares have different support from neighbor presence.",
+  "variations": "Vary disk radius to 20 and 40 µm, width of radial match to 5 µm or entire profile. Add non-CCL19 RNA capture bins in the primary data. Repeat both neighbor presence checks on fibroblasts with either neighbor, to isolate selection. Verify primary F3 T and macrophage presence against the original post hoc estimates, and all base neighbors by a separate within-group computation.",
+  "bootstrap": 20000,
+  "seed": 583492
+}

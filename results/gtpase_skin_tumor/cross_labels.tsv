@@ -1,0 +1,201 @@
+side	area	marker	profile	denominator	cells	Rhoj	Cdc42	Cdc42ep4	Pak1	Foxc2	Igf2bp1
+S	other_supported	mixed	Artifact	253	1	0	0	0	0	0	0
+S	other_supported	mixed	Myeloid	650	1	0	0	0	0	0	0
+S	other_supported	mixed	Tumor	8651	8	0	1	2	4	3	0
+S	other_supported	myeloid	Myeloid	3497	6	0	0	0	1	0	0
+S	other_supported	myeloid	Tumor	1965	3	0	0	1	2	1	0
+S	other_supported	other	Ambiguous	405	2	0	1	0	0	0	0
+S	other_supported	other	Artifact	2535	11	0	0	4	0	0	0
+S	other_supported	other	Below 50	76	2	0	0	0	0	0	0
+S	other_supported	other	Myeloid	102	1	0	0	0	0	0	0
+S	other_supported	other	Tumor	12614	26	1	1	0	2	5	0
+S	other_supported	tumor	Artifact	2263	6	0	0	1	1	0	0
+S	other_supported	tumor	Tumor	68447	67	8	6	8	6	31	0
+S	region	B	T / NK	542	1	0	0	0	0	0	0
+S	region	NK	T / NK	5089	7	0	0	1	2	1	0
+S	region	T	Mural	584	1	0	0	0	0	1	0
+S	region	T	T / NK	20220	36	2	2	1	4	2	0
+S	region	endothelial	Ambiguous	993	3	1	1	0	0	0	0
+S	region	endothelial	Below 50	42	1	0	0	0	0	0	0
+S	region	endothelial	Endothelial	429175	753	369	47	72	22	24	0
+S	region	endothelial	Mast	874	1	1	0	0	0	0	0
+S	region	endothelial	Mural	39673	64	38	4	12	2	4	0
+S	region	endothelial	Myeloid	1070	2	3	0	0	0	0	0
+S	region	endothelial	Tumor	1362	3	0	0	0	0	1	0
+S	region	mixed	Ambiguous	67669	111	32	4	9	16	12	0
+S	region	mixed	Artifact	44228	71	9	4	2	9	8	0
+S	region	mixed	Endothelial	411132	509	320	42	79	75	59	1
+S	region	mixed	Fibroblast	290995	406	99	19	46	70	30	1
+S	region	mixed	Mast	1139	2	0	0	0	0	0	0
+S	region	mixed	Mural	211520	275	120	25	33	41	31	0
+S	region	mixed	Myeloid	2630126	3468	578	295	273	901	368	4
+S	region	mixed	T / NK	85189	120	20	7	13	26	13	0
+S	region	mixed	Tumor	3313051	3985	1110	240	517	885	855	6
+S	region	myeloid	Ambiguous	10159	22	3	1	0	1	4	0
+S	region	myeloid	Artifact	8818	26	0	1	2	0	1	0
+S	region	myeloid	Below 50	18	1	0	0	0	0	0	0
+S	region	myeloid	Endothelial	3316	7	3	0	0	2	0	0
+S	region	myeloid	Mural	2629	6	2	0	1	1	0	0
+S	region	myeloid	Myeloid	1491177	2584	187	176	183	542	175	1
+S	region	myeloid	T / NK	4292	8	3	0	1	2	0	0
+S	region	myeloid	Tumor	130852	241	26	12	25	34	45	0
+S	region	other	Ambiguous	21296	124	12	2	2	3	7	0
+S	region	other	Artifact	72346	432	21	13	13	15	27	0
+S	region	other	Below 50	8582	383	2	0	2	4	1	0
+S	region	other	Endothelial	21777	88	14	0	4	4	4	0
+S	region	other	Fibroblast	311	2	0	0	0	0	0	0
+S	region	other	Mast	269	1	0	0	0	0	0	0
+S	region	other	Mural	80352	207	92	10	34	7	17	0
+S	region	other	Myeloid	98927	409	15	11	13	33	11	0
+S	region	other	T / NK	22005	77	7	6	2	8	2	0
+S	region	other	Tumor	1213514	3647	316	128	201	268	390	0
+S	region	stromal	Ambiguous	3936	15	0	0	1	2	0	0
+S	region	stromal	Artifact	2255	7	0	1	0	0	1	0
+S	region	stromal	Below 50	74	2	0	0	0	0	0	0
+S	region	stromal	Endothelial	541	2	0	0	1	0	0	0
+S	region	stromal	Fibroblast	157798	291	40	8	26	26	10	0
+S	region	stromal	Mast	294	1	0	0	0	0	0	0
+S	region	stromal	Mural	37864	81	27	4	8	4	4	0
+S	region	stromal	Myeloid	6209	13	1	2	1	2	0	0
+S	region	stromal	T / NK	7121	15	2	1	1	4	1	0
+S	region	stromal	Tumor	25106	71	11	3	2	6	8	0
+S	region	tumor	Ambiguous	39350	101	18	4	3	12	7	0
+S	region	tumor	Artifact	171007	398	54	24	28	45	45	5
+S	region	tumor	Below 50	175	5	0	0	0	0	0	0
+S	region	tumor	Endothelial	50875	75	38	2	6	9	14	0
+S	region	tumor	Fibroblast	1257	2	0	1	0	0	0	0
+S	region	tumor	Mast	1511	2	0	0	0	0	0	0
+S	region	tumor	Mural	154392	222	141	13	29	15	42	0
+S	region	tumor	Myeloid	187591	340	51	19	23	96	36	0
+S	region	tumor	T / NK	38041	66	13	1	4	15	9	0
+S	region	tumor	Tumor	47580570	55598	16570	3900	7011	13179	14938	99
+S	unsupported	other	Artifact	82	1	0	0	0	0	0	0
+S	unsupported	other	Below 50	199	40	1	0	0	0	0	0
+S	unsupported	other	Tumor	114	2	0	0	0	0	0	0
+S	unsupported	tumor	Below 50	18	1	0	0	0	0	0	0
+S	unsupported	tumor	Tumor	1523	4	0	0	1	0	0	0
+R	other_supported	B	T / NK	220	1	0	0	0	0	0	0
+R	other_supported	NK	Myeloid	206	1	0	0	0	0	0	0
+R	other_supported	NK	T / NK	20748	42	1	3	1	3	0	0
+R	other_supported	T	T / NK	49061	101	4	7	5	5	0	1
+R	other_supported	endothelial	Ambiguous	2204	9	4	0	0	0	0	0
+R	other_supported	endothelial	Below 50	293	7	0	0	0	0	0	0
+R	other_supported	endothelial	Endothelial	500866	987	355	41	177	18	21	1
+R	other_supported	endothelial	Fibroblast	137	1	0	0	0	0	0	0
+R	other_supported	endothelial	Mural	12585	34	16	2	0	0	2	0
+R	other_supported	endothelial	Myeloid	992	2	0	0	0	0	0	0
+R	other_supported	endothelial	T / NK	4749	8	0	0	0	1	0	0
+R	other_supported	mixed	Ambiguous	37544	93	15	4	9	9	1	0
+R	other_supported	mixed	Below 50	49	1	0	0	0	0	0	0
+R	other_supported	mixed	Endothelial	217132	383	137	15	70	12	8	0
+R	other_supported	mixed	Fibroblast	2371412	3398	872	189	313	608	30	39
+R	other_supported	mixed	Mast	66137	81	17	10	5	24	1	1
+R	other_supported	mixed	Mural	140601	250	126	9	42	12	10	0
+R	other_supported	mixed	Myeloid	1166449	2118	233	142	125	403	19	13
+R	other_supported	mixed	T / NK	231609	391	44	21	13	44	3	7
+R	other_supported	mixed	Tumor	293923	264	69	21	50	110	30	40
+R	other_supported	myeloid	Ambiguous	1081	5	0	0	0	0	0	0
+R	other_supported	myeloid	Below 50	231	6	0	0	0	0	0	0
+R	other_supported	myeloid	Endothelial	2053	7	2	0	0	1	0	0
+R	other_supported	myeloid	Fibroblast	1920	7	3	1	0	0	0	0
+R	other_supported	myeloid	Mast	4801	8	0	1	0	1	0	0
+R	other_supported	myeloid	Mural	6486	14	3	2	1	0	0	0
+R	other_supported	myeloid	Myeloid	785617	1823	53	132	108	304	4	1
+R	other_supported	myeloid	T / NK	16294	40	1	0	3	4	0	0
+R	other_supported	myeloid	Tumor	3600	7	0	0	0	1	0	0
+R	other_supported	other	Ambiguous	14614	144	4	4	4	4	1	0
+R	other_supported	other	Artifact	24334	88	5	4	3	0	0	0
+R	other_supported	other	Below 50	43162	2281	26	2	3	9	2	1
+R	other_supported	other	Endothelial	16356	139	16	0	10	4	1	0
+R	other_supported	other	Fibroblast	15367	137	5	0	3	3	0	0
+R	other_supported	other	Mast	15284	58	4	3	4	1	0	0
+R	other_supported	other	Mural	55235	300	70	3	15	10	4	0
+R	other_supported	other	Myeloid	95294	683	13	16	10	47	2	0
+R	other_supported	other	T / NK	66142	290	8	11	5	27	3	0
+R	other_supported	other	Tumor	14569	74	4	1	4	6	0	1
+R	other_supported	stromal	Ambiguous	20708	131	8	2	3	12	0	1
+R	other_supported	stromal	Artifact	366	3	0	0	0	0	0	0
+R	other_supported	stromal	Below 50	13074	388	14	0	1	4	0	0
+R	other_supported	stromal	Endothelial	4278	27	6	0	2	0	0	0
+R	other_supported	stromal	Fibroblast	5624793	9587	3341	382	865	919	52	24
+R	other_supported	stromal	Mast	29203	65	5	3	1	2	1	1
+R	other_supported	stromal	Mural	163041	422	183	9	31	11	19	0
+R	other_supported	stromal	Myeloid	60759	270	17	12	7	28	2	0
+R	other_supported	stromal	T / NK	105251	257	26	22	11	38	1	0
+R	other_supported	stromal	Tumor	7628	18	1	0	0	5	0	0
+R	other_supported	tumor	Ambiguous	3633	13	1	0	1	1	0	0
+R	other_supported	tumor	Below 50	39	1	0	0	0	0	0	0
+R	other_supported	tumor	Endothelial	5326	7	4	1	0	2	1	1
+R	other_supported	tumor	Fibroblast	529	2	0	1	0	0	0	0
+R	other_supported	tumor	Mast	635	2	0	0	0	1	0	0
+R	other_supported	tumor	Mural	8102	19	8	0	2	0	2	0
+R	other_supported	tumor	Myeloid	6574	18	0	1	1	0	0	1
+R	other_supported	tumor	T / NK	11097	17	1	2	5	4	1	1
+R	other_supported	tumor	Tumor	364765	356	45	29	74	119	46	74
+R	region	B	Endothelial	894	1	0	0	0	0	0	0
+R	region	B	T / NK	672	1	0	0	0	0	0	0
+R	region	NK	Below 50	48	1	0	0	0	0	0	0
+R	region	NK	Mural	295	1	0	0	0	0	0	0
+R	region	NK	T / NK	40474	95	6	8	2	3	3	2
+R	region	T	Below 50	40	1	0	0	0	0	0	0
+R	region	T	Endothelial	287	1	0	0	0	0	0	0
+R	region	T	T / NK	67299	154	5	8	6	9	1	4
+R	region	endothelial	Ambiguous	1118	3	1	1	0	0	0	0
+R	region	endothelial	Below 50	41	1	0	0	0	0	0	0
+R	region	endothelial	Endothelial	363393	727	254	40	66	35	18	6
+R	region	endothelial	Mast	1054	1	0	0	0	0	0	0
+R	region	endothelial	Mural	10119	14	12	3	2	0	2	0
+R	region	endothelial	Myeloid	1204	4	1	0	0	0	0	0
+R	region	endothelial	T / NK	1780	4	1	0	0	0	0	0
+R	region	endothelial	Tumor	4141	8	0	0	1	0	0	0
+R	region	mixed	Ambiguous	152148	283	39	25	26	49	9	6
+R	region	mixed	Endothelial	517551	782	273	45	99	94	17	15
+R	region	mixed	Fibroblast	1231522	1492	348	111	197	328	38	41
+R	region	mixed	Mast	119265	142	29	14	25	29	7	7
+R	region	mixed	Mural	84136	116	54	12	13	12	7	2
+R	region	mixed	Myeloid	2907926	4915	333	339	410	1248	162	147
+R	region	mixed	T / NK	318745	517	51	30	28	78	16	22
+R	region	mixed	Tumor	4040121	5122	660	320	751	1548	490	480
+R	region	myeloid	Ambiguous	16249	56	3	0	3	8	1	1
+R	region	myeloid	Below 50	101	3	0	0	0	0	0	0
+R	region	myeloid	Endothelial	4968	14	2	0	0	0	0	0
+R	region	myeloid	Fibroblast	87	1	0	0	0	0	0	0
+R	region	myeloid	Mast	3625	9	0	0	0	0	0	0
+R	region	myeloid	Mural	4440	11	2	1	3	0	0	0
+R	region	myeloid	Myeloid	1669600	4388	149	231	194	733	70	64
+R	region	myeloid	T / NK	22077	56	0	7	3	9	0	1
+R	region	myeloid	Tumor	113895	277	9	9	15	46	11	11
+R	region	other	Ambiguous	38992	269	11	5	9	18	2	3
+R	region	other	Artifact	281	1	0	0	0	0	0	0
+R	region	other	Below 50	34000	2036	5	1	5	13	4	5
+R	region	other	Endothelial	31595	180	19	2	8	6	1	2
+R	region	other	Fibroblast	2601	26	1	0	0	2	0	0
+R	region	other	Mast	15810	47	1	0	1	2	0	0
+R	region	other	Mural	25206	92	24	3	8	7	4	0
+R	region	other	Myeloid	278315	1499	35	50	30	129	16	17
+R	region	other	T / NK	109193	388	11	8	17	49	2	4
+R	region	other	Tumor	1034300	4531	184	91	215	377	128	130
+R	region	stromal	Ambiguous	11392	54	2	0	2	5	0	2
+R	region	stromal	Below 50	278	8	0	0	0	0	0	0
+R	region	stromal	Endothelial	1993	7	2	0	0	1	1	0
+R	region	stromal	Fibroblast	584861	1075	179	41	111	127	15	17
+R	region	stromal	Mast	14680	37	2	2	3	3	1	0
+R	region	stromal	Mural	27184	52	21	0	7	6	5	1
+R	region	stromal	Myeloid	24300	86	4	3	3	11	1	1
+R	region	stromal	T / NK	26895	72	3	0	6	11	1	1
+R	region	stromal	Tumor	69834	179	9	5	12	21	7	9
+R	region	tumor	Ambiguous	36815	101	4	9	7	14	4	1
+R	region	tumor	Below 50	393	10	0	0	0	0	0	0
+R	region	tumor	Endothelial	40985	91	18	1	11	13	2	3
+R	region	tumor	Fibroblast	1783	8	0	2	1	0	0	0
+R	region	tumor	Mast	17453	34	0	1	1	1	0	0
+R	region	tumor	Mural	45515	83	41	4	13	5	8	1
+R	region	tumor	Myeloid	231859	580	32	27	38	90	16	13
+R	region	tumor	T / NK	127937	242	13	10	18	52	8	12
+R	region	tumor	Tumor	24106431	31528	3824	1934	4983	8806	3518	3168
+R	unsupported	myeloid	Artifact	620	1	0	0	0	0	0	0
+R	unsupported	myeloid	Myeloid	466	1	0	0	0	0	0	0
+R	unsupported	other	Artifact	105094	163	37	23	21	2	1	2
+R	unsupported	other	Below 50	1647	76	0	0	1	0	0	0
+R	unsupported	other	Tumor	83	1	0	0	0	0	0	0
+R	unsupported	tumor	Artifact	716	2	0	0	0	0	0	0

@@ -1,0 +1,13 @@
+{
+  "study": "profile-neighborhoods-1",
+  "scope": "Additional exploratory analysis after initial evidence of increased Cxcl9 and Cxcl10 at blood sources and in surrounding tissue, reduced frequencies of nearby mural markers, and candidate changes in Aplnr, Angpt2 and Ccl3. Do cells near blood profiles with these features show a different local state?",
+  "definition": "Use profiles with anchors in the main region. Allocate each tumor-region centroid to its single nearest original profile pixel, resolving exact ties by the frozen Euclidean distance transform. No reassignment to a second profile if the closest has its anchor outside. Use all original blood source cells of each profile for CXCL9/10, adhesion, ANGPT2 and APLNR. Primary chemokine exposure is any Cxcl9 or Cxcl10 count. Count an eligible mural neighbor within 10 µm using the parallel mural protocol. Repeat with exclusive assignment, K-channel requirement and lineage exclusion. Avoid counting nearby mural and blood candidates as outcomes when they define the exposure.",
+  "population": "Primarily within 25 µm of anchored multicell profiles. Exclude blood calls and endothelial-gate cells. For mural questions exclude all candidates defining mural exposure. Report overlaps with the calls, profiles and tissue. Also use all profiles, 10–25 µm, ≤50 µm, ≥4 source cells, and cells outside the immediate tumor edge.",
+  "comparison": "Compare the observed fraction of T markers next to positive profiles to a conditional allocation of the same number of markers to eligible sites in the same 400 µm square, binned wall distance and source size. Use an exact stratified hypergeometric draw as a positioning reference. Repeat adding source depth bins. Contrast local outcomes using overlapping strata, omitting 800 µm blocks. Use the position of the cell to block the comparison. Area, counts and opportunity to detect RNA differ across profiles. A profile's raw association cannot show recruitment, cause, vessel identity or immune function.",
+  "hypotheses": [
+    "Does increased local T-marker presence co-vary with Cxcl9/10 RNA in the blood sources?",
+    "Does the tumor division gradient depend on profiles with nearby mural evidence?",
+    "Are profiles with observed T and myeloid signals simply larger?"
+  ],
+  "seed": 674355
+}

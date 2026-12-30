@@ -1,0 +1,45 @@
+{
+  "id": "ArborST-I-RNA-v1",
+  "source": "origin/claude 47d6745c533a46b088179311b93ab056d06106d3",
+  "status": "Exploratory extension on previously reviewed sections. No released map, reader packet, measurement rule or clinical decision changes.",
+  "hypothesis": "A donor-balanced RNA likelihood can improve the location of blood walls by changing which cells supply polygons. Short links have a separate effect.",
+  "profile_fit": {
+    "roster": "22 pre-existing, verified full-panel atlas samples in discovery.atlas_data.NEW. Use exact region, sample, barcode and XY linkage. Omit all evaluation donors, BK22 and donors on hold. The atlas was jointly annotated.",
+    "profile_donors": ["BK18","BK20","BK24","BK43","BK46","BK49","BK50","CE5","CE6"],
+    "source": "Raw integer counts from the verified Steele atlas X on the shared hAtlas v1.1 genes. No label from an evaluation cell enters reconstruction.",
+    "types": ["BEC","LEC","Pericyte","SMC","F1","F2","F3","Fib_other","T","Mac","DC","Mast","KC","Sweat","Schwann","Melanocyte"],
+    "exclude": "Drop discovery.labels.GENES including CCL19, the sampling-mask epithelial panel, RGS5 and CAV1 before every normalization, total and score. Do not select markers on evaluation donors.",
+    "floor": 0.000002,
+    "min_assigned_q20": 10,
+    "rule": "Pool transcripts within source donor and class. Average the normalized nonempty donor compositions equally. Add the floor per gene then renormalize. Require a strictly positive multinomial log likelihood margin over all background profiles, sufficient retained counts and no historical competing lineage call.",
+    "control": "Repeat on the same matched cells with profiles defined solely by original blood, competing and remaining marker calls. No cell type annotations define the control groups."
+  },
+  "geometry": {
+    "rules": "Original 1 µm grid, component isolation, nucleus set, support, overlap exclusions, 8 µm gap and 12 µm² profile filter. The historical competing footprint is an obstacle only. Screen and propose blood links only. Record direct pixels and proposed links separately.",
+    "U": "Original marker union with the common area filter and no links. Distinct from the historical unfiltered union.",
+    "A": "Original marker cells and links. Require exact replay of the archived blood wall.",
+    "R": "Likelihood cell polygons with the common filter and no links.",
+    "AR": "Likelihood cells and A links.",
+    "AM": "Marker-defined training groups instead of atlas classes, otherwise as AR.",
+    "sensitivity": "Use one fixed 50% independent transcript thinning (seed 5306 by raw region) to compare cell call retention for the two rules. No tuning or profile scoring with these data."
+  },
+  "neural": {
+    "labels": ["blood_wall","blood_lumen"],
+    "arms": {"GR":"Original G target","HR":"Revised H target"},
+    "contrast": "Substitute only the blood-call raster in both renewal arms. Retain original sampling pools, all other inputs and preprocessing, paired draws, 3 seeds and original target-specific training rules. Calibrate on inner donors as in renewal. Compare GR to G, HR to H and HR to GR.",
+    "plan": "renewal/plan.json",
+    "splits": "Unchanged eight donor folds and two slide folds. No BK22. No outer supervision for fitting, stopping or cutoffs. Freeze all predictions before paired evaluation."
+  },
+  "evaluation": {
+    "reference": "Frozen registered protein-v1 blood proxy. Inverse inclusion weights in 144 primary fields. Pool sufficient statistics within donor before ratios. Equal weights for 8 donors.",
+    "primary": ["AR","A","boundary_f1_5um"],
+    "pairs": [["AR","A"],["R","U"],["AR","R"],["A","U"],["AM","A"],["AR","AM"],["GR","G"],["HR","H"],["HR","GR"],["GR","AR"],["AR","G"]],
+    "secondary": "Exterior precision, recall, 2 and 10 µm F1, wall Dice, wall recall and precision, 40 µm centroid bands, common denominator bands, length error and diagnostic instance F1 at IoU 0.5 and 0.25, splits, merges and small-profile recall. Track added and removed sites, unknowns and marker signal on discordant sites.",
+    "sensitivity": "64 challenge fields, 1531 additional eligible windows, original registration displacements, reference erosion and dilation, donor omission, per-scan summaries and leave-slide-out predictions. No new subjects. No selection on outer results.",
+    "inference": "95% percentile intervals for paired donor differences. Mean except median within-donor differences for absolute relative length error. Two-sided exact sign test for the primary difference after removing ties. All intervals descriptive, conditional on this sample and the fitted maps.",
+    "replicates": 10000,
+    "seed": 5306,
+    "decision": "Retain a transferable candidate for prospective review if its primary interval excludes zero favorably and its mean gain persists in all donor omissions. Preserve A as the historical method. No patient use, clinical estimates, model qualification or claims about anatomical identity."
+  },
+  "not_imported": "Do not apply branch BK22 model weights, contour cutoffs, atlas test labels, inferred vessel groupings or clinical screens. Hysteresis is reviewed against the branch's own ablation."
+}

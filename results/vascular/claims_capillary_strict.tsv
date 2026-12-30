@@ -1,0 +1,19 @@
+band	contrast	feature	n	mean	lo	hi	pos	p_flip
+0-200	L-NL	capillary genes / all counts	11	0.30699	0.11355	0.49155	9	0.017578
+0-200	L-NL	venous genes / all counts	11	-0.42811	-0.61237	-0.25846	0	0.00097656
+0-200	L-NL	capillary : venous	11	0.7351	0.41483	1.0696	10	0.0019531
+0-200	Post-L	capillary genes / all counts	10	-0.30495	-0.42261	-0.2005	0	0.0019531
+0-200	Post-L	venous genes / all counts	10	0.29474	0.038261	0.51173	9	0.046875
+0-200	Post-L	capillary : venous	10	-0.59969	-0.86474	-0.27479	1	0.011719
+0-200	Post-NL	capillary genes / all counts	12	0.02556	-0.15851	0.18953	7	0.79248
+0-200	Post-NL	venous genes / all counts	12	-0.14187	-0.3178	0.020485	5	0.14209
+0-200	Post-NL	capillary : venous	12	0.16743	-0.13597	0.46924	8	0.30566
+200-800	L-NL	capillary genes / all counts	11	0.25193	-0.043958	0.5242	7	0.12207
+200-800	L-NL	venous genes / all counts	11	-0.23202	-0.42332	-0.046477	2	0.045898
+200-800	L-NL	capillary : venous	11	0.48396	0.03108	0.88327	9	0.061523
+200-800	Post-L	capillary genes / all counts	10	-0.14562	-0.31173	0.064476	2	0.18164
+200-800	Post-L	venous genes / all counts	10	0.11896	-0.013619	0.28618	8	0.1582
+200-800	Post-L	capillary : venous	10	-0.26458	-0.53561	0.040989	2	0.11914
+200-800	Post-NL	capillary genes / all counts	12	0.11915	-0.11604	0.33131	8	0.32959
+200-800	Post-NL	venous genes / all counts	12	-0.11868	-0.28782	0.038369	3	0.20068
+200-800	Post-NL	capillary : venous	12	0.23783	-0.12479	0.56929	9	0.21826

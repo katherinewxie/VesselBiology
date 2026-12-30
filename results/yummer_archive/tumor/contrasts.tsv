@@ -1,0 +1,668 @@
+family	scenario	description	metric	measure	unit	yummer_tumor	yummer_resistance	resistant_minus_sensitive	difference_unit	resistant_over_sensitive	yummer_tumor_mm2	yummer_resistance_mm2	yummer_tumor_effective_fields	yummer_resistance_effective_fields	pairs
+domain	main	Tumor-rich tissue · primary	wall_pct	Overall wall area fraction	%	1.6473440647928037	2.245872017970004	0.5985279531772003	percentage points	1.3633290494493515	7.375387	6.341234			
+domain	main	Tumor-rich tissue · primary	profile_mm2	All profiles	profiles/mm²	78.63994119901776	146.02835977981573	67.38841858079797	profiles/mm²	1.856923562674786	7.375387	6.341234			
+domain	main	Tumor-rich tissue · primary	multi_pct	Wall area from ≥2 cells	%	1.2917966202993822	1.397204392709684	0.10540777241030175	percentage points	1.0815978078545156	7.375387	6.341234			
+domain	main	Tumor-rich tissue · primary	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.74383459471347	53.30192829975995	16.55809370504648	profiles/mm²	1.4506359743800061	7.375387	6.341234			
+domain	main	Tumor-rich tissue · primary	four_pct	Wall area from ≥4 cells	%	0.8111303176362136	0.5801867586025055	-0.2309435590337081	percentage points	0.7152818061261461	7.375387	6.341234			
+domain	main	Tumor-rich tissue · primary	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.829782762585882	11.669652941367564	-2.1601298212183178	profiles/mm²	0.8438059470419029	7.375387	6.341234			
+domain	main	Tumor-rich tissue · primary	direct_pct	Direct wall area fraction	%	1.6332159925980834	2.233051169535772	0.5998351769376888	percentage points	1.367272412011766	7.375387	6.341234			
+domain	main	Tumor-rich tissue · primary	near50_pct	Within 50 µm of any wall	%	48.40803608000502	75.0478219223577	26.63978584235268	percentage points	1.5503174266009165	7.375387	6.341234			
+domain	main	Tumor-rich tissue · primary	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.58467657358183	45.20263721540634	12.61796064182451	percentage points	1.3872360252933913	7.375387	6.341234			
+domain	main	Tumor-rich tissue · primary	far100_pct	Over 100 µm from a wall	%	14.66529146199379	2.8361514493866653	-11.829140012607125	percentage points	0.19339209566593107	7.375387	6.341234			
+domain	main	Tumor-rich tissue · primary	average_um	Mean distance to wall	µm	58.65749624147709	36.60988442881262	-22.04761181266447	µm	0.6241296811936807	7.375387	6.341234			
+domain	main	Tumor-rich tissue · primary	ec_mm2	Candidate cells	cells/mm²	193.6169586762024	249.95135016307552	56.33439148687313	cells/mm²	1.2909579402137217	7.375387	6.341234			
+domain	main	Tumor-rich tissue · primary	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	165.6862209399995	196.96481788875792	31.278596948758434	cells/mm²	1.1887821254616306	7.375387	6.341234			
+domain	other	Remaining tissue · mixed or uncertain	wall_pct	Overall wall area fraction	%	0.0	2.1428548568852026	2.1428548568852026	percentage points		0.049189	5.624366			
+domain	other	Remaining tissue · mixed or uncertain	profile_mm2	All profiles	profiles/mm²	0.0	100.2779691079848	100.2779691079848	profiles/mm²		0.049189	5.624366			
+domain	other	Remaining tissue · mixed or uncertain	multi_pct	Wall area from ≥2 cells	%	0.0	1.7230208702634218	1.7230208702634218	percentage points		0.049189	5.624366			
+domain	other	Remaining tissue · mixed or uncertain	multi_mm2	Profiles from ≥2 cells	profiles/mm²	0.0	52.09476054723324	52.09476054723324	profiles/mm²		0.049189	5.624366			
+domain	other	Remaining tissue · mixed or uncertain	four_pct	Wall area from ≥4 cells	%	0.0	1.113832207932414	1.113832207932414	percentage points		0.049189	5.624366			
+domain	other	Remaining tissue · mixed or uncertain	four_mm2	Profiles from ≥4 cells	profiles/mm²	0.0	21.15794029051452	21.15794029051452	profiles/mm²		0.049189	5.624366			
+domain	other	Remaining tissue · mixed or uncertain	direct_pct	Direct wall area fraction	%	0.0	2.1215546783406345	2.1215546783406345	percentage points		0.049189	5.624366			
+domain	other	Remaining tissue · mixed or uncertain	near50_pct	Within 50 µm of any wall	%	0.1097806420134582	57.42398343208817	57.31420279007471	percentage points	523.0793187112939	0.049189	5.624366			
+domain	other	Remaining tissue · mixed or uncertain	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	0.1097806420134582	43.18924124070162	43.07946059868816	percentage points	393.41399766460626	0.049189	5.624366			
+domain	other	Remaining tissue · mixed or uncertain	far100_pct	Over 100 µm from a wall	%	89.93270853239545	12.982761079204304	-76.94994745319114	percentage points	0.14436083701991104	0.049189	5.624366			
+domain	other	Remaining tissue · mixed or uncertain	average_um	Mean distance to wall	µm	180.89758838215477	52.91431951775927	-127.9832688643955	µm	0.292509811717198	0.049189	5.624366			
+domain	other	Remaining tissue · mixed or uncertain	ec_mm2	Candidate cells	cells/mm²	0.0	266.3411307158887	266.3411307158887	cells/mm²		0.049189	5.624366			
+domain	other	Remaining tissue · mixed or uncertain	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	0.0	227.22561085107196	227.22561085107196	cells/mm²		0.049189	5.624366			
+domain	whole	All supported tissue	wall_pct	Overall wall area fraction	%	1.6364301476609573	2.1974493548171425	0.5610192071561853	percentage points	1.342831136396553	7.424576	11.9656			
+domain	whole	All supported tissue	profile_mm2	All profiles	profiles/mm²	78.1189390478325	124.52363441866684	46.40469537083435	profiles/mm²	1.5940261854096687	7.424576	11.9656			
+domain	whole	All supported tissue	multi_pct	Wall area from ≥2 cells	%	1.2832382616865934	1.5503526776760046	0.2671144159894112	percentage points	1.208156523978903	7.424576	11.9656			
+domain	whole	All supported tissue	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.50040083097001	52.73450558267032	16.234104751700315	profiles/mm²	1.4447651089334321	7.424576	11.9656			
+domain	whole	All supported tissue	four_pct	Wall area from ≥4 cells	%	0.8057564499306088	0.8310239352811393	0.025267485350530472	percentage points	1.0313587131107749	7.424576	11.9656			
+domain	whole	All supported tissue	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.738158246342955	16.129571438122618	2.3914131917796624	profiles/mm²	1.174070872448732	7.424576	11.9656			
+domain	whole	All supported tissue	direct_pct	Direct wall area fraction	%	1.6223956761975364	2.1806428428160727	0.5582471666185362	percentage points	1.3440881745487137	7.424576	11.9656			
+domain	whole	All supported tissue	near50_pct	Within 50 µm of any wall	%	48.088052435586896	66.76383131644046	18.675778880853564	percentage points	1.3883662975511317	7.424576	11.9656			
+domain	whole	All supported tissue	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.36952520925101	44.25625125359363	11.886726044342623	percentage points	1.3672196600815594	7.424576	11.9656			
+domain	whole	All supported tissue	far100_pct	Over 100 µm from a wall	%	15.163950103009247	7.605510797619844	-7.5584393053894035	percentage points	0.5015520854365347	7.424576	11.9656			
+domain	whole	All supported tissue	average_um	Mean distance to wall	µm	59.46735634558375	44.273696553860965	-15.193659791722787	µm	0.7445041998600443	7.424576	11.9656			
+domain	whole	All supported tissue	ec_mm2	Candidate cells	cells/mm²	192.3342154488014	257.6552784649328	65.3210630161314	cells/mm²	1.3396226868095635	7.424576	11.9656			
+domain	whole	All supported tissue	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	164.58852330422638	211.18874105769876	46.60021775347238	cells/mm²	1.2831316352923117	7.424576	11.9656			
+domain	raw_mask	Without island or hole cleanup	wall_pct	Overall wall area fraction	%	1.6483218315205566	2.2453526696597343	0.5970308381391778	percentage points	1.3622052603576962	7.371012	6.339984			
+domain	raw_mask	Without island or hole cleanup	profile_mm2	All profiles	profiles/mm²	78.68661725147103	145.89942182819388	67.21280457672285	profiles/mm²	1.8541834294632398	7.371012	6.339984			
+domain	raw_mask	Without island or hole cleanup	multi_pct	Wall area from ≥2 cells	%	1.2925633549368798	1.3974798674570788	0.10491651252019896	percentage points	1.0811693385236985	7.371012	6.339984			
+domain	raw_mask	Without island or hole cleanup	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.765643577842496	53.31243738154544	16.546793803702947	profiles/mm²	1.450061312504133	7.371012	6.339984			
+domain	raw_mask	Without island or hole cleanup	four_pct	Wall area from ≥4 cells	%	0.8116117569744833	0.5803011490249818	-0.23131060794950153	percentage points	0.7149984509689972	7.371012	6.339984			
+domain	raw_mask	Without island or hole cleanup	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.837991309741458	11.671953746255513	-2.1660375634859452	profiles/mm²	0.8434716777166111	7.371012	6.339984			
+domain	raw_mask	Without island or hole cleanup	direct_pct	Direct wall area fraction	%	1.6341853737315852	2.232529293449321	0.5983439197177356	percentage points	1.366142011387267	7.371012	6.339984			
+domain	raw_mask	Without island or hole cleanup	near50_pct	Within 50 µm of any wall	%	48.43676824837621	75.04290231647272	26.60613406809651	percentage points	1.5492962274374789	7.371012	6.339984			
+domain	raw_mask	Without island or hole cleanup	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.604016924677374	45.21833178127894	12.614314856601567	percentage points	1.3868945009366016	7.371012	6.339984			
+domain	raw_mask	Without island or hole cleanup	far100_pct	Over 100 µm from a wall	%	14.614641788671625	2.836710628922723	-11.777931159748903	percentage points	0.1941005924018998	7.371012	6.339984			
+domain	raw_mask	Without island or hole cleanup	average_um	Mean distance to wall	µm	58.571784109972434	36.61440369371617	-21.957380416256264	µm	0.6251201709166001	7.371012	6.339984			
+domain	raw_mask	Without island or hole cleanup	ec_mm2	Candidate cells	cells/mm²	193.7318783363804	249.8429018117396	56.11102347535922	cells/mm²	1.2896323721072511	7.371012	6.339984			
+domain	raw_mask	Without island or hole cleanup	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	165.7845625539614	196.8459226395524	31.06136008559102	cells/mm²	1.187359785537817	7.371012	6.339984			
+domain	lo80	Threshold × 0.80	wall_pct	Overall wall area fraction	%	1.6414848832966098	2.29250533444512	0.65102045114851	percentage points	1.396604597321091	7.401713	6.852634			
+domain	lo80	Threshold × 0.80	profile_mm2	All profiles	profiles/mm²	78.36023904196232	144.4699950413228	66.10975599936047	profiles/mm²	1.8436645524263697	7.401713	6.852634			
+domain	lo80	Threshold × 0.80	multi_pct	Wall area from ≥2 cells	%	1.287202030124648	1.451077060295355	0.16387503017070704	percentage points	1.1273110407966322	7.401713	6.852634			
+domain	lo80	Threshold × 0.80	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.61314617305481	53.84790724267486	17.23476106962005	profiles/mm²	1.4707260334350576	7.401713	6.852634			
+domain	lo80	Threshold × 0.80	four_pct	Wall area from ≥4 cells	%	0.8082453345597161	0.6349383317422177	-0.17330700281749845	percentage points	0.7855762410160947	7.401713	6.852634			
+domain	lo80	Threshold × 0.80	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.780593762551993	12.695848049085942	-1.0847457134660505	profiles/mm²	0.9212845446170986	7.401713	6.852634			
+domain	lo80	Threshold × 0.80	direct_pct	Direct wall area fraction	%	1.62740706104114	2.279619778321737	0.6522127172805972	percentage points	1.4007680271851233	7.401713	6.852634			
+domain	lo80	Threshold × 0.80	near50_pct	Within 50 µm of any wall	%	48.23586107702366	74.26040847942558	26.02454740240192	percentage points	1.5395269581866815	7.401713	6.852634			
+domain	lo80	Threshold × 0.80	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.46878121321375	45.58178650720292	13.113005293989168	percentage points	1.4038650298537414	7.401713	6.852634			
+domain	lo80	Threshold × 0.80	far100_pct	Over 100 µm from a wall	%	14.92612588464319	3.020400622592714	-11.905725262050476	percentage points	0.20235663600427398	7.401713	6.852634			
+domain	lo80	Threshold × 0.80	average_um	Mean distance to wall	µm	59.03789964692177	37.03671473162026	-22.001184915301515	µm	0.6273379465245144	7.401713	6.852634			
+domain	lo80	Threshold × 0.80	ec_mm2	Candidate cells	cells/mm²	192.9283126757279	253.4791731179573	60.55086044222938	cells/mm²	1.313851604269212	7.401713	6.852634			
+domain	lo80	Threshold × 0.80	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	165.09691742978956	200.36091231488504	35.263994885095485	cells/mm²	1.2135957196177944	7.401713	6.852634			
+domain	lo90	Threshold × 0.90	wall_pct	Overall wall area fraction	%	1.642188420367148	2.2958526110681503	0.6536641907010023	percentage points	1.3980445742973033	7.398542	6.637839			
+domain	lo90	Threshold × 0.90	profile_mm2	All profiles	profiles/mm²	78.39382408047423	147.63841063334016	69.24458655286593	profiles/mm²	1.883291348075886	7.398542	6.637839			
+domain	lo90	Threshold × 0.90	multi_pct	Wall area from ≥2 cells	%	1.2877537222874451	1.4423971415998489	0.15464341931240377	percentage points	1.120087728449901	7.398542	6.637839			
+domain	lo90	Threshold × 0.90	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.628838492773305	54.68647251010457	18.057634017331267	profiles/mm²	1.492989533940421	7.398542	6.637839			
+domain	lo90	Threshold × 0.90	four_pct	Wall area from ≥4 cells	%	0.8085917468603949	0.6073362128849464	-0.2012555339754485	percentage points	0.7511036505666986	7.398542	6.637839			
+domain	lo90	Threshold × 0.90	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.786500096910986	12.353418032585603	-1.433082064325383	profiles/mm²	0.8960517858592348	7.398542	6.637839			
+domain	lo90	Threshold × 0.90	direct_pct	Direct wall area fraction	%	1.628104564385794	2.282745935838456	0.6546413714526618	percentage points	1.4020880389212758	7.398542	6.637839			
+domain	lo90	Threshold × 0.90	near50_pct	Within 50 µm of any wall	%	48.256534868626815	74.89229551967139	26.635760651044578	percentage points	1.551961733753937	7.398542	6.637839			
+domain	lo90	Threshold × 0.90	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.482697266569545	45.63798549497811	13.155288228408565	percentage points	1.404993714667522	7.398542	6.637839			
+domain	lo90	Threshold × 0.90	far100_pct	Over 100 µm from a wall	%	14.898111006195546	2.8603736848694283	-12.037737321326118	percentage points	0.19199572910148877	7.398542	6.637839			
+domain	lo90	Threshold × 0.90	average_um	Mean distance to wall	µm	58.985174457898	36.63558789103987	-22.34958656685813	µm	0.6210982374425178	7.398542	6.637839			
+domain	lo90	Threshold × 0.90	ec_mm2	Candidate cells	cells/mm²	193.0110013567538	255.6554926987533	62.6444913419995	cells/mm²	1.3245643559260643	7.398542	6.637839			
+domain	lo90	Threshold × 0.90	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	165.16767763161985	202.0235802646012	36.855902632981355	cells/mm²	1.2231423433535378	7.398542	6.637839			
+domain	hi110	Threshold × 1.10	wall_pct	Overall wall area fraction	%	1.6649596552394197	2.1437560514822738	0.4787963962428541	percentage points	1.2875723713401352	7.297354	5.926234			
+domain	hi110	Threshold × 1.10	profile_mm2	All profiles	profiles/mm²	79.48086388573174	142.58633729278998	63.10547340705824	profiles/mm²	1.7939706530842932	7.297354	5.926234			
+domain	hi110	Threshold × 1.10	multi_pct	Wall area from ≥2 cells	%	1.3056102252953603	1.307947003105176	0.002336777809815782	percentage points	1.0017897974177454	7.297354	5.926234			
+domain	hi110	Threshold × 1.10	multi_mm2	Profiles from ≥2 cells	profiles/mm²	37.136748470747065	50.791109497195016	13.654361026447951	profiles/mm²	1.3676778821173212	7.297354	5.926234			
+domain	hi110	Threshold × 1.10	four_pct	Wall area from ≥4 cells	%	0.8198040001896578	0.516449401086761	-0.30335459910289686	percentage points	0.629966920101979	7.297354	5.926234			
+domain	hi110	Threshold × 1.10	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.977669166111443	10.630697336622212	-3.346971829489231	profiles/mm²	0.7605486444332299	7.297354	5.926234			
+domain	hi110	Threshold × 1.10	direct_pct	Direct wall area fraction	%	1.6506805069344312	2.1321129067802587	0.4814323998458274	percentage points	1.2916569244159317	7.297354	5.926234			
+domain	hi110	Threshold × 1.10	near50_pct	Within 50 µm of any wall	%	48.89961484669649	74.60321344044127	25.70359859374478	percentage points	1.5256401031854188	7.297354	5.926234			
+domain	hi110	Threshold × 1.10	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.93311520860849	43.8043452216028	10.87123001299431	percentage points	1.330100263644438	7.297354	5.926234			
+domain	hi110	Threshold × 1.10	far100_pct	Over 100 µm from a wall	%	13.911754863475172	2.980425680119955	-10.931329183355217	percentage points	0.21423793830244656	7.297354	5.926234			
+domain	hi110	Threshold × 1.10	average_um	Mean distance to wall	µm	57.59254836186789	37.0478721866524	-20.544676175215493	µm	0.6432754451821036	7.297354	5.926234			
+domain	hi110	Threshold × 1.10	ec_mm2	Candidate cells	cells/mm²	195.6873683255602	237.92513086725904	42.23776254169886	cells/mm²	1.2158430710327146	7.297354	5.926234			
+domain	hi110	Threshold × 1.10	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	167.45795804890375	186.7965389149332	19.338580866029446	cells/mm²	1.1154832000303139	7.297354	5.926234			
+domain	hi120	Threshold × 1.20	wall_pct	Overall wall area fraction	%	1.6802544188991186	2.020596281517364	0.3403418626182453	percentage points	1.2025537673284221	7.205754	5.451955			
+domain	hi120	Threshold × 1.20	profile_mm2	All profiles	profiles/mm²	80.35245166571049	137.38191162619648	57.029459960485994	profiles/mm²	1.709741380359433	7.205754	5.451955			
+domain	hi120	Threshold × 1.20	multi_pct	Wall area from ≥2 cells	%	1.3165173276800737	1.2118588653061149	-0.10465846237395882	percentage points	0.920503543574026	7.205754	5.451955			
+domain	hi120	Threshold × 1.20	multi_mm2	Profiles from ≥2 cells	profiles/mm²	37.47005518090126	47.13905378896194	9.668998608060676	profiles/mm²	1.2580460199852876	7.205754	5.451955			
+domain	hi120	Threshold × 1.20	four_pct	Wall area from ≥4 cells	%	0.8302254004230508	0.4675203665474128	-0.362705033875638	percentage points	0.5631246241191639	7.205754	5.451955			
+domain	hi120	Threshold × 1.20	four_mm2	Profiles from ≥4 cells	profiles/mm²	14.155354179451589	9.537863023447551	-4.6174911560040375	profiles/mm²	0.6737989669868557	7.205754	5.451955			
+domain	hi120	Threshold × 1.20	direct_pct	Direct wall area fraction	%	1.6657937531589335	2.0108199719183304	0.3450262187593969	percentage points	1.2071242121691867	7.205754	5.451955			
+domain	hi120	Threshold × 1.20	near50_pct	Within 50 µm of any wall	%	49.38948790091919	73.69714166753027	24.307653766611082	percentage points	1.4921624985335937	7.205754	5.451955			
+domain	hi120	Threshold × 1.20	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	33.26391658666116	41.62792979765974	8.364013210998579	percentage points	1.2514440291241156	7.205754	5.451955			
+domain	hi120	Threshold × 1.20	far100_pct	Over 100 µm from a wall	%	13.416264279907418	3.165598395437967	-10.250665884469452	percentage points	0.23595229859766984	7.205754	5.451955			
+domain	hi120	Threshold × 1.20	average_um	Mean distance to wall	µm	56.98905682027153	37.785974720466434	-19.203082099805094	µm	0.6630391311727345	7.205754	5.451955			
+domain	hi120	Threshold × 1.20	ec_mm2	Candidate cells	cells/mm²	197.89740254801927	224.6900423792933	26.792639831274016	cells/mm²	1.1353865158729046	7.205754	5.451955			
+domain	hi120	Threshold × 1.20	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	169.4479162069646	173.88257973515925	4.434663528194648	cells/mm²	1.0261712485314847	7.205754	5.451955			
+domain	small	50 µm radius	wall_pct	Overall wall area fraction	%	1.679272685650206	2.1732001478296628	0.4939274621794567	percentage points	1.2941317788350797	7.233846	6.147616			
+domain	small	50 µm radius	profile_mm2	All profiles	profiles/mm²	80.17864908929496	142.00626714485745	61.82761805556248	profiles/mm²	1.7711232199323421	7.233846	6.147616			
+domain	small	50 µm radius	multi_pct	Wall area from ≥2 cells	%	1.316768424431485	1.3307434947140484	0.013975070282563395	percentage points	1.0106131571985386	7.233846	6.147616			
+domain	small	50 µm radius	multi_mm2	Profiles from ≥2 cells	profiles/mm²	37.4627825917223	50.58871601609469	13.125933424372391	profiles/mm²	1.3503726236094558	7.233846	6.147616			
+domain	small	50 µm radius	four_pct	Wall area from ≥4 cells	%	0.8266971677306927	0.5392171534461488	-0.28748001428454384	percentage points	0.6522547487689057	7.233846	6.147616			
+domain	small	50 µm radius	four_mm2	Profiles from ≥4 cells	profiles/mm²	14.100383115703597	10.735868993769293	-3.364514121934304	profiles/mm²	0.7613884605598238	7.233846	6.147616			
+domain	small	50 µm radius	direct_pct	Direct wall area fraction	%	1.6648681766241638	2.1614394913410337	0.49657131471687	percentage points	1.2982646444259405	7.233846	6.147616			
+domain	small	50 µm radius	near50_pct	Within 50 µm of any wall	%	49.103257105556295	74.86617576634585	25.762918660789552	percentage points	1.5246682232383795	7.233846	6.147616			
+domain	small	50 µm radius	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	33.065785475665365	44.57505153217117	11.509266056505808	percentage points	1.3480717572844598	7.233846	6.147616			
+domain	small	50 µm radius	far100_pct	Over 100 µm from a wall	%	14.02742054503234	2.808958789878873	-11.218461755153466	percentage points	0.20024770633070066	7.233846	6.147616			
+domain	small	50 µm radius	average_um	Mean distance to wall	µm	57.67021910501074	36.79627115889728	-20.87394794611346	µm	0.6380463214799923	7.233846	6.147616			
+domain	small	50 µm radius	ec_mm2	Candidate cells	cells/mm²	197.4053636198504	240.2557349060189	42.850371286168496	cells/mm²	1.2170679180160817	7.233846	6.147616			
+domain	small	50 µm radius	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	168.92811928813524	188.85369548130527	19.92557619317003	cells/mm²	1.1179529866142865	7.233846	6.147616			
+domain	big	150 µm radius	wall_pct	Overall wall area fraction	%	1.6405599546090772	2.278814916041517	0.6382549614324398	percentage points	1.3890470199758882	7.405886	6.506847			
+domain	big	150 µm radius	profile_mm2	All profiles	profiles/mm²	78.31608534076814	147.53689459733724	69.2208092565691	profiles/mm²	1.883864521003268	7.405886	6.506847			
+domain	big	150 µm radius	multi_pct	Wall area from ≥2 cells	%	1.2864767294554629	1.4308773511963628	0.14440062174089996	percentage points	1.112245032059011	7.405886	6.506847			
+domain	big	150 µm radius	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.59251573680718	54.40422988276811	17.811714145960927	profiles/mm²	1.4867583927290553	7.405886	6.506847			
+domain	big	150 µm radius	four_pct	Wall area from ≥4 cells	%	0.8077899119700195	0.596617685954503	-0.21117222601551644	percentage points	0.7385802633997812	7.405886	6.506847			
+domain	big	150 µm radius	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.7728288013075	12.14105695123921	-1.63177185006829	profiles/mm²	0.8815223892194622	7.405886	6.506847			
+domain	big	150 µm radius	direct_pct	Direct wall area fraction	%	1.626490064794408	2.2657363850725245	0.6392463202781165	percentage points	1.3930219643603656	7.405886	6.506847			
+domain	big	150 µm radius	near50_pct	Within 50 µm of any wall	%	48.20941073087001	75.15146736967996	26.94205663880995	percentage points	1.5588547179971668	7.405886	6.506847			
+domain	big	150 µm radius	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.4512151550807	45.701658575958525	13.250443420877822	percentage points	1.4083188674924942	7.405886	6.506847			
+domain	big	150 µm radius	far100_pct	Over 100 µm from a wall	%	14.949852050112572	2.808211104395109	-12.141640945717462	percentage points	0.18784206659583386	7.405886	6.506847			
+domain	big	150 µm radius	average_um	Mean distance to wall	µm	59.10897829633922	36.48942540187335	-22.61955289446587	µm	0.6173245833980731	7.405886	6.506847			
+domain	big	150 µm radius	ec_mm2	Candidate cells	cells/mm²	192.81960321830505	254.3474589152012	61.527855696896154	cells/mm²	1.3190954377560669	7.405886	6.506847			
+domain	big	150 µm radius	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	165.0038901489977	200.86533462366643	35.86144447466873	cells/mm²	1.217336963645439	7.405886	6.506847			
+domain	annulus	50–150 µm ring · center excluded	wall_pct	Overall wall area fraction	%	1.6400300258670064	2.288719416424188	0.6486893905571816	percentage points	1.395535069679136	7.408279	6.538722			
+domain	annulus	50–150 µm ring · center excluded	profile_mm2	All profiles	profiles/mm²	78.29078791444005	147.88822647606062	69.59743856162058	profiles/mm²	1.8889607630169722	7.408279	6.538722			
+domain	annulus	50–150 µm ring · center excluded	multi_pct	Wall area from ≥2 cells	%	1.2860611756117717	1.4444106967691852	0.15834952115741352	percentage points	1.1231275184728966	7.408279	6.538722			
+domain	annulus	50–150 µm ring · center excluded	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.580695732436645	55.05663033234935	18.475934599912705	profiles/mm²	1.5050733516675523	7.408279	6.538722			
+domain	annulus	50–150 µm ring · center excluded	four_pct	Wall area from ≥4 cells	%	0.8075289821023209	0.6060817389086124	-0.20144724319370855	percentage points	0.750538683244209	7.408279	6.538722			
+domain	annulus	50–150 µm ring · center excluded	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.76837994357394	12.387741824778605	-1.3806381187953356	profiles/mm²	0.899723996254206	7.408279	6.538722			
+domain	annulus	50–150 µm ring · center excluded	direct_pct	Direct wall area fraction	%	1.625964680865826	2.275551705669701	0.6495870248038751	percentage points	1.3995086931765148	7.408279	6.538722			
+domain	annulus	50–150 µm ring · center excluded	near50_pct	Within 50 µm of any wall	%	48.193838272019725	75.08046679458157	26.886628522561843	percentage points	1.5578851879529925	7.408279	6.538722			
+domain	annulus	50–150 µm ring · center excluded	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.44073286116789	45.64656518506216	13.20583232389427	percentage points	1.4070756471627643	7.408279	6.538722			
+domain	annulus	50–150 µm ring · center excluded	far100_pct	Over 100 µm from a wall	%	14.977324693089988	2.84358319561529	-12.133741497474698	percentage points	0.18985922078107978	7.408279	6.538722			
+domain	annulus	50–150 µm ring · center excluded	average_um	Mean distance to wall	µm	59.14141570993547	36.552247489018	-22.589168220917472	µm	0.6180482332092263	7.408279	6.538722			
+domain	annulus	50–150 µm ring · center excluded	ec_mm2	Candidate cells	cells/mm²	192.75731921003515	254.9427854556288	62.18546624559366	cells/mm²	1.322610142641765	7.408279	6.538722			
+domain	annulus	50–150 µm ring · center excluded	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	164.95059108869955	202.0272463028708	37.07665521417124	cells/mm²	1.2247743095035886	7.408279	6.538722			
+domain	minor	Omit the locally strongest gene	wall_pct	Overall wall area fraction	%	1.6424579253481797	2.294660013829464	0.6522020884812845	percentage points	1.3970890690201554	7.397328	6.750804			
+domain	minor	Omit the locally strongest gene	profile_mm2	All profiles	profiles/mm²	78.4066895506053	146.0566771009794	67.64998755037412	profiles/mm²	1.8628088743207483	7.397328	6.750804			
+domain	minor	Omit the locally strongest gene	multi_pct	Wall area from ≥2 cells	%	1.2879650598161931	1.4447464331655904	0.15678137334939724	percentage points	1.1217279709216426	7.397328	6.750804			
+domain	minor	Omit the locally strongest gene	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.63484977278282	54.36389502642945	17.729045253646625	profiles/mm²	1.483939346376632	7.397328	6.750804			
+domain	minor	Omit the locally strongest gene	four_pct	Wall area from ≥4 cells	%	0.8087244475302433	0.6188299941755085	-0.18989445335473476	percentage points	0.7651926389332586	7.397328	6.750804			
+domain	minor	Omit the locally strongest gene	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.788762645106448	12.591092853532706	-1.1976697915737429	profiles/mm²	0.9131416050591901	7.397328	6.750804			
+domain	minor	Omit the locally strongest gene	direct_pct	Direct wall area fraction	%	1.628371758018571	2.281743033866781	0.65337127584821	percentage points	1.4012420828541283	7.397328	6.750804			
+domain	minor	Omit the locally strongest gene	near50_pct	Within 50 µm of any wall	%	48.2644544084026	74.58207940861563	26.317625000213027	percentage points	1.545279653997938	7.397328	6.750804			
+domain	minor	Omit the locally strongest gene	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.48802810960931	45.63915646195623	13.151128352346923	percentage points	1.4047992173602275	7.397328	6.750804			
+domain	minor	Omit the locally strongest gene	far100_pct	Over 100 µm from a wall	%	14.884144653312656	2.8613332574905157	-12.02281139582214	percentage points	0.19224035536725917	7.397328	6.750804			
+domain	minor	Omit the locally strongest gene	average_um	Mean distance to wall	µm	58.97679813229213	36.78488841980623	-22.191909712485902	µm	0.6237179634149221	7.397328	6.750804			
+domain	minor	Omit the locally strongest gene	ec_mm2	Candidate cells	cells/mm²	193.04267703149029	254.19194513720143	61.149268105711144	cells/mm²	1.316765541413084	7.397328	6.750804			
+domain	minor	Omit the locally strongest gene	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	165.1947838462753	201.01309414404565	35.81831029777035	cells/mm²	1.2168247051377945	7.397328	6.750804			
+domain	panel_b	Separate 35-gene program	wall_pct	Overall wall area fraction	%	1.6530036523138691	2.210972590991754	0.557968938677885	percentage points	1.3375485213821772	7.350135	6.364258			
+domain	panel_b	Separate 35-gene program	profile_mm2	All profiles	profiles/mm²	78.91011525638645	144.8715624036612	65.96144714727474	profiles/mm²	1.8359061057376451	7.350135	6.364258			
+domain	panel_b	Separate 35-gene program	multi_pct	Wall area from ≥2 cells	%	1.2962346950090031	1.367857808404373	0.07162311339536998	percentage points	1.0552547418080584	7.350135	6.364258			
+domain	panel_b	Separate 35-gene program	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.87007109393229	52.32346017399043	15.453389080058145	profiles/mm²	1.4191309813503807	7.350135	6.364258			
+domain	panel_b	Separate 35-gene program	four_pct	Wall area from ≥4 cells	%	0.8139170232927695	0.5600181513697277	-0.25389887192304184	percentage points	0.6880531250029976	7.350135	6.364258			
+domain	panel_b	Separate 35-gene program	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.877296131295548	11.156053070130092	-2.721243061165456	profiles/mm²	0.8039068248296142	7.350135	6.364258			
+domain	panel_b	Separate 35-gene program	direct_pct	Direct wall area fraction	%	1.6388270419522906	2.198386677598551	0.5595596356462607	percentage points	1.341439103286746	7.350135	6.364258			
+domain	panel_b	Separate 35-gene program	near50_pct	Within 50 µm of any wall	%	48.57434591337438	74.8439016771476	26.26955576377322	percentage points	1.5408113124286087	7.350135	6.364258			
+domain	panel_b	Separate 35-gene program	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.6966239395603	44.83113349584508	12.134509556284783	percentage points	1.371124235294611	7.350135	6.364258			
+domain	panel_b	Separate 35-gene program	far100_pct	Over 100 µm from a wall	%	14.330117746136636	2.93485902048597	-11.395258725650667	percentage points	0.20480355238373396	7.350135	6.364258			
+domain	panel_b	Separate 35-gene program	average_um	Mean distance to wall	µm	58.04452343697575	36.79653312413996	-21.24799031283579	µm	0.633936346537384	7.350135	6.364258			
+domain	panel_b	Separate 35-gene program	ec_mm2	Candidate cells	cells/mm²	194.28214583813767	246.37593259104204	52.09378675290438	cells/mm²	1.2681347095903774	7.350135	6.364258			
+domain	panel_b	Separate 35-gene program	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	166.2554497298349	194.5238549411416	28.268405211306685	cells/mm²	1.1700299464302846	7.350135	6.364258			
+domain	bmp	Bmp2 · pooled cutoff	wall_pct	Overall wall area fraction	%	1.2576536786363823	0.5047943670609881	-0.7528593115753942	percentage points	0.40137787980576184	3.983052	0.084787			
+domain	bmp	Bmp2 · pooled cutoff	profile_mm2	All profiles	profiles/mm²	73.0595533274484	58.971304563199546	-14.088248764248853	profiles/mm²	0.8071676033782168	3.983052	0.084787			
+domain	bmp	Bmp2 · pooled cutoff	multi_pct	Wall area from ≥2 cells	%	0.930291645702843	0.0978923655749112	-0.8323992801279317	percentage points	0.10522760902679365	3.983052	0.084787			
+domain	bmp	Bmp2 · pooled cutoff	multi_mm2	Profiles from ≥2 cells	profiles/mm²	30.629778370957748	11.79426091263991	-18.835517458317838	profiles/mm²	0.38505864357878866	3.983052	0.084787			
+domain	bmp	Bmp2 · pooled cutoff	four_pct	Wall area from ≥4 cells	%	0.4841764556425575	0.0	-0.4841764556425575	percentage points	0.0	3.983052	0.084787			
+domain	bmp	Bmp2 · pooled cutoff	four_mm2	Profiles from ≥4 cells	profiles/mm²	8.787231499864928	0.0	-8.787231499864928	profiles/mm²	0.0	3.983052	0.084787			
+domain	bmp	Bmp2 · pooled cutoff	direct_pct	Direct wall area fraction	%	1.2450753844037186	0.5036149409697241	-0.7414604434339944	percentage points	0.40448550126216765	3.983052	0.084787			
+domain	bmp	Bmp2 · pooled cutoff	near50_pct	Within 50 µm of any wall	%	46.394824872986845	38.23699387877858	-8.157830994208268	percentage points	0.8241650654670727	3.983052	0.084787			
+domain	bmp	Bmp2 · pooled cutoff	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	27.78773664014429	11.247007206293418	-16.54072943385087	percentage points	0.40474714986484833	3.983052	0.084787			
+domain	bmp	Bmp2 · pooled cutoff	far100_pct	Over 100 µm from a wall	%	13.697712206619446	28.573955913052707	14.87624370643326	percentage points	2.0860385648374398	3.983052	0.084787			
+domain	bmp	Bmp2 · pooled cutoff	average_um	Mean distance to wall	µm	58.65083413100345	73.65687412862425	15.006039997620803	µm	1.2558538206652452	3.983052	0.084787			
+domain	bmp	Bmp2 · pooled cutoff	ec_mm2	Candidate cells	cells/mm²	154.90633815476173	70.76556547583945	-84.14077267892227	cells/mm²	0.4568280828195677	3.983052	0.084787			
+domain	bmp	Bmp2 · pooled cutoff	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	130.80421746941792	47.17704365055964	-83.62717381885828	cells/mm²	0.360669132565161	3.983052	0.084787			
+domain	bmp2	Bmp2 · 2 per 10,000	wall_pct	Overall wall area fraction	%	1.6446362992772956	2.198386286665748	0.5537499873884526	percentage points	1.3367005748515872	7.38753	6.255634			
+domain	bmp2	Bmp2 · 2 per 10,000	profile_mm2	All profiles	profiles/mm²	78.51067948285828	142.2717505531813	63.76107107032303	profiles/mm²	1.8121324575243853	7.38753	6.255634			
+domain	bmp2	Bmp2 · 2 per 10,000	multi_pct	Wall area from ≥2 cells	%	1.289673273746435	1.3772704733045444	0.08759719955810952	percentage points	1.0679220088849668	7.38753	6.255634			
+domain	bmp2	Bmp2 · 2 per 10,000	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.68343817216309	50.99403193984814	14.310593767685049	profiles/mm²	1.3901104825704291	7.38753	6.255634			
+domain	bmp2	Bmp2 · 2 per 10,000	four_pct	Wall area from ≥4 cells	%	0.8097970498935368	0.5932572142168164	-0.21653983567672042	percentage points	0.7325998709118677	7.38753	6.255634			
+domain	bmp2	Bmp2 · 2 per 10,000	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.80705052974404	11.509624763852871	-2.297425765891168	profiles/mm²	0.8336048846245688	7.38753	6.255634			
+domain	bmp2	Bmp2 · 2 per 10,000	direct_pct	Direct wall area fraction	%	1.6305314496184786	2.1862052671240035	0.5556738175055249	percentage points	1.3407930694225767	7.38753	6.255634			
+domain	bmp2	Bmp2 · 2 per 10,000	near50_pct	Within 50 µm of any wall	%	48.3284670248378	74.39349872450978	26.065031699671984	percentage points	1.5393308189617558	7.38753	6.255634			
+domain	bmp2	Bmp2 · 2 per 10,000	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.531116624907106	44.35269071048594	11.821574085578831	percentage points	1.3633928162345268	7.38753	6.255634			
+domain	bmp2	Bmp2 · 2 per 10,000	far100_pct	Over 100 µm from a wall	%	14.814329011185064	3.03371328949232	-11.780615721692744	percentage points	0.2047823622117354	7.38753	6.255634			
+domain	bmp2	Bmp2 · 2 per 10,000	average_um	Mean distance to wall	µm	58.865637081271664	37.09012515461651	-21.775511926655156	µm	0.6300810964367678	7.38753	6.255634			
+domain	bmp2	Bmp2 · 2 per 10,000	ec_mm2	Candidate cells	cells/mm²	193.2987074164166	244.89923803086944	51.60053061445285	cells/mm²	1.2669471063936897	7.38753	6.255634			
+domain	bmp2	Bmp2 · 2 per 10,000	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	165.4138798759531	193.5854942920254	28.171614416072288	cells/mm²	1.1703098581400708	7.38753	6.255634			
+domain	intersection	Both programs agree	wall_pct	Overall wall area fraction	%	1.6566161360885518	2.2061795685685444	0.5495634324799925	percentage points	1.331738548543642	7.334107	6.231859			
+domain	intersection	Both programs agree	profile_mm2	All profiles	profiles/mm²	79.08256588020873	144.90058263513345	65.81801675492471	profiles/mm²	1.8322696162213976	7.334107	6.231859			
+domain	intersection	Both programs agree	multi_pct	Wall area from ≥2 cells	%	1.299067493833946	1.3609903561681995	0.06192286233425359	percentage points	1.0476671632753278	7.334107	6.231859			
+domain	intersection	Both programs agree	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.95064716126994	52.31183824922868	15.361191087958737	profiles/mm²	1.4157218416477335	7.334107	6.231859			
+domain	intersection	Both programs agree	four_pct	Wall area from ≥4 cells	%	0.8156957622788977	0.5615338857955547	-0.254161876483343	percentage points	0.6884109391799911	7.334107	6.231859			
+domain	intersection	Both programs agree	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.907623654795328	11.232603305049103	-2.675020349746225	profiles/mm²	0.8076579855665075	7.334107	6.231859			
+domain	intersection	Both programs agree	direct_pct	Direct wall area fraction	%	1.6424085440804177	2.1936953323237898	0.5512867882433721	percentage points	1.3356575257905985	7.334107	6.231859			
+domain	intersection	Both programs agree	near50_pct	Within 50 µm of any wall	%	48.68050057082614	75.07841560600136	26.397915035175217	percentage points	1.5422687672812323	7.334107	6.231859			
+domain	intersection	Both programs agree	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.76807933126692	44.90773940809636	12.139660076829443	percentage points	1.370472127893255	7.334107	6.231859			
+domain	intersection	Both programs agree	far100_pct	Over 100 µm from a wall	%	14.18596701684336	2.879156925726336	-11.306810091117024	percentage points	0.20295810093931838	7.334107	6.231859			
+domain	intersection	Both programs agree	average_um	Mean distance to wall	µm	57.891680041161095	36.67335727200173	-21.218322769159364	µm	0.6334823457520476	7.334107	6.231859			
+domain	intersection	Both programs agree	ec_mm2	Candidate cells	cells/mm²	194.7067311671346	245.99401238057536	51.287281213440764	cells/mm²	1.2634078488504652	7.334107	6.231859			
+domain	intersection	Both programs agree	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	166.61878535450873	193.68217413134667	27.06338877683794	cells/mm²	1.1624269959672082	7.334107	6.231859			
+domain	union	Either program	wall_pct	Overall wall area fraction	%	1.6437718623565312	2.2497722685237176	0.6060004061671864	percentage points	1.3686645452723694	7.391415	6.473633			
+domain	union	Either program	profile_mm2	All profiles	profiles/mm²	78.46941350201551	145.9767645153811	67.50735101336558	profiles/mm²	1.8603014601559578	7.391415	6.473633			
+domain	union	Either program	multi_pct	Wall area from ≥2 cells	%	1.2889954088628497	1.4032151652711855	0.11421975640833582	percentage points	1.0886114532472233	7.391415	6.473633			
+domain	union	Either program	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.66415699835552	53.29310450561532	16.628947507259795	profiles/mm²	1.4535477935032202	7.391415	6.473633			
+domain	union	Either program	four_pct	Wall area from ≥4 cells	%	0.8093714126456165	0.5783151439076019	-0.23105626873801466	percentage points	0.7145238080713104	7.391415	6.473633			
+domain	union	Either program	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.799793408975145	11.585457501220722	-2.214335907754423	profiles/mm²	0.8395384740822093	7.391415	6.473633			
+domain	union	Either program	direct_pct	Direct wall area fraction	%	1.6296744263446177	2.236858345229024	0.6071839188844061	percentage points	1.3725798902338597	7.391415	6.473633			
+domain	union	Either program	near50_pct	Within 50 µm of any wall	%	48.303065109995856	74.81789591717664	26.514830807180786	percentage points	1.5489264655731712	7.391415	6.473633			
+domain	union	Either program	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.51401795190772	45.121294333490944	12.607276381583226	percentage points	1.3877489518591937	7.391415	6.473633			
+domain	union	Either program	far100_pct	Over 100 µm from a wall	%	14.807597733316287	2.891791981411365	-11.915805751904923	percentage points	0.19529109538848363	7.391415	6.473633			
+domain	union	Either program	average_um	Mean distance to wall	µm	58.80782538563115	36.73227731752642	-22.07554806810473	µm	0.6246154670174461	7.391415	6.473633			
+domain	union	Either program	ec_mm2	Candidate cells	cells/mm²	193.197107725652	250.2458820263676	57.04877430071562	cells/mm²	1.2952879314411232	7.391415	6.473633			
+domain	union	Either program	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	165.326936723212	197.72514135416696	32.39820463095498	cells/mm²	1.1959644645518086	7.391415	6.473633			
+domain	uncertain	Programs disagree	wall_pct	Overall wall area fraction	%	0.0	3.373398297583694	3.373398297583694	percentage points		0.057308	0.241774			
+domain	uncertain	Programs disagree	profile_mm2	All profiles	profiles/mm²	0.0	173.71594960583025	173.71594960583025	profiles/mm²		0.057308	0.241774			
+domain	uncertain	Programs disagree	multi_pct	Wall area from ≥2 cells	%	0.0	2.4915830486321937	2.4915830486321937	percentage points		0.057308	0.241774			
+domain	uncertain	Programs disagree	multi_mm2	Profiles from ≥2 cells	profiles/mm²	0.0	78.58578672644701	78.58578672644701	profiles/mm²		0.057308	0.241774			
+domain	uncertain	Programs disagree	four_pct	Wall area from ≥4 cells	%	0.0	1.0108613829444026	1.0108613829444026	percentage points		0.057308	0.241774			
+domain	uncertain	Programs disagree	four_mm2	Profiles from ≥4 cells	profiles/mm²	0.0	20.680470191170265	20.680470191170265	profiles/mm²		0.057308	0.241774			
+domain	uncertain	Programs disagree	direct_pct	Direct wall area fraction	%	0.0	3.3494089521619363	3.3494089521619363	percentage points		0.057308	0.241774			
+domain	uncertain	Programs disagree	near50_pct	Within 50 µm of any wall	%	0.0	68.10285638654281	68.10285638654281	percentage points		0.057308	0.241774			
+domain	uncertain	Programs disagree	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	0.0	50.62579102798481	50.62579102798481	percentage points		0.057308	0.241774			
+domain	uncertain	Programs disagree	far100_pct	Over 100 µm from a wall	%	94.36204369372514	3.21746755234227	-91.14457614138287	percentage points	0.034097052441820146	0.057308	0.241774			
+domain	uncertain	Programs disagree	average_um	Mean distance to wall	µm	176.05337546407085	38.25097418312599	-137.80240128094488	µm	0.21726918942790896	0.057308	0.241774			
+domain	uncertain	Programs disagree	ec_mm2	Candidate cells	cells/mm²	0.0	359.84018132636265	359.84018132636265	cells/mm²		0.057308	0.241774			
+domain	uncertain	Programs disagree	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	0.0	301.9348647910859	301.9348647910859	cells/mm²		0.057308	0.241774			
+domain	inner50	Erode 50 µm	wall_pct	Overall wall area fraction	%	1.789269113056189	2.156850974675678	0.3675818616194888	percentage points	1.205436878632323	6.726266	5.763866			
+domain	inner50	Erode 50 µm	profile_mm2	All profiles	profiles/mm²	85.78310759639895	144.52105583301207	58.73794823661312	profiles/mm²	1.684726280994265	6.726266	5.763866			
+domain	inner50	Erode 50 µm	multi_pct	Wall area from ≥2 cells	%	1.405475192328106	1.304471686191178	-0.10100350613692788	percentage points	0.9281356891332816	6.726266	5.763866			
+domain	inner50	Erode 50 µm	multi_mm2	Profiles from ≥2 cells	profiles/mm²	40.28981309986849	51.180926135340414	10.891113035471925	profiles/mm²	1.2703192742164267	6.726266	5.763866			
+domain	inner50	Erode 50 µm	four_pct	Wall area from ≥4 cells	%	0.8857366033398025	0.5214729141864158	-0.3642636891533867	percentage points	0.588744907030063	6.726266	5.763866			
+domain	inner50	Erode 50 µm	four_mm2	Profiles from ≥4 cells	profiles/mm²	15.16443149884349	10.930163886530323	-4.234267612313166	profiles/mm²	0.7207763698470271	6.726266	5.763866			
+domain	inner50	Erode 50 µm	direct_pct	Direct wall area fraction	%	1.7738222068529552	2.145226832129685	0.37140462527672957	percentage points	1.2093809762003491	6.726266	5.763866			
+domain	inner50	Erode 50 µm	near50_pct	Within 50 µm of any wall	%	50.452806951137525	75.22711319104226	24.77430623990474	percentage points	1.4910392054875783	6.726266	5.763866			
+domain	inner50	Erode 50 µm	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	34.24234188775763	44.07543478630489	9.833092898547257	percentage points	1.2871618106839473	6.726266	5.763866			
+domain	inner50	Erode 50 µm	far100_pct	Over 100 µm from a wall	%	12.716758451122807	2.874494306425583	-9.842264144697225	percentage points	0.2260398605095612	6.726266	5.763866			
+domain	inner50	Erode 50 µm	average_um	Mean distance to wall	µm	55.78324839086489	36.64681662344682	-19.136431767418074	µm	0.6569502078234678	6.726266	5.763866			
+domain	inner50	Erode 50 µm	ec_mm2	Candidate cells	cells/mm²	210.815332013334	241.1575841631294	30.3422521497954	cells/mm²	1.1439281093078955	6.726266	5.763866			
+domain	inner50	Erode 50 µm	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	180.33779811859952	188.5887007088645	8.250902590264985	cells/mm²	1.045752486036448	6.726266	5.763866			
+domain	inner100	Erode 100 µm	wall_pct	Overall wall area fraction	%	1.7013638819842214	2.0609067055500483	0.3595428235658269	percentage points	1.2113262350124119	5.783125	5.181991			
+domain	inner100	Erode 100 µm	profile_mm2	All profiles	profiles/mm²	83.51885874851399	142.41630292294988	58.89744417443589	profiles/mm²	1.7051993412863033	5.783125	5.181991			
+domain	inner100	Erode 100 µm	multi_pct	Wall area from ≥2 cells	%	1.3508613422673728	1.220168078254092	-0.13069326401328074	percentage points	0.9032519031198889	5.783125	5.181991			
+domain	inner100	Erode 100 µm	multi_mm2	Profiles from ≥2 cells	profiles/mm²	39.77088511834	48.82293311586222	9.052047997522223	profiles/mm²	1.2276048916333508	5.783125	5.181991			
+domain	inner100	Erode 100 µm	four_pct	Wall area from ≥4 cells	%	0.841915054576894	0.4593022257275244	-0.3826128288493696	percentage points	0.5455446166814865	5.783125	5.181991			
+domain	inner100	Erode 100 µm	four_mm2	Profiles from ≥4 cells	profiles/mm²	14.525018912785043	9.648801011039966	-4.876217901745077	profiles/mm²	0.6642883612734584	5.783125	5.181991			
+domain	inner100	Erode 100 µm	direct_pct	Direct wall area fraction	%	1.6868388630714364	2.050215834029816	0.3633769709583796	percentage points	1.2154188991690256	5.783125	5.181991			
+domain	inner100	Erode 100 µm	near50_pct	Within 50 µm of any wall	%	50.942198205987246	75.06107208599937	24.118873880012124	percentage points	1.4734556954626554	5.783125	5.181991			
+domain	inner100	Erode 100 µm	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	35.04318167080947	42.67357855310826	7.63039688229879	percentage points	1.217742696824096	5.783125	5.181991			
+domain	inner100	Erode 100 µm	far100_pct	Over 100 µm from a wall	%	11.255592780719766	2.8858984895959874	-8.369694291123778	percentage points	0.25639684606743934	5.783125	5.181991			
+domain	inner100	Erode 100 µm	average_um	Mean distance to wall	µm	54.30378683574134	36.83166642473264	-17.472120411008703	µm	0.6782522650978549	5.783125	5.181991			
+domain	inner100	Erode 100 µm	ec_mm2	Candidate cells	cells/mm²	204.0419323462661	230.79932018407595	26.75738783780986	cells/mm²	1.1311367106267238	5.783125	5.181991			
+domain	inner100	Erode 100 µm	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	174.99189452069598	179.08174676490177	4.089852244205787	cells/mm²	1.0233716667586685	5.783125	5.181991			
+domain	outer50	Dilate 50 µm	wall_pct	Overall wall area fraction	%	1.6383874981020012	2.2789318142479043	0.640544316145903	percentage points	1.390960207452721	7.415706	6.915389			
+domain	outer50	Dilate 50 µm	profile_mm2	All profiles	profiles/mm²	78.21237789092501	142.86976481004902	64.65738691912401	profiles/mm²	1.8266899519318438	7.415706	6.915389			
+domain	outer50	Dilate 50 µm	multi_pct	Wall area from ≥2 cells	%	1.2847731557858415	1.4486531415658612	0.16387998578001972	percentage points	1.127555580564556	7.415706	6.915389			
+domain	outer50	Dilate 50 µm	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.54405932489773	53.3592542661013	16.815194941203572	profiles/mm²	1.4601348413898634	7.415706	6.915389			
+domain	outer50	Dilate 50 µm	four_pct	Wall area from ≥4 cells	%	0.8067202232666721	0.6385902513943901	-0.16812997187228207	percentage points	0.7915882520070351	7.415706	6.915389			
+domain	outer50	Dilate 50 µm	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.754590594610953	12.58063718469055	-1.1739534099204025	profiles/mm²	0.914650065238557	7.415706	6.915389			
+domain	outer50	Dilate 50 µm	direct_pct	Direct wall area fraction	%	1.6243362398671144	2.265902901485368	0.6415666616182538	percentage points	1.3949715864682917	7.415706	6.915389			
+domain	outer50	Dilate 50 µm	near50_pct	Within 50 µm of any wall	%	48.14557103531343	74.03848142165249	25.89291038633906	percentage points	1.5378046169054125	7.415706	6.915389			
+domain	outer50	Dilate 50 µm	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.408242721596565	45.42937497803811	13.021132256441547	percentage points	1.4017845820367292	7.415706	6.915389			
+domain	outer50	Dilate 50 µm	far100_pct	Over 100 µm from a wall	%	15.062476856552836	2.999961390458296	-12.06251546609454	percentage points	0.19916786721256813	7.415706	6.915389			
+domain	outer50	Dilate 50 µm	average_um	Mean distance to wall	µm	59.29460538641176	37.159758946140045	-22.134846440271716	µm	0.6266971287518807	7.415706	6.915389			
+domain	outer50	Dilate 50 µm	ec_mm2	Candidate cells	cells/mm²	192.56426832455327	252.04655876914515	59.48229044459188	cells/mm²	1.3088957830137975	7.415706	6.915389			
+domain	outer50	Dilate 50 µm	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	164.78538928053513	199.26572460348945	34.48033532295432	cells/mm²	1.2092438866910347	7.415706	6.915389			
+domain	outer100	Dilate 100 µm	wall_pct	Overall wall area fraction	%	1.6364301476609573	2.2657618402833863	0.629331692622429	percentage points	1.3845759585411994	7.424576	7.521885			
+domain	outer100	Dilate 100 µm	profile_mm2	All profiles	profiles/mm²	78.1189390478325	139.3267777957254	61.20783874789291	profiles/mm²	1.7835211216887512	7.424576	7.521885			
+domain	outer100	Dilate 100 µm	multi_pct	Wall area from ≥2 cells	%	1.2832382616865934	1.4573075764917969	0.1740693148052035	percentage points	1.1356484762045824	7.424576	7.521885			
+domain	outer100	Dilate 100 µm	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.50040083097001	52.7793232680372	16.278922437067195	profiles/mm²	1.4459929772402607	7.424576	7.521885			
+domain	outer100	Dilate 100 µm	four_pct	Wall area from ≥4 cells	%	0.8057564499306088	0.6692471368546581	-0.1365093130759507	percentage points	0.8305824134728219	7.424576	7.521885			
+domain	outer100	Dilate 100 µm	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.738158246342955	12.76275827136416	-0.9753999749787958	profiles/mm²	0.9290006740722728	7.424576	7.521885			
+domain	outer100	Dilate 100 µm	direct_pct	Direct wall area fraction	%	1.6223956761975364	2.2518823406632777	0.6294866644657413	percentage points	1.3879982384698475	7.424576	7.521885			
+domain	outer100	Dilate 100 µm	near50_pct	Within 50 µm of any wall	%	48.088052435586896	72.39609486185977	24.30804242627287	percentage points	1.5054902661910268	7.424576	7.521885			
+domain	outer100	Dilate 100 µm	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.36952520925101	44.9932430501131	12.623717840862092	percentage points	1.3899877356636146	7.424576	7.521885			
+domain	outer100	Dilate 100 µm	far100_pct	Over 100 µm from a wall	%	15.163950103009247	3.735739113267485	-11.428210989741762	percentage points	0.24635659494330156	7.424576	7.521885			
+domain	outer100	Dilate 100 µm	average_um	Mean distance to wall	µm	59.46735634558375	38.40717340647756	-21.06018293910619	µm	0.6458530489110906	7.424576	7.521885			
+domain	outer100	Dilate 100 µm	ec_mm2	Candidate cells	cells/mm²	192.3342154488014	250.60207647418167	58.267861025380284	cells/mm²	1.3029510942159481	7.424576	7.521885			
+domain	outer100	Dilate 100 µm	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	164.58852330422638	200.61460657800535	36.026083273778966	cells/mm²	1.2188857555225048	7.424576	7.521885			
+domain	trim	Exclude outer tissue strip · 100 µm	wall_pct	Overall wall area fraction	%	1.691643997001178	2.25009027240976	0.5584462754085817	percentage points	1.3301204487460447	5.835625	6.316991			
+domain	trim	Exclude outer tissue strip · 100 µm	profile_mm2	All profiles	profiles/mm²	83.11020670450894	146.27217293803332	63.16196623352438	profiles/mm²	1.7599784519618777	5.835625	6.316991			
+domain	trim	Exclude outer tissue strip · 100 µm	multi_pct	Wall area from ≥2 cells	%	1.3416386419620865	1.4025665067434796	0.060927864781393115	percentage points	1.045413021715213	5.835625	6.316991			
+domain	trim	Exclude outer tissue strip · 100 µm	multi_mm2	Profiles from ≥2 cells	profiles/mm²	39.41308771554032	53.50648750330656	14.093399787766238	profiles/mm²	1.3575817223325364	5.835625	6.316991			
+domain	trim	Exclude outer tissue strip · 100 µm	four_pct	Wall area from ≥4 cells	%	0.8372710720788262	0.5824133673769679	-0.2548577047018583	percentage points	0.6956090886203885	5.835625	6.316991			
+domain	trim	Exclude outer tissue strip · 100 µm	four_mm2	Profiles from ≥4 cells	profiles/mm²	14.394345078719075	11.714438092439895	-2.67990698627918	profiles/mm²	0.8138222356332686	5.835625	6.316991			
+domain	trim	Exclude outer tissue strip · 100 µm	direct_pct	Direct wall area fraction	%	1.6772496519224591	2.237220220829822	0.5599705689073631	percentage points	1.3338623849261357	5.835625	6.316991			
+domain	trim	Exclude outer tissue strip · 100 µm	near50_pct	Within 50 µm of any wall	%	50.692068116097246	75.25030508987587	24.55823697377862	percentage points	1.4844591646474996	5.835625	6.316991			
+domain	trim	Exclude outer tissue strip · 100 µm	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	34.7957759451644	45.37191837062931	10.576142425464909	percentage points	1.3039490322656444	5.835625	6.316991			
+domain	trim	Exclude outer tissue strip · 100 µm	far100_pct	Over 100 µm from a wall	%	11.548445967655564	2.6387246712873265	-8.909721296368238	percentage points	0.228491753667789	5.835625	6.316991			
+domain	trim	Exclude outer tissue strip · 100 µm	average_um	Mean distance to wall	µm	54.78868349584204	36.39352002364938	-18.395163472192657	µm	0.6642525007269305	5.835625	6.316991			
+domain	trim	Exclude outer tissue strip · 100 µm	ec_mm2	Candidate cells	cells/mm²	202.72035985862695	250.59399324773457	47.873633389107624	cells/mm²	1.2361560201574904	5.835625	6.316991			
+domain	trim	Exclude outer tissue strip · 100 µm	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	173.9316697011888	197.5624153968242	23.630745695635397	cells/mm²	1.1358622367981206	5.835625	6.316991			
+domain	proximal	Inside, ≤100 µm to other tissue	wall_pct	Overall wall area fraction	%	0.9356895256102586	3.07435237498468	2.1386628493744215	percentage points	3.285654365938938	0.247518	1.158618			
+domain	proximal	Inside, ≤100 µm to other tissue	profile_mm2	All profiles	profiles/mm²	32.32088171365315	162.26228144220096	129.94139972854782	profiles/mm²	5.020354422251336	0.247518	1.158618			
+domain	proximal	Inside, ≤100 µm to other tissue	multi_pct	Wall area from ≥2 cells	%	0.8367068253621959	2.18976401195217	1.3530571865899743	percentage points	2.6171222052649794	0.247518	1.158618			
+domain	proximal	Inside, ≤100 µm to other tissue	multi_mm2	Profiles from ≥2 cells	profiles/mm²	20.200551071033217	73.36326554567597	53.162714474642755	profiles/mm²	3.631745752266925	0.247518	1.158618			
+domain	proximal	Inside, ≤100 µm to other tissue	four_pct	Wall area from ≥4 cells	%	0.4427960794770481	1.1211633169862716	0.6783672375092236	percentage points	2.532008228958102	0.247518	1.158618			
+domain	proximal	Inside, ≤100 µm to other tissue	four_mm2	Profiles from ≥4 cells	profiles/mm²	12.120330642619932	20.71433380113204	8.594003158512107	profiles/mm²	1.7090568245962	0.247518	1.158618			
+domain	proximal	Inside, ≤100 µm to other tissue	direct_pct	Direct wall area fraction	%	0.9235691949676388	3.0519981564242915	2.1284289614566525	percentage points	3.304569027479561	0.247518	1.158618			
+domain	proximal	Inside, ≤100 µm to other tissue	near50_pct	Within 50 µm of any wall	%	25.357751759468	75.02904322218367	49.67129146271567	percentage points	2.958820795071848	0.247518	1.158618			
+domain	proximal	Inside, ≤100 µm to other tissue	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	16.19922591488296	56.53839315460316	40.339167239720204	percentage points	3.4901910407125563	0.247518	1.158618			
+domain	proximal	Inside, ≤100 µm to other tissue	far100_pct	Over 100 µm from a wall	%	42.46236637335466	2.561241064785805	-39.90112530856886	percentage points	0.06031790697357357	0.247518	1.158618			
+domain	proximal	Inside, ≤100 µm to other tissue	average_um	Mean distance to wall	µm	96.5138133807155	35.55895458334564	-60.954858797369866	µm	0.3684338369584172	0.247518	1.158618			
+domain	proximal	Inside, ≤100 µm to other tissue	ec_mm2	Candidate cells	cells/mm²	101.00275535516607	335.7448270266818	234.7420716715157	cells/mm²	3.3241155238396094	0.247518	1.158618			
+domain	proximal	Inside, ≤100 µm to other tissue	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	96.96264514095944	277.054214590141	180.09156944918155	cells/mm²	2.8573293786217717	0.247518	1.158618			
+domain	deeper	Inside, >100 µm to other tissue	wall_pct	Overall wall area fraction	%	1.6720565431267045	2.0606581695421773	0.3886016264154728	percentage points	1.2324093811377919	7.127869	5.182616			
+domain	deeper	Inside, >100 µm to other tissue	profile_mm2	All profiles	profiles/mm²	80.24838840332222	142.3991281623026	62.150739758980365	profiles/mm²	1.774479600096335	7.127869	5.182616			
+domain	deeper	Inside, >100 µm to other tissue	multi_pct	Wall area from ≥2 cells	%	1.3075997889411268	1.2200209315141233	-0.08757885742700355	percentage points	0.9330231939713576	7.127869	5.182616			
+domain	deeper	Inside, >100 µm to other tissue	multi_mm2	Profiles from ≥2 cells	profiles/mm²	37.31830649525124	48.81704529141268	11.49873879616144	profiles/mm²	1.3081259541513401	7.127869	5.182616			
+domain	deeper	Inside, >100 µm to other tissue	four_pct	Wall area from ≥4 cells	%	0.8239208661101937	0.4592468359608352	-0.36467403014935845	percentage points	0.5573919229998165	7.127869	5.182616			
+domain	deeper	Inside, >100 µm to other tissue	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.889144146728848	9.647637409370097	-4.241506737358751	profiles/mm²	0.694617127408984	7.127869	5.182616			
+domain	deeper	Inside, >100 µm to other tissue	direct_pct	Direct wall area fraction	%	1.6578587513322705	2.0499685872925952	0.3921098359603248	percentage points	1.2365158284113298	7.127869	5.182616			
+domain	deeper	Inside, >100 µm to other tissue	near50_pct	Within 50 µm of any wall	%	49.20846609274104	75.05202006091132	25.843553968170276	percentage points	1.5251851158998548	7.127869	5.182616			
+domain	deeper	Inside, >100 µm to other tissue	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	33.1536676670124	42.66843231294774	9.514764645935344	percentage points	1.2869898058187526	7.127869	5.182616			
+domain	deeper	Inside, >100 µm to other tissue	far100_pct	Over 100 µm from a wall	%	13.700027315316822	2.8976100100798514	-10.80241730523697	percentage points	0.21150395859724183	7.127869	5.182616			
+domain	deeper	Inside, >100 µm to other tissue	average_um	Mean distance to wall	µm	57.34292102893179	36.8448287572551	-20.49809227167669	µm	0.6425349126994319	7.127869	5.182616			
+domain	deeper	Inside, >100 µm to other tissue	ec_mm2	Candidate cells	cells/mm²	196.83302260465223	230.77148683213267	33.93846422748044	cells/mm²	1.1724226137381801	7.127869	5.182616			
+domain	deeper	Inside, >100 µm to other tissue	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	168.0726736139511	179.06015031790895	10.987476703957839	cells/mm²	1.0653733677682498	7.127869	5.182616			
+domain	piece1	Largest contiguous region	wall_pct	Overall wall area fraction	%	1.6473440647928037	2.24221314150436	0.5948690767115561	percentage points	1.3611079733888964	7.375387	6.296859			
+domain	piece1	Largest contiguous region	profile_mm2	All profiles	profiles/mm²	78.63994119901776	145.3105429230669	66.67060172404913	profiles/mm²	1.8477956710995338	7.375387	6.296859			
+domain	piece1	Largest contiguous region	multi_pct	Wall area from ≥2 cells	%	1.2917966202993822	1.3967122338295963	0.10491561353021406	percentage points	1.0812168199556824	7.375387	6.296859			
+domain	piece1	Largest contiguous region	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.74383459471347	53.04231840033261	16.298483805619142	profiles/mm²	1.4435705740947378	7.375387	6.296859			
+domain	piece1	Largest contiguous region	four_pct	Wall area from ≥4 cells	%	0.8111303176362136	0.5842754300199512	-0.22685488761626238	percentage points	0.7203225145407458	7.375387	6.296859			
+domain	piece1	Largest contiguous region	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.829782762585882	11.751890903067704	-2.0778918595181786	profiles/mm²	0.8497523861951353	7.375387	6.296859			
+domain	piece1	Largest contiguous region	direct_pct	Direct wall area fraction	%	1.6332159925980834	2.2296195611176937	0.5964035685196103	percentage points	1.3651712763177544	7.375387	6.296859			
+domain	piece1	Largest contiguous region	near50_pct	Within 50 µm of any wall	%	48.40803608000502	74.92597499801091	26.517938918005896	percentage points	1.547800346086735	7.375387	6.296859			
+domain	piece1	Largest contiguous region	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.58467657358183	45.10089871791634	12.516222144334506	percentage points	1.3841137448785386	7.375387	6.296859			
+domain	piece1	Largest contiguous region	far100_pct	Over 100 µm from a wall	%	14.66529146199379	2.8561382746540773	-11.809153187339714	percentage points	0.19475496154004	7.375387	6.296859			
+domain	piece1	Largest contiguous region	average_um	Mean distance to wall	µm	58.65749624147709	36.69381501210195	-21.96368122937514	µm	0.6255605397994386	7.375387	6.296859			
+domain	piece1	Largest contiguous region	ec_mm2	Candidate cells	cells/mm²	193.6169586762024	249.1718490123409	55.55489033613853	cells/mm²	1.2869319439576903	7.375387	6.296859			
+domain	piece1	Largest contiguous region	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	165.6862209399995	196.1295306120083	30.44330967200881	cells/mm²	1.1837407450015613	7.375387	6.296859			
+markers	gap4	4 µm gap	wall_pct	Overall wall area fraction	%	1.640144442589928	2.239201392031898	0.59905694944197	percentage points	1.3652464587179942	7.375387	6.341234			
+markers	gap4	4 µm gap	profile_mm2	All profiles	profiles/mm²	83.79221320860857	151.39009221233596	67.59787900372739	profiles/mm²	1.806732229824699	7.375387	6.341234			
+markers	gap4	4 µm gap	multi_pct	Wall area from ≥2 cells	%	1.2557985092850044	1.3402911799186088	0.08449267063360444	percentage points	1.0672820281349997	7.375387	6.341234			
+markers	gap4	4 µm gap	multi_mm2	Profiles from ≥2 cells	profiles/mm²	37.828523438837856	54.09041836336587	16.261894924528015	profiles/mm²	1.4298844746298562	7.375387	6.341234			
+markers	gap4	4 µm gap	four_pct	Wall area from ≥4 cells	%	0.7454388495139306	0.494840594117801	-0.25059825539612957	percentage points	0.6638245302622285	7.375387	6.341234			
+markers	gap4	4 µm gap	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.151852235008144	10.56576685231928	-2.5860853826888643	profiles/mm²	0.8033672112126446	7.375387	6.341234			
+markers	gap4	4 µm gap	direct_pct	Direct wall area fraction	%	1.6332159925980834	2.233051169535772	0.5998351769376888	percentage points	1.367272412011766	7.375387	6.341234			
+markers	gap2	2 µm gap	wall_pct	Overall wall area fraction	%	1.637120872436931	2.23787672872504	0.6007558562881088	percentage points	1.3669587666998928	7.375387	6.341234			
+markers	gap2	2 µm gap	profile_mm2	All profiles	profiles/mm²	87.99538247959056	153.28246836499017	65.2870858853996	profiles/mm²	1.7419376340632662	7.375387	6.341234			
+markers	gap2	2 µm gap	multi_pct	Wall area from ≥2 cells	%	1.2213189626524006	1.3246790766592118	0.10336011400681122	percentage points	1.08462991009518	7.375387	6.341234			
+markers	gap2	2 µm gap	multi_mm2	Profiles from ≥2 cells	profiles/mm²	38.2352817553845	54.248116376087054	16.012834620702556	profiles/mm²	1.4187973485626935	7.375387	6.341234			
+markers	gap2	2 µm gap	four_pct	Wall area from ≥4 cells	%	0.7098203795949962	0.4673065210966824	-0.2425138584983138	percentage points	0.658344751052815	7.375387	6.341234			
+markers	gap2	2 µm gap	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.151852235008144	10.408068839598098	-2.7437833954100466	profiles/mm²	0.7913766558214111	7.375387	6.341234			
+markers	gap2	2 µm gap	direct_pct	Direct wall area fraction	%	1.6332159925980834	2.233051169535772	0.5998351769376888	percentage points	1.367272412011766	7.375387	6.341234			
+markers	strict	≥3 distinct core markers	wall_pct	Overall wall area fraction	%	1.3782869970077505	1.95431993205108	0.5760329350433295	percentage points	1.4179339544622362	7.375387	6.341234			
+markers	strict	≥3 distinct core markers	profile_mm2	All profiles	profiles/mm²	71.86063592324037	133.8856128002846	62.02497687704424	profiles/mm²	1.8631286945929295	7.375387	6.341234			
+markers	strict	≥3 distinct core markers	multi_pct	Wall area from ≥2 cells	%	1.0396200226510148	1.1863306100989175	0.14671058744790266	percentage points	1.1411194323420137	7.375387	6.341234			
+markers	strict	≥3 distinct core markers	multi_mm2	Profiles from ≥2 cells	profiles/mm²	31.99832090166929	47.1517058036338	15.153384901964511	profiles/mm²	1.47356812716926	7.375387	6.341234			
+markers	strict	≥3 distinct core markers	four_pct	Wall area from ≥4 cells	%	0.6109916672847133	0.4700189269154868	-0.14097274036922652	percentage points	0.7692722373846462	7.375387	6.341234			
+markers	strict	≥3 distinct core markers	four_mm2	Profiles from ≥4 cells	profiles/mm²	11.118060652274924	10.250370826876914	-0.8676898253980099	profiles/mm²	0.9219567285576493	7.375387	6.341234			
+markers	strict	≥3 distinct core markers	direct_pct	Direct wall area fraction	%	1.365962220016387	1.943580697384768	0.577618477368381	percentage points	1.4228656319363295	7.375387	6.341234			
+markers	immune	Exclude immune mixtures	wall_pct	Overall wall area fraction	%	1.545668044266694	1.9186328717722765	0.3729648275055826	percentage points	1.2412968482391877	7.375387	6.341234			
+markers	immune	Exclude immune mixtures	profile_mm2	All profiles	profiles/mm²	77.69083846040893	138.45885516919893	60.76801670879	profiles/mm²	1.7821773829839311	7.375387	6.341234			
+markers	immune	Exclude immune mixtures	multi_pct	Wall area from ≥2 cells	%	1.191856101923872	1.1207124670056332	-0.07114363491823883	percentage points	0.9403085365729973	7.375387	6.341234			
+markers	immune	Exclude immune mixtures	multi_mm2	Profiles from ≥2 cells	profiles/mm²	35.79473185610463	46.83630977819144	11.041577922086809	profiles/mm²	1.3084693570683563	7.375387	6.341234			
+markers	immune	Exclude immune mixtures	four_pct	Wall area from ≥4 cells	%	0.7288159929777244	0.3951754500780132	-0.3336405428997112	percentage points	0.5422156674463803	7.375387	6.341234			
+markers	immune	Exclude immune mixtures	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.151852235008144	8.673390699665081	-4.4784615353430635	profiles/mm²	0.6594805465178426	7.375387	6.341234			
+markers	immune	Exclude immune mixtures	direct_pct	Direct wall area fraction	%	1.5321365509362423	1.907909406907236	0.37577285597099364	percentage points	1.245260682372841	7.375387	6.341234			
+markers	held	Require corroborating RNA	wall_pct	Overall wall area fraction	%	1.3773107770480384	1.744108481093743	0.36679770404570466	percentage points	1.2663144078723136	7.375387	6.341234			
+markers	held	Require corroborating RNA	profile_mm2	All profiles	profiles/mm²	71.45387760669372	125.36992011334073	53.916042506647	profiles/mm²	1.7545572656451076	7.375387	6.341234			
+markers	held	Require corroborating RNA	multi_pct	Wall area from ≥2 cells	%	1.0659237271210311	1.0050252048733732	-0.060898522247657905	percentage points	0.942867842512391	7.375387	6.341234			
+markers	held	Require corroborating RNA	multi_mm2	Profiles from ≥2 cells	profiles/mm²	33.08300974579368	42.26306740927712	9.180057663483439	profiles/mm²	1.2774855653709267	7.375387	6.341234			
+markers	held	Require corroborating RNA	four_pct	Wall area from ≥4 cells	%	0.6097307165034187	0.3337363043218402	-0.2759944121815785	percentage points	0.5473503225090826	7.375387	6.341234			
+markers	held	Require corroborating RNA	four_mm2	Profiles from ≥4 cells	profiles/mm²	11.38923286330602	7.569504610616798	-3.819728252689222	profiles/mm²	0.6646193559712286	7.375387	6.341234			
+markers	held	Require corroborating RNA	direct_pct	Direct wall area fraction	%	1.3651622619938453	1.734914686952098	0.36975242495825267	percentage points	1.2708487007384912	7.375387	6.341234			
+markers	dual	Require Pecam1 and Cdh5	wall_pct	Overall wall area fraction	%	1.2309726933651075	1.6216717440170163	0.3906990506519088	percentage points	1.3173905097633447	7.375387	6.341234			
+markers	dual	Require Pecam1 and Cdh5	profile_mm2	All profiles	profiles/mm²	71.45387760669372	120.32358370626284	48.869706099569115	profiles/mm²	1.6839335769650527	7.375387	6.341234			
+markers	dual	Require Pecam1 and Cdh5	multi_pct	Wall area from ≥2 cells	%	0.8979596596083704	0.86199310733526	-0.03596655227311041	percentage points	0.9599463607432024	7.375387	6.341234			
+markers	dual	Require Pecam1 and Cdh5	multi_mm2	Profiles from ≥2 cells	profiles/mm²	30.642459846513816	35.16665683682388	4.524196990310067	profiles/mm²	1.1476447064945663	7.375387	6.341234			
+markers	dual	Require Pecam1 and Cdh5	four_pct	Wall area from ≥4 cells	%	0.4736158251763602	0.2804816854258966	-0.19313413975046362	percentage points	0.5922134998792612	7.375387	6.341234			
+markers	dual	Require Pecam1 and Cdh5	four_mm2	Profiles from ≥4 cells	profiles/mm²	9.219855175057257	6.465618521568515	-2.754236653488742	profiles/mm²	0.7012711586902299	7.375387	6.341234			
+markers	dual	Require Pecam1 and Cdh5	direct_pct	Direct wall area fraction	%	1.221698603747844	1.6142126280153042	0.3925140242674603	percentage points	1.3212854815936863	7.375387	6.341234			
+markers	alternative	Different positive genes	wall_pct	Overall wall area fraction	%	1.0871700698553175	1.1294016275065706	0.04223155765125308	percentage points	1.0388454013058632	7.375387	6.341234			
+markers	alternative	Different positive genes	profile_mm2	All profiles	profiles/mm²	65.48808896400962	90.5186593019592	25.030570337949584	profiles/mm²	1.3822156171285693	7.375387	6.341234			
+markers	alternative	Different positive genes	multi_pct	Wall area from ≥2 cells	%	0.7784269489858634	0.5391537356924535	-0.2392732132934099	percentage points	0.6926195661582174	7.375387	6.341234			
+markers	alternative	Different positive genes	multi_mm2	Profiles from ≥2 cells	profiles/mm²	26.303704470016285	23.81239992089868	-2.4913045491176042	profiles/mm²	0.9052869320381297	7.375387	6.341234			
+markers	alternative	Different positive genes	four_pct	Wall area from ≥4 cells	%	0.4106496377749398	0.1307316525458609	-0.2799179852290789	percentage points	0.3183532639994913	7.375387	6.341234			
+markers	alternative	Different positive genes	four_mm2	Profiles from ≥4 cells	profiles/mm²	7.321649697839584	2.838564228981299	-4.483085468858285	profiles/mm²	0.38769462431654994	7.375387	6.341234			
+markers	alternative	Different positive genes	direct_pct	Direct wall area fraction	%	1.078316297165152	1.123204095606628	0.044887798441475946	percentage points	1.041627673215627	7.375387	6.341234			
+image	no_bright	Exclude high nuclear signal	wall_pct	Overall wall area fraction	%	1.6473440647928037	2.488824065633546	0.8414800008407421	percentage points	1.510810108722843	7.375387	5.485			
+image	no_bright	Exclude high nuclear signal	profile_mm2	All profiles	profiles/mm²	78.63994119901776	156.9735642661805	78.33362306716273	profiles/mm²	1.9961048021249175	7.375387	5.485			
+image	no_bright	Exclude high nuclear signal	multi_pct	Wall area from ≥2 cells	%	1.2917966202993822	1.5806745670009117	0.28887794670152944	percentage points	1.2236249438666127	7.375387	5.485			
+image	no_bright	Exclude high nuclear signal	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.74383459471347	59.61713764813127	22.8733030534178	profiles/mm²	1.6225072398053062	7.375387	5.485			
+image	no_bright	Exclude high nuclear signal	four_pct	Wall area from ≥4 cells	%	0.8111303176362136	0.6580309936189608	-0.1530993240172528	percentage points	0.8112518781650118	7.375387	5.485			
+image	no_bright	Exclude high nuclear signal	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.829782762585882	13.126709206927986	-0.7030735556578964	profiles/mm²	0.9491623572309508	7.375387	5.485			
+image	no_bright	Exclude high nuclear signal	direct_pct	Direct wall area fraction	%	1.6332159925980834	2.4744940747493165	0.8412780821512331	percentage points	1.5151052193733094	7.375387	5.485			
+image	no_bright	Exclude high nuclear signal	near50_pct	Within 50 µm of any wall	%	48.40803608000502	78.66494074749316	30.256904667488143	percentage points	1.6250388802694224	7.375387	5.485			
+image	no_bright	Exclude high nuclear signal	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.58467657358183	49.69516864175023	17.110492068168398	percentage points	1.5251085438742946	7.375387	5.485			
+image	no_bright	Exclude high nuclear signal	far100_pct	Over 100 µm from a wall	%	14.66529146199379	1.1777210574293528	-13.487570404564437	percentage points	0.08030669287968165	7.375387	5.485			
+image	no_bright	Exclude high nuclear signal	average_um	Mean distance to wall	µm	58.65749624147709	33.539942480342866	-25.117553761134225	µm	0.5717929442857221	7.375387	5.485			
+image	no_bright	Exclude high nuclear signal	ec_mm2	Candidate cells	cells/mm²	193.6169586762024	273.2907930720146	79.67383439581221	cells/mm²	1.4115023546519792	7.375387	5.485			
+image	no_bright	Exclude high nuclear signal	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	165.6862209399995	216.04375569735643	50.357534757356945	cells/mm²	1.3039331482826992	7.375387	5.485			
+image	no_strip	Exclude bright band plus 50 µm	wall_pct	Overall wall area fraction	%	1.6473440647928037	2.488114823302376	0.8407707585095723	percentage points	1.5103795718688076	7.375387	5.181875			
+image	no_strip	Exclude bright band plus 50 µm	profile_mm2	All profiles	profiles/mm²	78.63994119901776	156.50705584368592	77.86711464466816	profiles/mm²	1.990172594961716	7.375387	5.181875			
+image	no_strip	Exclude bright band plus 50 µm	multi_pct	Wall area from ≥2 cells	%	1.2917966202993822	1.5841756121095163	0.29237899181013405	percentage points	1.2263351577296846	7.375387	5.181875			
+image	no_strip	Exclude bright band plus 50 µm	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.74383459471347	59.43794475937764	22.694110164664174	profiles/mm²	1.6176304246680149	7.375387	5.181875			
+image	no_strip	Exclude bright band plus 50 µm	four_pct	Wall area from ≥4 cells	%	0.8111303176362136	0.6667277771077071	-0.14440254052850643	percentage points	0.8219736861157864	7.375387	5.181875			
+image	no_strip	Exclude bright band plus 50 µm	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.829782762585882	13.122663128693764	-0.707119633892118	profiles/mm²	0.9488697945563462	7.375387	5.181875			
+image	no_strip	Exclude bright band plus 50 µm	direct_pct	Direct wall area fraction	%	1.6332159925980834	2.474104450609094	0.8408884580110108	percentage points	1.5148666568427023	7.375387	5.181875			
+image	no_strip	Exclude bright band plus 50 µm	near50_pct	Within 50 µm of any wall	%	48.40803608000502	78.80969726209142	30.4016611820864	percentage points	1.6280292208475657	7.375387	5.181875			
+image	no_strip	Exclude bright band plus 50 µm	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.58467657358183	50.123401278494754	17.538724704912923	percentage points	1.5382506917111007	7.375387	5.181875			
+image	no_strip	Exclude bright band plus 50 µm	far100_pct	Over 100 µm from a wall	%	14.66529146199379	1.0416306838740803	-13.62366077811971	percentage points	0.07102693366671538	7.375387	5.181875			
+image	no_strip	Exclude bright band plus 50 µm	average_um	Mean distance to wall	µm	58.65749624147709	33.431087926346045	-25.226408315131046	µm	0.5699371788512635	7.375387	5.181875			
+image	no_strip	Exclude bright band plus 50 µm	ec_mm2	Candidate cells	cells/mm²	193.6169586762024	274.2250633216741	80.60810464547171	cells/mm²	1.4163277080510166	7.375387	5.181875			
+image	no_strip	Exclude bright band plus 50 µm	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	165.6862209399995	215.7520202629357	50.065799322936215	cells/mm²	1.3021723776358367	7.375387	5.181875			
+image	no_decile	Drop upper decile	wall_pct	Overall wall area fraction	%	1.7967012695455646	2.4286618365004142	0.6319605669548496	percentage points	1.3517338010868607	6.637887	5.707464			
+image	no_decile	Drop upper decile	profile_mm2	All profiles	profiles/mm²	83.61094426584846	155.2353199249264	71.62437565907793	profiles/mm²	1.856638760487405	6.637887	5.707464			
+image	no_decile	Drop upper decile	multi_pct	Wall area from ≥2 cells	%	1.4186743462189098	1.5302242817475502	0.11154993552864045	percentage points	1.078629698088181	6.637887	5.707464			
+image	no_decile	Drop upper decile	multi_mm2	Profiles from ≥2 cells	profiles/mm²	39.92234275756728	57.643815186569725	17.721472429002446	profiles/mm²	1.4438986092729575	6.637887	5.707464			
+image	no_decile	Drop upper decile	four_pct	Wall area from ≥4 cells	%	0.897077639315041	0.638374591587437	-0.258703047727604	percentage points	0.7116157661391099	6.637887	5.707464			
+image	no_decile	Drop upper decile	four_mm2	Profiles from ≥4 cells	profiles/mm²	15.215685352884131	12.790269023159848	-2.4254163297242837	profiles/mm²	0.8405976284686679	6.637887	5.707464			
+image	no_decile	Drop upper decile	direct_pct	Direct wall area fraction	%	1.7811390883876148	2.4147852706561093	0.6336461822684945	percentage points	1.3557533414429224	6.637887	5.707464			
+image	no_decile	Drop upper decile	near50_pct	Within 50 µm of any wall	%	50.11578232651445	77.86106053406557	27.745278207551124	percentage points	1.55362356765749	6.637887	5.707464			
+image	no_decile	Drop upper decile	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	34.560681735015976	48.633561245414775	14.0728795103988	percentage points	1.4071933423738145	6.637887	5.707464			
+image	no_decile	Drop upper decile	far100_pct	Over 100 µm from a wall	%	14.259628101532911	1.4821819287865854	-12.777446172746325	percentage points	0.10394253750749999	6.637887	5.707464			
+image	no_decile	Drop upper decile	average_um	Mean distance to wall	µm	57.5328461939629	34.16509958235344	-23.367746611609455	µm	0.5938364228873921	6.637887	5.707464			
+image	no_decile	Drop upper decile	ec_mm2	Candidate cells	cells/mm²	209.8559375897782	268.420440321656	58.56450273187778	cells/mm²	1.27907002968083	6.637887	5.707464			
+image	no_decile	Drop upper decile	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	180.32846898418128	212.35350761739363	32.02503863321235	cells/mm²	1.1775928050274838	6.637887	5.707464			
+image	middle	Drop outer deciles	wall_pct	Overall wall area fraction	%	1.9338254820413057	2.279099689103485	0.34527420706217926	percentage points	1.1785446568310367	5.900791	5.073714			
+image	middle	Drop outer deciles	profile_mm2	All profiles	profiles/mm²	90.4963419311072	148.21489741045713	57.71855547934993	profiles/mm²	1.6377998739804285	5.900791	5.073714			
+image	middle	Drop outer deciles	multi_pct	Wall area from ≥2 cells	%	1.529472913038269	1.4067407031614316	-0.1227322098768373	percentage points	0.9197552249336459	5.900791	5.073714			
+image	middle	Drop outer deciles	multi_mm2	Profiles from ≥2 cells	profiles/mm²	43.38401410929484	52.62417235185113	9.24015824255629	profiles/mm²	1.2129853226416092	5.900791	5.073714			
+image	middle	Drop outer deciles	four_pct	Wall area from ≥4 cells	%	0.9667347987752828	0.5736428974908716	-0.3930919012844112	percentage points	0.5933818646205729	5.900791	5.073714			
+image	middle	Drop outer deciles	four_mm2	Profiles from ≥4 cells	profiles/mm²	16.09953648587113	11.431468151338448	-4.668068334532682	profiles/mm²	0.7100495198337322	5.900791	5.073714			
+image	middle	Drop outer deciles	direct_pct	Direct wall area fraction	%	1.9171497516180456	2.267116356972427	0.3499666053543813	percentage points	1.1825452628617117	5.900791	5.073714			
+image	middle	Drop outer deciles	near50_pct	Within 50 µm of any wall	%	52.45837380107175	76.99239649692514	24.534022695853388	percentage points	1.4676855365148995	5.900791	5.073714			
+image	middle	Drop outer deciles	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	36.33624712347887	46.01160018085371	9.675353057374842	percentage points	1.2662727668186475	5.900791	5.073714			
+image	middle	Drop outer deciles	far100_pct	Over 100 µm from a wall	%	11.994561407106268	1.617493615130849	-10.377067791975419	percentage points	0.1348522518024338	5.900791	5.073714			
+image	middle	Drop outer deciles	average_um	Mean distance to wall	µm	54.28067475390173	34.89432911273211	-19.38634564116962	µm	0.6428499511278438	5.900791	5.073714			
+image	middle	Drop outer deciles	ec_mm2	Candidate cells	cells/mm²	227.08819885334017	249.91554510167504	22.827346248334862	cells/mm²	1.1005219397731778	5.900791	5.073714			
+image	middle	Drop outer deciles	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	195.2280634918268	195.3204299651104	0.09236647328361869	cells/mm²	1.0004731208804285	5.900791	5.073714			
+weighting	eligible	Eligible fields	wall_pct	Overall wall area fraction	%	1.7305338238940065	2.2284992154975174	0.49796539160351094	percentage points	1.2877524754084269	6.707699	5.935609	174.1986949872539	151.90543283056076	
+weighting	eligible	Eligible fields	profile_mm2	All profiles	profiles/mm²	81.69716619663465	146.236047556367	64.53888135973234	profiles/mm²	1.7899769889740789	6.707699	5.935609	174.1986949872539	151.90543283056076	
+weighting	eligible	Eligible fields	multi_pct	Wall area from ≥2 cells	%	1.3763289020571736	1.3659087045659513	-0.01042019749122236	percentage points	0.9924289917361704	6.707699	5.935609	174.1986949872539	151.90543283056076	
+weighting	eligible	Eligible fields	multi_mm2	Profiles from ≥2 cells	profiles/mm²	39.20867647758196	52.73258396905862	13.523907491476663	profiles/mm²	1.3449212956527397	6.707699	5.935609	174.1986949872539	151.90543283056076	
+weighting	eligible	Eligible fields	four_pct	Wall area from ≥4 cells	%	0.8651849166159664	0.5552926414121956	-0.30989227520377083	percentage points	0.6418196049743154	6.707699	5.935609	174.1986949872539	151.90543283056076	
+weighting	eligible	Eligible fields	four_mm2	Profiles from ≥4 cells	profiles/mm²	14.460994746484603	11.45628022330986	-3.0047145231747425	profiles/mm²	0.7922193752331476	6.707699	5.935609	174.1986949872539	151.90543283056076	
+weighting	eligible	Eligible fields	direct_pct	Direct wall area fraction	%	1.7157597560653814	2.2158299173682097	0.5000701613028282	percentage points	1.2914569825612416	6.707699	5.935609	174.1986949872539	151.90543283056076	
+weighting	eligible	Eligible fields	near50_pct	Within 50 µm of any wall	%	49.60031748592179	75.32923748852056	25.72892000259877	percentage points	1.5187249055391931	6.707699	5.935609	174.1986949872539	151.90543283056076	
+weighting	eligible	Eligible fields	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	34.08753135762354	44.85883419881599	10.771302841192451	percentage points	1.315989524972846	6.707699	5.935609	174.1986949872539	151.90543283056076	
+weighting	eligible	Eligible fields	far100_pct	Over 100 µm from a wall	%	13.014462932817947	2.9419727613459714	-10.072490171471976	percentage points	0.2260541043093941	6.707699	5.935609	174.1986949872539	151.90543283056076	
+weighting	eligible	Eligible fields	average_um	Mean distance to wall	µm	56.592361985255685	36.55846217894579	-20.033899806309897	µm	0.6459964012187822	6.707699	5.935609	174.1986949872539	151.90543283056076	
+weighting	eligible	Eligible fields	ec_mm2	Candidate cells	cells/mm²	204.09383307151975	247.82629718365888	43.73246411213913	cells/mm²	1.2142762642750413	6.707699	5.935609	174.1986949872539	151.90543283056076	
+weighting	eligible	Eligible fields	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	175.768173258818	194.41981437793496	18.65164111911696	cells/mm²	1.1061150080433075	6.707699	5.935609	174.1986949872539	151.90543283056076	
+weighting	strata	Shared score and boundary bins	wall_pct	Overall wall area fraction	%	1.8068489619983692	1.9454366349779155	0.13858767297954633	percentage points	1.0767013048098215	3.536463	4.485705	73.901344357919	89.52001188503628	
+weighting	strata	Shared score and boundary bins	profile_mm2	All profiles	profiles/mm²	75.25387651459377	126.53336466206076	51.27948814746699	profiles/mm²	1.6814198885491634	3.536463	4.485705	73.901344357919	89.52001188503628	
+weighting	strata	Shared score and boundary bins	multi_pct	Wall area from ≥2 cells	%	1.4738096680207868	1.2058481020247829	-0.26796156599600396	percentage points	0.8181844156607714	3.536463	4.485705	73.901344357919	89.52001188503628	
+weighting	strata	Shared score and boundary bins	multi_mm2	Profiles from ≥2 cells	profiles/mm²	38.130812807821485	45.57181392155567	7.441001113734188	profiles/mm²	1.1951440466595002	3.536463	4.485705	73.901344357919	89.52001188503628	
+weighting	strata	Shared score and boundary bins	four_pct	Wall area from ≥4 cells	%	1.0175314874456158	0.470829508880369	-0.5467019785652468	percentage points	0.4627173848568824	3.536463	4.485705	73.901344357919	89.52001188503628	
+weighting	strata	Shared score and boundary bins	four_mm2	Profiles from ≥4 cells	profiles/mm²	15.659452407844071	9.166411671533758	-6.493040736310313	profiles/mm²	0.5853596558039383	3.536463	4.485705	73.901344357919	89.52001188503628	
+weighting	strata	Shared score and boundary bins	direct_pct	Direct wall area fraction	%	1.792133852726266	1.935970339486485	0.14383648676021887	percentage points	1.0802599016481995	3.536463	4.485705	73.901344357919	89.52001188503628	
+weighting	strata	Shared score and boundary bins	near50_pct	Within 50 µm of any wall	%	47.21906598263342	69.08433883505145	21.865272852418038	percentage points	1.4630602574913238	3.536463	4.485705	73.901344357919	89.52001188503628	
+weighting	strata	Shared score and boundary bins	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	33.55703405503274	39.692813210093085	6.135779155060348	percentage points	1.1828462892458795	3.536463	4.485705	73.901344357919	89.52001188503628	
+weighting	strata	Shared score and boundary bins	far100_pct	Over 100 µm from a wall	%	16.26667558261578	4.71181975218154	-11.554855830434239	percentage points	0.28966089157252695	3.536463	4.485705	73.901344357919	89.52001188503628	
+weighting	strata	Shared score and boundary bins	average_um	Mean distance to wall	µm	60.18386331589964	40.99412254738811	-19.189740768511534	µm	0.6811480733999025	3.536463	4.485705	73.901344357919	89.52001188503628	
+weighting	strata	Shared score and boundary bins	ec_mm2	Candidate cells	cells/mm²	211.94902218548884	213.16088396574207	1.2118617802532299	cells/mm²	1.0057177040391942	3.536463	4.485705	73.901344357919	89.52001188503628	
+weighting	strata	Shared score and boundary bins	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	181.6689722875792	168.5004308963933	-13.168541391185897	cells/mm²	0.9275135361566295	3.536463	4.485705	73.901344357919	89.52001188503628	
+weighting	position	Region edge distance	wall_pct	Overall wall area fraction	%	1.639025030366908	2.357323864541182	0.7182988341742738	percentage points	1.4382476294541255	6.707699	5.935609	159.79894602308056	134.03359612947668	
+weighting	position	Region edge distance	profile_mm2	All profiles	profiles/mm²	79.28632641167927	148.87372516595624	69.58739875427698	profiles/mm²	1.8776721271327108	6.707699	5.935609	159.79894602308056	134.03359612947668	
+weighting	position	Region edge distance	multi_pct	Wall area from ≥2 cells	%	1.2960866894887313	1.4909212631360416	0.19483457364731027	percentage points	1.1503252639097519	6.707699	5.935609	159.79894602308056	134.03359612947668	
+weighting	position	Region edge distance	multi_mm2	Profiles from ≥2 cells	profiles/mm²	37.256634960710514	56.15304276336269	18.896407802652178	profiles/mm²	1.5071957739226756	6.707699	5.935609	159.79894602308056	134.03359612947668	
+weighting	position	Region edge distance	four_pct	Wall area from ≥4 cells	%	0.810482744023002	0.648972091051679	-0.16151065297132305	percentage points	0.8007228973566657	6.707699	5.935609	159.79894602308056	134.03359612947668	
+weighting	position	Region edge distance	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.499716356907197	13.120487476870466	-0.37922888003673094	profiles/mm²	0.971908381627389	6.707699	5.935609	159.79894602308056	134.03359612947668	
+weighting	position	Region edge distance	direct_pct	Direct wall area fraction	%	1.6252609878454956	2.343282859115896	0.7180218712704005	percentage points	1.441788658338644	6.707699	5.935609	159.79894602308056	134.03359612947668	
+weighting	position	Region edge distance	near50_pct	Within 50 µm of any wall	%	49.403147943842654	74.71155232558795	25.30840438174529	percentage points	1.5122832336618257	6.707699	5.935609	159.79894602308056	134.03359612947668	
+weighting	position	Region edge distance	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	33.21589787983238	46.36879974545525	13.152901865622866	percentage points	1.3959821261856926	6.707699	5.935609	159.79894602308056	134.03359612947668	
+weighting	position	Region edge distance	far100_pct	Over 100 µm from a wall	%	12.093575075987662	3.251105271513633	-8.842469804474028	percentage points	0.2688291304337994	6.707699	5.935609	159.79894602308056	134.03359612947668	
+weighting	position	Region edge distance	average_um	Mean distance to wall	µm	55.99525392218904	36.91433332172682	-19.08092060046222	µm	0.6592403951417551	6.707699	5.935609	159.79894602308056	134.03359612947668	
+weighting	position	Region edge distance	ec_mm2	Candidate cells	cells/mm²	195.14478331939165	260.6867990406312	65.54201572123952	cells/mm²	1.33586352966437	6.707699	5.935609	159.79894602308056	134.03359612947668	
+weighting	position	Region edge distance	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	167.29281144082756	206.9177171691054	39.62490572827784	cells/mm²	1.2368595840251833	6.707699	5.935609	159.79894602308056	134.03359612947668	
+weighting	enrichment	Edge and tumor score	wall_pct	Overall wall area fraction	%	1.685988728319296	1.8968202995309296	0.21083157121163354	percentage points	1.1250492175127436	6.707699	5.935609	84.54568952694513	97.86508851175265	
+weighting	enrichment	Edge and tumor score	profile_mm2	All profiles	profiles/mm²	71.2551367814838	124.3902258420228	53.135089060539	profiles/mm²	1.7457018744274808	6.707699	5.935609	84.54568952694513	97.86508851175265	
+weighting	enrichment	Edge and tumor score	multi_pct	Wall area from ≥2 cells	%	1.3761151134824154	1.1421399017190008	-0.23397521176341463	percentage points	0.8299740992079406	6.707699	5.935609	84.54568952694513	97.86508851175265	
+weighting	enrichment	Edge and tumor score	multi_mm2	Profiles from ≥2 cells	profiles/mm²	35.87978563110497	43.33359758012121	7.4538119490162345	profiles/mm²	1.2077440491326226	6.707699	5.935609	84.54568952694513	97.86508851175265	
+weighting	enrichment	Edge and tumor score	four_pct	Wall area from ≥4 cells	%	0.9170944238778842	0.4461124572857403	-0.4709819665921439	percentage points	0.48644114026926244	6.707699	5.935609	84.54568952694513	97.86508851175265	
+weighting	enrichment	Edge and tumor score	four_mm2	Profiles from ≥4 cells	profiles/mm²	14.200607529185502	8.695904550707443	-5.5047029784780594	profiles/mm²	0.6123614452998132	6.707699	5.935609	84.54568952694513	97.86508851175265	
+weighting	enrichment	Edge and tumor score	direct_pct	Direct wall area fraction	%	1.6731438073352969	1.8874131415730884	0.2142693342377915	percentage points	1.128063907775533	6.707699	5.935609	84.54568952694513	97.86508851175265	
+weighting	enrichment	Edge and tumor score	near50_pct	Within 50 µm of any wall	%	44.60588627874334	68.12378397356015	23.51789769481681	percentage points	1.5272375387376647	6.707699	5.935609	84.54568952694513	97.86508851175265	
+weighting	enrichment	Edge and tumor score	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	31.738343601936755	38.65614448801465	6.917800886077892	percentage points	1.2179635135607942	6.707699	5.935609	84.54568952694513	97.86508851175265	
+weighting	enrichment	Edge and tumor score	far100_pct	Over 100 µm from a wall	%	18.49260906204451	5.352680461608916	-13.139928600435596	percentage points	0.2894497171086108	6.707699	5.935609	84.54568952694513	97.86508851175265	
+weighting	enrichment	Edge and tumor score	average_um	Mean distance to wall	µm	63.23080902390028	41.97237499435968	-21.258434029540595	µm	0.6637962670775692	6.707699	5.935609	84.54568952694513	97.86508851175265	
+weighting	enrichment	Edge and tumor score	ec_mm2	Candidate cells	cells/mm²	199.3957851983016	206.3871485417413	6.991363343439701	cells/mm²	1.0350627438613444	6.707699	5.935609	84.54568952694513	97.86508851175265	
+weighting	enrichment	Edge and tumor score	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	170.7938726181295	164.12869923201808	-6.665173386111434	cells/mm²	0.9609753366210403	6.707699	5.935609	84.54568952694513	97.86508851175265	
+weighting	cellularity	Add cell density	wall_pct	Overall wall area fraction	%	1.8761965452436065	1.869735536739353	-0.006461008504253352	percentage points	0.996556326403738	6.707699	5.935609	81.53167977641077	89.21976176090614	
+weighting	cellularity	Add cell density	profile_mm2	All profiles	profiles/mm²	74.94494185430585	124.90845130807864	49.96350945377279	profiles/mm²	1.6666695338946642	6.707699	5.935609	81.53167977641077	89.21976176090614	
+weighting	cellularity	Add cell density	multi_pct	Wall area from ≥2 cells	%	1.5444109117443472	1.1110905846713093	-0.4333203270730379	percentage points	0.7194267899961799	6.707699	5.935609	81.53167977641077	89.21976176090614	
+weighting	cellularity	Add cell density	multi_mm2	Profiles from ≥2 cells	profiles/mm²	38.50793646807176	42.85979138410232	4.351854916030561	profiles/mm²	1.1130118961227338	6.707699	5.935609	81.53167977641077	89.21976176090614	
+weighting	cellularity	Add cell density	four_pct	Wall area from ≥4 cells	%	1.04580916384914	0.428119604903462	-0.617689558945678	percentage points	0.40936685171867465	6.707699	5.935609	81.53167977641077	89.21976176090614	
+weighting	cellularity	Add cell density	four_mm2	Profiles from ≥4 cells	profiles/mm²	15.778976345214952	8.28012216189811	-7.498854183316842	profiles/mm²	0.5247566116295684	6.707699	5.935609	81.53167977641077	89.21976176090614	
+weighting	cellularity	Add cell density	direct_pct	Direct wall area fraction	%	1.861919351495856	1.8606654045011564	-0.0012539469946997173	percentage points	0.9993265299092078	6.707699	5.935609	81.53167977641077	89.21976176090614	
+weighting	cellularity	Add cell density	near50_pct	Within 50 µm of any wall	%	45.79053805540639	68.92546333233247	23.134925276926083	percentage points	1.5052337504515214	6.707699	5.935609	81.53167977641077	89.21976176090614	
+weighting	cellularity	Add cell density	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	33.63913125840123	38.59136467446072	4.952233416059492	percentage points	1.1472164479521954	6.707699	5.935609	81.53167977641077	89.21976176090614	
+weighting	cellularity	Add cell density	far100_pct	Over 100 µm from a wall	%	17.944632567267604	4.609330489021417	-13.335302078246187	percentage points	0.2568640216924359	6.707699	5.935609	81.53167977641077	89.21976176090614	
+weighting	cellularity	Add cell density	average_um	Mean distance to wall	µm	62.31301721295627	41.19172206899111	-21.121295143965156	µm	0.6610452183404535	6.707699	5.935609	81.53167977641077	89.21976176090614	
+weighting	cellularity	Add cell density	ec_mm2	Candidate cells	cells/mm²	215.95025321716503	205.75825722331592	-10.191995993849105	cells/mm²	0.9528039636813957	6.707699	5.935609	81.53167977641077	89.21976176090614	
+weighting	cellularity	Add cell density	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	186.37626186531324	163.31396641296325	-23.062295452349986	cells/mm²	0.8762594805715322	6.707699	5.935609	81.53167977641077	89.21976176090614	
+weighting	context	Add immune and matrix fractions	wall_pct	Overall wall area fraction	%	1.4466217267888952	2.125609311832973	0.6789875850440779	percentage points	1.4693608373705576	6.707699	5.935609	53.60950117785082	62.36893098541439	
+weighting	context	Add immune and matrix fractions	profile_mm2	All profiles	profiles/mm²	58.140635834987656	139.6302321336316	81.48959629864396	profiles/mm²	2.401594515235856	6.707699	5.935609	53.60950117785082	62.36893098541439	
+weighting	context	Add immune and matrix fractions	multi_pct	Wall area from ≥2 cells	%	1.1590958753536909	1.3739501068173448	0.2148542314636539	percentage points	1.1853636407756973	6.707699	5.935609	53.60950117785082	62.36893098541439	
+weighting	context	Add immune and matrix fractions	multi_mm2	Profiles from ≥2 cells	profiles/mm²	28.27485659565313	54.10805253435037	25.83319593869724	profiles/mm²	1.9136455158067447	6.707699	5.935609	53.60950117785082	62.36893098541439	
+weighting	context	Add immune and matrix fractions	four_pct	Wall area from ≥4 cells	%	0.780037430137268	0.4937949101148161	-0.28624252002245193	percentage points	0.6330400196666459	6.707699	5.935609	53.60950117785082	62.36893098541439	
+weighting	context	Add immune and matrix fractions	four_mm2	Profiles from ≥4 cells	profiles/mm²	12.1790956607293	9.810775404701769	-2.3683202560275323	profiles/mm²	0.805542191144452	6.707699	5.935609	53.60950117785082	62.36893098541439	
+weighting	context	Add immune and matrix fractions	direct_pct	Direct wall area fraction	%	1.436517779226947	2.112092379839136	0.6755746006121888	percentage points	1.4702862786534705	6.707699	5.935609	53.60950117785082	62.36893098541439	
+weighting	context	Add immune and matrix fractions	near50_pct	Within 50 µm of any wall	%	38.766727787815775	72.89641310485177	34.129685317036	percentage points	1.8803860233920187	6.707699	5.935609	53.60950117785082	62.36893098541439	
+weighting	context	Add immune and matrix fractions	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	27.0223271905604	45.43630908207571	18.41398189151531	percentage points	1.6814358275532906	6.707699	5.935609	53.60950117785082	62.36893098541439	
+weighting	context	Add immune and matrix fractions	far100_pct	Over 100 µm from a wall	%	24.37299723218505	3.7772837947589286	-20.59571343742612	percentage points	0.15497822277561116	6.707699	5.935609	53.60950117785082	62.36893098541439	
+weighting	context	Add immune and matrix fractions	average_um	Mean distance to wall	µm	71.31200597757021	38.425514639644994	-32.886491337925214	µm	0.5388365410970347	6.707699	5.935609	53.60950117785082	62.36893098541439	
+weighting	context	Add immune and matrix fractions	ec_mm2	Candidate cells	cells/mm²	161.3919074655316	244.40086292418027	83.00895545864867	cells/mm²	1.5143315842919625	6.707699	5.935609	53.60950117785082	62.36893098541439	
+weighting	context	Add immune and matrix fractions	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	136.5512705412133	198.9575074152477	62.40623687403439	cells/mm²	1.457016889163248	6.707699	5.935609	53.60950117785082	62.36893098541439	
+weighting	depth	Add RNA yield	wall_pct	Overall wall area fraction	%	1.603763286649451	2.041540470250919	0.4377771836014681	percentage points	1.2729687025795828	6.707699	5.935609	29.016147332640525	30.116631938694347	
+weighting	depth	Add RNA yield	profile_mm2	All profiles	profiles/mm²	63.17086979598487	130.10425547605772	66.93338568007285	profiles/mm²	2.0595609320599717	6.707699	5.935609	29.016147332640525	30.116631938694347	
+weighting	depth	Add RNA yield	multi_pct	Wall area from ≥2 cells	%	1.3567127865967377	1.300840231434581	-0.05587255516215661	percentage points	0.9588176984000344	6.707699	5.935609	29.016147332640525	30.116631938694347	
+weighting	depth	Add RNA yield	multi_mm2	Profiles from ≥2 cells	profiles/mm²	33.90587685323904	50.0442691044586	16.138392251219557	profiles/mm²	1.4759762539418841	6.707699	5.935609	29.016147332640525	30.116631938694347	
+weighting	depth	Add RNA yield	four_pct	Wall area from ≥4 cells	%	0.7970961022195164	0.4343305120769848	-0.3627655901425316	percentage points	0.544891024893473	6.707699	5.935609	29.016147332640525	30.116631938694347	
+weighting	depth	Add RNA yield	four_mm2	Profiles from ≥4 cells	profiles/mm²	11.022265287037827	7.868113098202591	-3.154152188835236	profiles/mm²	0.7138381170570703	6.707699	5.935609	29.016147332640525	30.116631938694347	
+weighting	depth	Add RNA yield	direct_pct	Direct wall area fraction	%	1.591389499486488	2.029476391905878	0.4380868924193899	percentage points	1.2752857754564502	6.707699	5.935609	29.016147332640525	30.116631938694347	
+weighting	depth	Add RNA yield	near50_pct	Within 50 µm of any wall	%	43.29227337487607	72.08843963394501	28.796166259068947	percentage points	1.6651571750394683	6.707699	5.935609	29.016147332640525	30.116631938694347	
+weighting	depth	Add RNA yield	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	30.82748732517967	45.07129116810106	14.243803842921391	percentage points	1.4620488102929865	6.707699	5.935609	29.016147332640525	30.116631938694347	
+weighting	depth	Add RNA yield	far100_pct	Over 100 µm from a wall	%	20.48355539229627	2.243364317487788	-18.240191074808482	percentage points	0.10952026025381817	6.707699	5.935609	29.016147332640525	30.116631938694347	
+weighting	depth	Add RNA yield	average_um	Mean distance to wall	µm	67.08829869700384	38.11423158242351	-28.97406711458033	µm	0.568120407324112	6.707699	5.935609	29.016147332640525	30.116631938694347	
+weighting	depth	Add RNA yield	ec_mm2	Candidate cells	cells/mm²	179.78778349897985	222.63281178189217	42.845028282912324	cells/mm²	1.2383088964615632	6.707699	5.935609	29.016147332640525	30.116631938694347	
+weighting	depth	Add RNA yield	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	153.9450308538085	184.7462448259641	30.801213972155608	cells/mm²	1.200079299743072	6.707699	5.935609	29.016147332640525	30.116631938694347	
+weighting	tissue	Repeat earlier tissue and density model	wall_pct	Overall wall area fraction	%	1.631013954398653	2.250770849537779	0.6197568951391259	percentage points	1.37998258290048	6.707699	5.935609	38.60999597552426	26.77289357454409	
+weighting	tissue	Repeat earlier tissue and density model	profile_mm2	All profiles	profiles/mm²	64.57386201734278	148.73479609975675	84.16093408241397	profiles/mm²	2.3033281803682524	6.707699	5.935609	38.60999597552426	26.77289357454409	
+weighting	tissue	Repeat earlier tissue and density model	multi_pct	Wall area from ≥2 cells	%	1.313331688521906	1.454242159812122	0.14091047129021605	percentage points	1.1072923713953817	6.707699	5.935609	38.60999597552426	26.77289357454409	
+weighting	tissue	Repeat earlier tissue and density model	multi_mm2	Profiles from ≥2 cells	profiles/mm²	30.81068191673281	60.26444845481632	29.453766538083507	profiles/mm²	1.9559595797874119	6.707699	5.935609	38.60999597552426	26.77289357454409	
+weighting	tissue	Repeat earlier tissue and density model	four_pct	Wall area from ≥4 cells	%	0.8235865904646968	0.5373065672435036	-0.2862800232211933	percentage points	0.6523983919411996	6.707699	5.935609	38.60999597552426	26.77289357454409	
+weighting	tissue	Repeat earlier tissue and density model	four_mm2	Profiles from ≥4 cells	profiles/mm²	12.619546095765685	12.611355315446309	-0.008190780319376145	profiles/mm²	0.9993509449343725	6.707699	5.935609	38.60999597552426	26.77289357454409	
+weighting	tissue	Repeat earlier tissue and density model	direct_pct	Direct wall area fraction	%	1.6220960181086157	2.2343852408111915	0.6122892227025758	percentage points	1.3774679278335895	6.707699	5.935609	38.60999597552426	26.77289357454409	
+weighting	tissue	Repeat earlier tissue and density model	near50_pct	Within 50 µm of any wall	%	44.27536951983424	73.10312416086987	28.827754641035625	percentage points	1.6511013900882638	6.707699	5.935609	38.60999597552426	26.77289357454409	
+weighting	tissue	Repeat earlier tissue and density model	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	31.039879677908463	47.40630229276806	16.366422614859598	percentage points	1.5272708136980253	6.707699	5.935609	38.60999597552426	26.77289357454409	
+weighting	tissue	Repeat earlier tissue and density model	far100_pct	Over 100 µm from a wall	%	18.640953458108516	8.128630268045164	-10.512323190063352	percentage points	0.4360630096691401	6.707699	5.935609	38.60999597552426	26.77289357454409	
+weighting	tissue	Repeat earlier tissue and density model	average_um	Mean distance to wall	µm	64.930936174232	41.070959160383936	-23.859977013848066	µm	0.6325329893623657	6.707699	5.935609	38.60999597552426	26.77289357454409	
+weighting	tissue	Repeat earlier tissue and density model	ec_mm2	Candidate cells	cells/mm²	174.92819410511373	265.6429033792092	90.71470927409547	cells/mm²	1.5185825517616978	6.707699	5.935609	38.60999597552426	26.77289357454409	
+weighting	tissue	Repeat earlier tissue and density model	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	150.34724205458335	216.40845798964503	66.06121593506168	cells/mm²	1.439390939483135	6.707699	5.935609	38.60999597552426	26.77289357454409	
+weighting	all	All seven tissue features	wall_pct	Overall wall area fraction	%	1.9195507996406027	1.8841668334639208	-0.035383966176681936	percentage points	0.9815665382842137	6.707699	5.935609	7.729703173894697	8.598985065218704	
+weighting	all	All seven tissue features	profile_mm2	All profiles	profiles/mm²	61.11201858813499	136.8173001487724	75.70528156063742	profiles/mm²	2.2387953026204856	6.707699	5.935609	7.729703173894697	8.598985065218704	
+weighting	all	All seven tissue features	multi_pct	Wall area from ≥2 cells	%	1.7017169752914276	0.982168915035928	-0.7195480602554997	percentage points	0.5771634938693179	6.707699	5.935609	7.729703173894697	8.598985065218704	
+weighting	all	All seven tissue features	multi_mm2	Profiles from ≥2 cells	profiles/mm²	35.66513195527122	51.88917343164722	16.224041476376	profiles/mm²	1.4548992415539943	6.707699	5.935609	7.729703173894697	8.598985065218704	
+weighting	all	All seven tissue features	four_pct	Wall area from ≥4 cells	%	0.8221117760811213	0.167185971110482	-0.6549258049706392	percentage points	0.20336160601838288	6.707699	5.935609	7.729703173894697	8.598985065218704	
+weighting	all	All seven tissue features	four_mm2	Profiles from ≥4 cells	profiles/mm²	11.335701698379474	4.486040977509022	-6.849660720870451	profiles/mm²	0.3957444450174916	6.707699	5.935609	7.729703173894697	8.598985065218704	
+weighting	all	All seven tissue features	direct_pct	Direct wall area fraction	%	1.9110667734964772	1.8724838074901256	-0.03858296600635169	percentage points	0.9798107703292018	6.707699	5.935609	7.729703173894697	8.598985065218704	
+weighting	all	All seven tissue features	near50_pct	Within 50 µm of any wall	%	52.37076304694708	77.47156928366175	25.100806236714668	percentage points	1.4792904432996972	6.707699	5.935609	7.729703173894697	8.598985065218704	
+weighting	all	All seven tissue features	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	38.17971107839793	42.727073663098494	4.547362584700565	percentage points	1.119104164391476	6.707699	5.935609	7.729703173894697	8.598985065218704	
+weighting	all	All seven tissue features	far100_pct	Over 100 µm from a wall	%	17.88256347578941	4.94641327070543	-12.93615020508398	percentage points	0.27660538028578563	6.707699	5.935609	7.729703173894697	8.598985065218704	
+weighting	all	All seven tissue features	average_um	Mean distance to wall	µm	61.074894033006856	37.30439024550681	-23.770503787500047	µm	0.6107974616435078	6.707699	5.935609	7.729703173894697	8.598985065218704	
+weighting	all	All seven tissue features	ec_mm2	Candidate cells	cells/mm²	183.5190861818182	206.37899443434011	22.859908252521905	cells/mm²	1.1245642005315668	6.707699	5.935609	7.729703173894697	8.598985065218704	
+weighting	all	All seven tissue features	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	153.55962188238087	156.660729056467	3.1011071740861382	cells/mm²	1.020194808609658	6.707699	5.935609	7.729703173894697	8.598985065218704	
+pairing	location	Boundary distance	wall_pct	Overall wall area fraction	%	1.781500356753675	2.3116429590545517	0.5301426023008768	percentage points	1.2975820915730407	4.587791	4.655609			121.0
+pairing	location	Boundary distance	profile_mm2	All profiles	profiles/mm²	81.9424789026909	148.3696321852871	66.4271532825962	profiles/mm²	1.8106558914513728	4.587791	4.655609			121.0
+pairing	location	Boundary distance	multi_pct	Wall area from ≥2 cells	%	1.4330585434849954	1.446652478346142	0.013593934861146684	percentage points	1.0094859591905354	4.587791	4.655609			121.0
+pairing	location	Boundary distance	multi_mm2	Profiles from ≥2 cells	profiles/mm²	40.417536374341786	54.51783618252895	14.100299808187167	profiles/mm²	1.3488658902312127	4.587791	4.655609			121.0
+pairing	location	Boundary distance	four_pct	Wall area from ≥4 cells	%	0.9234214294819356	0.6418377340744259	-0.2815836954075097	percentage points	0.695064803114342	4.587791	4.655609			121.0
+pairing	location	Boundary distance	four_mm2	Profiles from ≥4 cells	profiles/mm²	16.145871187557972	13.209277319067516	-2.9365938684904567	profiles/mm²	0.8181210642412781	4.587791	4.655609			121.0
+pairing	location	Boundary distance	direct_pct	Direct wall area fraction	%	1.7652774105731557	2.298010107129687	0.5327326965565313	percentage points	1.3017841237675851	4.587791	4.655609			121.0
+pairing	location	Boundary distance	near50_pct	Within 50 µm of any wall	%	49.39369734472418	74.61600799854888	25.2223106538247	percentage points	1.5106382394862112	4.587791	4.655609			121.0
+pairing	location	Boundary distance	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	33.855313415195994	45.06057467936298	11.205261264166985	percentage points	1.3309749677029277	4.587791	4.655609			121.0
+pairing	location	Boundary distance	far100_pct	Over 100 µm from a wall	%	13.407780816669058	3.4629690305398797	-9.94481178612918	percentage points	0.2582805520086207	4.587791	4.655609			121.0
+pairing	location	Boundary distance	average_um	Mean distance to wall	µm	56.97875557981408	37.14888925331029	-19.82986632650379	µm	0.6519778972931985	4.587791	4.655609			121.0
+pairing	location	Boundary distance	ec_mm2	Candidate cells	cells/mm²	210.57765300993293	256.26241666098167	45.68476365104874	cells/mm²	1.216949723762444	4.587791	4.655609			121.0
+pairing	location	Boundary distance	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	182.24776100565543	203.65187991562456	21.404118909969128	cells/mm²	1.117445168005685	4.587791	4.655609			121.0
+pairing	signal	Add tumor score	wall_pct	Overall wall area fraction	%	1.6768022095323438	2.1745821968075534	0.49777998727520956	percentage points	1.2968626737521054	4.017224	4.043108999999999			103.0
+pairing	signal	Add tumor score	profile_mm2	All profiles	profiles/mm²	72.4935882807297	136.74314329718047	64.24955501645077	profiles/mm²	1.8862791391653273	4.017224	4.043108999999999			103.0
+pairing	signal	Add tumor score	multi_pct	Wall area from ≥2 cells	%	1.366516969168522	1.3808003914236713	0.014283422255149336	percentage points	1.0104524294812383	4.017224	4.043108999999999			103.0
+pairing	signal	Add tumor score	multi_mm2	Profiles from ≥2 cells	profiles/mm²	36.215444067384006	51.30090554399108	15.085461476607072	profiles/mm²	1.4165477426850936	4.017224	4.043108999999999			103.0
+pairing	signal	Add tumor score	four_pct	Wall area from ≥4 cells	%	0.8877441058634399	0.610385721591063	-0.2773583842723769	percentage points	0.6875694443472402	4.017224	4.043108999999999			103.0
+pairing	signal	Add tumor score	four_mm2	Profiles from ≥4 cells	profiles/mm²	13.559897087390718	12.803775165098468	-0.75612192229225	profiles/mm²	0.9442383730924209	4.017224	4.043108999999999			103.0
+pairing	signal	Add tumor score	direct_pct	Direct wall area fraction	%	1.6616708144925805	2.1621696425321075	0.500498828039527	percentage points	1.3012021536843101	4.017224	4.043108999999999			103.0
+pairing	signal	Add tumor score	near50_pct	Within 50 µm of any wall	%	45.63931014593248	72.32256367218768	26.683253526255207	percentage points	1.5846550581271945	4.017224	4.043108999999999			103.0
+pairing	signal	Add tumor score	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	32.50595860452385	43.38250752544806	10.876548920924215	percentage points	1.334601697284218	4.017224	4.043108999999999			103.0
+pairing	signal	Add tumor score	far100_pct	Over 100 µm from a wall	%	16.70687760240187	4.090930315172497	-12.615947287229375	percentage points	0.24486504375804866	4.017224	4.043108999999999			103.0
+pairing	signal	Add tumor score	average_um	Mean distance to wall	µm	61.51496332511637	38.839456603446585	-22.675506721669784	µm	0.6313822605757542	4.017224	4.043108999999999			103.0
+pairing	signal	Add tumor score	ec_mm2	Candidate cells	cells/mm²	197.73564480590815	236.91124236111807	39.17559755520992	cells/mm²	1.1981210701472849	4.017224	4.043108999999999			103.0
+pairing	signal	Add tumor score	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	168.71464672927473	185.76395959158344	17.04931286230871	cells/mm²	1.1010541360387436	4.017224	4.043108999999999			103.0
+pairing	density	Add cell density	wall_pct	Overall wall area fraction	%	1.8280642453588687	2.0639036063058875	0.23583936094701885	percentage points	1.1290104336025242	3.557368	3.581859			91.0
+pairing	density	Add cell density	profile_mm2	All profiles	profiles/mm²	76.85413055780329	131.597262422839	54.74313186503572	profiles/mm²	1.712299149931343	3.557368	3.581859			91.0
+pairing	density	Add cell density	multi_pct	Wall area from ≥2 cells	%	1.5011837838750337	1.2947039906667848	-0.20647979320824894	percentage points	0.8624553532844201	3.557368	3.581859			91.0
+pairing	density	Add cell density	multi_mm2	Profiles from ≥2 cells	profiles/mm²	39.701982177913465	47.811464994305545	8.109482816392081	profiles/mm²	1.2042588901494056	3.557368	3.581859			91.0
+pairing	density	Add cell density	four_pct	Wall area from ≥4 cells	%	0.9524079056286218	0.5465835579723634	-0.4058243476562584	percentage points	0.573896494077923	3.557368	3.581859			91.0
+pairing	density	Add cell density	four_mm2	Profiles from ≥4 cells	profiles/mm²	14.33361581594304	10.700622395272536	-3.6329934206705037	profiles/mm²	0.7465403379495085	3.557368	3.581859			91.0
+pairing	density	Add cell density	direct_pct	Direct wall area fraction	%	1.8125328491985664	2.0528182557749357	0.24028540657636932	percentage points	1.132568856163139	3.557368	3.581859			91.0
+pairing	density	Add cell density	near50_pct	Within 50 µm of any wall	%	46.80305186998772	69.69012272162672	22.887070851639002	percentage points	1.489008086806306	3.557368	3.581859			91.0
+pairing	density	Add cell density	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	34.13016438278792	40.83353848044349	6.703374097655569	percentage points	1.196406147432332	3.557368	3.581859			91.0
+pairing	density	Add cell density	far100_pct	Over 100 µm from a wall	%	16.63775777796578	4.8122408538556325	-11.825516924110149	percentage points	0.2892361409557678	3.557368	3.581859			91.0
+pairing	density	Add cell density	average_um	Mean distance to wall	µm	60.835402305183166	40.64450482148997	-20.1908974836932	µm	0.6681061237598993	3.557368	3.581859			91.0
+pairing	density	Add cell density	ec_mm2	Candidate cells	cells/mm²	210.6447011813656	223.6058667961359	12.961165614770294	cells/mm²	1.0615309359413256	3.557368	3.581859			91.0
+pairing	density	Add cell density	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	182.1705387286001	175.25050334109258	-6.920035387507511	cells/mm²	0.9620134219517401	3.557368	3.581859			91.0
+pairing	composition	Also match immune and matrix	wall_pct	Overall wall area fraction	%	1.9157401630694089	2.367152989345841	0.4514128262764323	percentage points	1.2356336391429912	2.163844	2.160129			55.0
+pairing	composition	Also match immune and matrix	profile_mm2	All profiles	profiles/mm²	74.32741717193271	143.9398444460582	69.6124272741255	profiles/mm²	1.9365645938308256	2.163844	2.160129			55.0
+pairing	composition	Also match immune and matrix	multi_pct	Wall area from ≥2 cells	%	1.574202431273984	1.5342898198243295	-0.03991261144965441	percentage points	0.9746458202218926	2.163844	2.160129			55.0
+pairing	composition	Also match immune and matrix	multi_mm2	Profiles from ≥2 cells	profiles/mm²	38.52816049995231	57.79127293740728	19.26311243745497	profiles/mm²	1.4999748803859665	2.163844	2.160129			55.0
+pairing	composition	Also match immune and matrix	four_pct	Wall area from ≥4 cells	%	1.0736230874644968	0.5229164821456416	-0.5507066053188552	percentage points	0.487057784292417	2.163844	2.160129			55.0
+pairing	composition	Also match immune and matrix	four_mm2	Profiles from ≥4 cells	profiles/mm²	17.03885924306884	11.585373460159053	-5.453485782909786	profiles/mm²	0.6799383277299984	2.163844	2.160129			55.0
+pairing	composition	Also match immune and matrix	direct_pct	Direct wall area fraction	%	1.901377677597597	2.356783869041119	0.4554061914435221	percentage points	1.2395137992883827	2.163844	2.160129			55.0
+pairing	composition	Also match immune and matrix	near50_pct	Within 50 µm of any wall	%	45.52025357706545	73.60583116511934	28.085577588053887	percentage points	1.6169907981840481	2.163844	2.160129			55.0
+pairing	composition	Also match immune and matrix	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	33.69458847879305	47.37979106473124	13.685202585938192	percentage points	1.4061543174670759	2.163844	2.160129			55.0
+pairing	composition	Also match immune and matrix	far100_pct	Over 100 µm from a wall	%	17.856901795543163	3.034465138643355	-14.822436656899807	percentage points	0.16993234175710795	2.163844	2.160129			55.0
+pairing	composition	Also match immune and matrix	average_um	Mean distance to wall	µm	62.19581039240454	37.23056015593015	-24.96525023647439	µm	0.5986023804663989	2.163844	2.160129			55.0
+pairing	composition	Also match immune and matrix	ec_mm2	Candidate cells	cells/mm²	218.19925976422783	250.212483358828	32.01322359460016	cells/mm²	1.1467155462818326	2.163844	2.160129			55.0
+pairing	composition	Also match immune and matrix	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	187.9907384440648	195.30103017143136	7.310291727366575	cells/mm²	1.0388864461508656	2.163844	2.160129			55.0
+pairing	rna	Also match RNA yield	wall_pct	Overall wall area fraction	%	2.1738095282873666	2.4950099431818185	0.32120041489445184	percentage points	1.1477592267007446	1.267596	1.274375			32.0
+pairing	rna	Also match RNA yield	profile_mm2	All profiles	profiles/mm²	82.29785140907013	144.38920454545456	62.09135313638443	profiles/mm²	1.7544711322748006	1.267596	1.274375			32.0
+pairing	rna	Also match RNA yield	multi_pct	Wall area from ≥2 cells	%	1.7959688274082126	1.739669034090909	-0.056299793317303726	percentage points	0.9686521322318546	1.267596	1.274375			32.0
+pairing	rna	Also match RNA yield	multi_mm2	Profiles from ≥2 cells	profiles/mm²	43.217724829410216	65.88068181818181	22.662956988771597	profiles/mm²	1.5243903300839465	1.267596	1.274375			32.0
+pairing	rna	Also match RNA yield	four_pct	Wall area from ≥4 cells	%	1.1738806005608606	0.6156136363636363	-0.5582669641972243	percentage points	0.5244261094948722	1.267596	1.274375			32.0
+pairing	rna	Also match RNA yield	four_mm2	Profiles from ≥4 cells	profiles/mm²	16.439238294141763	13.40909090909091	-3.030147385050853	profiles/mm²	0.8156759254392786	1.267596	1.274375			32.0
+pairing	rna	Also match RNA yield	direct_pct	Direct wall area fraction	%	2.157773545446066	2.4845284090909088	0.32675486364484296	percentage points	1.1514314902666465	1.267596	1.274375			32.0
+pairing	rna	Also match RNA yield	near50_pct	Within 50 µm of any wall	%	51.20550264046619	74.73106107954546	23.525558439079262	percentage points	1.4594341862877782	1.267596	1.274375			32.0
+pairing	rna	Also match RNA yield	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	38.708620530895	51.9698252840909	13.261204753195905	percentage points	1.342590476522189	1.267596	1.274375			32.0
+pairing	rna	Also match RNA yield	far100_pct	Over 100 µm from a wall	%	10.692941934491788	1.446015625	-9.246926309491789	percentage points	0.13523084983148054	1.267596	1.274375			32.0
+pairing	rna	Also match RNA yield	average_um	Mean distance to wall	µm	53.51681420499786	35.7181675854713	-17.798646619526558	µm	0.6674195412427153	1.267596	1.274375			32.0
+pairing	rna	Also match RNA yield	ec_mm2	Candidate cells	cells/mm²	247.7242385704067	267.42897727272725	19.704738702320554	cells/mm²	1.079543038727396	1.267596	1.274375			32.0
+pairing	rna	Also match RNA yield	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	214.67704112090564	211.17897727272728	-3.4980638481783615	cells/mm²	0.9837054590005819	1.267596	1.274375			32.0
+pairing	strict	Tighter windows on all six features	wall_pct	Overall wall area fraction	%	2.346286952095166	2.6738851674641158	0.32759821536894984	percentage points	1.1396241048335602	0.7560479999999999	0.751875			19.0
+pairing	strict	Tighter windows on all six features	profile_mm2	All profiles	profiles/mm²	75.09113099885799	153.1818181818182	78.0906871829602	profiles/mm²	2.039945545421973	0.7560479999999999	0.751875			19.0
+pairing	strict	Tighter windows on all six features	multi_pct	Wall area from ≥2 cells	%	2.065813522759114	1.9010741626794256	-0.16473936007968848	percentage points	0.920254486542589	0.7560479999999999	0.751875			19.0
+pairing	strict	Tighter windows on all six features	multi_mm2	Profiles from ≥2 cells	profiles/mm²	44.80460961064168	67.71132376395535	22.906714153313672	profiles/mm²	1.5112579788636977	0.7560479999999999	0.751875			19.0
+pairing	strict	Tighter windows on all six features	four_pct	Wall area from ≥4 cells	%	1.4073252219972392	0.7678755980861244	-0.6394496239111148	percentage points	0.5456276815648734	0.7560479999999999	0.751875			19.0
+pairing	strict	Tighter windows on all six features	four_mm2	Profiles from ≥4 cells	profiles/mm²	17.160822390133497	17.320574162679428	0.1597517725459312	profiles/mm²	1.0093090977177048	0.7560479999999999	0.751875			19.0
+pairing	strict	Tighter windows on all six features	direct_pct	Direct wall area fraction	%	2.3288855088274274	2.6648285486443384	0.335943039816911	percentage points	1.1442505604262423	0.7560479999999999	0.751875			19.0
+pairing	strict	Tighter windows on all six features	near50_pct	Within 50 µm of any wall	%	48.42870981781471	75.26212918660288	26.833419368788164	percentage points	1.5540808225065985	0.7560479999999999	0.751875			19.0
+pairing	strict	Tighter windows on all six features	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	36.91146706159826	53.4595653907496	16.548098329151344	percentage points	1.4483186295883526	0.7560479999999999	0.751875			19.0
+pairing	strict	Tighter windows on all six features	far100_pct	Over 100 µm from a wall	%	12.127475009479015	1.993421052631579	-10.134053956847437	percentage points	0.16437230759688157	0.7560479999999999	0.751875			19.0
+pairing	strict	Tighter windows on all six features	average_um	Mean distance to wall	µm	55.90000021423496	35.46358395743429	-20.43641625680067	µm	0.6344111595978755	0.7560479999999999	0.751875			19.0
+pairing	strict	Tighter windows on all six features	ec_mm2	Candidate cells	cells/mm²	253.00245738455013	290.0558213716108	37.05336398706069	cells/mm²	1.1464545616279986	0.7560479999999999	0.751875			19.0
+pairing	strict	Tighter windows on all six features	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	213.4834709377949	241.19617224880383	27.712701311008942	cells/mm²	1.1298119296509093	0.7560479999999999	0.751875			19.0
+pairing	no_strip	Five features excluding bright band	wall_pct	Overall wall area fraction	%	2.089984425403416	2.4697564928903124	0.3797720674868965	percentage points	1.1817104772986964	1.696404	1.67125			43.0
+pairing	no_strip	Five features excluding bright band	profile_mm2	All profiles	profiles/mm²	82.77408181362118	132.99844464689994	50.22436283327876	profiles/mm²	1.6067643606892166	1.696404	1.67125			43.0
+pairing	no_strip	Five features excluding bright band	multi_pct	Wall area from ≥2 cells	%	1.6878752027923047	1.644721715648281	-0.04315348714402378	percentage points	0.9744332477468514	1.696404	1.67125			43.0
+pairing	no_strip	Five features excluding bright band	multi_mm2	Profiles from ≥2 cells	profiles/mm²	42.30346110459016	53.9103789561281	11.606917851537936	profiles/mm²	1.2743727711271955	1.696404	1.67125			43.0
+pairing	no_strip	Five features excluding bright band	four_pct	Wall area from ≥4 cells	%	1.085971390942961	0.7043477241965614	-0.38162366674639947	percentage points	0.6485877345120193	1.696404	1.67125			43.0
+pairing	no_strip	Five features excluding bright band	four_mm2	Profiles from ≥4 cells	profiles/mm²	16.561331589971772	14.131122968332273	-2.4302086216394994	profiles/mm²	0.853260071001112	1.696404	1.67125			43.0
+pairing	no_strip	Five features excluding bright band	direct_pct	Direct wall area fraction	%	2.0763231067766803	2.458437406743548	0.38211429996686785	percentage points	1.1840341220110335	1.696404	1.67125			43.0
+pairing	no_strip	Five features excluding bright band	near50_pct	Within 50 µm of any wall	%	48.20731743868837	72.17486564720126	23.967548208512888	percentage points	1.4971765591187602	1.696404	1.67125			43.0
+pairing	no_strip	Five features excluding bright band	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	35.78552014729343	47.0698933695204	11.284373222226968	percentage points	1.3153334973413944	1.696404	1.67125			43.0
+pairing	no_strip	Five features excluding bright band	far100_pct	Over 100 µm from a wall	%	13.740248244422842	2.238022947428112	-11.50222529699473	percentage points	0.16288082337497242	1.696404	1.67125			43.0
+pairing	no_strip	Five features excluding bright band	average_um	Mean distance to wall	µm	57.74656897299863	37.50722943942713	-20.239339533571503	µm	0.6495144232199302	1.696404	1.67125			43.0
+pairing	no_strip	Five features excluding bright band	ec_mm2	Candidate cells	cells/mm²	231.33108978051027	245.20792759980648	13.876837819296213	cells/mm²	1.0599869124053438	1.696404	1.67125			43.0
+pairing	no_strip	Five features excluding bright band	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	196.18065553379017	188.07965921766916	-8.100996316121012	cells/mm²	0.9587064469018165	1.696404	1.67125			43.0
+pairing	rna_no_strip	Six features excluding bright band	wall_pct	Overall wall area fraction	%	2.2159485453288945	2.3017169342412647	0.08576838891237015	percentage points	1.0387050453374314	1.227596	1.226875			31.0
+pairing	rna_no_strip	Six features excluding bright band	profile_mm2	All profiles	profiles/mm²	82.53326597065305	127.9042647069608	45.370998736307754	profiles/mm²	1.5497298356330724	1.227596	1.226875			31.0
+pairing	rna_no_strip	Six features excluding bright band	multi_pct	Wall area from ≥2 cells	%	1.8381774992600903	1.541367829040162	-0.2968096702199283	percentage points	0.838530462733114	1.227596	1.226875			31.0
+pairing	rna_no_strip	Six features excluding bright band	multi_mm2	Profiles from ≥2 cells	profiles/mm²	43.80539337229442	54.44337611973784	10.637982747443424	profiles/mm²	1.24284641521269	1.227596	1.226875			31.0
+pairing	rna_no_strip	Six features excluding bright band	four_pct	Wall area from ≥4 cells	%	1.211747716707985	0.5134560117302053	-0.6982917049777798	percentage points	0.4237317757240233	1.227596	1.226875			31.0
+pairing	rna_no_strip	Six features excluding bright band	four_mm2	Profiles from ≥4 cells	profiles/mm²	16.969536303630207	10.6158357771261	-6.353700526504108	profiles/mm²	0.6255819597648704	1.227596	1.226875			31.0
+pairing	rna_no_strip	Six features excluding bright band	direct_pct	Direct wall area fraction	%	2.1994759178798096	2.290267108111111	0.09079119023130122	percentage points	1.0412785561747908	1.227596	1.226875			31.0
+pairing	rna_no_strip	Six features excluding bright band	near50_pct	Within 50 µm of any wall	%	50.39842208048122	71.40842412237352	21.0100020418923	percentage points	1.416878171470159	1.227596	1.226875			31.0
+pairing	rna_no_strip	Six features excluding bright band	near_multi_pct	Within 50 µm of a ≥2-cell wall	%	38.83389861253678	46.567950985352994	7.734052372816215	percentage points	1.1991572478978307	1.227596	1.226875			31.0
+pairing	rna_no_strip	Six features excluding bright band	far100_pct	Over 100 µm from a wall	%	11.022794900120555	0.8437403983185293	-10.179054501802026	percentage points	0.07654505104774302	1.227596	1.226875			31.0
+pairing	rna_no_strip	Six features excluding bright band	average_um	Mean distance to wall	µm	54.03529325554005	37.294696441795	-16.74059681374505	µm	0.6901914322075287	1.227596	1.226875			31.0
+pairing	rna_no_strip	Six features excluding bright band	ec_mm2	Candidate cells	cells/mm²	251.68308497590365	231.99573466834084	-19.68735030756281	cells/mm²	0.921777221105472	1.227596	1.226875			31.0
+pairing	rna_no_strip	Six features excluding bright band	ec_held_mm2	Called cells with corroborating RNA	cells/mm²	219.1827521248058	184.1995577135715	-34.98319441123431	cells/mm²	0.8403925761854	1.227596	1.226875			31.0
+markers	matched	Equalize within-region RNA depth · mean over 20 draws	wall_pct	Overall wall area fraction	%	1.4039168385333542	2.2456204896397134	0.8417036511063591	percentage points	1.59953953681877	7.375387	6.341234			
+markers	matched	Equalize within-region RNA depth · mean over 20 draws	profile_mm2	All profiles	profiles/mm²	70.8911952688042	146.01258997854362	75.12139470973942	profiles/mm²	2.0596717183974005	7.375387	6.341234			
+markers	matched	Equalize within-region RNA depth · mean over 20 draws	multi_pct	Wall area from ≥2 cells	%	1.0450041469010372	1.397593118311042	0.3525889714100048	percentage points	1.3374043753372735	7.375387	6.341234			
+markers	matched	Equalize within-region RNA depth · mean over 20 draws	multi_mm2	Profiles from ≥2 cells	profiles/mm²	30.852618310062915	53.30192829975996	22.449309989697042	profiles/mm²	1.727630626486406	7.375387	6.341234			
+markers	matched	Equalize within-region RNA depth · mean over 20 draws	four_pct	Wall area from ≥4 cells	%	0.6133406965627701	0.5805754842038631	-0.03276521235890706	percentage points	0.946579099442566	7.375387	6.341234			
+markers	matched	Equalize within-region RNA depth · mean over 20 draws	four_mm2	Profiles from ≥4 cells	profiles/mm²	10.731640251555612	11.669652941367563	0.9380126898119503	profiles/mm²	1.087406274141176	7.375387	6.341234			
+markers	matched	Equalize within-region RNA depth · mean over 20 draws	direct_pct	Direct wall area fraction	%	1.3920869508271227	2.2327988527154177	0.8407119018882949	percentage points	1.6039219758426564	7.375387	6.341234			

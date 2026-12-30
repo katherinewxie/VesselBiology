@@ -1,0 +1,623 @@
+{
+  "acquisition_scenarios": {
+    "all_single": {
+      "additional_bytes": 3156860343,
+      "distinct_regions": 12,
+      "files": 96,
+      "fully_cached_regions": 0,
+      "shared_regions": 0,
+      "total_bytes": 3171286318,
+      "verified_files": 26,
+      "visit_rows": 12
+    },
+    "all_single_and_shared": {
+      "additional_bytes": 4702767042,
+      "distinct_regions": 15,
+      "files": 120,
+      "fully_cached_regions": 0,
+      "shared_regions": 3,
+      "total_bytes": 4723910592,
+      "verified_files": 33,
+      "visit_rows": 18
+    },
+    "missing_lesion": {
+      "additional_bytes": 813721121,
+      "distinct_regions": 3,
+      "files": 24,
+      "fully_cached_regions": 0,
+      "shared_regions": 1,
+      "total_bytes": 819514692,
+      "verified_files": 7,
+      "visit_rows": 3
+    },
+    "missing_primary_and_nonlesion": {
+      "additional_bytes": 3669288870,
+      "distinct_regions": 11,
+      "files": 88,
+      "fully_cached_regions": 0,
+      "shared_regions": 3,
+      "total_bytes": 3684230425,
+      "verified_files": 24,
+      "visit_rows": 13
+    },
+    "missing_primary_visits": {
+      "additional_bytes": 2495139661,
+      "distinct_regions": 7,
+      "files": 56,
+      "fully_cached_regions": 0,
+      "shared_regions": 2,
+      "total_bytes": 2508242676,
+      "verified_files": 16,
+      "visit_rows": 7
+    }
+  },
+  "biological_estimates": null,
+  "deployment_allowed": false,
+  "digest": "129961c2d897c342621fa30279fa562049d456a1a70241cc7294053dcc1abb31",
+  "direct_rows_without_holds": 18,
+  "donors": [
+    {
+      "concordant_software": "xenium-3.0.0.15",
+      "donor": "BK18",
+      "holds": "none_detected",
+      "policy": "unseen_donor",
+      "therapy_label": "Dupilumab",
+      "visits": {
+        "L": {
+          "no_accepted_xy": 0,
+          "other_panel": 1,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 2,
+          "visit_unresolved": 0
+        },
+        "N": {
+          "no_accepted_xy": 0,
+          "other_panel": 1,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 1,
+          "unpaired_rows": 2,
+          "visit_unresolved": 0
+        },
+        "W": {
+          "no_accepted_xy": 0,
+          "other_panel": 1,
+          "outer": 0,
+          "shared": 1,
+          "single": 0,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 2,
+          "visit_unresolved": 0
+        }
+      }
+    },
+    {
+      "concordant_software": "xenium-3.0.0.15",
+      "donor": "BK20",
+      "holds": "none_detected",
+      "policy": "unseen_donor",
+      "therapy_label": "Dupilumab",
+      "visits": {
+        "L": {
+          "no_accepted_xy": 0,
+          "other_panel": 1,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 2,
+          "visit_unresolved": 0
+        },
+        "N": {
+          "no_accepted_xy": 0,
+          "other_panel": 1,
+          "outer": 0,
+          "shared": 1,
+          "single": 0,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 2,
+          "visit_unresolved": 0
+        },
+        "W": {
+          "no_accepted_xy": 0,
+          "other_panel": 1,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 1,
+          "unpaired_rows": 2,
+          "visit_unresolved": 0
+        }
+      }
+    },
+    {
+      "concordant_software": "xenium-3.0.0.15",
+      "donor": "BK21",
+      "holds": "block_reuse",
+      "policy": "hold",
+      "therapy_label": "Dupilumab",
+      "visits": {
+        "L": {
+          "no_accepted_xy": 0,
+          "other_panel": 1,
+          "outer": 3,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 2,
+          "visit_unresolved": 0
+        },
+        "N": {
+          "no_accepted_xy": 0,
+          "other_panel": 1,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 2,
+          "visit_unresolved": 0
+        },
+        "W": {
+          "no_accepted_xy": 0,
+          "other_panel": 1,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 2,
+          "visit_unresolved": 0
+        }
+      }
+    },
+    {
+      "concordant_software": "xenium-3.1.0.4",
+      "donor": "BK22",
+      "holds": "identity_quarantine",
+      "policy": "hold",
+      "therapy_label": "Dupilumab",
+      "visits": {
+        "L": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        },
+        "N": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        },
+        "W": {
+          "no_accepted_xy": 1,
+          "other_panel": 0,
+          "outer": 0,
+          "shared": 0,
+          "single": 0,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        }
+      }
+    },
+    {
+      "concordant_software": "xenium-3.1.0.4",
+      "donor": "BK23",
+      "holds": "none_detected",
+      "policy": "prior_donor",
+      "therapy_label": "Dupilumab",
+      "visits": {
+        "L": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 1,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        },
+        "N": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        },
+        "W": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 1,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        }
+      }
+    },
+    {
+      "concordant_software": "xenium-3.1.0.4",
+      "donor": "BK24",
+      "holds": "none_detected",
+      "policy": "unseen_donor",
+      "therapy_label": "Dupilumab",
+      "visits": {
+        "L": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 0,
+          "shared": 1,
+          "single": 0,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        },
+        "N": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 0,
+          "shared": 1,
+          "single": 0,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        },
+        "W": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        }
+      }
+    },
+    {
+      "concordant_software": "xenium-3.1.0.4",
+      "donor": "BK25",
+      "holds": "identity_quarantine",
+      "policy": "hold",
+      "therapy_label": "Dupilumab",
+      "visits": {
+        "L": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        },
+        "N": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        },
+        "W": {
+          "no_accepted_xy": 2,
+          "other_panel": 0,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 10,
+          "visit_unresolved": 7
+        }
+      }
+    },
+    {
+      "concordant_software": "xenium-3.0.0.15",
+      "donor": "BK27",
+      "holds": "none_detected",
+      "policy": "prior_donor",
+      "therapy_label": "Methotrexate",
+      "visits": {
+        "L": {
+          "no_accepted_xy": 0,
+          "other_panel": 1,
+          "outer": 1,
+          "shared": 1,
+          "single": 0,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 2,
+          "visit_unresolved": 0
+        },
+        "N": {
+          "no_accepted_xy": 0,
+          "other_panel": 1,
+          "outer": 0,
+          "shared": 1,
+          "single": 0,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 2,
+          "visit_unresolved": 0
+        },
+        "W": {
+          "no_accepted_xy": 0,
+          "other_panel": 1,
+          "outer": 1,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 2,
+          "visit_unresolved": 0
+        }
+      }
+    },
+    {
+      "concordant_software": "xenium-3.1.0.4",
+      "donor": "BK30",
+      "holds": "block_reuse|atlas_baseline_reversal",
+      "policy": "hold",
+      "therapy_label": "Dupilumab",
+      "visits": {
+        "L": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 2,
+          "shared": 0,
+          "single": 0,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 1
+        },
+        "N": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 0,
+          "shared": 0,
+          "single": 0,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 1
+        },
+        "W": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        }
+      }
+    },
+    {
+      "concordant_software": "xenium-3.1.0.4",
+      "donor": "BK39",
+      "holds": "none_detected",
+      "policy": "prior_donor",
+      "therapy_label": "Dupilumab",
+      "visits": {
+        "L": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 1,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        },
+        "N": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        },
+        "W": {
+          "no_accepted_xy": 0,
+          "other_panel": 0,
+          "outer": 0,
+          "shared": 0,
+          "single": 1,
+          "unique_xy_among_multiple_links": 0,
+          "unpaired_rows": 1,
+          "visit_unresolved": 0
+        }
+      }
+    }
+  ],
+  "lesion_minimum": 6,
+  "limitations": [
+    "Published rows with no paired protein are inventory candidates only. The held-out baseline refers to frozen method maps.",
+    "A concordant link requires the paired panel design, approved coordinate and barcode evidence, donor, time, site status and drug labels. Broad anatomical site agreement is not site matching.",
+    "Single means one reported tissue section in a release region. Shared regions still need physical separation. All candidates lack independent registration, compartment and transfer QC for new use.",
+    "No candidate is authorized for deployment. Independent validation, source recovery, donor exclusions, fold policy, batch checks and treatment verification precede any clinical estimate.",
+    "Byte totals use the frozen Stage I inventory. They exclude new quality-control data and include shared region files once. Never sum the overlapping acquisition scenarios."
+  ],
+  "metadata_sources": {
+    "manifests/atlas_crosswalk.tsv": "2d57d5a4705c9e8d07cd85130c3bac589b3a246905033289a8f866fcbe2c2877",
+    "manifests/atlas_samples.tsv": "5af8f89b0894e41f36519f3aae505d9583a13f1c4d531259ba18fd01d92d8edc",
+    "manifests/files.parquet": "b15608034ff9ad2a0907fb52a13fc56f5101beea47b7c3b20866c079fe68b2ab",
+    "manifests/panels.tsv": "a65b792aa48e76a0de290e12526560cf16069d19dc834136184634d8aef08052",
+    "manifests/section_map.tsv": "440932cfe24c5914bdaaf96521a644edea9138f883c18274aeaa6100f668d4f1",
+    "results/stage1_release.json": "a1721d5d701c35298a48a2ea63d5ca9c6d1ac9c2dd648213adacfa0a5c4b3398",
+    "runs/07.json": "af6563b157cdce502022bb9e798b4e16d8645119eee4b6bf446b4b79916282da"
+  },
+  "missing_lesion_donors_at_ceiling": 0,
+  "missing_pairs_at_ceiling": 1,
+  "new_data_acquired": false,
+  "new_donors_without_holds": [
+    "BK18",
+    "BK20",
+    "BK24"
+  ],
+  "pair_minimum": 6,
+  "required_files": [
+    "experiment.xenium",
+    "gene_panel.json",
+    "metrics_summary.csv",
+    "morphology_focus_0000.ome.tif",
+    "cells.parquet",
+    "cell_boundaries.parquet",
+    "nucleus_boundaries.parquet",
+    "transcripts.parquet"
+  ],
+  "scenarios": {
+    "add_shared_and_single": {
+      "lesion": 6,
+      "lesion_donors": [
+        "BK18",
+        "BK20",
+        "BK23",
+        "BK24",
+        "BK27",
+        "BK39"
+      ],
+      "lesion_nonlesion": 6,
+      "lesion_nonlesion_donors": [
+        "BK18",
+        "BK20",
+        "BK23",
+        "BK24",
+        "BK27",
+        "BK39"
+      ],
+      "lesion_week12_all_therapies": 6,
+      "lesion_week12_dupilumab_ids": [
+        "BK18",
+        "BK20",
+        "BK23",
+        "BK24",
+        "BK39"
+      ],
+      "lesion_week12_dupilumab_label": 5,
+      "nonlesion": 6,
+      "same_slide_run_software_panel_dupilumab_label": 5,
+      "triad_dupilumab_label": 5,
+      "week12": 6,
+      "week12_nonlesion_dupilumab_label": 5
+    },
+    "add_single": {
+      "lesion": 5,
+      "lesion_donors": [
+        "BK18",
+        "BK20",
+        "BK23",
+        "BK27",
+        "BK39"
+      ],
+      "lesion_nonlesion": 3,
+      "lesion_nonlesion_donors": [
+        "BK18",
+        "BK23",
+        "BK39"
+      ],
+      "lesion_week12_all_therapies": 4,
+      "lesion_week12_dupilumab_ids": [
+        "BK20",
+        "BK23",
+        "BK39"
+      ],
+      "lesion_week12_dupilumab_label": 3,
+      "nonlesion": 3,
+      "same_slide_run_software_panel_dupilumab_label": 3,
+      "triad_dupilumab_label": 2,
+      "week12": 5,
+      "week12_nonlesion_dupilumab_label": 2
+    },
+    "current_all": {
+      "lesion": 5,
+      "lesion_donors": [
+        "BK21",
+        "BK23",
+        "BK27",
+        "BK30",
+        "BK39"
+      ],
+      "lesion_nonlesion": 0,
+      "lesion_nonlesion_donors": [],
+      "lesion_week12_all_therapies": 2,
+      "lesion_week12_dupilumab_ids": [
+        "BK23"
+      ],
+      "lesion_week12_dupilumab_label": 1,
+      "nonlesion": 0,
+      "same_slide_run_software_panel_dupilumab_label": 1,
+      "triad_dupilumab_label": 0,
+      "week12": 2,
+      "week12_nonlesion_dupilumab_label": 0
+    },
+    "current_without_holds": {
+      "lesion": 3,
+      "lesion_donors": [
+        "BK23",
+        "BK27",
+        "BK39"
+      ],
+      "lesion_nonlesion": 0,
+      "lesion_nonlesion_donors": [],
+      "lesion_week12_all_therapies": 2,
+      "lesion_week12_dupilumab_ids": [
+        "BK23"
+      ],
+      "lesion_week12_dupilumab_label": 1,
+      "nonlesion": 0,
+      "same_slide_run_software_panel_dupilumab_label": 1,
+      "triad_dupilumab_label": 0,
+      "week12": 2,
+      "week12_nonlesion_dupilumab_label": 0
+    }
+  },
+  "scope": "hypothetical_inventory_only",
+  "screen": {
+    "concordant": 27,
+    "no_accepted_xy": 3,
+    "other_panel": 12,
+    "visit_unresolved": 9
+  },
+  "single_rows_without_holds": 12,
+  "sources": {
+    "biology/cohort.py": "ce01b1959f32d25f61e8e9b5102b510bf78e4adff49d401fe719d8d87e2693c9",
+    "biology/extension.py": "05e5d986ad43b8a862d10bd913cb8712099074ff1e2af2891b7c065c2d0d6b56",
+    "configs/biology.yaml": "8fd4de8e4451e544c5a1701c150a66f4103990e0c42c4c050ed011b14e02ee1b",
+    "configs/protocol.yaml": "5275e6ed1e613d95e5efbaca2cf25f8d5e5c2e5990b01c846b4fca46fdd952e9",
+    "refinement/records.py": "9f141143fe8ea668c29be0f0938b014af17e452801e4278efcef6b1bb12192d6",
+    "results/biology/coverage.json": "1120f905a8051f277f1362c6e1f58d459e0503103b66ca837a14b9722988591c",
+    "results/biology/direction1/coverage.tsv": "6945102fc77a1b4b5aefd1c5ec532402fde50f7b65ee5987dd0d0ff0cd437ae0",
+    "results/biology/direction1/panels.tsv": "450014fb9fda2288d708a3cdf93ced94ffe2861eac3a14e053665b84143bca79",
+    "results/biology/direction2/candidates.tsv": "7c652b976de0c9ef10cb6dcebdedb1045048b6dbf20ee7f659a0157a1d348e80",
+    "results/biology/direction2/inventory.tsv": "508348eadbcea7cbf4ee1b1f76cfc000ff38e53ba184ddfaf769292fa3155d33",
+    "results/biology/direction2/overlap.tsv": "3bf1670e2782a44f84b706d0b6229478042aee022602ebd10fbb43227bc6d721",
+    "runs/biology/plan.json": "cdc128d9b816f243b21f183661e53ed5ca501574492976154d0bd97fe878e294",
+    "visual_review/extract.py": "287e0f7ee87e69c3f5087d51a56c6aafa11faf0845e879c6827861887f9cd1ea"
+  },
+  "stage_ii_allowed": false,
+  "status": "verified",
+  "unpaired_by_visit": {
+    "L": 14,
+    "N": 14,
+    "W": 23
+  },
+  "unpaired_published_rows": 51
+}

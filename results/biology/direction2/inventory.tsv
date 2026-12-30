@@ -1,0 +1,31 @@
+donor	visit	published_site	published_panel_designs	atlas_donor_visit	published_no_protein_rows	ambiguous_release_rows	direct_atlas_timed_registered	published_rows	published_donors	provisional_biopsies	numbered_rows	distinct_numbered_levels	unnumbered_rows	replicate_rows	physical_sections	physical_donors	excluded_sections	registered_sections	registered_donors	development_sections	outer_sections	outer_donors	resolved_levels	level_or_repeat_disputes	direct_atlas_drug_sections	direct_atlas_time_sections	slides	runs	scans	panels	software	preservation	shared_scan_sections	shared_region_sections	tissue_um2	valid_tissue_um2	dermis_um2	registered_dermis_um2	supported_fraction	frame_um2	frame_windows	median_field_depth_um	primary_fields	primary_um2	challenge_fields	max_section_p90_registration_um
+BK18	lesion	Lower back/buttock	hAtlas_v1.1|hSkin_v1	concordant_donor_label	2	0	0	2	1	1	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK18	nonlesion	Lower back/buttock	hAtlas_v1.1|hSkin_v1	concordant_donor_label	2	1	0	2	1	1	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK18	week12	Lower back/buttock	hAtlas_v1.1|hSkin_v1	concordant_donor_label	2	0	0	2	1	1	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK20	lesion	Lower back/buttock	hAtlas_v1.1|hSkin_v1	concordant_donor_label	2	0	0	2	1	1	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK20	nonlesion	Lower back/buttock	hAtlas_v1.1|hSkin_v1	concordant_donor_label	2	0	0	2	1	1	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK20	week12	Lower back/buttock	hAtlas_v1.1|hSkin_v1	concordant_donor_label	2	1	0	2	1	1	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK21	lesion	Lower back/buttock	hAtlas_v1.1|hSkin_v1	concordant_donor_label	2	0	0	5	1	2	5	5	0	0	3	1	0	3	1	0	3	1	3	0	0	0	1	1	1	hAtlas_v1.1	xenium-3.3.0.1	freshfrozen	3	2	20468624	13615244	18381872	12178579	0.6625320315580481	8192529	286	232.7927017211914	18	495097	8	1.0262642292839457
+BK21	nonlesion	Lower back/buttock	hAtlas_v1.1|hSkin_v1	concordant_donor_label	2	0	0	2	1	1	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK21	week12	Lower back/buttock	hAtlas_v1.1|hSkin_v1	concordant_donor_label	2	0	0	2	1	1	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK22	lesion	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	1	0	0	9	1	1	8	8	1	0	8	1	1	7	1	7	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK22	nonlesion	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	1	0	0	2	1	1	1	1	1	0	1	1	0	1	1	1	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK22	week12	Lower back/buttock	hAtlas_v1.1	missing_visit	1	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK23	lesion	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	1	0	0	2	1	1	1	1	1	0	1	1	0	1	1	0	1	1	1	0	0	0	1	1	1	hAtlas_v1.1	xenium-3.3.0.1	freshfrozen	1	0	11286128	7007383	9458128	5327140	0.563234077610284	3191246	105	279.2919616699219	9	283573	5	0.8637818969241768
+BK23	nonlesion	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	1	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK23	week12	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	1	0	0	2	1	1	1	1	1	0	1	1	0	1	1	0	1	1	1	0	0	0	1	1	1	hAtlas_v1.1	xenium-3.3.0.1	freshfrozen	1	0	8950320	6314011	7344608	5056444	0.6884566201490944	3390231	117	166.0	9	268343	3	0.9889670618072005
+BK24	lesion	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	1	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK24	nonlesion	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	1	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK24	week12	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	1	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK25	lesion	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	1	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK25	nonlesion	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	1	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK25	week12	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	10	0	0	10	1	1	9	9	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK27	lesion	Lower back/buttock	hAtlas_v1.1|hSkin_v1	concordant_donor_label	2	0	0	3	1	1	3	2	0	0	1	1	0	1	1	0	1	1	1	0	0	0	1	1	1	hAtlas_v1.1	xenium-3.3.0.1	freshfrozen	1	0	12182480	7068070	10754544	5793289	0.5386829046401224	3260880	110	313.86866760253906	9	250840	3	0.9694119629693173
+BK27	nonlesion	Lower back/buttock	hAtlas_v1.1|hSkin_v1	concordant_donor_label	2	0	0	2	1	1	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK27	week12	Lower back/buttock	hAtlas_v1.1|hSkin_v1	concordant_donor_label	2	0	0	3	1	1	3	3	0	0	1	1	0	1	1	0	1	1	1	0	0	0	1	1	1	hAtlas_v1.1	xenium-3.3.0.1	freshfrozen	1	0	11712384	7091301	10105280	5759346	0.5699343313594477	3555785	123	165.484130859375	9	260266	5	1.0887050212323905
+BK30	lesion	Lower back/buttock	hAtlas_v1.1	site_status_mismatch	1	0	0	3	1	2	2	2	1	0	2	1	0	2	1	0	2	1	2	0	0	0	1	1	1	hAtlas_v1.1	xenium-3.3.0.1	freshfrozen	2	0	26579904	15655809	24566992	14007898	0.5701918248680995	8451452	312	315.59580993652344	18	477141	8	1.03047577663351
+BK30	nonlesion	Lower back/buttock	hAtlas_v1.1	site_status_mismatch	1	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK30	week12	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	1	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK39	lesion	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	1	0	0	2	1	1	1	1	1	0	1	1	0	1	1	0	1	1	1	0	0	0	1	1	1	hAtlas_v1.1	xenium-3.3.0.1	freshfrozen	1	0	7743664	4853587	6253712	3532306	0.5648334940911893	2135561	73	174.0	18	536607	8	0.8469033400345182
+BK39	nonlesion	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	1	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	
+BK39	week12	Lower back/buttock	hAtlas_v1.1	concordant_donor_label	1	0	0	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0	

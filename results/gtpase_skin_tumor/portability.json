@@ -1,0 +1,73 @@
+{
+  "changed_fields": [
+    "null_median",
+    "null_mad",
+    "calibrated",
+    "calibrated_depth",
+    "more_extreme"
+  ],
+  "changed_rows": [
+    {
+      "contrast": "B16 ARN22089 / control B",
+      "gene": "Cdc42",
+      "type": "Fibroblast"
+    },
+    {
+      "contrast": "Rosacea ARN22089 / control",
+      "gene": "Rhoj",
+      "type": "Epidermis"
+    },
+    {
+      "contrast": "Rosacea ARN22089 / control",
+      "gene": "Cdc42",
+      "type": "Fibroblast"
+    },
+    {
+      "contrast": "Rosacea ARN22089 / control",
+      "gene": "Cdc42",
+      "type": "Muscle"
+    },
+    {
+      "contrast": "Rosacea control / skin control",
+      "gene": "Cdc42",
+      "type": "Epidermis"
+    },
+    {
+      "contrast": "Rosacea control / skin control",
+      "gene": "Cdc42",
+      "type": "Fibroblast"
+    },
+    {
+      "contrast": "Rosacea control / skin control",
+      "gene": "Rhoj",
+      "type": "Fibroblast"
+    }
+  ],
+  "contrasts": 52,
+  "cpus": {
+    "avx512": "Intel(R) Xeon(R) Gold 6148 CPU @ 2.40GHz",
+    "epyc": "AMD EPYC 7551 32-Core Processor"
+  },
+  "current": "3c79de533664990fb5fbf4d9f8b03e046e02ead70c60a71b54915eb2882d82a9",
+  "generator_sha256": "835d1595e1f0ac84720728891ab8de092faed39d282ad20349e8fba826685256",
+  "identical_distance_arrays": 0,
+  "implementation_sha256": "27f56088049a70d4af9f3e9c222090ada28fbd03ad9bd338335d1e426cff3f03",
+  "numpy": "2.3.5",
+  "original": {
+    "avx512": "65a00225ffe3b849aa1226ddcc43a9f611990ae41ed0b850f8f6c50b07fca286",
+    "epyc": "65004d78c66ca2ef36ac5fc862686100992b34e8b7adb2b9f895d351f6b6a9dd"
+  },
+  "stable_only": {
+    "avx512": "b330e25b497ddec40bd39372a8bbfa4dc533657340dd57e7ab102728db9bc9a3",
+    "epyc": "f8e2d03df8e6d104ef6cfb0ce6c44f430f70c5b2d539be108be70b4634e3a952"
+  },
+  "stable_only_mad_gap": 1e-06,
+  "stable_only_row": {
+    "contrast": "Rosacea control / skin control",
+    "gene": "Rhoj",
+    "type": "Fibroblast"
+  },
+  "status": "verified",
+  "tied_sets_changed": 11,
+  "worktree": "b24e3debb1874ac394a7a6f6b15dcd36c271182d"
+}

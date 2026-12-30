@@ -1,0 +1,154 @@
+{
+  "accounting": {
+    "allocated_cpu_seconds": 21419,
+    "allocations": 210,
+    "cancelled_before_start": 1,
+    "unsuccessful": 3
+  },
+  "biology": {
+    "bytes": 1286050,
+    "control_settings_per_extra_check": 2210,
+    "files_screened": 51,
+    "generator": 10,
+    "html": "reports/biology/index.html",
+    "inputs": 65,
+    "links": {
+      "external": 39,
+      "internal": 14,
+      "local": 70,
+      "main_anchors": 1
+    },
+    "reproduced_audits": 13,
+    "screenshots": 50,
+    "sha256": "65facd9f5c10f229d054d683db0e3df79cf0de83e78e025ba47538fc5954aab1",
+    "text_checks": {
+      "cohorts": 13,
+      "injury": 4,
+      "sources": 9,
+      "spread": 3
+    },
+    "viewports": [
+      [
+        1440,
+        960
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        360,
+        800
+      ],
+      [
+        736,
+        1024
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        1152,
+        820
+      ]
+    ]
+  },
+  "bytes": 104015074,
+  "extra_screenshots": 85,
+  "frozen_files": 205,
+  "generator_count": 71,
+  "html": "reports/index.html",
+  "layout_widths": [
+    360,
+    736,
+    1024,
+    1060,
+    1280
+  ],
+  "loopback_links": 470,
+  "patient_inference": false,
+  "portable_files": 620,
+  "prior_inputs": 433,
+  "receipts": {
+    "reporting/check_phase2.py": "8aac26c3a57246059082f0b64deb375356c63d5633b0fd0fd07903fb681d0433",
+    "reporting/check_rna.py": "177f7043246a87811ac3b92e3f97628fd7b733cb0b5fb910035441c5348042dd",
+    "reporting/phase2_controls.js": "4fc09669cb5d358941b9e1c384ecf573db80464cf2cc3ba4fa52a869b90eadd6",
+    "reporting/phase2_controls.py": "c124a5a2ccebb1fbd67474f5cd4abfba73d464b5f7353f7283ad7c9aebe740c1",
+    "reporting/phase2_text.py": "ed47753e615d8ede99fe592c1866a3b16f6a7b44b34a468d4169c17583ef8cd0",
+    "reporting/test_biology_plan.py": "7dee1e146a22291880e30b62d111eb83f3ba2733cd2240d7d40f9dd3b81b9d9e",
+    "runs/illustrated/before_phase2_design/browser.json": "61e15c672c538c2637bbfc35e56c2f1b9a60781c67a8a621b244d6e57a4cd5d0",
+    "runs/illustrated/before_phase2_design/loopback.json": "c6486db18560f0001c34e1b59c616b5e5e861503a6e8a49e806db167ced778b9",
+    "runs/illustrated/before_phase2_design/report.json": "a2e4e656086acb097877952cc5958001ad22379f366032df31044be816cf2592",
+    "runs/illustrated/biology/browser.json": "305aaacf0e7d7aaaeb8934ed141a08244445fc1c4fdfc0128141f305fa38cfeb",
+    "runs/illustrated/biology/report.json": "3ae9670f91d1c658dcdae7557821f6d2135d15b7e7cbc9e5dfb00dcd908d6e48",
+    "runs/illustrated/browser.json": "9501f45d47565203fabfca3cfee2467f95442779442d5a9f39e72de8022ec2c7",
+    "runs/illustrated/loopback.json": "915b951476488f172630d23a6e53afbbe71392b007f975ed95b92397085f8f45",
+    "runs/illustrated/report.json": "fa83cd3260bce27a5386419b4c995f7d6f24edde8989f001dfc4b2e680f1dddc",
+    "runs/phase2_design/v1/controls.json": "5e9b3837d1d52d0ea3c0df0bca6c8116ea298449fe2cc543ec77c03261e86005",
+    "runs/phase2_design/v1/evidence.json": "4adda87516202d4ca0bd026cb1fb7a988e16a8f2b69b50372a52202f1a0a46bb",
+    "runs/phase2_design/v1/jobs.tsv": "a7bc0a77a2968e21f282876b676db168ec33222c8683ddf8195c1176214273c4",
+    "runs/phase2_design/v1/layout.json": "da469138b45d9d3dc86b4cfafcf80caa3dc4a82072aaf97a40a9cd3f093ec92f",
+    "runs/phase2_design/v1/portable.json": "d8330f4ecb2568e4a96c4b7ab944707e5b4b9edf6f7b3e8b19a80d97e300d602",
+    "runs/phase2_design/v1/references.json": "8b48851a6f6674420ffdcd8d504f49686cfe0006f74d61e199602cfa7c59e9f4",
+    "runs/phase2_design/v1/replay.json": "9223d34ffca4af4cb3221996aeeab73345806abe06ebd47e71a3eaadb834a03a",
+    "runs/phase2_design/v1/supplement_links.json": "ef2ba551c371d3b9512e69f9b7e5aea50ff7a9164f3a81f0db38ff2858197393",
+    "runs/stage2_review/v1/release.json": "43f22fb3af04846a79266a600fcb8a97fea119d6ca54b2d14718a5e228f39826",
+    "runs/verification.sha256": "0979e5e51ba405bd2a3a3c885e0f0b92873357ed81fb2d375168b9c151eb1c22"
+  },
+  "sha256": "7dfb426d46bf10539c089c00643d100bb4cb2d12028a7ac70a705ffc9c4114d5",
+  "sizes": {
+    "1440": {
+      "details": 96,
+      "errors": 0,
+      "external_requests": 0,
+      "navigation": 15,
+      "render_checks": 30,
+      "rna_planes": 3328,
+      "scores": 1872,
+      "screenshots": 89,
+      "size": [
+        1440,
+        960
+      ],
+      "tissue": {
+        "charts": 3,
+        "controls": 5,
+        "donorSettings": 15,
+        "fieldSettings": 20,
+        "focus": true,
+        "hover": true,
+        "localSettings": 3,
+        "tables": 8
+      }
+    },
+    "390": {
+      "details": 96,
+      "errors": 0,
+      "external_requests": 0,
+      "navigation": 15,
+      "render_checks": 30,
+      "rna_planes": 3328,
+      "scores": 1872,
+      "screenshots": 89,
+      "size": [
+        390,
+        844
+      ],
+      "tissue": {
+        "charts": 3,
+        "controls": 5,
+        "donorSettings": 15,
+        "fieldSettings": 20,
+        "focus": true,
+        "hover": true,
+        "localSettings": 3,
+        "tables": 8
+      }
+    }
+  },
+  "source_count": 487,
+  "stage_ii_allowed": false,
+  "stage_ii_exploratory": true,
+  "status": "verified"
+}

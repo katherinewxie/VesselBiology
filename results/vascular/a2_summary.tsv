@@ -1,0 +1,177 @@
+kind	method	metric	estimate	lo	hi	donors	positive
+mean	union	F1_2um	0.45803	0.43389	0.48179	8	
+mean	union	F1_5um	0.71665	0.68575	0.74626	8	
+mean	union	precision_5um	0.71106	0.65217	0.76565	8	
+mean	union	recall_5um	0.73188	0.69241	0.76792	8	
+mean	union	F1_10um	0.81513	0.78612	0.84233	8	
+mean	union	instance_F1_50	0.16702	0.13166	0.20344	8	
+mean	union	instance_F1_25	0.42131	0.37660	0.46841	8	
+mean	union	dice	0.52993	0.49215	0.56749	8	
+mean	union	length_ratio	1.02205	0.90913	1.15664	8	
+mean	union	band40_agreement	0.82252	0.79372	0.85008	8	
+mean	union	band40_recall	0.80080	0.75759	0.83648	8	
+mean	A (frozen)	F1_2um	0.45734	0.43309	0.48138	8	
+mean	A (frozen)	F1_5um	0.71549	0.68434	0.74514	8	
+mean	A (frozen)	precision_5um	0.71122	0.65214	0.76607	8	
+mean	A (frozen)	recall_5um	0.72921	0.68950	0.76488	8	
+mean	A (frozen)	F1_10um	0.81479	0.78580	0.84198	8	
+mean	A (frozen)	instance_F1_50	0.16863	0.12879	0.21006	8	
+mean	A (frozen)	instance_F1_25	0.42296	0.37224	0.47435	8	
+mean	A (frozen)	dice	0.53202	0.49399	0.56987	8	
+mean	A (frozen)	length_ratio	1.01808	0.90661	1.15215	8	
+mean	A (frozen)	band40_agreement	0.82253	0.79371	0.85012	8	
+mean	A (frozen)	band40_recall	0.80083	0.75759	0.83651	8	
+mean	RNA cell calls	F1_2um	0.50554	0.48552	0.52342	8	
+mean	RNA cell calls	F1_5um	0.76917	0.74721	0.78748	8	
+mean	RNA cell calls	precision_5um	0.75320	0.69343	0.81358	8	
+mean	RNA cell calls	recall_5um	0.79744	0.76316	0.82894	8	
+mean	RNA cell calls	F1_10um	0.85978	0.84326	0.87203	8	
+mean	RNA cell calls	instance_F1_50	0.20332	0.16479	0.24704	8	
+mean	RNA cell calls	instance_F1_25	0.47509	0.43408	0.51827	8	
+mean	RNA cell calls	dice	0.58271	0.54328	0.62115	8	
+mean	RNA cell calls	length_ratio	1.06119	0.93983	1.18832	8	
+mean	RNA cell calls	band40_agreement	0.86577	0.85245	0.87716	8	
+mean	RNA cell calls	band40_recall	0.87051	0.85508	0.88687	8	
+mean	A2	F1_2um	0.45143	0.41192	0.49390	8	
+mean	A2	F1_5um	0.73005	0.69764	0.76434	8	
+mean	A2	precision_5um	0.75511	0.68318	0.82400	8	
+mean	A2	recall_5um	0.71923	0.67657	0.75892	8	
+mean	A2	F1_10um	0.82917	0.80229	0.85559	8	
+mean	A2	instance_F1_50	0.23203	0.18664	0.28376	8	
+mean	A2	instance_F1_25	0.46655	0.42436	0.51163	8	
+mean	A2	dice	0.60458	0.55225	0.65846	8	
+mean	A2	length_ratio	0.87981	0.74361	1.03113	8	
+mean	A2	band40_agreement	0.83581	0.80914	0.86056	8	
+mean	A2	band40_recall	0.81478	0.76625	0.85809	8	
+mean	A2, no hysteresis	F1_2um	0.45116	0.41334	0.49182	8	
+mean	A2, no hysteresis	F1_5um	0.72810	0.69619	0.76136	8	
+mean	A2, no hysteresis	precision_5um	0.75948	0.68762	0.82773	8	
+mean	A2, no hysteresis	recall_5um	0.71218	0.66699	0.75411	8	
+mean	A2, no hysteresis	F1_10um	0.82630	0.79863	0.85290	8	
+mean	A2, no hysteresis	instance_F1_50	0.23185	0.18547	0.28482	8	
+mean	A2, no hysteresis	instance_F1_25	0.46413	0.42293	0.50804	8	
+mean	A2, no hysteresis	dice	0.59962	0.54678	0.65362	8	
+mean	A2, no hysteresis	length_ratio	0.86102	0.72577	1.01066	8	
+mean	A2, no hysteresis	band40_agreement	0.83290	0.80552	0.85827	8	
+mean	A2, no hysteresis	band40_recall	0.80808	0.75797	0.85299	8	
+mean	A (neon)	F1_2um	0.49247	0.47255	0.51101	8	
+mean	A (neon)	F1_5um	0.75661	0.73494	0.77579	8	
+mean	A (neon)	precision_5um	0.75993	0.69891	0.82286	8	
+mean	A (neon)	recall_5um	0.76417	0.73224	0.79448	8	
+mean	A (neon)	F1_10um	0.85109	0.83549	0.86437	8	
+mean	A (neon)	instance_F1_50	0.20182	0.16279	0.24525	8	
+mean	A (neon)	instance_F1_25	0.47430	0.42853	0.52244	8	
+mean	A (neon)	dice	0.57700	0.53654	0.61663	8	
+mean	A (neon)	length_ratio	0.96393	0.85490	1.07694	8	
+mean	A (neon)	band40_agreement	0.85977	0.84583	0.87282	8	
+mean	A (neon)	band40_recall	0.85563	0.83810	0.87483	8	
+mean	B (neon)	F1_2um	0.38711	0.35463	0.41750	8	
+mean	B (neon)	F1_5um	0.71505	0.68423	0.74409	8	
+mean	B (neon)	precision_5um	0.71255	0.64824	0.77693	8	
+mean	B (neon)	recall_5um	0.72495	0.71363	0.73751	8	
+mean	B (neon)	F1_10um	0.84937	0.82795	0.86808	8	
+mean	B (neon)	instance_F1_50	0.19249	0.15561	0.23495	8	
+mean	B (neon)	instance_F1_25	0.44332	0.39125	0.49780	8	
+mean	B (neon)	dice	0.61323	0.55912	0.66771	8	
+mean	B (neon)	length_ratio	0.99190	0.89447	1.09682	8	
+mean	B (neon)	band40_agreement	0.86222	0.84642	0.87607	8	
+mean	B (neon)	band40_recall	0.87350	0.85917	0.88966	8	
+mean	C (neon)	F1_2um	0.45903	0.42961	0.49035	8	
+mean	C (neon)	F1_5um	0.75162	0.72268	0.77918	8	
+mean	C (neon)	precision_5um	0.74417	0.67792	0.81484	8	
+mean	C (neon)	recall_5um	0.76965	0.74638	0.79178	8	
+mean	C (neon)	F1_10um	0.85994	0.83937	0.87654	8	
+mean	C (neon)	instance_F1_50	0.24773	0.20088	0.30259	8	
+mean	C (neon)	instance_F1_25	0.48221	0.43047	0.53595	8	
+mean	C (neon)	dice	0.64628	0.59505	0.69768	8	
+mean	C (neon)	length_ratio	0.97320	0.86401	1.07924	8	
+mean	C (neon)	band40_agreement	0.86609	0.85132	0.87969	8	
+mean	C (neon)	band40_recall	0.87670	0.85898	0.89566	8	
+difference	A2 - A (frozen)	F1_2um	-0.00591	-0.02972	0.01923	8	3/8
+difference	A2 - A (frozen)	F1_5um	0.01456	-0.00440	0.02793	8	7/8
+difference	A2 - A (frozen)	precision_5um	0.04388	0.01760	0.06515	8	7/8
+difference	A2 - A (frozen)	recall_5um	-0.00998	-0.05558	0.02693	8	4/8
+difference	A2 - A (frozen)	F1_10um	0.01439	-0.00830	0.03133	8	7/8
+difference	A2 - A (frozen)	instance_F1_50	0.06340	0.04360	0.08114	8	8/8
+difference	A2 - A (frozen)	instance_F1_25	0.04359	0.01687	0.06383	8	7/8
+difference	A2 - A (frozen)	dice	0.07257	0.04014	0.09755	8	7/8
+difference	A2 - A (frozen)	length_ratio	-0.13827	-0.24804	-0.01578	8	1/8
+difference	A2 - A (frozen)	band40_agreement	0.01328	-0.00607	0.03594	8	6/8
+difference	A2 - A (frozen)	band40_recall	0.01395	-0.02709	0.06107	8	5/8
+difference	A2 - B (neon)	F1_2um	0.06433	0.04604	0.08185	8	8/8
+difference	A2 - B (neon)	F1_5um	0.01499	-0.00320	0.03085	8	6/8
+difference	A2 - B (neon)	precision_5um	0.04256	0.02775	0.05805	8	8/8
+difference	A2 - B (neon)	recall_5um	-0.00572	-0.04962	0.03082	8	6/8
+difference	A2 - B (neon)	F1_10um	-0.02019	-0.04123	-0.00112	8	2/8
+difference	A2 - B (neon)	instance_F1_50	0.03953	0.02263	0.05605	8	7/8
+difference	A2 - B (neon)	instance_F1_25	0.02324	0.00481	0.04333	8	6/8
+difference	A2 - B (neon)	dice	-0.00864	-0.03831	0.01704	8	4/8
+difference	A2 - B (neon)	length_ratio	-0.11209	-0.18929	-0.04580	8	1/8
+difference	A2 - B (neon)	band40_agreement	-0.02641	-0.04749	-0.00794	8	3/8
+difference	A2 - B (neon)	band40_recall	-0.05872	-0.10014	-0.02444	8	1/8
+difference	A2 - C (neon)	F1_2um	-0.00760	-0.02796	0.01204	8	4/8
+difference	A2 - C (neon)	F1_5um	-0.02157	-0.03950	-0.00549	8	2/8
+difference	A2 - C (neon)	precision_5um	0.01094	-0.01099	0.03381	8	5/8
+difference	A2 - C (neon)	recall_5um	-0.05043	-0.09361	-0.01393	8	1/8
+difference	A2 - C (neon)	F1_10um	-0.03077	-0.05238	-0.01112	8	1/8
+difference	A2 - C (neon)	instance_F1_50	-0.01570	-0.02968	0.00039	8	2/8
+difference	A2 - C (neon)	instance_F1_25	-0.01566	-0.03439	0.00623	8	2/8
+difference	A2 - C (neon)	dice	-0.04169	-0.07025	-0.01909	8	1/8
+difference	A2 - C (neon)	length_ratio	-0.09339	-0.18257	-0.01134	8	2/8
+difference	A2 - C (neon)	band40_agreement	-0.03028	-0.05047	-0.01156	8	1/8
+difference	A2 - C (neon)	band40_recall	-0.06192	-0.10566	-0.02332	8	1/8
+difference	A2 - union	F1_2um	-0.00660	-0.03093	0.01920	8	2/8
+difference	A2 - union	F1_5um	0.01340	-0.00618	0.02733	8	7/8
+difference	A2 - union	precision_5um	0.04405	0.01810	0.06468	8	7/8
+difference	A2 - union	recall_5um	-0.01266	-0.05854	0.02493	8	4/8
+difference	A2 - union	F1_10um	0.01405	-0.00878	0.03118	8	7/8
+difference	A2 - union	instance_F1_50	0.06500	0.03956	0.08967	8	7/8
+difference	A2 - union	instance_F1_25	0.04524	0.01542	0.06970	8	7/8
+difference	A2 - union	dice	0.07465	0.04215	0.09986	8	7/8
+difference	A2 - union	length_ratio	-0.14224	-0.25308	-0.01823	8	1/8
+difference	A2 - union	band40_agreement	0.01329	-0.00604	0.03594	8	6/8
+difference	A2 - union	band40_recall	0.01398	-0.02704	0.06109	8	5/8
+difference	A2 - A (neon)	F1_2um	-0.04104	-0.06792	-0.01188	8	1/8
+difference	A2 - A (neon)	F1_5um	-0.02656	-0.04718	-0.00410	8	1/8
+difference	A2 - A (neon)	precision_5um	-0.00482	-0.02518	0.01583	8	4/8
+difference	A2 - A (neon)	recall_5um	-0.04494	-0.08890	-0.00373	8	1/8
+difference	A2 - A (neon)	F1_10um	-0.02191	-0.04447	-0.00006	8	1/8
+difference	A2 - A (neon)	instance_F1_50	0.03020	0.01371	0.04558	8	7/8
+difference	A2 - A (neon)	instance_F1_25	-0.00775	-0.02839	0.01028	8	3/8
+difference	A2 - A (neon)	dice	0.02758	-0.00233	0.05402	8	7/8
+difference	A2 - A (neon)	length_ratio	-0.08412	-0.17096	-0.00401	8	1/8
+difference	A2 - A (neon)	band40_agreement	-0.02395	-0.04556	-0.00382	8	3/8
+difference	A2 - A (neon)	band40_recall	-0.04085	-0.08491	-0.00214	8	3/8
+difference	A2 - A2, no hysteresis	F1_2um	0.00028	-0.00322	0.00372	8	5/8
+difference	A2 - A2, no hysteresis	F1_5um	0.00194	-0.00118	0.00506	8	6/8
+difference	A2 - A2, no hysteresis	precision_5um	-0.00437	-0.00593	-0.00289	8	0/8
+difference	A2 - A2, no hysteresis	recall_5um	0.00704	0.00339	0.01063	8	7/8
+difference	A2 - A2, no hysteresis	F1_10um	0.00287	0.00043	0.00553	8	7/8
+difference	A2 - A2, no hysteresis	instance_F1_50	0.00017	-0.00283	0.00293	8	5/8
+difference	A2 - A2, no hysteresis	instance_F1_25	0.00242	-0.00180	0.00756	8	4/8
+difference	A2 - A2, no hysteresis	dice	0.00496	0.00153	0.00847	8	7/8
+difference	A2 - A2, no hysteresis	length_ratio	0.01879	0.01683	0.02113	8	8/8
+difference	A2 - A2, no hysteresis	band40_agreement	0.00291	0.00110	0.00447	8	7/8
+difference	A2 - A2, no hysteresis	band40_recall	0.00669	0.00451	0.00876	8	8/8
+difference	A (frozen) - union	F1_2um	-0.00070	-0.00174	0.00036	8	3/8
+difference	A (frozen) - union	F1_5um	-0.00116	-0.00229	-0.00017	8	2/8
+difference	A (frozen) - union	precision_5um	0.00017	-0.00125	0.00152	8	5/8
+difference	A (frozen) - union	recall_5um	-0.00267	-0.00355	-0.00173	8	0/8
+difference	A (frozen) - union	F1_10um	-0.00034	-0.00074	0.00003	8	3/8
+difference	A (frozen) - union	instance_F1_50	0.00160	-0.00599	0.00965	8	4/8
+difference	A (frozen) - union	instance_F1_25	0.00165	-0.00691	0.01094	8	4/8
+difference	A (frozen) - union	dice	0.00208	0.00178	0.00241	8	8/8
+difference	A (frozen) - union	length_ratio	-0.00398	-0.00670	-0.00150	8	1/8
+difference	A (frozen) - union	band40_agreement	0.00001	-0.00001	0.00004	8	3/8
+difference	A (frozen) - union	band40_recall	0.00003	0.00001	0.00006	8	3/8
+difference	RNA cell calls - union	F1_2um	0.04751	0.03683	0.05891	8	8/8
+difference	RNA cell calls - union	F1_5um	0.05252	0.03577	0.07025	8	8/8
+difference	RNA cell calls - union	precision_5um	0.04214	0.03102	0.05258	8	8/8
+difference	RNA cell calls - union	recall_5um	0.06556	0.02522	0.11048	8	7/8
+difference	RNA cell calls - union	F1_10um	0.04465	0.02406	0.06590	8	7/8
+difference	RNA cell calls - union	instance_F1_50	0.03629	0.01883	0.05483	8	8/8
+difference	RNA cell calls - union	instance_F1_25	0.05378	0.03207	0.07683	8	8/8
+difference	RNA cell calls - union	dice	0.05278	0.03448	0.07081	8	8/8
+difference	RNA cell calls - union	length_ratio	0.03914	-0.03154	0.12064	8	3/8
+difference	RNA cell calls - union	band40_agreement	0.04325	0.02298	0.06559	8	8/8
+difference	RNA cell calls - union	band40_recall	0.06972	0.03009	0.11666	8	8/8

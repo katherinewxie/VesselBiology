@@ -1,0 +1,313 @@
+{
+  "checked": {
+    "claims_il13": 58,
+    "claims_pericyte": 512,
+    "claims_pericyte_matched": 456,
+    "claims_pericyte_samples": 107,
+    "claims_sources": 22
+  },
+  "clinical_estimate": false,
+  "eligible": {
+    "Adipocyte": {
+      "ADRA2B": 26,
+      "CCL26": 3,
+      "cells": 2057,
+      "total": 847807
+    },
+    "B": {
+      "ADRA2B": 1,
+      "CCL26": 0,
+      "cells": 73,
+      "total": 18040
+    },
+    "BEC": {
+      "ADRA2B": 501,
+      "CCL26": 1358,
+      "cells": 51869,
+      "total": 15367186
+    },
+    "DC": {
+      "ADRA2B": 47,
+      "CCL26": 168,
+      "cells": 26667,
+      "total": 8462621
+    },
+    "F1": {
+      "ADRA2B": 15,
+      "CCL26": 178,
+      "cells": 30470,
+      "total": 5054359
+    },
+    "F2": {
+      "ADRA2B": 37,
+      "CCL26": 93,
+      "cells": 48193,
+      "total": 7360068
+    },
+    "F2/3": {
+      "ADRA2B": 48,
+      "CCL26": 64,
+      "cells": 7524,
+      "total": 2267701
+    },
+    "F3": {
+      "ADRA2B": 29,
+      "CCL26": 114,
+      "cells": 9282,
+      "total": 1998895
+    },
+    "Fib_other": {
+      "ADRA2B": 14,
+      "CCL26": 33,
+      "cells": 9795,
+      "total": 3100969
+    },
+    "ILC": {
+      "ADRA2B": 4,
+      "CCL26": 0,
+      "cells": 453,
+      "total": 157956
+    },
+    "LC": {
+      "ADRA2B": 12,
+      "CCL26": 8,
+      "cells": 4063,
+      "total": 1496568
+    },
+    "LEC": {
+      "ADRA2B": 16,
+      "CCL26": 17,
+      "cells": 7262,
+      "total": 1420098
+    },
+    "Mac": {
+      "ADRA2B": 54,
+      "CCL26": 54,
+      "cells": 18532,
+      "total": 3708485
+    },
+    "Mast": {
+      "ADRA2B": 8,
+      "CCL26": 25,
+      "cells": 7742,
+      "total": 820373
+    },
+    "Melanocyte": {
+      "ADRA2B": 8,
+      "CCL26": 9,
+      "cells": 6533,
+      "total": 2767189
+    },
+    "NK": {
+      "ADRA2B": 0,
+      "CCL26": 0,
+      "cells": 38,
+      "total": 12985
+    },
+    "Other": {
+      "ADRA2B": 5,
+      "CCL26": 0,
+      "cells": 28,
+      "total": 3393
+    },
+    "Pericyte": {
+      "ADRA2B": 3630,
+      "CCL26": 5032,
+      "cells": 51354,
+      "total": 11514300
+    },
+    "Plasma": {
+      "ADRA2B": 2,
+      "CCL26": 21,
+      "cells": 688,
+      "total": 357561
+    },
+    "SMC": {
+      "ADRA2B": 79,
+      "CCL26": 64,
+      "cells": 12721,
+      "total": 3181552
+    },
+    "Schwann": {
+      "ADRA2B": 45,
+      "CCL26": 13,
+      "cells": 10362,
+      "total": 1917965
+    },
+    "T": {
+      "ADRA2B": 115,
+      "CCL26": 327,
+      "cells": 50162,
+      "total": 11255246
+    }
+  },
+  "overflow": {
+    "details": [
+      {
+        "changed_mean": 53,
+        "contrast": "L-NL",
+        "different": 57,
+        "direction": 0,
+        "floors": 12,
+        "invalid_log": 0,
+        "negative": 0,
+        "nominal": 0,
+        "p_flip": 2,
+        "products": 48,
+        "rows": 57,
+        "selection": "all pericytes",
+        "sign_count": 0,
+        "support": 0,
+        "wrapped": 8
+      },
+      {
+        "changed_mean": 54,
+        "contrast": "PastL-Never",
+        "different": 56,
+        "direction": 4,
+        "floors": 8,
+        "invalid_log": 1,
+        "negative": 1,
+        "nominal": 0,
+        "p_flip": 5,
+        "products": 32,
+        "rows": 57,
+        "selection": "all pericytes",
+        "sign_count": 0,
+        "support": 2,
+        "wrapped": 6
+      },
+      {
+        "changed_mean": 55,
+        "contrast": "Post-L",
+        "different": 57,
+        "direction": 0,
+        "floors": 11,
+        "invalid_log": 0,
+        "negative": 0,
+        "nominal": 0,
+        "p_flip": 4,
+        "products": 44,
+        "rows": 57,
+        "selection": "all pericytes",
+        "sign_count": 0,
+        "support": 0,
+        "wrapped": 10
+      },
+      {
+        "changed_mean": 56,
+        "contrast": "Post-NL",
+        "different": 57,
+        "direction": 0,
+        "floors": 12,
+        "invalid_log": 0,
+        "negative": 1,
+        "nominal": 0,
+        "p_flip": 9,
+        "products": 48,
+        "rows": 57,
+        "selection": "all pericytes",
+        "sign_count": 0,
+        "support": 0,
+        "wrapped": 11
+      },
+      {
+        "changed_mean": 0,
+        "contrast": "L-NL",
+        "different": 0,
+        "direction": 0,
+        "floors": 11,
+        "invalid_log": 0,
+        "negative": 0,
+        "nominal": 0,
+        "p_flip": 0,
+        "products": 44,
+        "rows": 57,
+        "selection": "pericytes >15 um from any T",
+        "sign_count": 0,
+        "support": 0,
+        "wrapped": 0
+      },
+      {
+        "changed_mean": 0,
+        "contrast": "PastL-Never",
+        "different": 0,
+        "direction": 0,
+        "floors": 8,
+        "invalid_log": 0,
+        "negative": 0,
+        "nominal": 0,
+        "p_flip": 0,
+        "products": 32,
+        "rows": 57,
+        "selection": "pericytes >15 um from any T",
+        "sign_count": 0,
+        "support": 0,
+        "wrapped": 0
+      },
+      {
+        "changed_mean": 38,
+        "contrast": "Post-L",
+        "different": 38,
+        "direction": 2,
+        "floors": 10,
+        "invalid_log": 1,
+        "negative": 1,
+        "nominal": 0,
+        "p_flip": 2,
+        "products": 40,
+        "rows": 57,
+        "selection": "pericytes >15 um from any T",
+        "sign_count": 0,
+        "support": 2,
+        "wrapped": 4
+      },
+      {
+        "changed_mean": 53,
+        "contrast": "Post-NL",
+        "different": 53,
+        "direction": 0,
+        "floors": 12,
+        "invalid_log": 0,
+        "negative": 0,
+        "nominal": 0,
+        "p_flip": 5,
+        "products": 48,
+        "rows": 57,
+        "selection": "pericytes >15 um from any T",
+        "sign_count": 0,
+        "support": 0,
+        "wrapped": 2
+      }
+    ],
+    "totals": {
+      "changed_mean": 309,
+      "different": 318,
+      "direction": 6,
+      "floors": 84,
+      "invalid_log": 2,
+      "negative": 3,
+      "nominal": 0,
+      "p_flip": 27,
+      "products": 336,
+      "rows": 456,
+      "sign_count": 0,
+      "support": 4,
+      "wrapped": 41
+    }
+  },
+  "subtypes": {
+    "Pericyte1": {
+      "ADRA2B": 2316,
+      "CCL26": 4838,
+      "cells": 39756,
+      "total": 8846058
+    },
+    "Pericyte2_VSMC": {
+      "ADRA2B": 1314,
+      "CCL26": 194,
+      "cells": 11598,
+      "total": 2668242
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "generator_sha256": "75cd3cff622ea4f5e0032a2d0026c5615604dd9eb00254c31282ddaf692c9894",
+  "merge": "1603093f62e766c2a280d1ad2eb3f7a4060ea084",
+  "modules": {
+    "module_association": {
+      "current_sha256": "68c1a7f026bbfc401634c40c9073fb58124b92d083aa43930b94f4d434c0050f",
+      "empirical_below_05": 0,
+      "min_adjusted_empirical": 0.0624106400665,
+      "old_above_one": 805,
+      "old_decisions_changed": 0,
+      "original": 1964,
+      "retained": 1877
+    },
+    "module_contrasts": {
+      "current_sha256": "f04c09213c72ece1e950ce019eed3fbe1e8d46b25b2f4ad981da1dce798dbbe8",
+      "empirical_below_05": 0,
+      "min_adjusted_empirical": 0.0500138542533,
+      "old_above_one": 333,
+      "old_decisions_changed": 0,
+      "original": 1444,
+      "retained": 1444
+    },
+    "module_levels": {
+      "current_sha256": "f91ca39bc4f1d5ed094e3b90e96d9e79ef97ff0258674940cea7680ed1704527",
+      "original": 1487,
+      "retained": 1487
+    }
+  },
+  "mouse": "8255f1d3d146794943c3f150258ec8259f5f9330",
+  "reports": {
+    "reports/cdc42_rhoj.html": {
+      "sha256": "c713cf43fd16ef0155607fb3cb5d0a8060aa58aaa26b51e41d107a8191eb6329",
+      "source": "b24e3debb1874ac394a7a6f6b15dcd36c271182d"
+    },
+    "reports/index.html": {
+      "inherited_worktree_sha256": "777f9c3dc572a960bc567795e4e854e6cb0b3fbe003a166a94ba288b84631197",
+      "sha256": "7876141f633defcea9352f04e959bfcc4c1430451c34734a7ac2992870c0b64f",
+      "source": "8255f1d3d146794943c3f150258ec8259f5f9330"
+    },
+    "reports/yummer.html": {
+      "inherited_worktree_sha256": "c40dfea7c489c91b811b80f75f2a5cde086fef2cfb62d0c4d0ab22c91bba2e61",
+      "sha256": "a3b17d765a0230526e4f3d26cbe89573d9d25fd099a60e13f248d155bb5a69ea",
+      "source": "8255f1d3d146794943c3f150258ec8259f5f9330"
+    }
+  },
+  "reproduced": {
+    "results/gtpase_skin_tumor/codetection.tsv": "d176764e823d1d13e06b0aa04245f439c69353431e19b9b00067ff39f9d1a67b",
+    "results/gtpase_skin_tumor/contrasts.tsv": "65a00225ffe3b849aa1226ddcc43a9f611990ae41ed0b850f8f6c50b07fca286",
+    "results/gtpase_skin_tumor/decomposition.tsv": "8ab9c8bc5687ea8e9a704304ea20d59d81f2a9570fa08012a1c21e14c1458fdf",
+    "results/gtpase_skin_tumor/depth.tsv": "73f56f7af7c14f433e1a316d79227ed303c5ac8bca2d418595a6261a089b9527",
+    "results/gtpase_skin_tumor/extraction.tsv": "40d9e00792969af7b83511ef96370a78e7ad617fcbf5a65aa7f2e916f70e1e85",
+    "results/gtpase_skin_tumor/lineages.tsv": "6a4f80b88a5cde92e345c1675dcd8ba32fbb7d67e6ccd6f69967d010459dd770",
+    "results/gtpase_skin_tumor/module_association.tsv": "d189b6dc5daaef99209e19e727be76589907acf5603d239090eb1c1f998116f2",
+    "results/gtpase_skin_tumor/module_contrasts.tsv": "6ec03c5e32cee2db1ec0e210fa1243714156936404a867532328de018b108bfd",
+    "results/gtpase_skin_tumor/module_levels.tsv": "7e18c653aec259355a57691e0ea637ef28ff756840b122e5145c97614ca34e72",
+    "results/gtpase_skin_tumor/quality_correlation.tsv": "375a5ea0f0893f6ba84b4c2858d2892d8aa17766e8557d4c20d4896daabc4485",
+    "results/gtpase_skin_tumor/recount.tsv": "329d5c3dbf125a4112d6dda3af22bfa0dd4951df203092f055935572743225de",
+    "results/gtpase_skin_tumor/robustness.tsv": "b9ce75a3bf2ded7a7b1be6f76a20e2eb682c38372bfe4c627efa0afc57d3d45a",
+    "results/gtpase_skin_tumor/sections.tsv": "00d282451791cbe6a1b49d2b5453252eedd0bb15e75ad3eb43244a60e2c4ef3e",
+    "results/gtpase_skin_tumor/states.tsv": "a6fcc7df2a3e5303d7ab9a672dd56a8fdb0f1087854b32ae6c608119be994761",
+    "results/gtpase_skin_tumor/typing_validation.tsv": "9e004c0e0134f13b5aa87f5643e6f983f4ef6fbd3706d829d46132e9cbf9b67c",
+    "results/gtpase_skin_tumor/vessel_distance.tsv": "9c97ef8ace3497d17deeef175cc9e5ac6463bb93dc67f7a433de2704d6590038",
+    "results/gtpase_skin_tumor/within.tsv": "29fb092decd177bcdf773fffa92424c29aa97ed347b938b8397997af878e9de1"
+  },
+  "state_button_old_check": [
+    false,
+    false
+  ],
+  "status": "verified",
+  "worktree": "b24e3debb1874ac394a7a6f6b15dcd36c271182d"
+}

@@ -1,0 +1,17 @@
+contrast	gene	ref	test	composition	within
+B16 control A / control B	Cdc42	134.477	204.533	4.70552	65.3505
+B16 control A / control B	Rhoj	549.5	563.498	6.49237	7.50523
+B16 ARN22089 / control B	Cdc42	134.477	128.797	1.12274	-6.80264
+B16 ARN22089 / control B	Rhoj	549.5	518.946	4.81261	-35.3664
+B16 ARN22089 / control A	Cdc42	204.533	128.797	0.10369	-75.8397
+B16 ARN22089 / control A	Rhoj	563.498	518.946	-1.74356	-42.8078
+Yumm1.7 ARN22089 / control	Cdc42	348.991	176.648	-14.155	-158.188
+Yumm1.7 ARN22089 / control	Rhoj	320.905	349.984	22.8668	6.21237
+Yummer1.7 resistant / sensitive	Cdc42	85.0174	88.1782	0.843004	2.31777
+Yummer1.7 resistant / sensitive	Rhoj	343.611	242.076	28.9726	-130.507
+Skin ARN22089 / control	Cdc42	84.5657	103.667	11.992	7.10975
+Skin ARN22089 / control	Rhoj	186.045	183.691	-31.2462	28.893
+Rosacea ARN22089 / control	Cdc42	97.1032	99.4536	17.8759	-15.5255
+Rosacea ARN22089 / control	Rhoj	233.984	133.88	-37.0842	-63.0195
+Rosacea control / skin control	Cdc42	84.5657	97.1032	-9.35427	21.8917
+Rosacea control / skin control	Rhoj	186.045	233.984	32.0439	15.895

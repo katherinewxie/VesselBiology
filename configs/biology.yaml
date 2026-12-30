@@ -1,0 +1,163 @@
+schema: arborst.stage2.analysis
+version: 1
+study: ArborST Stage II
+scope: Stage I frozen external blood wall measurements only
+status: prospective_analysis_plan
+qualification:
+  decision: results/decision.json
+  stage1_release: results/stage1_release.json
+  independent_reader_required: true
+  use_weak_labels_for_inference: false
+  deny_unknown_or_pending: true
+  require_registered_condition_coverage: true
+  direction1: [blood_profiles, radial_bands]
+  direction2: [blood_profiles, radial_bands, perimeter_decomposition]
+  additional: {arcs: segment_assignment, caliber_adjustment: caliber}
+  prediction: fixed donor-excluded predictor and threshold across time, levels and technical replicates
+  exclusions: [unverified_fold, unresolved_site_or_time, failed_tissue_qc, inadequate_support, unknown_identity]
+  patient_unit: donor
+  unqualified_output: no_effect_estimate
+gates:
+  protocol: configs/protocol.yaml
+  source: decision
+  require_verified_external_evidence: true
+  required_reference: independent_reader
+  status_if_proxy: pending
+  min_donors: 6
+  min_donors_per_stratum: 3
+  min_treatment_pairs: 6
+  min_reader_donors: 6
+  min_fields_per_donor: 12
+  min_profiles_per_donor: 10
+  min_known_fraction: 0.50
+  min_supported_dermis_fraction: 0.35
+  min_reader_boundary_f1: 0.80
+  min_reader_instance_f1: 0.75
+  min_boundary_f1: 0.80
+  min_instance_f1: 0.75
+  min_band_agreement: 0.90
+  min_positive_recall: 0.85
+  max_median_absolute_relative_length_error: 0.15
+  smallest_relative_length_contrast: 0.25
+  max_condition_length_bias_difference: 0.10
+  smallest_absolute_band_contrast: 0.10
+  max_condition_band_bias_difference: 0.04
+  differential_check: require the entire donor bootstrap interval for the between-condition difference in signed errors within the limits
+  tie_within: 0.02
+  no_relaxation: all Stage I selection, reader, independent verification and cohort requirements apply
+primary:
+  direction1: baseline lesional AD mean excess H20 over the conditional T-cell null
+  direction2: paired week 12 minus baseline lesional T cells per mm of outer blood wall
+  multiplicity: Holm
+  family_size: 2
+  missing_slot: keep_as_one_but_report_untested
+  alpha: 0.05
+  minimum_donors: 6
+  donor_resamples: 10000
+  seed: 782011
+  interval: donor percentile 95 percent with all nested levels kept together
+  influence: delete each donor once
+allocation:
+  domain: viable registered dermis outside vessel interiors, appendage interiors, epidermis, tears and QC masks
+  assignment: nearest supported exterior in micrometres, deterministic profile ID tiebreak
+  truncated: censor assignments to truncated profiles without reallocating
+  primary_um: 40
+  shells_um: [0, 20, 40, 80, 150]
+  alternative_radii_um: [20, 80]
+  side: right_closed_excluding_zero
+  primary_support: identical eligible tissue for area, length and unique cells
+  profile_support: positive assigned area and positive eligible wall length
+  fibroblast_definition: independent of CCL19, niche labels and T-cell outcomes
+  ccl19_min_q20_molecules_per_fibroblast: 1
+  no_fibroblasts: fraction_undefined
+  missing_gene_or_unverified_panel: association_unavailable
+direction1:
+  primary_condition: lesion
+  secondary_condition: nonlesion
+  psoriasis: descriptive consistency only
+  profile_fraction: 0.2
+  rank: include zeros, exact ceiling, break count ties by profile ID, rerank every permutation
+  aggregation: equal sections within biopsy, equal biopsies within donor, equal donors
+  permutations: 9999
+  tail: upper_including_ties_plus_one
+  minimum_movable_cells: 8
+  minimum_movable_fraction: 0.20
+  subtype_contrast: venular minus capillary area-normalized near-wall T-cell rates within donor
+  strata:
+    block_um: 500
+    depth_um: 150
+    appendage_cut_um: 50
+    inflammation: within-section tertiles of immune density on comparable dermis in the 80-150 um annulus
+    locked: [section, connected_tissue, band, depth, appendage, block]
+    composition: T labels among immune cells, stratified additionally by inflammation
+    immune: immune labels among all eligible cells without conditioning on immune density
+    block: swap intact equal-size label vectors, ordered by local y and x within matched blocks
+    microblock_um: 50
+    background: 80-150 um extravascular annuli of profiles in the same section, depth and appendage bin
+    missing_background: flag unsupported and repeat on matched sections with background available
+  cutoffs:
+    source: results/biology/synthetic/calibration.json
+    seed: 8062071
+    profile_grid: [5, 10, 15, 20, 25]
+    t_grid: [5, 10, 20, 30, 45, 60]
+    scenarios_per_cell: 32
+    draws_per_scenario: 2048
+    minimum_ranked_profiles: 2
+    immune_capacity: fixed total 240 immune cells in each simulated section, heterogeneous ownership in two equal spatial strata
+    selection_summary: average across geometries at each grid point, section shares reranked on each draw
+    max_mean_share: 0.5
+    max_saturation: 0.01
+    max_p90_p10_span: 0.25
+    rule: Require all larger grid pairs to pass. Minimize sum of grid ranks, then T count then profile count.
+    failure: defer H20 if no grid pair satisfies the rule
+  ccl19:
+    model: NB2 with log assigned area in mm2 as offset
+    parameter: rate ratio per pooled profile IQR increase in fibroblast CCL19-positive fraction
+    complete_covariates: [log1p_fibroblasts_per_mm2, depth_um, log_caliber_um, subtype, log1p_background_t_per_mm2, appendage_um]
+    intercepts: fixed section nested in donor
+    minimum_profiles_per_parameter: 5
+    maximum_design_condition_number: 1000
+    max_pearson_dispersion: 3
+    residual_neighbors: 4
+    uncertainty: donor delete-one jackknife on log rate ratio with t reference
+    fallback: within-section high versus low fibroblast CCL19 fraction split at section median, compare area-normalized T-cell rates equally within donor
+    arcs: circularly shift stromal density within each complete qualified contour, independent offsets
+direction2:
+  candidates: [BK18, BK20, BK21, BK22, BK23, BK24, BK25, BK30, BK39]
+  other_therapy: {BK27: methotrexate}
+  conditions: [lesion, nonlesion, week12]
+  primary: [week12, lesion]
+  secondary: [[lesion, nonlesion], [week12, nonlesion]]
+  inclusion: verified dupilumab, site, time, tissue quality, stable donor-excluded fold and separable batch
+  pooling: sum A, L and N over levels in each biopsy then over biopsies in a donor-condition
+  single_level: lowest prespecified level order, then section ID within biopsy
+  inference: exact two-sided donor sign test, omit and report ties, retain verified zeros
+  tie_atol: 1.0e-12
+  logs: positive A, L and N on both sides only, no pseudocount
+  count_sensitivity: paired conditional Poisson with log length offset and donor jackknife
+  scenarios: [radius20, radius80, one_level, erosion1, dilation1, registration_shift, coverage, equal_coverage]
+  measurement_bias_fractions: [-0.1, 0.0, 0.1]
+  band_error_scenarios: [-0.04, 0.0, 0.04]
+  interpretation: descriptive paired change, no causal efficacy or longitudinal vessel identity
+secondary:
+  adjustment: Benjamini-Hochberg
+  unavailable: reserve_missing_slots
+  families:
+    composition: [immune, dendritic, lesion_minus_nonlesion, block, subtype]
+    stromal: [ccl19, arcs]
+    treatment: [wall_density, t_density, log_component_difference, absolute_log_component_difference, lesion_minus_nonlesion, week12_minus_nonlesion, residual_ccl19, residual_h20]
+  sensitivity: report estimates and intervals only, no inferential selection
+simulation:
+  evidence: synthetic_only
+  independent_validation_seed: 2073604
+  demonstration_seed: 905821
+  cohorts: 1000
+  donors_h20: 8
+  pairs: 9
+  permutations_per_cohort: 999
+  focal_odds_weight: 3.0
+  focal_design: raise sampling weight on a randomly selected fifth of profiles and retain stratum totals
+  treatment_shift_sd: -1.2
+  null_check: empirical rejections, exact binomial 95 percent intervals and probability histograms
+  calibration_use: only conditional null, never planted outcomes
+  inference_scope: engineering checks under stated exchangeability assumptions, no estimate of study power

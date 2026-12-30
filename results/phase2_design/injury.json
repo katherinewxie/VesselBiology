@@ -1,0 +1,218 @@
+{
+  "scope": "Metadata only. ID co-occurrence does not establish a serial-section match. Panel presence does not establish expression.",
+  "source": {
+    "supplement": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13448213.1/41467_2026_74871_MOESM3_ESM.xlsx",
+    "sheet": "Xenium 5k",
+    "sha256": "f4fd676346ba6d052f6ba76b48b1fa61a312d61619e165ffcb07fc1476a682fc",
+    "zenodo": {
+      "20388043": "10.5281/zenodo.20388043",
+      "20386623": "10.5281/zenodo.20386623",
+      "18246178": "10.5281/zenodo.18246178"
+    },
+    "ssc": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE312932"
+  },
+  "rows": 19,
+  "distinct_ids": 18,
+  "groups": {
+    "cancer_DM": {
+      "rows": 6,
+      "distinct_ids": 6
+    },
+    "noncancer_DM": {
+      "rows": 6,
+      "distinct_ids": 5
+    },
+    "CLE": {
+      "rows": 4,
+      "distinct_ids": 4
+    },
+    "healthy": {
+      "rows": 3,
+      "distinct_ids": 3
+    }
+  },
+  "dm_site_missing_rows": 6,
+  "codex": {
+    "qptiff": 4,
+    "literal_id_overlap": {
+      "DM": {
+        "codex": 5,
+        "also_xenium": 2
+      },
+      "CLE": {
+        "codex": 2,
+        "also_xenium": 1
+      }
+    }
+  },
+  "spatial_objects": [
+    "B_Plasma_sp_data.RDS",
+    "CXCL10_myeloid_sp_data.RDS",
+    "Ep_Keratinocytes_sp_data.RDS",
+    "Fibroblasts_sp_data.RDS",
+    "Lymphoid_sp_data.RDS",
+    "Myeloid_sp_data.RDS",
+    "Smooth_Pericytes_sp_data.RDS",
+    "Sweat_glands_Fol_Keratinocytes_sp_data.RDS",
+    "Vascular_sp_data.RDS",
+    "cyclic_immune_sp_data.RDS",
+    "main_object_sp_data.RDS"
+  ],
+  "archive": {
+    "url": "https://zenodo.org/api/records/20388043/files/raw_spatial_output.zip/content",
+    "bytes": 12943398632,
+    "directory_sha256": "06dde5aee0f391071dc01a603babdb88cb3e9ef04a03bcef481c5fd0fdbbea48",
+    "folders": 19,
+    "files_by_relative_name": {
+      ".end-of-run": 18,
+      "analysis.zarr.zip": 19,
+      "cell_boundaries.csv.gz": 19,
+      "cell_boundaries.parquet": 19,
+      "cell_feature_matrix.h5": 19,
+      "cell_feature_matrix.zarr.zip": 19,
+      "cell_feature_matrix/barcodes.tsv.gz": 19,
+      "cell_feature_matrix/features.tsv.gz": 19,
+      "cell_feature_matrix/matrix.mtx.gz": 19,
+      "cells.csv.gz": 19,
+      "cells.parquet": 19,
+      "cells.zarr.zip": 19,
+      "gene_panel.json": 19,
+      "nucleus_boundaries.csv.gz": 19,
+      "nucleus_boundaries.parquet": 19,
+      "transcripts.parquet": 19,
+      "transcripts.zarr.zip": 19
+    }
+  },
+  "candidate_groups": {
+    "blood_inputs": "PECAM1 CDH5 CLDN5 ERG KDR TIE1 TEK ROBO4 ADGRL4 EGFL7 PLVAP GJA5 CA4 SOX17",
+    "lineage_exclusion": "PROX1 FLT4 PDPN LYVE1 CCL21",
+    "additional_identity": "VWF ACKR1 CD36 RGCC PDGFRA FBN1 PI16 DCN F3 RGS5 PDGFRB MYH11",
+    "endothelial_activation": "ICAM1 SELE THBS1",
+    "fibroblast_stress": "HIF1A PKM PGK1",
+    "vascular_associated_fibroblast": "C7 C3 ABCA6 ABCA8 ABCA9 ABCA10",
+    "myeloid_and_interferon": "CD163 MRC1 C5AR1 IL1B CXCL10 MX1 OAS1 IFIT2",
+    "matrix_remodeling": "POSTN COMP COL6A1 COL1A1 COL3A1 FN1",
+    "other_candidates": "ADRA2B RHOJ CCL19",
+    "Blood and vessel class": "PECAM1 CDH5 CLDN5 ERG KDR TIE1 ADGRL4 PLVAP VWF ACKR1 APLN PROX1 FLT4 LYVE1 PDPN",
+    "Chemokines and immunity": "CCL19 CCL21 CCR7 SELE SELP ICAM1 VCAM1 CXCL12 CD3D CD3E CD3G TRAC CD4 CD8A CD1C LAMP3 IL13",
+    "Stroma and mural cells": "PDGFRA DPT PI16 COL5A1 COL5A2 CDH11 COL1A1 DCN LUM PDGFRB RGS5 MCAM MYH11 ACTA2 ADRA2B CCL26 LEPR",
+    "Injury and stress": "THBS1 ICAM1 SELE HIF1A PKM PGK1 C7 ABCA6 ABCA8 IL1B CXCL10 MX1 OAS1 IFIT2 POSTN COMP COL6A1 RHOJ",
+    "Melanoma and CD8": "SOX10 MLANA MITF PMEL S100B CD8A CD8B FAP PDGFRA COL1A1 DCN LUM RGS5 PDGFRB ACTA2 MYH11"
+  },
+  "dm": {
+    "design_id": "X7RXTG",
+    "targets": 5101,
+    "panel_sha256": "2d26a569c22b38aa6ac5cd1825118f596d64243d2ea8f0b638676216f106f586",
+    "missing_from_candidate_groups": {
+      "blood_inputs": [],
+      "lineage_exclusion": [
+        "LYVE1"
+      ],
+      "additional_identity": [
+        "ACKR1",
+        "DCN",
+        "F3",
+        "VWF"
+      ],
+      "endothelial_activation": [],
+      "fibroblast_stress": [],
+      "vascular_associated_fibroblast": [
+        "ABCA9"
+      ],
+      "myeloid_and_interferon": [],
+      "matrix_remodeling": [
+        "COL1A1",
+        "COL3A1",
+        "FN1"
+      ],
+      "other_candidates": [
+        "RHOJ"
+      ],
+      "Blood and vessel class": [
+        "ACKR1",
+        "LYVE1",
+        "VWF"
+      ],
+      "Chemokines and immunity": [
+        "CD3D",
+        "TRAC"
+      ],
+      "Stroma and mural cells": [
+        "ACTA2",
+        "COL1A1",
+        "DCN",
+        "LUM"
+      ],
+      "Injury and stress": [
+        "RHOJ"
+      ],
+      "Melanoma and CD8": [
+        "ACTA2",
+        "COL1A1",
+        "DCN",
+        "LUM",
+        "PMEL",
+        "S100B"
+      ]
+    },
+    "matching_feature_lists": 19,
+    "feature_sha256": "a82efacf2683e7b3c8221b6072557b32d08fcd61c6cebb26c67e07c0cfe2d36a",
+    "matching_panel_crc_and_size": 19
+  },
+  "ssc": {
+    "design_id": "WY2C8C",
+    "targets": 5101,
+    "panel_sha256": "2ebaec8313b3991982cabc075fe8b6e7ae0fb3277c47f16089b706174ecd7cc8",
+    "missing_from_candidate_groups": {
+      "blood_inputs": [],
+      "lineage_exclusion": [],
+      "additional_identity": [
+        "ACKR1",
+        "DCN",
+        "F3",
+        "MYH11",
+        "RGCC"
+      ],
+      "endothelial_activation": [],
+      "fibroblast_stress": [],
+      "vascular_associated_fibroblast": [
+        "ABCA10",
+        "ABCA6",
+        "ABCA8",
+        "ABCA9"
+      ],
+      "myeloid_and_interferon": [],
+      "matrix_remodeling": [
+        "COL3A1",
+        "FN1"
+      ],
+      "other_candidates": [
+        "RHOJ"
+      ],
+      "Blood and vessel class": [
+        "ACKR1"
+      ],
+      "Chemokines and immunity": [
+        "CD3D"
+      ],
+      "Stroma and mural cells": [
+        "DCN",
+        "LUM",
+        "MYH11"
+      ],
+      "Injury and stress": [
+        "ABCA6",
+        "ABCA8",
+        "RHOJ"
+      ],
+      "Melanoma and CD8": [
+        "DCN",
+        "LUM",
+        "MYH11",
+        "S100B"
+      ]
+    },
+    "matching_panels": 10
+  },
+  "shared_targets": 5034
+}

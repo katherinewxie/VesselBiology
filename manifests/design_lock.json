@@ -1,0 +1,14 @@
+{
+  "digest": "4ccdad9b6b4c6b6005b0fa3d521e4b964a61bac63fc57bcbdae3343ec2b780bd",
+  "files": {
+    "configs/registration_lock.json": "5ace7a84583e39cf72046b783bf8bb459cf5ff830c40b42d014860e9d5dd2c93",
+    "configs/weak.yaml": "7592086d3cc7fb5343ab91d414cd19e35a16137ec6ce349228aa2afc5455386f",
+    "manifests/field_frame.tsv": "31e0e4100886ae8bec9ce01a9013f18929e0dd83e47926b971b620b420e7e1ce",
+    "manifests/field_linkage.tsv": "0ac9a03f20088b3e52ffd1eef8dcec10d2817fcdfea1b46826a8adbf14a4790d",
+    "manifests/fold_counts.tsv": "8ca543caba7e3b6a07df28351689f0481286343e5181af0292581d58399122cc",
+    "manifests/folds.tsv": "1caa6c8998d40eaf55eb2361e2f247088e702d791ae021d4632175cef73fb951",
+    "manifests/folds_publication.tsv": "86370dfddf74725b57cc05113efc1ddb49609a50c387d1244fcd6306a050faac"
+  },
+  "mode": "full",
+  "protocol_sha256": "5275e6ed1e613d95e5efbaca2cf25f8d5e5c2e5990b01c846b4fca46fdd952e9"
+}

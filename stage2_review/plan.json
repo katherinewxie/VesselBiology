@@ -1,0 +1,116 @@
+{
+  "id": "ArborST-II-vascular-review-v1",
+  "origin": "origin/claude",
+  "commit": "47d6745c533a46b088179311b93ab056d06106d3",
+  "baseline": "684b413ffeb34845cb5438697c70a984f99b202a",
+  "scope": "Exploratory tissue associations only. The screens and branch follow-ups were already visible. Fix the review rules before processing new outcomes. No new disease, patient, treatment or Stage I measurements. The two clinical slots stay untested.",
+  "data": {
+    "primary": "Match sample plus raw acquisition on the 60 non-excluded primary rows. Recheck identities, cell counts, XY links, true panels, native matrix counts and branch geometry from the public atlas. Replicates, validation sections and serial levels may reuse people. Never increase donor n with these.",
+    "sensitivity": "Main roster removes every held donor and every psoriasis stem conflict by the frozen manifest (47 sample and region pairs from 15 donors). Also check exclusion of BK27. Ignore disease, drug and visits when measuring tissue associations.",
+    "independent": "Audit the ten GSE312932 biopsies separately. These are all blood endothelial groups in a different disease, with no venule, depth, disease comparison or treatment interpretation. Repeat with outcome genes masked during classification."
+  },
+  "screen": "Verify table arithmetic, test families, gene attribution and direction changes. Apply a single exploratory BH adjustment to all 170045 reported rounded expression P values, and separately to all 464 structural P values. This is a sensitivity to the original family definitions. Do not pool discoveries across unrelated analyses.",
+  "labels": {
+    "endo": [
+      "VE1_Art",
+      "VE2",
+      "VE3_Ven",
+      "VE3_Ven_APLN+",
+      "VE4_Cap"
+    ],
+    "venular": [
+      "VE3_Ven",
+      "VE3_Ven_APLN+"
+    ],
+    "pericyte": [
+      "Pericyte1",
+      "Pericyte2_VSMC"
+    ],
+    "fibroblast": "F1: Superficial",
+    "pooled": [
+      "SELE",
+      "SELP",
+      "ICAM1",
+      "VCAM1",
+      "NFKB2",
+      "RELB"
+    ],
+    "spill": [
+      "CD3E",
+      "CD3G",
+      "CD2",
+      "CD4",
+      "CD8A"
+    ],
+    "identity": [
+      "PLVAP",
+      "CDH5",
+      "CLEC14A",
+      "ENG",
+      "MMRN2"
+    ],
+    "matrix": [
+      "COL4A1",
+      "COL4A2",
+      "ADAMTS4",
+      "ALPL"
+    ],
+    "mural_gate": [
+      "RGS5",
+      "PDGFRB",
+      "ABCC9",
+      "KCNJ8",
+      "CSPG4",
+      "NOTCH3"
+    ],
+    "blood_gate": [
+      "PECAM1",
+      "CLDN5",
+      "CDH5",
+      "ADGRL4",
+      "ERG",
+      "KDR",
+      "TIE1"
+    ],
+    "t_gate": [
+      "CD3E",
+      "CD3G",
+      "CD2",
+      "CD5",
+      "CD7",
+      "LCK"
+    ]
+  },
+  "locked_checks": [
+    "CCL26 allocation to the combined pericyte labels",
+    "ADRA2B allocation to the combined pericyte labels",
+    "Six-gene venular score, cells >15 µm from all T-cell centroids",
+    "SELE in all eligible venular cells",
+    "LEPR in eligible F1 cells near assigned endothelial groups"
+  ],
+  "questions": {
+    "allocation": "Among cells outside the epithelial annotations, compare observed transcripts assigned to the two mural labels with expected counts given their total RNA share within each sample. Pool counts and expected counts within donor, log2((observed+0.5)/(expected+0.5)). Report pooled totals and subtypes separately. A group label cannot prove cell of origin.",
+    "groups": "Use the branch polygon rule. Assign each T cell once to its nearest endothelial component at ≤10 µm, n ≥ 2 endothelial cells. High if T count ≥ n, low if zero. Outcome in venular cells or F1 cells ≤15 µm from the component, at 0 < estimated distance from the keratinocyte sheet ≤400 µm. Match within sample by distance bands at 100 and 200 µm and size bands at 4 and 8. Require five groups per arm on shared support. Use branch Mantel–Haenszel log2 count rates with all measured atlas counts as exposure. Average samples within donor, give each donor equal weight.",
+    "claims": "Record source evidence for H1–H4 and both broad screens. Check counts, subgroup mixing, opposite score directions, effective sample sizes and sign resolution. No new condition model, visit comparison or clinical interpretation."
+  },
+  "statistics": {
+    "n_boot": 20000,
+    "seed": 23917,
+    "alpha": 0.05,
+    "direction": [
+      1,
+      1,
+      1,
+      1,
+      -1
+    ],
+    "family": "Use exact two-sided donor signs, dropping ties, and Holm over all five reviews on the filtered roster. Reserve unsupported slots with P=1. Use paired donor percentile intervals and delete each donor in turn. These checks are exploratory and cannot undo prior selection. Separately replay the source flip tests, source 10000-draw intervals (seed 5306), gap checks and stratified unit permutations.",
+    "prioritize": "At least 8 informative donors, Holm P <0.05, interval and each donor omission in the stated direction, agreement on broad and filtered rosters. Require the raw-count comparison and technically relevant checks to agree before highlighting. Report contrary and inconclusive results. A significant score cannot establish each component."
+  },
+  "controls": {
+    "attribution": "Repeat with nuclei-overlapping gene molecules, Pericyte1 alone and cells with ≥2 mural marker genes without either tested gene in the rule. Check inner-cell signal, depth, no assigned T-cell neighbor within 15 µm and competing endothelial signal. State which counts are measured.",
+    "cuffs": "Compare 2, 4 and 8 µm gap rules, full vs >15 µm, individual genes and pooled selectins, remaining four genes, T marker spill, identity and matrix controls, and unmatched screen. Also check finer spatial matching, RNA yield, lateral proximity within tissue and cell identities using markers outside the endpoint. Use sample thresholds on matched groups and flag support losses. Present effect stability separately from P values.",
+    "external": "Compare with the source classification then exclude all outcome genes for class assignment and use shared-gene totals. Disclose support for broad and separated cells. No pooled cross-study test."
+  },
+  "limits": "No reconstruction change. RNA labels and outcomes can share information. Unit shuffles do not remove spatial dependence. Gene abundance cannot identify protein activity, anatomy, recruitment, persistence or a causal effect."
+}

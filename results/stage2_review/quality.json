@@ -1,0 +1,169 @@
+{
+  "GEO": {
+    "cells": 115552,
+    "counts": 30083718,
+    "detected_samples": {
+      "ADAMTS4": 10,
+      "ADRA2B": 10,
+      "ALPL": 10,
+      "CCL19": 10,
+      "CCL26": 10,
+      "CD2": 10,
+      "CD3E": 10,
+      "CD3G": 10,
+      "CD4": 10,
+      "CD8A": 10,
+      "CDH5": 10,
+      "CLEC14A": 10,
+      "COL4A1": 10,
+      "COL4A2": 10,
+      "ENG": 10,
+      "ICAM1": 10,
+      "LEPR": 10,
+      "MMRN2": 10,
+      "NFKB2": 10,
+      "PLVAP": 10,
+      "RELB": 10,
+      "SELE": 10,
+      "SELP": 10,
+      "VCAM1": 10
+    },
+    "events": {
+      "ADAMTS4": 887,
+      "ADRA2B": 362,
+      "ALPL": 1011,
+      "CCL19": 11268,
+      "CCL26": 180,
+      "CD2": 2317,
+      "CD3E": 5708,
+      "CD3G": 950,
+      "CD4": 10133,
+      "CD8A": 3187,
+      "CDH5": 6349,
+      "CLEC14A": 7147,
+      "COL4A1": 39809,
+      "COL4A2": 21051,
+      "ENG": 13845,
+      "ICAM1": 5445,
+      "LEPR": 1002,
+      "MMRN2": 4191,
+      "NFKB2": 10133,
+      "PLVAP": 19824,
+      "RELB": 3566,
+      "SELE": 437,
+      "SELP": 2870,
+      "VCAM1": 4051
+    },
+    "feature_count": 9392,
+    "gene_count": 5101,
+    "genes": "9764d5621b3ec5e6d8fd8a67ae855295f3e95b90fc867fef6f94e928bf9e59dc",
+    "types": {
+      "Deprecated Codeword": 3291,
+      "Gene Expression": 5101,
+      "Genomic Control": 21,
+      "Negative Control Codeword": 609,
+      "Negative Control Probe": 40,
+      "Unassigned Codeword": 330
+    }
+  },
+  "clinical_estimate": false,
+  "cohorts": {
+    "all": {
+      "bundle": 98,
+      "cells": 1583006,
+      "donor": 19,
+      "mislabeled_panel": 12,
+      "samples": 108,
+      "slide": 13
+    },
+    "eligible": {
+      "bundle": 41,
+      "cells": 628646,
+      "donor": 15,
+      "mislabeled_panel": 9,
+      "samples": 47,
+      "slide": 9
+    },
+    "primary": {
+      "bundle": 53,
+      "cells": 809243,
+      "donor": 19,
+      "mislabeled_panel": 12,
+      "samples": 60,
+      "slide": 9
+    },
+    "replicate": {
+      "bundle": 16,
+      "cells": 186075,
+      "donor": 4,
+      "mislabeled_panel": 0,
+      "samples": 16,
+      "slide": 2
+    },
+    "selection": {
+      "eligible": 47,
+      "hold": 10,
+      "reuse": 48,
+      "stem": 3
+    },
+    "serial": {
+      "bundle": 14,
+      "cells": 292460,
+      "donor": 2,
+      "mislabeled_panel": 0,
+      "samples": 15,
+      "slide": 2
+    },
+    "validation": {
+      "bundle": 15,
+      "cells": 295228,
+      "donor": 9,
+      "mislabeled_panel": 0,
+      "samples": 17,
+      "slide": 2
+    }
+  },
+  "regions": {
+    "extra": 495168,
+    "genecount": 661590256,
+    "max_error_um": 3.2155493553843715e-13,
+    "mismatches": 0,
+    "missing": 0,
+    "n": 1583006,
+    "n_bec": 125199,
+    "n_t": 154178,
+    "ties": 7
+  },
+  "slide_omissions": {
+    "ADRA2B": {
+      "max": 2.338336292251544,
+      "min": 2.2659025671607216,
+      "min_remaining": 13,
+      "slides": 9
+    },
+    "CCL26": {
+      "max": 2.0247201635021654,
+      "min": 1.786622734282387,
+      "min_remaining": 13,
+      "slides": 9
+    },
+    "LEPR": {
+      "max": -1.6844733448882172,
+      "min": -1.9229231209304662,
+      "min_remaining": 12,
+      "slides": 9
+    },
+    "SELE": {
+      "max": 1.8009117592425337,
+      "min": 1.206217153056268,
+      "min_remaining": 12,
+      "slides": 9
+    },
+    "panel": {
+      "max": 1.0631753500837788,
+      "min": 0.7852245338604046,
+      "min_remaining": 10,
+      "slides": 8
+    }
+  }
+}

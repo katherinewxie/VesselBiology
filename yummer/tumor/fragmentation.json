@@ -1,0 +1,9 @@
+{
+  "id": "yummer-spacing-1",
+  "timing": "Exploratory stress test specified after primary area, count, spatial, RNA and matching results. The resistant section has smaller patches. Ask whether merging nearby fragments erases the count excess.",
+  "rules": ["base", "held", "alternative", "immune"],
+  "regions": ["main", "inner100"],
+  "min_cells": [1, 2, 4],
+  "distance_um": [0, 5, 10, 20, 30, 50],
+  "procedure": "Retain original 2D patches with their unique anchor inside the region and at least the indicated number of source cells before grouping. Group two patches when the shortest Euclidean distance between centers of their 1 µm wall pixels inside that same region is no greater than the specified distance. Count each connected group once, including chains. Use all supported region area as exposure. Count single-patch groups, size of largest group and the largest share of original profiles. Add no wall, infer no biological connection, optimize no radius. An aggressive grouping can join distinct vessels, especially where there are many patches. This diagnostic does not correct for all missed wall or validate a vessel count."
+}

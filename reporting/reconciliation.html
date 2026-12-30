@@ -1,0 +1,156 @@
+<article id="gt-compare" aria-labelledby="xr-title" data-version="@@XR_VERSION@@">
+<div class="xr-inner">
+  <div class="xr-links"><span class="xr-kicker">YUMMER1.7 &nbsp; / &nbsp; Same sections, two analyses</span>@@XR_NAV@@</div>
+  <@@XR_HEADING@@ id="xr-title">Both analyses find about half as much <i>Rhoj</i> RNA in resistant tumor-like cells</@@XR_HEADING@@>
+  <p class="xr-lead">We matched all @@XR_FIRST@@ cells and every count across 5,006 genes. Both methods call <strong>@@XR_NCELLS@@ sensitive (S)</strong> and <strong>@@XR_RCELLS@@ resistant (R)</strong> cells tumor-like. There is one section per label. Agreement tests the cell definitions on the same tissue.</p>
+  <div class="xr-layout">
+    <div>
+      <div class="xr-primary">
+        <span>Both tumor calls &nbsp; · &nbsp; S → R in CPM</span>
+        <div><i>Rhoj</i><b>@@XR_RHOJ@@</b></div>
+        <p>@@XR_R_FOLD@@× in R. The 95% spatial range is @@XR_R_CI@@×.</p>
+        <div><i>Cdc42</i><b>@@XR_CDC42@@</b></div>
+        <p>@@XR_C_FOLD@@× in R, with a spatial range of @@XR_C_CI@@×. <i>Cdc42ep4</i> and <i>Pak1</i> rise to @@XR_EFFECT@@× and @@XR_PAK@@×. RNA abundance cannot establish GTPase activity.</p>
+        <div><i>Rhoq</i><b>No probe</b></div>
+        <p>The panel omits <i>Rhoq</i> (TC10) in all 15 sections. Its single-cell measurements come from separate cohorts.</p>
+      </div>
+      <p class="xr-note">The workbook gives response labels for YUMMER and leaves the agent unspecified. The ARN22089 labels on YUMM1.7, B16 and skin sections cannot establish what the YUMMER animals received.</p>
+    </div>
+    <figure class="xr-figure" id="xr-expression">
+      <h4>How the denominator changes the estimate</h4>
+      <div class="xr-controls">
+        <label>RNA<select id="xr-gene" aria-controls="xr-plot"></select></label>
+        <label>Cells<select id="xr-view" aria-controls="xr-plot"><option value="0">Tissue to tumor</option><option value="1">Cell selection</option><option value="2">Other lineages</option></select></label>
+        <label>Units<select id="xr-units" aria-controls="xr-plot"><option value="1">Per million</option><option value="100">Per 10,000</option></select></label>
+      </div>
+      <div class="xr-key"><span>● &nbsp;Sensitive</span><span>◆ &nbsp;Resistant</span></div>
+      <div id="xr-plot" role="group" aria-label="RNA concentrations by tissue and cell definition"></div>
+      <figcaption id="xr-readout" aria-live="polite"></figcaption>
+      <details><summary>See the counts behind this view</summary><div id="xr-current"></div></details>
+    </figure>
+  </div>
+  <div class="xr-band">
+    <div>
+      <h4>Cell labels explain the small numerical difference</h4>
+      <p>The 15-section analysis assigns tumor profiles across all tissue with at least 50 transcripts per cell. It gives <strong>@@XR_PROFILE@@ CPM</strong> for <i>Rhoj</i>. The earlier analysis uses exclusive markers inside a fixed tumor-rich region and gives <strong>@@XR_GATE@@ CPM</strong>. Neither rule uses the two target genes as lineage markers.</p>
+      <p>Both results use total selected gene transcripts as the denominator. Divide CPM by 100 for molecules per 10,000. A small fraction of marker calls fall below 50 transcripts.</p>
+    </div>
+    <div>
+      <h4>Unassigned and surrounding RNA dilute the contrast</h4>
+      <p>Across all high-quality molecules, the <i>Rhoj</i> ratio R/S is @@XR_WHOLE@@×. Restricting counts to assigned cells gives @@XR_ASSIGNED@@×, then @@XR_REGION@@× inside the tumor-rich region. <strong>@@XR_P_S@@ of S and @@XR_P_R@@ of R</strong> <i>Rhoj</i> molecules lack cell assignments.</p>
+      <p>R has @@XR_OMITTED@@ assigned <i>Rhoj</i> molecules outside the tumor-rich mask. The earlier tissue analysis reports @@XR_SUPPORTED@@, counting only the subset that meets its tissue support rule.</p>
+    </div>
+  </div>
+  <h4>How much of the difference disappears in a whole-section average?</h4>
+  <p>With each section’s entire Q20 RNA as the denominator, <i>Rhoj</i> assigned inside the tumor-rich region contributes <strong>@@XR_PORTION_IN@@ CPM</strong> to the R minus S change. Cells outside contribute <strong>@@XR_PORTION_OUT@@</strong> and molecules without a cell assignment contribute <strong>@@XR_PORTION_NONE@@</strong>. Together they offset <strong>@@XR_OFFSET@@</strong> of the decrease, leaving <strong>@@XR_PORTION_ALL@@ CPM</strong> overall. This arithmetic combines sampled tissue area and local expression. It cannot locate the cellular source of unassigned molecules.</p>
+  <details id="xr-cells"><summary>Check the RNA totals, cell overlap, detection at equal depth and spatial uncertainty</summary>
+    <p>The <a href="#xr-expression">RNA and units selectors</a> also update this table. Each pool contributes its target count divided by all Q20 gene transcripts in that section. Other cells inside the mask include any cells outside the joint tumor call. The outside row covers all cell centers outside the mask, including those outside the supported tissue boundary.</p>
+    <div id="xr-balance"></div>
+    <p>The marker definition always includes the region restriction. The first two rows use the original cell definitions. The next two use the same mask and minimum depth for both. “Both / either” measures overlap among called cells. Neither method provides ground truth.</p>
+    @@XR_MATCH@@
+    <h4 id="xr-fixed">Does unequal RNA depth explain the detection gap?</h4>
+    <p>We asked how often each whole-section tumor profile would contain at least one target if we sampled just 50 of its assigned transcripts. From sensitive to resistant tissue, the expected detection rate drops by @@XR_D_RHOJ@@ percentage points for <i>Rhoj</i> and @@XR_D_CDC42@@ for <i>Cdc42</i>.</p>
+    @@XR_DETECTION@@
+    <p>The observed fractions count positive cells at their original depths. For the columns labeled “At 50” we average each cell’s probability of a hit in 50 draws without replacement. A cell with <i>k</i> target molecules out of <i>n</i> has probability 1 − C(<i>n</i> − <i>k</i>, 50) / C(<i>n</i>, 50), where C counts combinations. We checked all <code>det50</code> values against exact counts, including exact zeros. The calculation holds sampling depth fixed. It cannot correct for RNA lost before capture.</p>
+    <p>We sampled occupied 800 µm squares with replacement 5,000 times within each section, using the 2.5th and 97.5th percentiles of the R/S RNA ratio. The shared set occupies 24 S and 18 R squares. All 5,000 ratios are defined for both main genes there. For sparse targets the range uses only draws with a positive S rate and a defined R rate. Inspect the usable draws in the counts table. Dropping one square at a time checks influence. These are ranges within the observed tissue. Animal variation and systematic segmentation errors remain unknown.</p>
+    <p>Q20 means gene molecules with quality score ≥20. The whole-section profile uses a multinomial reference and retains calls with posterior ≥0.9. Ambiguous cells stay in the “at least 50” total. A population is “shared” when both methods identify the same cell by its barcode. The tally also verifies centroid coordinates, panel order and assigned counts against the native recount. No identifiers are embedded.</p>
+  </details>
+
+  <div class="xr-rule" id="xr-origin"><span class="xr-kicker">Local source &nbsp; / &nbsp; What persists on the same cells</span>
+    <h4>Most resistant fibroblast <i>Rhoj</i> lies outside the tumor-rich region</h4>
+    <p>In R, tumor and fibroblast profiles contribute <strong>@@XR_MASS_T@@ and @@XR_MASS_F@@</strong> of <i>Rhoj</i> in cells with at least 50 transcripts. Inside the fixed region, the marker rule attributes @@XR_MASS_G@@ to tumor-like cells and @@XR_MASS_E@@ to endothelium. A high endothelial concentration can coexist with a small share of total RNA.</p>
+    <div class="xr-three">
+      <div><span>Fibroblast profiles · whole</span><b>@@XR_FB@@</b><p>CPM, S to R &nbsp;·&nbsp; @@XR_FB_FULL@@×</p></div>
+      <div><span>Same rule · tumor-rich region</span><b>@@XR_FB_REGION@@</b><p>CPM &nbsp;·&nbsp; @@XR_FB_IN@@× (95% @@XR_FB_RANGE@@)</p></div>
+      <div><span>Outside the region in R</span><b>@@XR_FB_PCT@@</b><p>@@XR_FB_OUT@@ of @@XR_FB_MASS@@ fibroblast <i>Rhoj</i> molecules</p></div>
+    </div>
+    <p>Within the region, the broader stromal marker group gives @@XR_FB_GATE@@ CPM. Requiring both labels gives @@XR_FB_BOTH@@ CPM. The local direction depends on the cells retained. The stronger whole-section increase reflects the sampled surrounding tissue. S has no qualifying fibroblast profiles outside the mask.</p>
+    <h4>The tumor difference persists within each named state</h4>
+    <p>On the shared cells, <i>Rhoj</i> is lower in all five comparable marker states and in the residual group. In a symmetric decomposition, the within-state component is <strong>@@XR_WITHIN@@ CPM</strong>. The shift in the proportion of RNA from each state contributes <strong>@@XR_MIX@@ CPM</strong>, giving @@XR_TOTAL@@ CPM overall. Over half the RNA in each section comes from cells without a comparable named state. Finer mixtures could still matter.</p>
+    <details><summary>Separate tumor-state abundance from expression within states</summary>
+      <p>For all tumor-profile calls the corresponding terms are @@XR_PROFILE_WITHIN@@, @@XR_PROFILE_MIX@@ and @@XR_PROFILE_TOTAL@@ CPM. A state needs 40 cells and 5,000 transcripts in each section. The residual includes rare, one-sided and unassigned states. Profiles and states are RNA-based estimates.</p>
+      <p class="xr-formula">ΔCPM = Σ [ (w<sub>R</sub> + w<sub>S</sub>)(r<sub>R</sub> − r<sub>S</sub>) + (w<sub>R</sub> − w<sub>S</sub>)(r<sub>R</sub> + r<sub>S</sub>) ] / 2</p>
+      <p>Each state has a concentration <i>r</i> and a fraction <i>w</i> of tumor RNA. The first term holds the state mixture fixed at its midpoint. The second holds concentrations fixed. Rounded rows can differ slightly from their totals.</p>
+      @@XR_STATE@@
+    </details>
+    <details><summary>Why vessel distances give different answers</summary>
+      <p>In R, the near / far <i>Rhoj</i> ratio on shared tumor calls is @@XR_WALL@@× for predicted blood walls and @@XR_CENTER@@× for endothelial profile centers. A cell near a center can have a different distance to a predicted wall. Changing the reference selects different cells for the comparison. A predicted wall or cell center alone cannot establish anatomical vessel identity or flow.</p>
+      @@XR_LANDMARKS@@
+      <p>Near means ≤25 µm. Far means &gt;50 to 100 µm. We matched within 200 µm squares, 150-transcript bands of background RNA and cell-area bands. Strata with <i>a</i> near and <i>b</i> far cells receive mass <i>ab</i> / (<i>a</i> + <i>b</i>) per arm. Spatial draws hold these weights fixed. EC means endothelial cell. The 15-section distance plot separately uses unweighted bands from 0 to ≥200 µm.</p>
+      <p>The original centroid sensitivity also removes cells with vascular evidence. The downloadable table repeats the comparison after that exclusion. The unstratified <i>Cdc42</i> result does not imply uniform expression. Among shared tumor calls more than 50 µm from any predicted wall, R/S is @@XR_DISTAL@@×, with different tissue support in the two sections.</p>
+    </details>
+  </div>
+
+  <div class="xr-rule" id="xr-programs">
+    <span class="xr-kicker">RNA programs &nbsp; / &nbsp; Interpreting apparent conflicts</span>
+    <h4>Two other tumor markers move in opposite directions</h4>
+    <p>Among cells both analyses call tumor-like, <i>Foxc2</i> falls to @@XR_FOXC2@@× in R, similar to <i>Rhoj</i>. The rise in <i>Igf2bp1</i> also persists, with @@XR_IGF@@ CPM (@@XR_IGF_N@@ molecules). Leaving out one 800 µm square at a time gives @@XR_IGF_OMIT@@×. The low sensitive baseline magnifies that ratio. These group averages cannot show whether the changes occur in the same cells.</p>
+    <h4>Division and interferon RNA rise while the mTOR result depends on gene choice</h4>
+    <p>Among shared tumor calls, division markers rise to <strong>@@XR_DIV@@×</strong> and the original interferon set to <strong>@@XR_IFN@@×</strong> in R. The custom 16-gene mTORC1/S6 score falls to @@XR_SIXTEEN@@×, the Hallmark mTORC1 set to @@XR_HALL@@× and the Reactome mTORC1 set is @@XR_REACT@@×. <i>Mtor, Rptor</i> and <i>Akt1</i> RNA each rise. These data leave mTORC1 activity and S6 phosphorylation unresolved.</p>
+    <details><summary>Inspect gene sets, overlapping genes and statistical corrections</summary>
+      <p><i>Ddit4, Trib3, Hk2</i> and <i>Ldha</i> also occur in the hypoxic / glycolytic state markers. Those four genes account for @@XR_MIXED@@ of the custom score’s CPM decline. The other twelve together give @@XR_OTHER@@×. The panel covers 25 RHOJ cycle genes and 51 CDC42 cycle genes with 21 in common. Shared genes limit independent interpretation.</p>
+      @@XR_PROGRAMS@@
+      <p>These are exact sums of panel counts per total gene RNA. The original module screen adds half a count to each sum. Human Reactome symbols are matched by case to mouse symbols. The ratios are descriptive. Downstream protein measurements and more mice would be needed to test the proposed signaling changes.</p>
+      <p>The archived analysis sorted scaled values during Benjamini–Hochberg adjustment. That yielded @@XR_BAD_N@@ of @@XR_OLD_N@@ contrast values and @@XR_BAD_A@@ of @@XR_OLD_A@@ association values above one. Sorting by raw tail probability and applying reverse cumulative minima fixes the bounds. That correction alone changes no archived calls at 5%.</p>
+      <p>The revised gene-set comparison uses 400 abundance-matched sets of distinct genes per module, excluding both targets. Positive versus negative cell comparisons also remove the tested gene from depth and background. @@XR_NEW_A@@ of @@XR_OLD_A@@ association rows retain support. Within each complete screen the smallest adjusted empirical tail is <strong>@@XR_MIN_N@@</strong> for contrasts and <strong>@@XR_MIN_A@@</strong> for associations. Neither clears 0.05. Resolution is limited to steps of 1/401 before adjustment. These benchmarks describe gene sets in fixed sections and provide no animal-level test.</p>
+    </details>
+    <h4>Neighborhoods and individual cells tell different parts of the hypoxia story</h4>
+    <p>The association of <i>Rhoj</i> with eight metabolic genes across 200 µm neighborhoods changes from negative to positive (S and R rank correlations <strong>@@XR_SPLIT@@</strong>). Using 93 Hallmark genes outside that list gives <strong>@@XR_NOOVER@@</strong>. In individual resistant cells, the association is small and changes sign between the two gene lists. Local co-occurrence alone cannot show regulation or oxygen tension.</p>
+    <details><summary>Compare expression within cells and correlations across separate cells</summary>
+      @@XR_SCALE@@
+      <p>Within each section we compare the RNA share in cells with detectable <i>Rhoj</i> to those without it. We exclude <i>Rhoj</i> from total depth, use matched depth bands and weight log₂ ratios by the smaller RNA total in each band. A half count stabilizes the numerator. Each side must have more than 20,000 background transcripts in the band.</p>
+      <p>For spatial correlations, randomly split tumor calls into halves within the section. Keep fields with ≥10 cells per half. Rank one half’s <i>Rhoj</i> concentrations against the other half’s gene-set concentrations and average the two directions. The interval resamples 800 µm blocks. This check separates spatial organization from same-cell detection. It reuses tissue and remains exploratory.</p>
+    </details>
+  </div>
+
+  <div class="xr-rule" id="xr-skin">
+    <span class="xr-kicker">Two skin datasets &nbsp; / &nbsp; How the gene panel matters</span>
+    <h4><i>Rhoj</i> is consistently higher in fibroblasts. The <i>Cdc42</i> comparison changes with normalization.</h4>
+    <div class="xr-layout">
+      <div>
+        <p>The supplied single-cell file matches <strong>16 10x libraries from five mouse studies</strong>, totaling 107,778 cells in eight sample groups. It provides no matched Parse comparison for the tumors. Eight separate experimental skin sections on the Xenium run include four usable for a low-count comparison.</p>
+        <p>In 13 atlas libraries with enough cells of both types, <i>Cdc42</i> RNA is higher in fibroblasts in 8 using 13,781 common atlas genes. Keep every cell and target count, then divide by RNA from the 3,621 genes shared with Xenium. <strong>None of 13</strong> now show the same ordering. The shared genes capture a median @@XR_FIBF@@ of common fibroblast RNA and @@XR_EPIF@@ of epidermal RNA.</p>
+        <p>Removing <i>Col1a1</i> and <i>Col1a2</i> only from the denominator brings the atlas tally back to 8. The four Xenium sections keep the same direction. The selected genes can change a comparison independently of biology. The two tissue collections differ in sampling, assay and cell labels.</p>
+        <p class="xr-note">For <i>Rhoj</i>, fibroblast RNA exceeds epidermal RNA in all 13 atlas libraries and all four eligible sections with either denominator. <i>Rhoq</i> shows the same ordering in all 13 libraries. Its spatial localization remains unmeasured.</p>
+      </div>
+      <figure class="xr-figure" id="xr-skinfigure">
+        <h4>Compare cell types within each sample</h4>
+        <div class="xr-controls">
+          <label>RNA<select id="xr-target" aria-controls="xr-skinplot"><option>Cdc42</option><option>Rhoj</option><option>Rhoq</option></select></label>
+          <label>Denominator<select id="xr-base" aria-controls="xr-skinplot"><option value="cpm">Source gene sets</option><option value="shared_cpm">3,621 shared genes</option><option value="without_pair_cpm">Shared, omit two collagens</option></select></label>
+        </div>
+        <div class="xr-key"><span>● &nbsp;Fibroblast</span><span>◆ &nbsp;Epidermal</span></div>
+        <div id="xr-skinplot" role="group" aria-label="Fibroblast and epidermal RNA in separate libraries and skin sections"></div>
+        <figcaption id="xr-skininfo" aria-live="polite"></figcaption>
+        <details><summary>See each library and section</summary><div id="xr-skindata"></div></details>
+      </figure>
+    </div>
+    <details><summary>Check the denominator, library coverage and controls</summary>
+      @@XR_SKIN@@
+      <p>Eligibility for this post hoc check requires ≥40 cells and ≥5,000 shared transcripts in each class. Day 12 and the two day 18 pools have at most three epidermal cells each. Four tier C skin sections are retained for quality checks only. Multiple libraries can come from a single study or pooled mice. The tallies describe units and carry no independence assumption.</p>
+      <p>The source denominators are 13,781 genes retained across atlas batches and 5,006 Xenium targets. The atlas uses integer counts, with spliced counts for the P20 study. The Xenium comparison includes only cells with ≥50 total panel transcripts. A missing probe is distinct from zero detected molecules.</p>
+      <p>Among 1,000 alternative 3,621-gene denominators matched by decile of pooled atlas abundance, @@XR_DRAWS@@ also made fibroblast <i>Cdc42</i> lower or equal in all 13 libraries. Each draw retained <i>Cdc42</i> and <i>Rhoj</i> and sampled other genes without replacement. This diagnostic changes gene coverage only. It cannot reconstruct spatial chemistry or establish why the sections differ.</p>
+    </details>
+  </div>
+
+  <div id="xr-evidence" class="xr-rule">
+    <span class="xr-kicker">Evidence &nbsp; / &nbsp; Reproduction</span>
+    <h4>What to test in new tumors</h4>
+    <p>Prioritize the lower <i>Rhoj</i> concentration within comparable melanoma states, alongside higher division and interferon RNA. Confirm mouse identity, treatment, tumor growth and timing. Compare independent tumors using histology-defined compartments, matched sampling of surrounding stroma and an orthogonal RNA assay. Measure protein activity separately before inferring a pathway mechanism.</p>
+    <div class="xr-controls">
+      <label>Offline data · @@XR_FILES@@ tables<select id="xr-file"></select></label>
+      <a id="xr-save" href="#xr-evidence" download>Save table</a>
+    </div>
+    <p class="xr-small" id="xr-rows" aria-live="polite"></p>
+    <details><summary>Recovered worktree, corrections and analysis code</summary>
+      <p>We recovered the 15-section study from Git commit <code>@@XR_WORKTREE@@</code> and reproduced its 17 tables and HTML byte for byte on an Intel AVX-512 node. Its two older mouse pages predate the GTPase study. The merge <code>@@XR_MERGE@@</code> retained the newer focused and investigator reports from <code>@@XR_FOCUSED@@</code>. This comparison brings both analyses together using run <code>@@XR_RUN@@</code>.</p>
+      <p>On an AMD EPYC node the earlier code picked different expression-matched reference genes in 11 of 52 contrasts. Reference statistics differed in seven B16 or skin rows. Stable tie ordering left one difference of 0.000001 in the reference spread. The revised analysis uses higher precision and excludes the test gene explicitly. Its full contrast table matched byte for byte on both CPUs. The original YUMMER results and target counts agreed throughout.</p>
+      <p>The revised 15-section analysis retains the original section counts and module abundance contrasts. It checks feature order, corrects multiple testing and intervals for states within a parent group, includes opposite-direction observations and separates low-support skin data. The embedded tables give exact numerators and denominators. Computed concentrations use unrounded counts. Original code and releases remain in Git.</p>
+      <div class="xr-sources">@@XR_SOURCE@@</div>
+      <p class="xr-small">For authorized review. Code links require the checkout or its loopback viewer. The figures, controls and tables work from this file alone.</p>
+    </details>
+    <div class="xr-links"><a href="#gt-compare">Back to comparison ↑</a>@@XR_NAV@@</div>
+  </div>
+  <script type="application/json" id="xr-data">@@XR_DATA@@</script>
+</div>
+</article>

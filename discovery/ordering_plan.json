@@ -1,0 +1,24 @@
+{
+  "scope": "Post hoc refinements of the first two radial findings after the 18 comparisons. All results descriptive, no further significance tests. Keep all four contrasts and report disagreements with the added donors.",
+  "question": "Within the same reconstructed profile neighborhood, which cell centroids are typically closer? Are these ordered layers or broad, overlapping zones? How much of the CCL19 detection gradient comes from the F3-labeled subset?",
+  "contrasts": [
+    "T versus macrophage",
+    "F3 versus other fibroblast",
+    "CCL19-positive versus negative RNA-defined fibroblast",
+    "T versus F3"
+  ],
+  "estimand": "For distances (0,40] µm to the nearest exterior A, estimate the probability a cell from the first population is closer to their shared profile than one from the second, half credit for ties. Weight each profile by n1 n0 / (n1 + n0), require section weight at least 5, average sections within donor and then donors. Report the mean distance difference in µm on the same support, number of contributing profiles, cells and donors, and descriptive 95% donor bootstrap intervals. Conditioning on co-presence is part of this estimand.",
+  "checks": [
+    "Truncate at 20 or 80 µm",
+    "Exclude first 5 µm",
+    "Additionally match 1 µm bins of equivalent circular cell radius to detect size dependence",
+    "Match RNA yield bins excluding CCL19",
+    "Weight shared profiles equally",
+    "B or C archived exteriors",
+    "Extra atlas donors, same nearest endothelial centroid with a 45 µm cutoff, sensitivity 25 or 85 µm, no CCL19 assignment"
+  ],
+  "decomposition": "Split the matched near-minus-far CCL19-positive percentage point difference in atlas fibroblasts into F3-labeled positive and other positive contributions on identical denominators, compare the original RNA-only denominator and concordant definitions, with and without RNA bin matching. F3 label may depend directly on CCL19 or proximity. Never interpret the decomposition as mediation or independent marker confirmation.",
+  "threshold": 5,
+  "bootstrap": 20000,
+  "seed": 583492
+}

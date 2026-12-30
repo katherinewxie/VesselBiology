@@ -1,0 +1,7 @@
+# Source from the project root, in a CPU allocation.
+source scripts/env.sh
+export PYTHONPATH="$PWD:$PYTHONPATH"
+export OMP_NUM_THREADS=1 ARROW_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+export PYTHONDONTWRITEBYTECODE=1
+export XENIUM_DATA="${XENIUM_DATA:-${YUMMER_ROOT:-/data/homezvol0/xhx/crsp/data/20260916__213735__20260916_0926X-02_GaneA}}"
+umask 077

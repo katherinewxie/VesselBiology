@@ -1,0 +1,291 @@
+{
+  "atlas_counts": {
+    "blood": 21028,
+    "dendritic": 15144,
+    "fibroblast": 46405,
+    "immune": 54466,
+    "macrophage": 9499,
+    "mast": 3239,
+    "myeloid": 24712,
+    "pericyte": 19461,
+    "t_cell": 25827
+  },
+  "atlas_matched": 278510,
+  "atlas_unmatched": 66186,
+  "ccl19": {
+    "assigned_q20": 46959,
+    "by_atlas_group": {
+      "blood_endothelial": {
+        "at_least_two": 280,
+        "ccl19_q20": 1646,
+        "cells": 21028,
+        "positive": 928,
+        "positive_rna_fibroblast": 44,
+        "q20": 6575560,
+        "rna_fibroblast": 435
+      },
+      "dendritic": {
+        "at_least_two": 1215,
+        "ccl19_q20": 9179,
+        "cells": 15144,
+        "positive": 2266,
+        "positive_rna_fibroblast": 558,
+        "q20": 5229601,
+        "rna_fibroblast": 1894
+      },
+      "fibroblast": {
+        "at_least_two": 1400,
+        "ccl19_q20": 9710,
+        "cells": 46405,
+        "positive": 2674,
+        "positive_rna_fibroblast": 1429,
+        "q20": 8592631,
+        "rna_fibroblast": 23088
+      },
+      "keratinocyte": {
+        "at_least_two": 768,
+        "ccl19_q20": 6105,
+        "cells": 107575,
+        "positive": 2485,
+        "positive_rna_fibroblast": 57,
+        "q20": 57909513,
+        "rna_fibroblast": 653
+      },
+      "macrophage": {
+        "at_least_two": 213,
+        "ccl19_q20": 1159,
+        "cells": 9499,
+        "positive": 549,
+        "positive_rna_fibroblast": 90,
+        "q20": 1747544,
+        "rna_fibroblast": 673
+      },
+      "other_immune": {
+        "at_least_two": 87,
+        "ccl19_q20": 464,
+        "cells": 3996,
+        "positive": 222,
+        "positive_rna_fibroblast": 47,
+        "q20": 750963,
+        "rna_fibroblast": 302
+      },
+      "other_matched": {
+        "at_least_two": 57,
+        "ccl19_q20": 448,
+        "cells": 23294,
+        "positive": 257,
+        "positive_rna_fibroblast": 18,
+        "q20": 14419611,
+        "rna_fibroblast": 1685
+      },
+      "pericyte": {
+        "at_least_two": 752,
+        "ccl19_q20": 4832,
+        "cells": 19461,
+        "positive": 1700,
+        "positive_rna_fibroblast": 214,
+        "q20": 4708120,
+        "rna_fibroblast": 1425
+      },
+      "smooth_muscle": {
+        "at_least_two": 2,
+        "ccl19_q20": 26,
+        "cells": 6281,
+        "positive": 22,
+        "positive_rna_fibroblast": 0,
+        "q20": 1941869,
+        "rna_fibroblast": 152
+      },
+      "t_cell": {
+        "at_least_two": 2179,
+        "ccl19_q20": 13145,
+        "cells": 25827,
+        "positive": 4213,
+        "positive_rna_fibroblast": 185,
+        "q20": 5569346,
+        "rna_fibroblast": 721
+      },
+      "unmatched": {
+        "at_least_two": 9,
+        "ccl19_q20": 245,
+        "cells": 66186,
+        "positive": 236,
+        "positive_rna_fibroblast": 1,
+        "q20": 785957,
+        "rna_fibroblast": 228
+      }
+    },
+    "in_atlas_fibroblasts": 2674,
+    "in_rna_fibroblasts": 2643,
+    "positive_cells": 15552
+  },
+  "cells": 344696,
+  "correspondence": {
+    "rna_fibroblast": {
+      "atlas_fraction_of_gate": 0.7441021013278329,
+      "atlas_matched": 46405,
+      "atlas_target": "fibroblast",
+      "both": 23088,
+      "by_section": {
+        "atlas_fraction_of_gate": {
+          "defined": 20,
+          "max": 0.8671065032987747,
+          "median": 0.7624145717597218,
+          "min": 0.6683013820775747
+        },
+        "gate_fraction_of_atlas": {
+          "defined": 20,
+          "max": 0.6224928366762178,
+          "median": 0.5274300554472968,
+          "min": 0.3082191780821918
+        }
+      },
+      "gate": "rna_fibroblast",
+      "gate_all": 31256,
+      "gate_fraction_of_atlas": 0.4975325934705312,
+      "gate_matched": 31028,
+      "gate_unmatched": 228,
+      "matched_cells": 278510
+    },
+    "rna_t": {
+      "atlas_fraction_of_gate": 0.8707560378018901,
+      "atlas_matched": 25827,
+      "atlas_target": "t_cell",
+      "both": 9951,
+      "by_section": {
+        "atlas_fraction_of_gate": {
+          "defined": 20,
+          "max": 0.94,
+          "median": 0.8762321224176826,
+          "min": 0.7338709677419355
+        },
+        "gate_fraction_of_atlas": {
+          "defined": 20,
+          "max": 0.5891616489115331,
+          "median": 0.3609878962932398,
+          "min": 0.1156289707750953
+        }
+      },
+      "gate": "rna_t",
+      "gate_all": 11431,
+      "gate_fraction_of_atlas": 0.3852944592867929,
+      "gate_matched": 11428,
+      "gate_unmatched": 3,
+      "matched_cells": 278510
+    }
+  },
+  "digest": "814e4406f0b82c1ee2c704a357fc28c2087f10c820e304a79e63abb3482b3b92",
+  "donors": 8,
+  "evidence": "Exploratory cell labels. Atlas and RNA rules reuse the same assay.",
+  "genes": [
+    "CD3E",
+    "CD3G",
+    "CD2",
+    "CD5",
+    "CD7",
+    "CD247",
+    "PDGFRA",
+    "DPT",
+    "PI16",
+    "COL5A1",
+    "COL5A2",
+    "CDH11",
+    "CCL19",
+    "CXCL12",
+    "CCL17",
+    "CCR7",
+    "CCL22",
+    "CXCL9",
+    "CXCL10",
+    "CD4",
+    "CD8A",
+    "CD8B",
+    "FOXP3",
+    "CD1C",
+    "CLEC10A",
+    "LAMP3",
+    "MMP12",
+    "CMA1",
+    "KIT",
+    "MS4A2",
+    "CD68",
+    "CD163",
+    "CCL14",
+    "SELE",
+    "SELP",
+    "VCAM1",
+    "ICAM1",
+    "APLN"
+  ],
+  "input_count": 133,
+  "input_manifest_sha256": "e7bdff9c645df92a1dd1668a0e8d5b7937b89ff5cee3330da27aca14f790a84f",
+  "match_by_section": {
+    "defined": 20,
+    "max": 0.9390379746835443,
+    "median": 0.836615582010316,
+    "min": 0.6133367629091376
+  },
+  "match_fraction": 0.8079873279643512,
+  "max_region_error_um": 3.2155493553843715e-13,
+  "panel": "hAtlas_v1.1",
+  "private_output_manifest_sha256": "0396ae64d5eebc7a6940bd33d1d31ace1ba2a4bce7e4e4896c51b85f5a082802",
+  "q20": 108230715,
+  "raw_assigned_q20": 108252082,
+  "raw_region_cells": 346264,
+  "raw_region_links": 278586,
+  "raw_unassigned_q20": 12983587,
+  "regions": 14,
+  "rules": {
+    "rna_fibroblast": {
+      "core": [
+        "PDGFRA",
+        "DPT",
+        "PI16"
+      ],
+      "exclude_any": [
+        "CD3E",
+        "CD3G"
+      ],
+      "min_core_q20": 1,
+      "min_distinct_panel_genes": 2,
+      "panel": [
+        "PDGFRA",
+        "DPT",
+        "PI16",
+        "COL5A1",
+        "COL5A2",
+        "CDH11"
+      ]
+    },
+    "rna_t": {
+      "core": [
+        "CD3E",
+        "CD3G"
+      ],
+      "min_core_q20": 1,
+      "min_panel_q20": 2,
+      "panel": [
+        "CD3E",
+        "CD3G",
+        "CD2",
+        "CD5",
+        "CD7",
+        "CD247"
+      ]
+    }
+  },
+  "schema": "arborst.discovery.labels.v1",
+  "scope": "All archived method A test input rows before any spatial restriction",
+  "sections": 20,
+  "source": "CellAtlas.io lvl5_annotation plus assigned Xenium Q20 gene transcripts",
+  "sources": {
+    "discovery/label_audit.py": "d5659c0ead3ed654db8febe1cf6c8059d3ef475885744061f65f79c96e6d8292",
+    "discovery/labels.py": "deefb5c24393eaabef0d31356f5d69ee2ed8da87732982a1f568264fd47a974f",
+    "refinement/records.py": "9f141143fe8ea668c29be0f0938b014af17e452801e4278efcef6b1bb12192d6",
+    "src/arborst/common.py": "ef96ed2f6981dad81764864cbf5e75f5d677b3dfc8de6b34ce61025f2000a443",
+    "src/arborst/crosswalk.py": "ac3f91e61d26c470063d1faa7645a90410ad6ef53458dbf97349dd655831c0c0",
+    "visual_review/extract.py": "287e0f7ee87e69c3f5087d51a56c6aafa11faf0845e879c6827861887f9cd1ea"
+  },
+  "status": "verified",
+  "subset": "Validation_dataset"
+}

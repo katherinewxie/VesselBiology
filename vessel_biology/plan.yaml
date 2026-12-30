@@ -1,0 +1,18 @@
+# Fixed before any atlas vessel was mapped. See PLAN.md. Changes go in a dated amendment.
+arc_um: 25                # target arc length on the outer contour
+near_um: 15               # a cell belongs to an arc if its center is outside the outline and this close
+far_um: 60
+min_arcs: 4               # vessels with a contour of about 100 um or more
+min_vessel_um2: 40
+min_n: 30                 # transcripts of a T cell or partner cell
+min_t_cells: 20           # T cells on informative vessels a donor needs
+min_wall_um: 5000         # contour a donor and state needs for a density
+venular: [VE3_Ven, "VE3_Ven_APLN+"]
+partners: [Mac, DC, F3, Mast, Pericyte]
+primary: {Q1: "Mac, log2_cells, all states of a donor pooled", Q2: "slope of T cells per um on log2 width", Q3: "T cells per um of wall, clear past-lesional against never-lesional", Q4: "slope of resident share per 10 um"}
+genes:
+  resident: [ITGAE, CXCR6, ZNF683, ITGA1]
+  recirculating: [CCR7, SELL, TCF7, LEF1]
+  spill_limit: 0.25       # dropped if endothelial or mural rate exceeds this share of the T cell rate
+states: {clear: [PastL, NL_res, W8], never: [Never], inflamed: [L, Relapse], nonlesional: [NL], treated: [W12]}
+seed: 23917

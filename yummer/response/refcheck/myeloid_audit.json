@@ -1,0 +1,11 @@
+{
+  "id": "yummer-response-refcheck-myeloid-audit-v1",
+  "timing": "Post hoc after learning that Samhd1 is a large share of the monocyte-associated marker counts and that the two sections differ in IFN response. Samhd1 can be induced in murine macrophages (https://pubmed.ncbi.nlm.nih.gov/32270872/).",
+  "target": "Recalculate the two-program RNA balance L divided by Q with attention to capture, IFN-associated changes, ambiguous cells and within-tissue heterogeneity.",
+  "metric": "Use pooled L- and Q-associated counts per 10,000 genic molecules, their ratio and the R/S ratio of ratios. Remove each gene once. Test all markers and without Samhd1. Evaluate same-marker patterns in sections of other lineages. The programs need not identify unique cells.",
+  "common_support": "Within the exclusive myeloid gate, compare bins of assigned genic counts (<200, 200-399, 400-599, 600-799, 800-999, 1000+) and IFN module RNA per 10,000 (0, >0 to <25, 25 to <75, >=75). Keep strata with at least 10 cells from each section. Pool RNA by stratum, average rates in each sample with the same harmonic cell-count weights. Repeat without IFN bins and on the guard and dual assignments. IFN conditioning may remove biology.",
+  "spatial": "Drop one 400, 800 or 1200 micrometre square in one section at a time and repeat across four origins shifted by half-width along each coordinate. Ranges describe position dependence conditional on both observed masks.",
+  "specificity": "Check Ccr2-positive versus negative and Mmp12-positive versus negative cell means of each program per 10,000 within 200 micrometre fields and broad depth bins. Repeat without Samhd1 and check non-myeloid groups separately. The opposing program ratio cannot establish monocyte flux, lineage, expression of unmeasured genes or mechanism.",
+  "block_um": [400,800,1200],
+  "minimum": 10
+}

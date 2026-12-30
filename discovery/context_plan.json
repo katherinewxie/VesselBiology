@@ -1,0 +1,8 @@
+{
+  "scope": "Single descriptive heterogeneity check prompted by the 150 µm sensitivity in the primary exploration and the literature on superficial immune niches. Do not conduct new significance tests. The epithelial proxy can include appendages and cannot identify histologic skin depth.",
+  "endpoint": "Near-minus-far F3 fraction among atlas fibroblasts. RNA-defined fibroblasts with CCL19 as a second measurement check. Near wall is 0–20 µm and comparison band is 40–80 µm.",
+  "interaction": "Subtract the effect adjacent to epithelial mask from the effect in more remote tissue, within the same section. Adjacent requires epithelial distance >20 and <150 µm. Remote requires finite distance >=150 µm. Match within original connected tissue, 250 µm blocks and epithelial distance bins on each side, minimum summed overlap weight 5 per side. Equal eligible sections within person, then equal people. Resample whole donors jointly for descriptive intervals.",
+  "variations": "Change threshold to 100 or 200 µm, reduce overlap requirement to 1, control RNA capture, use alternate B or C contours. Include zeros and both cell groups per mm² of unadjusted eligible tissue in the base sample to help distinguish changing numbers from changing shares. Repeat F3 in the nine additional atlas donors using matched centroids as a separate check.",
+  "seed": 583492,
+  "bootstrap": 20000
+}

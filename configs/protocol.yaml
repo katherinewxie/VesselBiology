@@ -1,0 +1,216 @@
+id: ArborST-I-v1
+date_utc: '2026-12-19'
+scope: Steele, separate two-dimensional sections. Measurement development only.
+primary: blood_wall
+label_order: [blood_wall, blood_lumen, lymphatic_wall, lymphatic_lumen]
+reference:
+  training: protein-v1
+  independent: two blinded readers on a stratified subset, adjudication of disagreements, no predictions or transferred cells
+  current_evidence: proxy_only
+  independent_need: A complete provenance ledger, verified negative calls and the required paired readings must precede independent scoring.
+  known_codes: {unknown: -1, negative: 0, positive: 1}
+  unknown: exclude from both loss terms and scored areas, never label as a negative
+  target_validity: registered provisional dermis, no saturation or contested pixels, class-specific positive or negative evidence
+  registration: registration_lock.json
+  QC_weights: known times stain times cross-fitted registration confidence
+  geometry: use calibrated masks without stain weights for evaluation
+  segments: disabled pending traced segments, repeat reads and a validated segment assignment study
+  visible_lumen: conditional exploratory output only. Disable qualification without independent inner contours.
+design:
+  seed: 3788
+  development_donor: BK22
+  development_section: R67770C1
+  outer: donor_LODO
+  inner: one grouped two-donor holdout per outer fold, one donor from each validation slide by a fixed rotation
+  final_predictor: keep the early-stopped inner-trained models and validation thresholds without refitting
+  slide_check: leave one validation acquisition out, group all four donors, validate on one of the four remaining donors
+  rotation: sort donors on each scan. For donor i validate on the next donor on the same scan and donor i on the opposite scan. For held scan j validate on donor j on the other scan. Zero based, wrap at the end.
+  development_use: BK22 and its repeat levels are excluded from every evaluation fold including training and validation. Only R67770C1 is used for calibration fields and smoke tests.
+  allow_repeated_donor: false
+  prior_donor_policy: use the fold excluding the entire donor from fitting, stopping, thresholding and method selection
+  unseen_donor_policy: with independent clearance only, average qualified fold probabilities with common inputs and apply the median locked threshold. Geometry uses the modal gap with a smaller-gap tie.
+  development_deployment: no clinical application to BK22 or the unresolved BK25 record
+sampling:
+  seed: 391429
+  field_um: 192
+  grid: aligned to the isolated grid corner, complete nonoverlapping squares
+  dermal_min_fraction: 0.60
+  frame_support: fraction of all field pixels with registered provisional dermis. Use no model, endothelial or protein intensity information in primary sampling.
+  depth_ranking: median distance over supported pixels in a field. Rank all fields meeting the primary area floor within section, breaking ties by row and column. Map challenge-only fields to the same cut points.
+  challenge_min_fraction: 0.35
+  depth: within-section thirds of distance to epithelial proxy, fall back to tissue edge if no epithelial component
+  strata: section_by_depth
+  n_primary_per_donor: 18
+  n_pilot_primary: 6
+  allocations: at least one in each stratum then proportional to remaining availability, SRS without replacement within stratum
+  estimand: the supported part of the eligible field frame only, inverse inclusion probabilities, pooled lengths within donor, equal donors
+  challenge: [small_ring, longitudinal, apposed, partial, gland_like, tear_like, lymphatic, low_signal]
+  challenge_draw: uniform among the top three remaining fields per kind, record conditional probability. Never weight into the probability sample.
+  true_negative: require explicit signed negative review. Low signal candidates are unconfirmed.
+  double_read: two primary fields per depth, two challenges per evaluation donor, all calibration fields
+  precision_scenarios:
+    reader_sd: [0.10, 0.20, 0.30]
+    field_icc: [0.10, 0.30]
+    target_half_width: 0.05
+    multiplier: 1.96
+  draw_rule: use independent reproducible per-donor random streams for primary, challenge and double reading. Allocate remainders in order of descending fractional quota.
+  challenge_rank: protein-only candidate signals, ordered by the listed types after the primary draw. No replacement and no use of disease or prediction output.
+  adjudication: requires a distinct reader for discrepant double reads with the original returns preserved
+  reader_variation: unavailable. Report scenario-based precision and revise sample size only in a new study.
+  missingness: record exclusions, scored area, nonreturned fields and missing classes. No substitution after scoring.
+  outside_frame: report valid tissue and area with no sampling probability
+  blocked_pixels: discard any training or test tile including forbidden component padding
+grid:
+  pitch_um: 1.0
+  tile_px: 256
+  stride_px: 192
+  blend: positive floored separable Hann window, average probabilities before thresholding
+  min_window: 0.05
+geometry:
+  gaps_um: [2, 4, 8]
+  axial_weight: 0.65
+  obstruction_weight: 1.5
+  max_cost: 1.12
+  obstruction_limit: 0.30
+  bridge_width_um: 2.0
+  max_weak_degree: 2
+  selection: highest mean donor validation blood wall Dice on known registered dermis, smaller gap on ties
+  sensitivities: [dapi_void, mural, call_dropout]
+profiles:
+  simplify_um: 0.75
+  score_contour_step_um: 1.0
+  connectivity: 8
+  min_wall_um2: 12
+  min_lumen_um2: 9
+  min_angular_coverage: 0.70
+  lumen: only a supported fully enclosed interior, flag open or uncertain regions
+  threshold_conflict: maximum probability above the head-specific threshold, abstain on tied lineages, require a supporting wall for lumen
+  isolated: flag unsupported solitary objects, keep the visible wall for evaluation
+  boundary: exterior shells only. Never promote interiors to wall.
+training:
+  model_order: [B, C, dapi_only, masks_only, structural, rna]
+  seeds: [3788, 5171, 9029]
+  pilot_seed: 3788
+  filters: [16, 32, 64, 128]
+  channels:
+    B: [dapi, blood, lymphatic]
+    C: [dapi, blood, lymphatic, cell_boundary, nuclear_density, PECAM1, CDH5, CLDN5]
+    dapi_only: [dapi]
+    masks_only: [blood, lymphatic]
+    structural: [dapi, blood, lymphatic, cell_boundary, nuclear_density]
+    rna: [dapi, blood, lymphatic, PECAM1, CDH5, CLDN5]
+  calls: fixed_Q20_lineage_v1
+  missing_gene: never impute, withhold the full C comparison
+  density_sigma_um: 3.0
+  normalize: log1p for DAPI and densities, training-only statistics on valid tissue, fixed binary masks
+  architecture: four-level U-Net with padded 3 by 3 convolutions, channel normalization and skip connections
+  optimizer: AdamW
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  batch: 8
+  epoch_steps: 48
+  epoch_cap: 24
+  patience: 5
+  min_delta: 0.0001
+  pilot_epochs: 4
+  pilot_steps: 16
+  pilot_overfit_steps: 100
+  sampler: random donor then equal mix of proxy positives, random dermal windows and difficult negatives with documented fallback
+  augmentation: matched flips, right-angle rotations and DAPI intensity jitter of at most 10 percent
+  loss: weighted BCE plus weighted soft Dice, equal supported heads, skip empty weight
+  min_train_positive_um2: 200
+  min_train_donors_positive: 2
+  validation: donor-mean unaugmented masked loss at natural prevalence in inner donors
+  thresholds: [0.15, 0.25, 0.35, 0.50, 0.65, 0.80]
+  threshold_choice: maximize inner donor-mean per-class wall or lumen Dice on blended probabilities, higher threshold on ties
+  seeds_policy: arithmetic mean probabilities over all three seeds and pixel standard deviation. No selection by seed.
+  budget: one architecture and optimizer, one stopping run per fold, variant and seed. Retry only documented execution failures with unchanged settings.
+  pilot_policy: development-only spatially disjoint smoke fit and small-batch diagnostic, never a performance estimate
+  slide_models: [B, C]
+  sensitivities:
+    call_dropout: 0.20
+    rna_thinning: 0.50
+    alternate_sigma_um: 5.0
+    scale_um: 1.25
+    seed: 8835
+    methods: [A, B, C]
+    aggregation: paired first-seed stress tests against the same seed without perturbation
+    alignment: move predicted contours or raster outputs by measured held-out landmark vectors and re-score, no outcome adjustment
+metrics:
+  primary: blood external boundary F1
+  tolerances_um: [2, 5, 10]
+  primary_tolerance_um: 5
+  boundary: sample uniformly by arc length, match to opposite exterior, remove artificial cut edges and restrict to common class support
+  context: compare original contours before cropping. Use context from the same section for proxy distance queries. Independently scored fields require a matching context or a guarded core.
+  context_margin_px: 1
+  cut_rule: retain exterior samples in class-known pixels inside the eroded registered domain. Remove artificial tissue cuts and use entire supported section for the opposing point search.
+  band_rule: use cell centroids on the same class-known pixels. If there is no opposing contour, set distance to infinity. Report disagreement among reference negatives as well as missed positives.
+  one_sided: F1 is zero for a single empty side with a positive length or count on the other. Pool components before ratios.
+  count_rule: count each supported profile intersection within a sampled field. Across adjacent field boundaries these are fragments, not a census of distinct vessels.
+  weighted_distribution: sort by distance, take the first observation whose cumulative length reaches the quantile. Unpaired lengths reported separately.
+  aggregation: use inverse sampling probability times length for each direction per donor, harmonic mean then equal donor mean
+  empty: no perfect scores for empty pairs. Undefined denominators are missing. One-sided failures enter the pooled totals.
+  distances_um: [median, p90, hd95]
+  distance_hd95: larger directional 95th percentile, record unpaired lengths separately
+  instance_iou: [0.50, 0.25]
+  instance_matching: maximum cardinality then total filled-profile IoU within each field on supported pixels
+  split_merge_overlap: 0.10
+  split_merge_rule: overlap at least 10 percent of the smaller supported instance, graph degree above one before matching
+  class_metrics: [wall_dice, wall_iou, lumen_dice, lumen_iou, precision_recall, empty_false_positives_mm2]
+  band_um: 40
+  band_denominator_um: 80
+  band: all shared cell centroids within 80 micrometres of either external boundary, no cell-type endpoint
+  centroid_comparator: nearest eligible lineage centroid
+  abstention: no prediction counts as a miss wherever a reference is present. Report conditional results and supported area separately.
+  strata: [depth, size, orientation, slide, condition, registration, stain, immune_context, lineage]
+  diameter_breaks_um: [15, 35]
+  orientation: major axis within 45 degrees of horizontal versus vertical plus separate round or uncertain
+  orientation_min_aspect: 1.35
+  size: equivalent filled diameter on the uncut 2D intersection. Compare matched reference detection and split rates by instance size and axial orientation.
+  high_stain_confidence: 0.75
+  high_registration_weight: 0.90
+  immune_context: restricted evaluation-only labels. Compare technical errors by density within donor, no cell-specific vascular association tests.
+  immune_group: T_cell and dendritic dictionary plus Bcell, ILC*, Mac*, Mast cell, Monocyte, NK, Neutrophil and Plasma cell. Matched labels per supported square mm. Split at the primary within-donor median with ties low. Require at least half of supported cells linked.
+  stain_stratum: mean positive wall stain confidence in the field. Report no-positive fields separately.
+  registration_stratum: mean cross-fitted confidence on the supported field
+  perturbation_rule: shift all predicted outputs in a field by the nearest accepted held-out residual to its centre, rounded to the nearest pixel for raster metrics. Use the same field vector across methods. Erode or dilate reference wall by 1 µm inside known support.
+  pr_thresholds: [0.01, 0.025, 0.05, 0.10, 0.15, 0.20, 0.25, 0.35, 0.50, 0.65, 0.80, 0.90, 0.95, 0.99]
+  illustration: random primary field by fixed seed, nearest median and worst primary C blood boundary F1 among nonempty comparisons, smallest supported proxy profile and low-signal candidate. Break ties by opaque ID.
+  sensitivities: [dilate_1um, erode_1um, empirical_TRE, call_dropout, rna_thinning, smoothing, scale]
+  bootstrap_replicates: 10000
+  bootstrap_seed: 5306
+  interval: paired donor percentile 95 percent, retain all nested levels and seeds, plus delete-one-donor influence
+decision:
+  required_reference: independent_reader
+  status_if_proxy: pending
+  min_donors: 6
+  min_donors_per_stratum: 3
+  min_treatment_pairs: 6
+  min_reader_donors: 6
+  min_fields_per_donor: 12
+  min_profiles_per_donor: 10
+  min_known_fraction: 0.50
+  min_supported_dermis_fraction: 0.35
+  min_reader_boundary_f1: 0.80
+  min_reader_instance_f1: 0.75
+  min_boundary_f1: 0.80
+  min_instance_f1: 0.75
+  min_band_agreement: 0.90
+  min_positive_recall: 0.85
+  max_median_absolute_relative_length_error: 0.15
+  smallest_relative_length_contrast: 0.25
+  max_condition_length_bias_difference: 0.10
+  smallest_absolute_band_contrast: 0.10
+  max_condition_band_bias_difference: 0.04
+  error_limit_basis: 40 percent of the declared minimum scientifically relevant contrasts, design assumptions only
+  differential_check: require the entire donor bootstrap interval for the between-condition difference in signed errors within the limits
+  primary_scope: lesional AD and additional represented strata assessed separately
+  treatment_scope: matched lesional, non-lesional and week 12 dupilumab material with verified exposure, time and site
+  reader_gate: no qualification when the required calibration or donor support is absent
+  rule: evaluate inner candidates against thresholds, require outer verification of the locked policy, never relax limits
+  inner_screen: use only inner validation proxy results for boundary F1, instance F1, band agreement and positive recall. Require complete validation donor support. Select within this screen only. Missing independent outer evidence precludes qualification regardless of the screen.
+  inner_fallback: if no inner candidate clears all four point thresholds, abstain for that outer donor and show coverage and any partial policy results separately.
+  tie_within: 0.02
+  priority: [A, B, C]
+  fall_back: no qualified measurement. Reserve new independent material before revising the protocol.
+

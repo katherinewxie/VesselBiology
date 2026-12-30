@@ -1,0 +1,40 @@
+{
+  "id": "yummer-territory-1",
+  "timing": "Exploratory follow-up to the whole-section analysis. Written after inspecting RNA expression, reference clusters, DAPI and prior whole-section vessel findings. No inner-territory vascular result was used to choose this plan. No animal-level replication.",
+  "question": "Does yummer_resistance have more Method A blood wall per unit tumor-rich tissue than yummer_tumor? Are there more coherent multicell profiles per square millimetre?",
+  "primary": "Resistant minus sensitive wall area percentage inside common-rule tumor-rich masks. Include uncertain locations in the denominator. Count actual 1 µm pixels wherever they fall.",
+  "secondary": "Profile anchors per mm², profiles with at least two or at least four source cells, their wall area, single cells, direct area, size, distance to wall and corroborating endothelial RNA. Preserve contradictory evidence.",
+  "interpretation": "A positive whole-section result does not decide the tumor comparison. Favor a directional within-region difference only with concordant primary and independent boundaries. Check multicell, marker and spatial sensitivity separately. A profile count alone cannot establish more distinct vessels or greater vascularization. Report raw and adjusted estimates without a population p-value.",
+  "reference": "Select clusters in the six GSE208205 tumors using Bmp2 ≥10 and Ptprc <2 per 10,000 panel molecules. Immune references use Ptprc ≥25 and Bmp2 <5. Include a GSE129218 5-week skin challenge, separately considering matrix-rich cells. Use the score genes enriched against all three background groups. For each gene compare the smallest positive rate across the six tumors and largest background rate with a 0.3 per 10k pseudocount. Drop prespecified exclusions and require ≥0.8 per 10k positive abundance. Inspect held-out 9-week skin and the GSE109535 melanoma preparation separately. These labels are proxies.",
+  "positive": [
+    "Crabp1",
+    "Hmga2",
+    "Ank",
+    "Map1b",
+    "Sema5a",
+    "Rai14",
+    "Bdnf",
+    "Nr2f1",
+    "Rorb",
+    "Cdh2",
+    "Tbx3",
+    "Gjc1"
+  ],
+  "score": "Sum of 12 genes with ratio ≥5 per 10,000 retained assigned molecules in a spatial disk. Remove vessel call, corroboration, prior tissue, Bmp2 and other excluded genes from the library. Apply the same rule to both sections. No vascular result, germline genotype assumption or individual endothelial exclusion defines a tumor pixel.",
+  "spatial": {
+    "step_um": 25,
+    "radius_um": 100,
+    "min_cells": 30,
+    "min_counts": 6000,
+    "min_genes": 6,
+    "min_patch_um2": 40000,
+    "fill_holes_um2": 40000
+  },
+  "threshold": "Set one pooled two-class least-squares split (Otsu criterion) on the eligible scores, weighted by supported tissue area giving the sections equal mass. Keep the high class. Drop small islands and close internal small gaps bounded by high-score tissue. Keep all tissue within each territory, including its vascular stroma. No force to equal areas or matching quantiles.",
+  "alternatives": "Apply the main cutoff at 80%, 90%, 110% and 120%. Change radius to 50 and 150 µm, leave out the center with a 50–150 µm ring, vary cleanup, erode or dilate by 50 or 100 µm, apply the same pooling rule to the disjoint 35 genes, to Bmp2 and to a second score without the single most abundant gene in each disk. Also test Bmp2 at 2 per 10,000, the co-enriched intersection and union, and trim the tissue edge. Do not optimize thresholds against wall coverage.",
+  "support": "Estimate shared support across nonoverlapping 200 µm fields with ≥60% tumor-rich area. Compare matched ranges of local tumor score and position, immune and matrix markers. Add cellularity and RNA only as diagnostics. Bound arbitrary 100 µm block inclusion of disputed regions using the intersection and union of the two nonoverlapping panels. Inspect other tissue as unresolved, with an algebraic mixture decomposition.",
+  "uncertainty": "Resample 400, 800 and 1200 µm blocks separately within the two observed sections with replacement across four grid origins. Use ratios of sums. Record leave-one-block estimates, actual areas and effective block counts. These are sensitivities to location conditional on the masks. They cannot estimate between-mouse variability.",
+  "vascular": "Reuse the fixed Method A output. Re-measure alternate marker screens and gap sizes, and examine matched RNA detection and supporting raw molecules. Count a profile once using its original wall anchor. Do not retrace components after masking.",
+  "draws": 5000,
+  "seed": 420571
+}

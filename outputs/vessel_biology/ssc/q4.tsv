@@ -1,0 +1,11 @@
+donor	disease	cells	slope	transcripts	slope_cd4	transcripts_cd4	slope_cd8	transcripts_cd8	slope_high_yield	transcripts_high_yield
+SSc1	SSc	397	-1.47468	144		0		0	-1.51507	136
+SSc10	SSc	947	0.0178514	592		0		0	0.0602489	582
+SSc2	SSc	172	-0.573864	52		0		0		48
+SSc3	SSc	918	0.263719	159		0		0	0.324012	141
+SSc4	SSc	216	-0.306519	73		0		0	-0.319709	72
+SSc5	SSc	917	0.239748	246		0		0	0.317197	227
+SSc6	SSc	206	-2.17582	96		0		0	-2.1556	89
+SSc7	SSc	177		21		0		0		16
+SSc8	SSc	120	0.540317	52		0		0	0.540317	52
+SSc9	SSc	1266	-0.325795	796		0		0	-0.340668	764

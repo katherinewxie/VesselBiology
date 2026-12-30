@@ -1,0 +1,14 @@
+{
+  "aggregate_and_uncertainty_checks": 8,
+  "digest": "1f37465c4b1345109d4ea0716f8f6969c818df38abf04d27c6829023a4d82727",
+  "fixed_effect_checks": 248,
+  "immune_and_fibroblast_centroids": 138453,
+  "max_distance_difference_um": 0.0,
+  "max_proportion_difference": 2.7755575615628914e-16,
+  "samples": 31,
+  "sources": {
+    "discovery/atlas_verify.py": "75f6ba112112e9aa237e78d203197555f5eb8e03b21cb9ae4fd72f27bc61ec3e",
+    "results/discovery/atlas.json": "b5c707ca9cf2f518f05e3db88ef1a91e536414eb94f0c9993d273a373e999669"
+  },
+  "status": "verified"
+}

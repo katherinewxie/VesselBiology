@@ -1,0 +1,50 @@
+{
+  "id": "yummer-perivascular-mural-v1",
+  "scope": "Two mouse sections after treatment. Sensitive means yummer_tumor, resistant means yummer_resistance. All between-section ratios are R divided by S. These are descriptive observations, with no independent estimate of treatment effects, perfusion, barrier function or causation.",
+  "timing": "Exploratory. Prior wall and response studies, reference analyses, existing markers, panel coverage, tissue areas and counts of profiles by source cells were known. This protocol precedes the new mural, fibroblast and profile support measurements. Identify follow-ups selected from these measurements separately.",
+  "objective": "Are differences in mural and matrix-rich stromal RNA associated specifically with blood-wall neighborhoods? Distinguish number of profiles, size of profiles, available area, spatial proximity and cellular state. Look for counterevidence from expression in other cell groups, ambiguous gate overlap and local background enrichment.",
+  "base": "Use the original signed response cells and tumor masks. Every cell centroid in each territory remains in the primary density denominator. Measure Euclidean distance in the 1 micrometre grid from the integer pixel containing the centroid to the closest retained wall pixel anywhere in supported tissue. Pool RNA by assigned 5006-gene molecules, with positive cells and counts per cell as diagnostics. Retain zeros and distinguish unavailable rates.",
+  "bands": ["near","mid","outer","far"],
+  "edges_um": [25,50,100],
+  "contrast": "Near is <=25 micrometres. Compare with >50 through 100 micrometres. Also show >25 through 50 and >100, and check <=10 micrometres. Measure area in each band on the 1 micrometre grid. Separate R/S density near wall from R/S overall, within-section near/outer and the ratio of these ratios.",
+  "gates": {
+    "mural": {"genes":"Kcnj8 Abcc9 Notch3 Gucy1a1 Des Myh11 Cnn1 Tagln", "anchor":"Kcnj8 Abcc9 Notch3 Gucy1a1", "per10k":60},
+    "channel": {"genes":"Kcnj8 Abcc9 Notch3 Gucy1a1 Des Myh11 Cnn1 Tagln", "anchor":"Kcnj8 Abcc9", "per10k":60},
+    "contractile": {"genes":"Myh11 Cnn1 Tagln Des Myocd Actg2", "anchor":"Myh11 Cnn1 Tagln", "per10k":60},
+    "fibro": {"genes":"Col1a1 Col1a2 Lum Pdgfra Col14a1 Sfrp2 Cxcl14", "anchor":"Col1a1 Col1a2 Pdgfra Col14a1", "per10k":100},
+    "independent_mural": {"genes":"Pdgfrb Vtn Cd248 Itga7 Des Myh11 Cnn1 Tagln", "anchor":"Vtn Itga7 Des Myh11 Cnn1", "per10k":60},
+    "independent_fibro": {"genes":"Col6a1 Col6a2 Col6a3 Col5a1 Fbn1 Fbln2 Mfap5 Col12a1", "anchor":"Col6a1 Col6a2 Col6a3 Col5a1 Fbn1", "per10k":100}
+  },
+  "gate_policy": "A positive requires at least two distinct genes and three molecules, including an anchor, and the indicated fraction of all genic RNA. Exclude blood calls and cells with endothelial evidence from primary mural and fibroblast proxies. Retain mixed tumor and immune cells in those proxies and separately show unknown, overlap with gates, isolated tumor or immune-like cells, and the stricter clean positives excluding all tumor and immune gate evidence. Mural and fibroblast positives can overlap. Do not use Cspg4 or Pdgfrb alone as identity labels. The measured panel lacks Rgs5, Acta2, Myl9, Col3a1 and Dcn.",
+  "programs": {
+    "mural_anchor":"Kcnj8 Abcc9 Notch3 Gucy1a1",
+    "channel_pair":"Kcnj8 Abcc9",
+    "contractility":"Myh11 Cnn1 Tagln Des Myocd Actg2",
+    "collagen_I":"Col1a1 Col1a2",
+    "collagen_VI":"Col6a1 Col6a2 Col6a3",
+    "basement":"Col4a1 Col4a2 Col18a1 Nid1 Nid2 Lama4 Lama5 Lamc1 Lamb1",
+    "reactive_ECM":"Postn Tnc Thbs2 Fap Lox",
+    "elastic_ECM":"Eln Fbn1 Mfap5 Fbln2",
+    "proteases":"Mmp2 Mmp9 Mmp14",
+    "resident":"Dpp4 Cd34 C3 C7",
+    "chemokines":"Ccl2 Ccl7 Ccl12",
+    "IFN":"Ifit1 Ifit3 Isg15 Usp18 Oasl2 Ifi44 Gbp2 Gbp3 Stat1 Stat2 Irf7",
+    "TGFB":"Tgfb1 Tgfb2 Tgfb3",
+    "division":"Mki67 Top2a Cdk1 Ccnb1 Ccna2 Cenpf Aurka Aurkb Anln Birc5 Plk1 Cdc20",
+    "glycolysis_hypoxia":"Slc2a1 Hk2 Pdk1 Ldha Bnip3 Ero1l Adm Bhlhe40"
+  },
+  "individual":"Pdgfrb Pdgfb Pdgfa Cd248 Vtn Cspg4 Mcam Itga7 Pdgfra Lum Col14a1 Sfrp2 Cxcl14 Has2 Grem1 Igf2bp1 Fstl1 Ccn2 Fn1 Cdh11 Timp1 Col12a1 Col5a1 Hspg2 Serpine1 Thbs1 Tgfb1 Tgfbr1 Dkk3 Cxcl12 Cxcl1 Cxcl2 Cxcl5 Cxcl9 Cxcl10 Fgf2 Fgf7 Hgf Igf1 Angpt1 Angpt2 Vegfa",
+  "state": "Emphasize disjoint outcomes, including channel and alternative mural genes across independent gates, collagen VI, basement membrane, reactive matrix, Cxcl12, Ccl2/Ccl7, IFN and division. Report all programs and flag gene overlap with each gate. Expression identifies RNA and composition. No protein, lineage, recruitment, flow, leak or effective vessel measure is available.",
+  "profile": "Count profiles by their unique anchor in the primary territory. For each full profile test whether an eligible regional cell centroid occurs within 10 and 25 micrometres of any component pixel. Count each profile once, retaining nearby cells across multiple profiles when appropriate. Repeat for 1, 2 to 3 and at least 4 source cells, compare sizes and shapes, interiors and a common profile mix. Distinguish the number of supported profiles per mm2 from the fraction with support. A positive is a spatial association and gives no measurement of wrapping or structural coverage.",
+  "background": "For each profile estimate the expected probability of any support if the eligible cells shared labels within local spatial fields and RNA depth strata. Use the exact hypergeometric zero count per represented stratum. This conditions on abundance and available cells. Across profiles the neighborhoods overlap. Vary field size. Do not assume profiles are independent.",
+  "robustness": "Repeat near and outer contrasts using direct wall pixels, multicell and larger wall profiles, a stricter blood call, eroded tumor interior, alternate mask, no bright strip, all supported tissue, stronger and weaker RNA gates. Standardize cellular depth and assess the effect of thinning. Assess within-section field/depth matched near-versus-outer gradients. Evaluate spatial concentration by dropping blocks of 400, 800 and 1200 micrometres with shifted grids. The ranges describe sensitivity to tissue selection, never animal uncertainty.",
+  "seed": 714035,
+  "depth": 200,
+  "draws": 12,
+  "references": {
+    "mural":"https://pmc.ncbi.nlm.nih.gov/articles/PMC10482013/",
+    "melanoma_stroma":"https://pmc.ncbi.nlm.nih.gov/articles/PMC7242909/",
+    "perivascular_fibroblasts":"https://www.nature.com/articles/s41556-022-00918-8",
+    "cspg4":"https://www.nature.com/articles/s41388-025-03332-0"
+  }
+}

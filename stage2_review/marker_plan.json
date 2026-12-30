@@ -1,0 +1,8 @@
+{
+  "scope": "Secondary sensitivity after seeing the five atlas comparisons and the external transfer. ADRA2B was the sole gene meeting the five-test threshold in the external study. Ask if its assignment pattern depends on atlas classes or different amounts of RNA per cell. No search for another signal and no additional significance test.",
+  "endpoint": "ADRA2B",
+  "markers": ["RGS5", "PDGFRB", "ABCC9", "KCNJ8", "CSPG4", "NOTCH3"],
+  "studies": "Use the same 47 eligible primary regions and 10 GSE312932 biopsies separately. Include all their cells regardless of cell label, including epithelium and unassigned cells. Use only the 4993 shared genes. Do not use diagnoses, atlas annotations, classification or geometry in the comparison.",
+  "method": "Marker-positive cells have RNA from two or more distinct genes in the original six-gene mural set. Within each sample compare cells of exactly equal total RNA count. Retain only totals with both marker-positive and marker-negative cells. At each total the expected number is the ADRA2B count times the fraction of cells positive for markers. Sum observed and expected separately across strata and samples within each donor, add 0.5 to each and take the log2 ratio. Report support, donor signs and mean with the same 20000-draw donor bootstrap and seed 23917. Repeat omitting each marker separately while keeping the two-marker rule fixed.",
+  "limitations": "Same specimens, extra sensitivity after selection. Inclusion of epithelia changes the reference population. Co-detection in the same segment does not establish cell identity or receptor activity. No clinical estimate."
+}

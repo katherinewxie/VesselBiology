@@ -1,0 +1,817 @@
+donor	band	k	n	cells	program	outlines
+BK21	(0, 5]	380	1267	662	T regulatory	walls
+BK21	(10, 15]	279	880	405	T regulatory	walls
+BK21	(15, 20]	178	602	293	T regulatory	walls
+BK21	(20, 30]	249	787	369	T regulatory	walls
+BK21	(30, 40]	196	521	206	T regulatory	walls
+BK21	(40, 50]	178	442	155	T regulatory	walls
+BK21	(5, 10]	379	1262	580	T regulatory	walls
+BK21	(50, 60]	154	401	136	T regulatory	walls
+BK22	(0, 5]	2880	11668	3319	T regulatory	walls
+BK22	(10, 15]	3403	13157	3206	T regulatory	walls
+BK22	(15, 20]	3143	11383	2554	T regulatory	walls
+BK22	(20, 30]	4628	16408	3645	T regulatory	walls
+BK22	(30, 40]	3248	11116	2258	T regulatory	walls
+BK22	(40, 50]	2413	7533	1488	T regulatory	walls
+BK22	(5, 10]	3768	15147	3872	T regulatory	walls
+BK22	(50, 60]	1590	5046	1025	T regulatory	walls
+BK23	(0, 5]	1216	3243	947	T regulatory	walls
+BK23	(10, 15]	703	2007	664	T regulatory	walls
+BK23	(15, 20]	670	1645	524	T regulatory	walls
+BK23	(20, 30]	823	2140	724	T regulatory	walls
+BK23	(30, 40]	465	1269	444	T regulatory	walls
+BK23	(40, 50]	342	888	266	T regulatory	walls
+BK23	(5, 10]	1092	2807	817	T regulatory	walls
+BK23	(50, 60]	132	375	122	T regulatory	walls
+BK24	(0, 5]	397	1413	447	T regulatory	walls
+BK24	(10, 15]	184	681	202	T regulatory	walls
+BK24	(15, 20]	109	386	125	T regulatory	walls
+BK24	(20, 30]	224	651	187	T regulatory	walls
+BK24	(30, 40]	125	352	90	T regulatory	walls
+BK24	(40, 50]	73	214	57	T regulatory	walls
+BK24	(5, 10]	408	1208	306	T regulatory	walls
+BK24	(50, 60]	34	129	43	T regulatory	walls
+BK25	(0, 5]	3586	11944	2456	T regulatory	walls
+BK25	(10, 15]	3544	11860	2250	T regulatory	walls
+BK25	(15, 20]	2921	9804	1843	T regulatory	walls
+BK25	(20, 30]	4789	15295	2835	T regulatory	walls
+BK25	(30, 40]	3645	11436	2093	T regulatory	walls
+BK25	(40, 50]	2602	8243	1562	T regulatory	walls
+BK25	(5, 10]	4923	15771	2769	T regulatory	walls
+BK25	(50, 60]	2024	5784	1083	T regulatory	walls
+BK27	(0, 5]	385	1152	446	T regulatory	walls
+BK27	(10, 15]	284	950	333	T regulatory	walls
+BK27	(15, 20]	257	740	269	T regulatory	walls
+BK27	(20, 30]	269	794	317	T regulatory	walls
+BK27	(30, 40]	132	439	182	T regulatory	walls
+BK27	(40, 50]	88	249	117	T regulatory	walls
+BK27	(5, 10]	543	1708	523	T regulatory	walls
+BK27	(50, 60]	71	190	54	T regulatory	walls
+BK30	(0, 5]	1244	3466	1435	T regulatory	walls
+BK30	(10, 15]	878	2513	955	T regulatory	walls
+BK30	(15, 20]	662	1701	671	T regulatory	walls
+BK30	(20, 30]	738	1866	753	T regulatory	walls
+BK30	(30, 40]	377	1035	415	T regulatory	walls
+BK30	(40, 50]	208	546	206	T regulatory	walls
+BK30	(5, 10]	1260	3437	1320	T regulatory	walls
+BK30	(50, 60]	141	381	124	T regulatory	walls
+BK39	(0, 5]	1330	4429	1364	T regulatory	walls
+BK39	(10, 15]	1688	5086	1371	T regulatory	walls
+BK39	(15, 20]	1413	4183	1036	T regulatory	walls
+BK39	(20, 30]	2241	5836	1442	T regulatory	walls
+BK39	(30, 40]	1300	3480	826	T regulatory	walls
+BK39	(40, 50]	637	1672	404	T regulatory	walls
+BK39	(5, 10]	2164	6632	1738	T regulatory	walls
+BK39	(50, 60]	389	858	224	T regulatory	walls
+BK43	(0, 5]	105	476	290	T regulatory	walls
+BK43	(10, 15]	55	225	122	T regulatory	walls
+BK43	(15, 20]	57	225	99	T regulatory	walls
+BK43	(20, 30]	22	156	87	T regulatory	walls
+BK43	(30, 40]	18	66	39	T regulatory	walls
+BK43	(40, 50]	12	33	21	T regulatory	walls
+BK43	(5, 10]	91	383	213	T regulatory	walls
+BK43	(50, 60]	7	27	18	T regulatory	walls
+BK46	(0, 5]	327	1349	659	T regulatory	walls
+BK46	(10, 15]	65	287	162	T regulatory	walls
+BK46	(15, 20]	38	185	103	T regulatory	walls
+BK46	(20, 30]	38	134	68	T regulatory	walls
+BK46	(30, 40]	16	49	32	T regulatory	walls
+BK46	(40, 50]	7	15	25	T regulatory	walls
+BK46	(5, 10]	222	728	365	T regulatory	walls
+BK46	(50, 60]	4	6	5	T regulatory	walls
+BK49	(0, 5]	340	1608	979	T regulatory	walls
+BK49	(10, 15]	155	619	405	T regulatory	walls
+BK49	(15, 20]	88	334	229	T regulatory	walls
+BK49	(20, 30]	126	462	292	T regulatory	walls
+BK49	(30, 40]	45	141	135	T regulatory	walls
+BK49	(40, 50]	37	99	67	T regulatory	walls
+BK49	(5, 10]	223	963	618	T regulatory	walls
+BK49	(50, 60]	17	42	57	T regulatory	walls
+BK50	(0, 5]	167	638	281	T regulatory	walls
+BK50	(10, 15]	57	266	112	T regulatory	walls
+BK50	(15, 20]	29	127	69	T regulatory	walls
+BK50	(20, 30]	26	120	57	T regulatory	walls
+BK50	(30, 40]	10	37	22	T regulatory	walls
+BK50	(40, 50]	12	46	18	T regulatory	walls
+BK50	(5, 10]	113	486	201	T regulatory	walls
+BK50	(50, 60]	8	21	9	T regulatory	walls
+BK51	(0, 5]	1253	4371	1761	T regulatory	walls
+BK51	(10, 15]	851	2716	935	T regulatory	walls
+BK51	(15, 20]	617	1803	628	T regulatory	walls
+BK51	(20, 30]	701	2163	710	T regulatory	walls
+BK51	(30, 40]	500	1376	408	T regulatory	walls
+BK51	(40, 50]	345	825	263	T regulatory	walls
+BK51	(5, 10]	1126	3773	1404	T regulatory	walls
+BK51	(50, 60]	103	351	142	T regulatory	walls
+CE3	(0, 5]	956	3705	1099	T regulatory	walls
+CE3	(10, 15]	934	2926	753	T regulatory	walls
+CE3	(15, 20]	909	2245	575	T regulatory	walls
+CE3	(20, 30]	901	2502	727	T regulatory	walls
+CE3	(30, 40]	489	1326	378	T regulatory	walls
+CE3	(40, 50]	309	784	230	T regulatory	walls
+CE3	(5, 10]	1334	4610	1120	T regulatory	walls
+CE3	(50, 60]	128	264	87	T regulatory	walls
+CE4	(0, 5]	810	4091	1976	T regulatory	walls
+CE4	(10, 15]	578	2953	1345	T regulatory	walls
+CE4	(15, 20]	569	2562	1082	T regulatory	walls
+CE4	(20, 30]	983	4329	1575	T regulatory	walls
+CE4	(30, 40]	797	2916	922	T regulatory	walls
+CE4	(40, 50]	591	2312	688	T regulatory	walls
+CE4	(5, 10]	819	3913	1697	T regulatory	walls
+CE4	(50, 60]	413	1690	436	T regulatory	walls
+CE5	(0, 5]	343	1273	941	T regulatory	walls
+CE5	(10, 15]	85	455	437	T regulatory	walls
+CE5	(15, 20]	83	335	302	T regulatory	walls
+CE5	(20, 30]	127	316	320	T regulatory	walls
+CE5	(30, 40]	47	118	143	T regulatory	walls
+CE5	(40, 50]	21	73	90	T regulatory	walls
+CE5	(5, 10]	196	808	656	T regulatory	walls
+CE5	(50, 60]	15	38	42	T regulatory	walls
+CE6	(0, 5]	278	948	527	T regulatory	walls
+CE6	(10, 15]	181	441	216	T regulatory	walls
+CE6	(15, 20]	154	300	129	T regulatory	walls
+CE6	(20, 30]	252	511	230	T regulatory	walls
+CE6	(30, 40]	110	237	124	T regulatory	walls
+CE6	(40, 50]	51	95	66	T regulatory	walls
+CE6	(5, 10]	233	692	316	T regulatory	walls
+CE6	(50, 60]	55	92	47	T regulatory	walls
+BK21	(0, 5]	107	229	52	T regulatory	moved
+BK21	(10, 15]	170	340	79	T regulatory	moved
+BK21	(15, 20]	118	308	88	T regulatory	moved
+BK21	(20, 30]	347	773	193	T regulatory	moved
+BK21	(30, 40]	385	886	223	T regulatory	moved
+BK21	(40, 50]	386	917	238	T regulatory	moved
+BK21	(5, 10]	68	196	57	T regulatory	moved
+BK21	(50, 60]	390	860	234	T regulatory	moved
+BK22	(0, 5]	705	1928	344	T regulatory	moved
+BK22	(10, 15]	951	2528	424	T regulatory	moved
+BK22	(15, 20]	1039	3054	545	T regulatory	moved
+BK22	(20, 30]	2151	6582	1140	T regulatory	moved
+BK22	(30, 40]	2307	6897	1281	T regulatory	moved
+BK22	(40, 50]	2470	7174	1328	T regulatory	moved
+BK22	(5, 10]	739	2317	422	T regulatory	moved
+BK22	(50, 60]	2489	7300	1311	T regulatory	moved
+BK23	(0, 5]	12	21	26	T regulatory	moved
+BK23	(10, 15]	49	96	35	T regulatory	moved
+BK23	(15, 20]	69	149	32	T regulatory	moved
+BK23	(20, 30]	50	173	76	T regulatory	moved
+BK23	(30, 40]	97	238	88	T regulatory	moved
+BK23	(40, 50]	81	264	103	T regulatory	moved
+BK23	(5, 10]	29	55	22	T regulatory	moved
+BK23	(50, 60]	145	460	119	T regulatory	moved
+BK24	(0, 5]	6	21	13	T regulatory	moved
+BK24	(10, 15]	9	45	19	T regulatory	moved
+BK24	(15, 20]	27	82	25	T regulatory	moved
+BK24	(20, 30]	52	197	46	T regulatory	moved
+BK24	(30, 40]	48	159	48	T regulatory	moved
+BK24	(40, 50]	49	141	50	T regulatory	moved
+BK24	(5, 10]	12	25	12	T regulatory	moved
+BK24	(50, 60]	31	111	40	T regulatory	moved
+BK25	(0, 5]	772	2181	409	T regulatory	moved
+BK25	(10, 15]	947	2926	548	T regulatory	moved
+BK25	(15, 20]	1083	3393	614	T regulatory	moved
+BK25	(20, 30]	2543	7565	1409	T regulatory	moved
+BK25	(30, 40]	2844	8297	1500	T regulatory	moved
+BK25	(40, 50]	3092	8706	1526	T regulatory	moved
+BK25	(5, 10]	821	2552	465	T regulatory	moved
+BK25	(50, 60]	2571	7397	1298	T regulatory	moved
+BK27	(0, 5]	1	14	9	T regulatory	moved
+BK27	(10, 15]	10	41	10	T regulatory	moved
+BK27	(15, 20]	22	67	16	T regulatory	moved
+BK27	(20, 30]	33	94	31	T regulatory	moved
+BK27	(30, 40]	28	77	36	T regulatory	moved
+BK27	(40, 50]	26	73	48	T regulatory	moved
+BK27	(5, 10]	8	19	10	T regulatory	moved
+BK27	(50, 60]	61	179	72	T regulatory	moved
+BK30	(0, 5]	19	59	20	T regulatory	moved
+BK30	(10, 15]	61	152	36	T regulatory	moved
+BK30	(15, 20]	43	165	42	T regulatory	moved
+BK30	(20, 30]	114	348	124	T regulatory	moved
+BK30	(30, 40]	204	540	141	T regulatory	moved
+BK30	(40, 50]	178	473	134	T regulatory	moved
+BK30	(5, 10]	21	78	24	T regulatory	moved
+BK30	(50, 60]	154	380	136	T regulatory	moved
+BK39	(0, 5]	26	58	27	T regulatory	moved
+BK39	(10, 15]	24	75	41	T regulatory	moved
+BK39	(15, 20]	57	111	44	T regulatory	moved
+BK39	(20, 30]	158	392	141	T regulatory	moved
+BK39	(30, 40]	209	557	203	T regulatory	moved
+BK39	(40, 50]	325	830	262	T regulatory	moved
+BK39	(5, 10]	38	92	34	T regulatory	moved
+BK39	(50, 60]	328	884	252	T regulatory	moved
+BK43	(0, 5]	1	3	2	T regulatory	moved
+BK43	(10, 15]	0	3	3	T regulatory	moved
+BK43	(15, 20]	1	17	9	T regulatory	moved
+BK43	(20, 30]	7	28	19	T regulatory	moved
+BK43	(30, 40]	11	32	20	T regulatory	moved
+BK43	(40, 50]	3	13	13	T regulatory	moved
+BK43	(5, 10]	0	5	5	T regulatory	moved
+BK43	(50, 60]	14	31	22	T regulatory	moved
+BK46	(0, 5]	0	0	4	T regulatory	moved
+BK46	(10, 15]	3	4	2	T regulatory	moved
+BK46	(15, 20]	0	14	4	T regulatory	moved
+BK46	(20, 30]	3	19	10	T regulatory	moved
+BK46	(30, 40]	3	6	9	T regulatory	moved
+BK46	(40, 50]	3	7	11	T regulatory	moved
+BK46	(5, 10]	2	2	1	T regulatory	moved
+BK46	(50, 60]	5	7	12	T regulatory	moved
+BK49	(0, 5]	9	13	9	T regulatory	moved
+BK49	(10, 15]	8	13	9	T regulatory	moved
+BK49	(15, 20]	6	10	18	T regulatory	moved
+BK49	(20, 30]	21	48	38	T regulatory	moved
+BK49	(30, 40]	43	66	42	T regulatory	moved
+BK49	(40, 50]	39	90	59	T regulatory	moved
+BK49	(5, 10]	14	17	10	T regulatory	moved
+BK49	(50, 60]	28	60	59	T regulatory	moved
+BK50	(0, 5]	4	5	4	T regulatory	moved
+BK50	(10, 15]	3	13	4	T regulatory	moved
+BK50	(15, 20]	1	1	1	T regulatory	moved
+BK50	(20, 30]	5	16	8	T regulatory	moved
+BK50	(30, 40]	13	25	13	T regulatory	moved
+BK50	(40, 50]	9	13	8	T regulatory	moved
+BK50	(5, 10]	0	1	1	T regulatory	moved
+BK50	(50, 60]	15	24	9	T regulatory	moved
+BK51	(0, 5]	42	100	35	T regulatory	moved
+BK51	(10, 15]	53	130	45	T regulatory	moved
+BK51	(15, 20]	88	229	61	T regulatory	moved
+BK51	(20, 30]	174	473	153	T regulatory	moved
+BK51	(30, 40]	207	558	156	T regulatory	moved
+BK51	(40, 50]	313	748	183	T regulatory	moved
+BK51	(5, 10]	38	95	38	T regulatory	moved
+BK51	(50, 60]	279	653	153	T regulatory	moved
+CE3	(0, 5]	13	40	15	T regulatory	moved
+CE3	(10, 15]	11	32	15	T regulatory	moved
+CE3	(15, 20]	16	43	19	T regulatory	moved
+CE3	(20, 30]	39	119	40	T regulatory	moved
+CE3	(30, 40]	78	148	48	T regulatory	moved
+CE3	(40, 50]	104	190	60	T regulatory	moved
+CE3	(5, 10]	14	58	18	T regulatory	moved
+CE3	(50, 60]	108	204	81	T regulatory	moved
+CE4	(0, 5]	220	648	190	T regulatory	moved
+CE4	(10, 15]	209	873	264	T regulatory	moved
+CE4	(15, 20]	232	858	267	T regulatory	moved
+CE4	(20, 30]	627	2280	670	T regulatory	moved
+CE4	(30, 40]	718	2450	730	T regulatory	moved
+CE4	(40, 50]	631	2478	797	T regulatory	moved
+CE4	(5, 10]	275	777	238	T regulatory	moved
+CE4	(50, 60]	790	2649	792	T regulatory	moved
+CE5	(0, 5]	24	49	26	T regulatory	moved
+CE5	(10, 15]	31	60	27	T regulatory	moved
+CE5	(15, 20]	24	52	28	T regulatory	moved
+CE5	(20, 30]	72	159	75	T regulatory	moved
+CE5	(30, 40]	62	165	86	T regulatory	moved
+CE5	(40, 50]	40	102	85	T regulatory	moved
+CE5	(5, 10]	27	48	18	T regulatory	moved
+CE5	(50, 60]	54	101	78	T regulatory	moved
+CE6	(0, 5]	10	20	13	T regulatory	moved
+CE6	(10, 15]	15	25	21	T regulatory	moved
+CE6	(15, 20]	14	32	20	T regulatory	moved
+CE6	(20, 30]	51	90	49	T regulatory	moved
+CE6	(30, 40]	36	53	40	T regulatory	moved
+CE6	(40, 50]	31	50	38	T regulatory	moved
+CE6	(5, 10]	2	6	14	T regulatory	moved
+CE6	(50, 60]	30	41	41	T regulatory	moved
+BK21	(0, 5]	598	1055	173	Mac scavenger	walls
+BK21	(10, 15]	610	947	147	Mac scavenger	walls
+BK21	(15, 20]	531	808	138	Mac scavenger	walls
+BK21	(20, 30]	875	1411	215	Mac scavenger	walls
+BK21	(30, 40]	551	811	134	Mac scavenger	walls
+BK21	(40, 50]	451	649	117	Mac scavenger	walls
+BK21	(5, 10]	1031	1635	207	Mac scavenger	walls
+BK21	(50, 60]	285	413	84	Mac scavenger	walls
+BK22	(0, 5]	2799	5686	537	Mac scavenger	walls
+BK22	(10, 15]	3788	7257	691	Mac scavenger	walls
+BK22	(15, 20]	2656	4866	531	Mac scavenger	walls
+BK22	(20, 30]	4393	7801	796	Mac scavenger	walls
+BK22	(30, 40]	3098	5329	604	Mac scavenger	walls
+BK22	(40, 50]	2581	4414	500	Mac scavenger	walls
+BK22	(5, 10]	4712	9292	817	Mac scavenger	walls
+BK22	(50, 60]	1590	2710	337	Mac scavenger	walls
+BK23	(0, 5]	900	1609	272	Mac scavenger	walls
+BK23	(10, 15]	907	1552	233	Mac scavenger	walls
+BK23	(15, 20]	631	1040	196	Mac scavenger	walls
+BK23	(20, 30]	671	1174	235	Mac scavenger	walls
+BK23	(30, 40]	481	786	157	Mac scavenger	walls
+BK23	(40, 50]	298	491	105	Mac scavenger	walls
+BK23	(5, 10]	990	1754	284	Mac scavenger	walls
+BK23	(50, 60]	195	328	83	Mac scavenger	walls
+BK24	(0, 5]	550	872	108	Mac scavenger	walls
+BK24	(10, 15]	446	668	87	Mac scavenger	walls
+BK24	(15, 20]	320	489	51	Mac scavenger	walls
+BK24	(20, 30]	451	654	89	Mac scavenger	walls
+BK24	(30, 40]	229	328	51	Mac scavenger	walls
+BK24	(40, 50]	190	253	48	Mac scavenger	walls
+BK24	(5, 10]	537	817	104	Mac scavenger	walls
+BK24	(50, 60]	112	151	36	Mac scavenger	walls
+BK25	(0, 5]	5662	9535	782	Mac scavenger	walls
+BK25	(10, 15]	6811	10585	820	Mac scavenger	walls
+BK25	(15, 20]	5151	7830	640	Mac scavenger	walls
+BK25	(20, 30]	8102	12207	1005	Mac scavenger	walls
+BK25	(30, 40]	6464	9741	843	Mac scavenger	walls
+BK25	(40, 50]	4927	7573	653	Mac scavenger	walls
+BK25	(5, 10]	10204	16093	1113	Mac scavenger	walls
+BK25	(50, 60]	4060	6221	545	Mac scavenger	walls
+BK27	(0, 5]	1150	1656	175	Mac scavenger	walls
+BK27	(10, 15]	611	870	126	Mac scavenger	walls
+BK27	(15, 20]	513	705	99	Mac scavenger	walls
+BK27	(20, 30]	731	1051	161	Mac scavenger	walls
+BK27	(30, 40]	495	664	105	Mac scavenger	walls
+BK27	(40, 50]	244	307	61	Mac scavenger	walls
+BK27	(5, 10]	1027	1449	166	Mac scavenger	walls
+BK27	(50, 60]	199	283	50	Mac scavenger	walls
+BK30	(0, 5]	2492	4003	603	Mac scavenger	walls
+BK30	(10, 15]	1500	2304	384	Mac scavenger	walls
+BK30	(15, 20]	1043	1603	257	Mac scavenger	walls
+BK30	(20, 30]	1306	1946	390	Mac scavenger	walls
+BK30	(30, 40]	919	1355	247	Mac scavenger	walls
+BK30	(40, 50]	542	777	163	Mac scavenger	walls
+BK30	(5, 10]	2210	3575	551	Mac scavenger	walls
+BK30	(50, 60]	429	627	140	Mac scavenger	walls
+BK39	(0, 5]	1410	2152	262	Mac scavenger	walls
+BK39	(10, 15]	1941	2951	345	Mac scavenger	walls
+BK39	(15, 20]	1308	1988	255	Mac scavenger	walls
+BK39	(20, 30]	1977	3053	377	Mac scavenger	walls
+BK39	(30, 40]	1294	1875	243	Mac scavenger	walls
+BK39	(40, 50]	592	876	132	Mac scavenger	walls
+BK39	(5, 10]	2140	3242	382	Mac scavenger	walls
+BK39	(50, 60]	298	427	88	Mac scavenger	walls
+BK43	(0, 5]	178	371	93	Mac scavenger	walls
+BK43	(10, 15]	137	287	52	Mac scavenger	walls
+BK43	(15, 20]	83	170	33	Mac scavenger	walls
+BK43	(20, 30]	243	420	67	Mac scavenger	walls
+BK43	(30, 40]	134	262	40	Mac scavenger	walls
+BK43	(40, 50]	61	116	21	Mac scavenger	walls
+BK43	(5, 10]	276	564	101	Mac scavenger	walls
+BK43	(50, 60]	54	99	18	Mac scavenger	walls
+BK46	(0, 5]	775	1527	250	Mac scavenger	walls
+BK46	(10, 15]	411	707	101	Mac scavenger	walls
+BK46	(15, 20]	224	388	54	Mac scavenger	walls
+BK46	(20, 30]	353	579	65	Mac scavenger	walls
+BK46	(30, 40]	156	264	40	Mac scavenger	walls
+BK46	(40, 50]	232	346	37	Mac scavenger	walls
+BK46	(5, 10]	516	1024	165	Mac scavenger	walls
+BK46	(50, 60]	208	326	28	Mac scavenger	walls
+BK49	(0, 5]	1233	2307	447	Mac scavenger	walls
+BK49	(10, 15]	660	1163	198	Mac scavenger	walls
+BK49	(15, 20]	434	770	146	Mac scavenger	walls
+BK49	(20, 30]	610	1100	208	Mac scavenger	walls
+BK49	(30, 40]	390	698	122	Mac scavenger	walls
+BK49	(40, 50]	326	517	100	Mac scavenger	walls
+BK49	(5, 10]	1116	2060	341	Mac scavenger	walls
+BK49	(50, 60]	265	443	90	Mac scavenger	walls
+BK50	(0, 5]	312	667	101	Mac scavenger	walls
+BK50	(10, 15]	243	463	64	Mac scavenger	walls
+BK50	(15, 20]	222	402	53	Mac scavenger	walls
+BK50	(20, 30]	320	556	73	Mac scavenger	walls
+BK50	(30, 40]	255	431	49	Mac scavenger	walls
+BK50	(40, 50]	116	216	37	Mac scavenger	walls
+BK50	(5, 10]	331	722	85	Mac scavenger	walls
+BK50	(50, 60]	99	168	30	Mac scavenger	walls
+BK51	(0, 5]	1819	3079	468	Mac scavenger	walls
+BK51	(10, 15]	2106	3176	419	Mac scavenger	walls
+BK51	(15, 20]	1700	2667	349	Mac scavenger	walls
+BK51	(20, 30]	2041	3201	458	Mac scavenger	walls
+BK51	(30, 40]	1203	1850	268	Mac scavenger	walls
+BK51	(40, 50]	793	1254	216	Mac scavenger	walls
+BK51	(5, 10]	2350	3885	515	Mac scavenger	walls
+BK51	(50, 60]	757	1084	182	Mac scavenger	walls
+CE3	(0, 5]	3358	6749	512	Mac scavenger	walls
+CE3	(10, 15]	2957	5407	372	Mac scavenger	walls
+CE3	(15, 20]	2474	4350	306	Mac scavenger	walls
+CE3	(20, 30]	2457	4549	376	Mac scavenger	walls
+CE3	(30, 40]	1684	3103	274	Mac scavenger	walls
+CE3	(40, 50]	1536	2898	246	Mac scavenger	walls
+CE3	(5, 10]	4261	8153	554	Mac scavenger	walls
+CE3	(50, 60]	901	1591	148	Mac scavenger	walls
+CE4	(0, 5]	2087	4128	546	Mac scavenger	walls
+CE4	(10, 15]	1705	3332	430	Mac scavenger	walls
+CE4	(15, 20]	1271	2088	320	Mac scavenger	walls
+CE4	(20, 30]	2071	3757	468	Mac scavenger	walls
+CE4	(30, 40]	1496	2737	344	Mac scavenger	walls
+CE4	(40, 50]	1391	2501	277	Mac scavenger	walls
+CE4	(5, 10]	2268	4483	525	Mac scavenger	walls
+CE4	(50, 60]	664	1132	156	Mac scavenger	walls
+CE5	(0, 5]	1438	2887	526	Mac scavenger	walls
+CE5	(10, 15]	861	1617	292	Mac scavenger	walls
+CE5	(15, 20]	716	1208	233	Mac scavenger	walls
+CE5	(20, 30]	823	1498	313	Mac scavenger	walls
+CE5	(30, 40]	479	869	174	Mac scavenger	walls
+CE5	(40, 50]	403	672	133	Mac scavenger	walls
+CE5	(5, 10]	1444	2791	491	Mac scavenger	walls
+CE5	(50, 60]	276	515	120	Mac scavenger	walls
+CE6	(0, 5]	849	1663	314	Mac scavenger	walls
+CE6	(10, 15]	313	639	151	Mac scavenger	walls
+CE6	(15, 20]	270	489	111	Mac scavenger	walls
+CE6	(20, 30]	545	892	162	Mac scavenger	walls
+CE6	(30, 40]	313	561	104	Mac scavenger	walls
+CE6	(40, 50]	230	397	87	Mac scavenger	walls
+CE6	(5, 10]	598	1174	208	Mac scavenger	walls
+CE6	(50, 60]	117	185	46	Mac scavenger	walls
+BK21	(0, 5]	147	242	48	Mac scavenger	moved
+BK21	(10, 15]	200	303	54	Mac scavenger	moved
+BK21	(15, 20]	165	241	56	Mac scavenger	moved
+BK21	(20, 30]	474	641	123	Mac scavenger	moved
+BK21	(30, 40]	481	701	143	Mac scavenger	moved
+BK21	(40, 50]	640	928	174	Mac scavenger	moved
+BK21	(5, 10]	165	248	50	Mac scavenger	moved
+BK21	(50, 60]	581	860	176	Mac scavenger	moved
+BK22	(0, 5]	1939	3051	356	Mac scavenger	moved
+BK22	(10, 15]	1307	2146	284	Mac scavenger	moved
+BK22	(15, 20]	1459	2279	282	Mac scavenger	moved
+BK22	(20, 30]	3336	5329	607	Mac scavenger	moved
+BK22	(30, 40]	3467	5682	654	Mac scavenger	moved
+BK22	(40, 50]	3720	6073	721	Mac scavenger	moved
+BK22	(5, 10]	1573	2465	277	Mac scavenger	moved
+BK22	(50, 60]	3540	5728	741	Mac scavenger	moved
+BK23	(0, 5]	260	393	82	Mac scavenger	moved
+BK23	(10, 15]	170	273	72	Mac scavenger	moved
+BK23	(15, 20]	176	287	59	Mac scavenger	moved
+BK23	(20, 30]	400	659	143	Mac scavenger	moved
+BK23	(30, 40]	562	878	181	Mac scavenger	moved
+BK23	(40, 50]	451	657	166	Mac scavenger	moved
+BK23	(5, 10]	197	296	74	Mac scavenger	moved
+BK23	(50, 60]	478	766	166	Mac scavenger	moved
+BK24	(0, 5]	140	193	35	Mac scavenger	moved
+BK24	(10, 15]	106	155	25	Mac scavenger	moved
+BK24	(15, 20]	121	192	25	Mac scavenger	moved
+BK24	(20, 30]	223	320	67	Mac scavenger	moved
+BK24	(30, 40]	169	247	50	Mac scavenger	moved
+BK24	(40, 50]	194	280	63	Mac scavenger	moved
+BK24	(5, 10]	120	173	37	Mac scavenger	moved
+BK24	(50, 60]	182	266	57	Mac scavenger	moved
+BK25	(0, 5]	1972	3164	348	Mac scavenger	moved
+BK25	(10, 15]	1915	2998	330	Mac scavenger	moved
+BK25	(15, 20]	2149	3279	329	Mac scavenger	moved
+BK25	(20, 30]	5470	8400	850	Mac scavenger	moved
+BK25	(30, 40]	6146	9345	991	Mac scavenger	moved
+BK25	(40, 50]	6117	9323	936	Mac scavenger	moved
+BK25	(5, 10]	2143	3325	348	Mac scavenger	moved
+BK25	(50, 60]	5681	8655	948	Mac scavenger	moved
+BK27	(0, 5]	101	126	40	Mac scavenger	moved
+BK27	(10, 15]	65	82	26	Mac scavenger	moved
+BK27	(15, 20]	87	111	31	Mac scavenger	moved
+BK27	(20, 30]	251	334	71	Mac scavenger	moved
+BK27	(30, 40]	352	470	77	Mac scavenger	moved
+BK27	(40, 50]	288	392	79	Mac scavenger	moved
+BK27	(5, 10]	118	144	33	Mac scavenger	moved
+BK27	(50, 60]	382	491	105	Mac scavenger	moved
+BK30	(0, 5]	398	603	140	Mac scavenger	moved
+BK30	(10, 15]	384	516	110	Mac scavenger	moved
+BK30	(15, 20]	340	494	110	Mac scavenger	moved
+BK30	(20, 30]	621	870	223	Mac scavenger	moved
+BK30	(30, 40]	823	1177	259	Mac scavenger	moved
+BK30	(40, 50]	813	1158	256	Mac scavenger	moved
+BK30	(5, 10]	342	460	95	Mac scavenger	moved
+BK30	(50, 60]	852	1249	269	Mac scavenger	moved
+BK39	(0, 5]	180	243	57	Mac scavenger	moved
+BK39	(10, 15]	302	405	78	Mac scavenger	moved
+BK39	(15, 20]	284	397	67	Mac scavenger	moved
+BK39	(20, 30]	643	889	136	Mac scavenger	moved
+BK39	(30, 40]	665	891	154	Mac scavenger	moved
+BK39	(40, 50]	637	891	155	Mac scavenger	moved
+BK39	(5, 10]	282	382	49	Mac scavenger	moved
+BK39	(50, 60]	712	1009	159	Mac scavenger	moved
+BK43	(0, 5]	23	57	7	Mac scavenger	moved
+BK43	(10, 15]	42	67	10	Mac scavenger	moved
+BK43	(15, 20]	57	105	11	Mac scavenger	moved
+BK43	(20, 30]	167	291	38	Mac scavenger	moved
+BK43	(30, 40]	144	300	47	Mac scavenger	moved
+BK43	(40, 50]	143	290	37	Mac scavenger	moved
+BK43	(5, 10]	48	95	11	Mac scavenger	moved
+BK43	(50, 60]	239	432	49	Mac scavenger	moved
+BK46	(0, 5]	155	280	36	Mac scavenger	moved
+BK46	(10, 15]	120	216	28	Mac scavenger	moved
+BK46	(15, 20]	95	168	28	Mac scavenger	moved
+BK46	(20, 30]	336	529	50	Mac scavenger	moved
+BK46	(30, 40]	341	487	57	Mac scavenger	moved
+BK46	(40, 50]	449	775	59	Mac scavenger	moved
+BK46	(5, 10]	135	192	33	Mac scavenger	moved
+BK46	(50, 60]	354	572	62	Mac scavenger	moved
+BK49	(0, 5]	104	166	38	Mac scavenger	moved
+BK49	(10, 15]	176	287	71	Mac scavenger	moved
+BK49	(15, 20]	206	344	66	Mac scavenger	moved
+BK49	(20, 30]	383	643	134	Mac scavenger	moved
+BK49	(30, 40]	395	628	120	Mac scavenger	moved
+BK49	(40, 50]	568	1014	185	Mac scavenger	moved
+BK49	(5, 10]	213	360	68	Mac scavenger	moved
+BK49	(50, 60]	489	784	142	Mac scavenger	moved
+BK50	(0, 5]	320	522	58	Mac scavenger	moved
+BK50	(10, 15]	294	469	51	Mac scavenger	moved
+BK50	(15, 20]	219	337	48	Mac scavenger	moved
+BK50	(20, 30]	408	652	82	Mac scavenger	moved
+BK50	(30, 40]	510	816	90	Mac scavenger	moved
+BK50	(40, 50]	522	855	101	Mac scavenger	moved
+BK50	(5, 10]	164	292	39	Mac scavenger	moved
+BK50	(50, 60]	477	767	102	Mac scavenger	moved
+BK51	(0, 5]	558	818	128	Mac scavenger	moved
+BK51	(10, 15]	439	717	130	Mac scavenger	moved
+BK51	(15, 20]	454	694	126	Mac scavenger	moved
+BK51	(20, 30]	771	1187	229	Mac scavenger	moved
+BK51	(30, 40]	1088	1610	281	Mac scavenger	moved
+BK51	(40, 50]	1192	1819	302	Mac scavenger	moved
+BK51	(5, 10]	404	610	116	Mac scavenger	moved
+BK51	(50, 60]	1166	1737	304	Mac scavenger	moved
+CE3	(0, 5]	751	1218	125	Mac scavenger	moved
+CE3	(10, 15]	696	1094	116	Mac scavenger	moved
+CE3	(15, 20]	650	1094	108	Mac scavenger	moved
+CE3	(20, 30]	1363	2472	225	Mac scavenger	moved
+CE3	(30, 40]	1619	2802	265	Mac scavenger	moved
+CE3	(40, 50]	1582	2865	297	Mac scavenger	moved
+CE3	(5, 10]	607	1051	99	Mac scavenger	moved
+CE3	(50, 60]	1696	2954	293	Mac scavenger	moved
+CE4	(0, 5]	422	653	116	Mac scavenger	moved
+CE4	(10, 15]	395	698	89	Mac scavenger	moved
+CE4	(15, 20]	477	804	92	Mac scavenger	moved
+CE4	(20, 30]	1372	2405	268	Mac scavenger	moved
+CE4	(30, 40]	1618	2793	307	Mac scavenger	moved
+CE4	(40, 50]	1563	2701	318	Mac scavenger	moved
+CE4	(5, 10]	568	902	111	Mac scavenger	moved
+CE4	(50, 60]	1752	3054	338	Mac scavenger	moved
+CE5	(0, 5]	255	457	87	Mac scavenger	moved
+CE5	(10, 15]	246	403	87	Mac scavenger	moved
+CE5	(15, 20]	289	450	77	Mac scavenger	moved
+CE5	(20, 30]	637	1100	218	Mac scavenger	moved
+CE5	(30, 40]	673	1162	229	Mac scavenger	moved
+CE5	(40, 50]	772	1252	245	Mac scavenger	moved
+CE5	(5, 10]	264	441	83	Mac scavenger	moved
+CE5	(50, 60]	791	1308	236	Mac scavenger	moved
+CE6	(0, 5]	96	144	42	Mac scavenger	moved
+CE6	(10, 15]	102	165	37	Mac scavenger	moved
+CE6	(15, 20]	110	165	35	Mac scavenger	moved
+CE6	(20, 30]	216	368	85	Mac scavenger	moved
+CE6	(30, 40]	194	318	83	Mac scavenger	moved
+CE6	(40, 50]	230	406	80	Mac scavenger	moved
+CE6	(5, 10]	75	119	29	Mac scavenger	moved
+CE6	(50, 60]	208	359	92	Mac scavenger	moved
+BK21	(0, 5]	147	604	173	Mac antigen presentation	walls
+BK21	(10, 15]	115	452	147	Mac antigen presentation	walls
+BK21	(15, 20]	104	381	138	Mac antigen presentation	walls
+BK21	(20, 30]	146	682	215	Mac antigen presentation	walls
+BK21	(30, 40]	91	351	134	Mac antigen presentation	walls
+BK21	(40, 50]	74	272	117	Mac antigen presentation	walls
+BK21	(5, 10]	206	810	207	Mac antigen presentation	walls
+BK21	(50, 60]	34	162	84	Mac antigen presentation	walls
+BK22	(0, 5]	873	3760	537	Mac antigen presentation	walls
+BK22	(10, 15]	1138	4607	691	Mac antigen presentation	walls
+BK22	(15, 20]	783	2993	531	Mac antigen presentation	walls
+BK22	(20, 30]	1039	4447	796	Mac antigen presentation	walls
+BK22	(30, 40]	813	3044	604	Mac antigen presentation	walls
+BK22	(40, 50]	618	2451	500	Mac antigen presentation	walls
+BK22	(5, 10]	1323	5903	817	Mac antigen presentation	walls
+BK22	(50, 60]	335	1455	337	Mac antigen presentation	walls
+BK23	(0, 5]	298	1007	272	Mac antigen presentation	walls
+BK23	(10, 15]	217	862	233	Mac antigen presentation	walls
+BK23	(15, 20]	168	577	196	Mac antigen presentation	walls
+BK23	(20, 30]	180	683	235	Mac antigen presentation	walls
+BK23	(30, 40]	133	438	157	Mac antigen presentation	walls
+BK23	(40, 50]	46	239	105	Mac antigen presentation	walls
+BK23	(5, 10]	368	1132	284	Mac antigen presentation	walls
+BK23	(50, 60]	39	172	83	Mac antigen presentation	walls
+BK24	(0, 5]	204	526	108	Mac antigen presentation	walls
+BK24	(10, 15]	173	395	87	Mac antigen presentation	walls
+BK24	(15, 20]	65	234	51	Mac antigen presentation	walls
+BK24	(20, 30]	96	299	89	Mac antigen presentation	walls
+BK24	(30, 40]	39	138	51	Mac antigen presentation	walls
+BK24	(40, 50]	30	93	48	Mac antigen presentation	walls
+BK24	(5, 10]	176	456	104	Mac antigen presentation	walls
+BK24	(50, 60]	12	51	36	Mac antigen presentation	walls
+BK25	(0, 5]	1366	5239	782	Mac antigen presentation	walls
+BK25	(10, 15]	1550	5324	820	Mac antigen presentation	walls
+BK25	(15, 20]	1202	3881	640	Mac antigen presentation	walls
+BK25	(20, 30]	1729	5834	1005	Mac antigen presentation	walls
+BK25	(30, 40]	1457	4734	843	Mac antigen presentation	walls
+BK25	(40, 50]	1074	3720	653	Mac antigen presentation	walls
+BK25	(5, 10]	1988	7877	1113	Mac antigen presentation	walls
+BK25	(50, 60]	810	2971	545	Mac antigen presentation	walls
+BK27	(0, 5]	360	866	175	Mac antigen presentation	walls
+BK27	(10, 15]	214	473	126	Mac antigen presentation	walls
+BK27	(15, 20]	159	351	99	Mac antigen presentation	walls
+BK27	(20, 30]	217	537	161	Mac antigen presentation	walls
+BK27	(30, 40]	130	299	105	Mac antigen presentation	walls
+BK27	(40, 50]	48	111	61	Mac antigen presentation	walls
+BK27	(5, 10]	286	708	166	Mac antigen presentation	walls
+BK27	(50, 60]	53	137	50	Mac antigen presentation	walls
+BK30	(0, 5]	625	2136	603	Mac antigen presentation	walls
+BK30	(10, 15]	358	1162	384	Mac antigen presentation	walls
+BK30	(15, 20]	175	735	257	Mac antigen presentation	walls
+BK30	(20, 30]	284	924	390	Mac antigen presentation	walls
+BK30	(30, 40]	143	579	247	Mac antigen presentation	walls
+BK30	(40, 50]	67	302	163	Mac antigen presentation	walls
+BK30	(5, 10]	540	1905	551	Mac antigen presentation	walls
+BK30	(50, 60]	50	248	140	Mac antigen presentation	walls
+BK39	(0, 5]	241	983	262	Mac antigen presentation	walls
+BK39	(10, 15]	459	1469	345	Mac antigen presentation	walls
+BK39	(15, 20]	316	996	255	Mac antigen presentation	walls
+BK39	(20, 30]	381	1457	377	Mac antigen presentation	walls
+BK39	(30, 40]	276	857	243	Mac antigen presentation	walls
+BK39	(40, 50]	124	408	132	Mac antigen presentation	walls
+BK39	(5, 10]	560	1662	382	Mac antigen presentation	walls
+BK39	(50, 60]	61	190	88	Mac antigen presentation	walls
+BK43	(0, 5]	65	258	93	Mac antigen presentation	walls
+BK43	(10, 15]	41	191	52	Mac antigen presentation	walls
+BK43	(15, 20]	27	114	33	Mac antigen presentation	walls
+BK43	(20, 30]	43	220	67	Mac antigen presentation	walls
+BK43	(30, 40]	21	149	40	Mac antigen presentation	walls
+BK43	(40, 50]	10	65	21	Mac antigen presentation	walls
+BK43	(5, 10]	77	365	101	Mac antigen presentation	walls
+BK43	(50, 60]	7	52	18	Mac antigen presentation	walls
+BK46	(0, 5]	213	965	250	Mac antigen presentation	walls
+BK46	(10, 15]	82	378	101	Mac antigen presentation	walls
+BK46	(15, 20]	37	201	54	Mac antigen presentation	walls
+BK46	(20, 30]	37	263	65	Mac antigen presentation	walls
+BK46	(30, 40]	21	129	40	Mac antigen presentation	walls
+BK46	(40, 50]	17	131	37	Mac antigen presentation	walls
+BK46	(5, 10]	180	688	165	Mac antigen presentation	walls
+BK46	(50, 60]	12	130	28	Mac antigen presentation	walls
+BK49	(0, 5]	323	1397	447	Mac antigen presentation	walls
+BK49	(10, 15]	115	618	198	Mac antigen presentation	walls
+BK49	(15, 20]	96	432	146	Mac antigen presentation	walls
+BK49	(20, 30]	93	583	208	Mac antigen presentation	walls
+BK49	(30, 40]	50	358	122	Mac antigen presentation	walls
+BK49	(40, 50]	48	239	100	Mac antigen presentation	walls
+BK49	(5, 10]	255	1199	341	Mac antigen presentation	walls
+BK49	(50, 60]	39	217	90	Mac antigen presentation	walls
+BK50	(0, 5]	109	464	101	Mac antigen presentation	walls
+BK50	(10, 15]	50	270	64	Mac antigen presentation	walls
+BK50	(15, 20]	38	218	53	Mac antigen presentation	walls
+BK50	(20, 30]	66	302	73	Mac antigen presentation	walls
+BK50	(30, 40]	29	205	49	Mac antigen presentation	walls
+BK50	(40, 50]	14	114	37	Mac antigen presentation	walls
+BK50	(5, 10]	127	518	85	Mac antigen presentation	walls
+BK50	(50, 60]	16	85	30	Mac antigen presentation	walls
+BK51	(0, 5]	437	1697	468	Mac antigen presentation	walls
+BK51	(10, 15]	394	1464	419	Mac antigen presentation	walls
+BK51	(15, 20]	376	1343	349	Mac antigen presentation	walls
+BK51	(20, 30]	433	1593	458	Mac antigen presentation	walls
+BK51	(30, 40]	185	832	268	Mac antigen presentation	walls
+BK51	(40, 50]	151	612	216	Mac antigen presentation	walls
+BK51	(5, 10]	561	2096	515	Mac antigen presentation	walls
+BK51	(50, 60]	121	448	182	Mac antigen presentation	walls
+CE3	(0, 5]	959	4350	512	Mac antigen presentation	walls
+CE3	(10, 15]	674	3124	372	Mac antigen presentation	walls
+CE3	(15, 20]	443	2319	306	Mac antigen presentation	walls
+CE3	(20, 30]	491	2583	376	Mac antigen presentation	walls
+CE3	(30, 40]	280	1699	274	Mac antigen presentation	walls
+CE3	(40, 50]	262	1624	246	Mac antigen presentation	walls
+CE3	(5, 10]	989	4881	554	Mac antigen presentation	walls
+CE3	(50, 60]	123	813	148	Mac antigen presentation	walls
+CE4	(0, 5]	757	2798	546	Mac antigen presentation	walls
+CE4	(10, 15]	549	2176	430	Mac antigen presentation	walls
+CE4	(15, 20]	352	1169	320	Mac antigen presentation	walls
+CE4	(20, 30]	443	2129	468	Mac antigen presentation	walls
+CE4	(30, 40]	421	1662	344	Mac antigen presentation	walls
+CE4	(40, 50]	348	1458	277	Mac antigen presentation	walls
+CE4	(5, 10]	817	3032	525	Mac antigen presentation	walls
+CE4	(50, 60]	179	647	156	Mac antigen presentation	walls
+CE5	(0, 5]	352	1801	526	Mac antigen presentation	walls
+CE5	(10, 15]	166	922	292	Mac antigen presentation	walls
+CE5	(15, 20]	103	595	233	Mac antigen presentation	walls
+CE5	(20, 30]	129	804	313	Mac antigen presentation	walls
+CE5	(30, 40]	74	464	174	Mac antigen presentation	walls
+CE5	(40, 50]	36	305	133	Mac antigen presentation	walls
+CE5	(5, 10]	321	1668	491	Mac antigen presentation	walls
+CE5	(50, 60]	46	285	120	Mac antigen presentation	walls
+CE6	(0, 5]	268	1082	314	Mac antigen presentation	walls
+CE6	(10, 15]	74	400	151	Mac antigen presentation	walls
+CE6	(15, 20]	71	290	111	Mac antigen presentation	walls
+CE6	(20, 30]	86	433	162	Mac antigen presentation	walls
+CE6	(30, 40]	53	301	104	Mac antigen presentation	walls
+CE6	(40, 50]	36	203	87	Mac antigen presentation	walls
+CE6	(5, 10]	158	734	208	Mac antigen presentation	walls
+CE6	(50, 60]	10	78	46	Mac antigen presentation	walls
+BK21	(0, 5]	20	115	48	Mac antigen presentation	moved
+BK21	(10, 15]	21	124	54	Mac antigen presentation	moved
+BK21	(15, 20]	19	95	56	Mac antigen presentation	moved
+BK21	(20, 30]	30	197	123	Mac antigen presentation	moved
+BK21	(30, 40]	61	281	143	Mac antigen presentation	moved
+BK21	(40, 50]	98	386	174	Mac antigen presentation	moved
+BK21	(5, 10]	13	96	50	Mac antigen presentation	moved
+BK21	(50, 60]	63	342	176	Mac antigen presentation	moved
+BK22	(0, 5]	223	1335	356	Mac antigen presentation	moved
+BK22	(10, 15]	208	1047	284	Mac antigen presentation	moved
+BK22	(15, 20]	196	1016	282	Mac antigen presentation	moved
+BK22	(20, 30]	478	2471	607	Mac antigen presentation	moved
+BK22	(30, 40]	517	2732	654	Mac antigen presentation	moved
+BK22	(40, 50]	533	2886	721	Mac antigen presentation	moved
+BK22	(5, 10]	144	1036	277	Mac antigen presentation	moved
+BK22	(50, 60]	614	2802	741	Mac antigen presentation	moved
+BK23	(0, 5]	27	160	82	Mac antigen presentation	moved
+BK23	(10, 15]	33	136	72	Mac antigen presentation	moved
+BK23	(15, 20]	29	140	59	Mac antigen presentation	moved
+BK23	(20, 30]	65	324	143	Mac antigen presentation	moved
+BK23	(30, 40]	84	400	181	Mac antigen presentation	moved
+BK23	(40, 50]	70	276	166	Mac antigen presentation	moved
+BK23	(5, 10]	23	122	74	Mac antigen presentation	moved
+BK23	(50, 60]	74	362	166	Mac antigen presentation	moved
+BK24	(0, 5]	23	76	35	Mac antigen presentation	moved
+BK24	(10, 15]	17	66	25	Mac antigen presentation	moved
+BK24	(15, 20]	17	88	25	Mac antigen presentation	moved
+BK24	(20, 30]	54	151	67	Mac antigen presentation	moved
+BK24	(30, 40]	42	120	50	Mac antigen presentation	moved
+BK24	(40, 50]	47	133	63	Mac antigen presentation	moved
+BK24	(5, 10]	13	66	37	Mac antigen presentation	moved
+BK24	(50, 60]	33	117	57	Mac antigen presentation	moved
+BK25	(0, 5]	308	1500	348	Mac antigen presentation	moved
+BK25	(10, 15]	299	1382	330	Mac antigen presentation	moved
+BK25	(15, 20]	348	1478	329	Mac antigen presentation	moved
+BK25	(20, 30]	912	3842	850	Mac antigen presentation	moved
+BK25	(30, 40]	1184	4383	991	Mac antigen presentation	moved
+BK25	(40, 50]	988	4194	936	Mac antigen presentation	moved
+BK25	(5, 10]	327	1509	348	Mac antigen presentation	moved
+BK25	(50, 60]	998	3972	948	Mac antigen presentation	moved
+BK27	(0, 5]	22	47	40	Mac antigen presentation	moved
+BK27	(10, 15]	8	25	26	Mac antigen presentation	moved
+BK27	(15, 20]	15	39	31	Mac antigen presentation	moved
+BK27	(20, 30]	35	118	71	Mac antigen presentation	moved
+BK27	(30, 40]	61	179	77	Mac antigen presentation	moved
+BK27	(40, 50]	46	150	79	Mac antigen presentation	moved
+BK27	(5, 10]	18	44	33	Mac antigen presentation	moved
+BK27	(50, 60]	79	188	105	Mac antigen presentation	moved
+BK30	(0, 5]	27	232	140	Mac antigen presentation	moved
+BK30	(10, 15]	22	154	110	Mac antigen presentation	moved
+BK30	(15, 20]	36	190	110	Mac antigen presentation	moved
+BK30	(20, 30]	50	299	223	Mac antigen presentation	moved
+BK30	(30, 40]	88	442	259	Mac antigen presentation	moved
+BK30	(40, 50]	63	408	256	Mac antigen presentation	moved
+BK30	(5, 10]	27	145	95	Mac antigen presentation	moved
+BK30	(50, 60]	66	463	269	Mac antigen presentation	moved
+BK39	(0, 5]	21	84	57	Mac antigen presentation	moved
+BK39	(10, 15]	41	144	78	Mac antigen presentation	moved
+BK39	(15, 20]	42	155	67	Mac antigen presentation	moved
+BK39	(20, 30]	85	331	136	Mac antigen presentation	moved
+BK39	(30, 40]	103	329	154	Mac antigen presentation	moved
+BK39	(40, 50]	160	414	155	Mac antigen presentation	moved
+BK39	(5, 10]	27	127	49	Mac antigen presentation	moved
+BK39	(50, 60]	111	408	159	Mac antigen presentation	moved
+BK43	(0, 5]	5	39	7	Mac antigen presentation	moved
+BK43	(10, 15]	9	34	10	Mac antigen presentation	moved
+BK43	(15, 20]	7	55	11	Mac antigen presentation	moved
+BK43	(20, 30]	30	154	38	Mac antigen presentation	moved
+BK43	(30, 40]	21	177	47	Mac antigen presentation	moved
+BK43	(40, 50]	19	166	37	Mac antigen presentation	moved
+BK43	(5, 10]	5	52	11	Mac antigen presentation	moved
+BK43	(50, 60]	29	222	49	Mac antigen presentation	moved
+BK46	(0, 5]	20	145	36	Mac antigen presentation	moved
+BK46	(10, 15]	13	109	28	Mac antigen presentation	moved
+BK46	(15, 20]	11	84	28	Mac antigen presentation	moved
+BK46	(20, 30]	21	214	50	Mac antigen presentation	moved
+BK46	(30, 40]	32	178	57	Mac antigen presentation	moved
+BK46	(40, 50]	29	355	59	Mac antigen presentation	moved
+BK46	(5, 10]	18	75	33	Mac antigen presentation	moved
+BK46	(50, 60]	22	240	62	Mac antigen presentation	moved
+BK49	(0, 5]	10	72	38	Mac antigen presentation	moved
+BK49	(10, 15]	30	141	71	Mac antigen presentation	moved
+BK49	(15, 20]	19	157	66	Mac antigen presentation	moved
+BK49	(20, 30]	55	315	134	Mac antigen presentation	moved
+BK49	(30, 40]	49	282	120	Mac antigen presentation	moved
+BK49	(40, 50]	81	527	185	Mac antigen presentation	moved
+BK49	(5, 10]	27	174	68	Mac antigen presentation	moved
+BK49	(50, 60]	46	341	142	Mac antigen presentation	moved
+BK50	(0, 5]	23	225	58	Mac antigen presentation	moved
+BK50	(10, 15]	14	189	51	Mac antigen presentation	moved
+BK50	(15, 20]	16	134	48	Mac antigen presentation	moved
+BK50	(20, 30]	19	263	82	Mac antigen presentation	moved
+BK50	(30, 40]	29	335	90	Mac antigen presentation	moved
+BK50	(40, 50]	34	367	101	Mac antigen presentation	moved
+BK50	(5, 10]	9	137	39	Mac antigen presentation	moved
+BK50	(50, 60]	19	309	102	Mac antigen presentation	moved
+BK51	(0, 5]	59	319	128	Mac antigen presentation	moved
+BK51	(10, 15]	44	322	130	Mac antigen presentation	moved
+BK51	(15, 20]	61	301	126	Mac antigen presentation	moved
+BK51	(20, 30]	81	497	229	Mac antigen presentation	moved
+BK51	(30, 40]	131	653	281	Mac antigen presentation	moved
+BK51	(40, 50]	125	752	302	Mac antigen presentation	moved
+BK51	(5, 10]	39	245	116	Mac antigen presentation	moved
+BK51	(50, 60]	152	723	304	Mac antigen presentation	moved
+CE3	(0, 5]	86	553	125	Mac antigen presentation	moved
+CE3	(10, 15]	70	468	116	Mac antigen presentation	moved
+CE3	(15, 20]	64	508	108	Mac antigen presentation	moved
+CE3	(20, 30]	142	1251	225	Mac antigen presentation	moved
+CE3	(30, 40]	195	1378	265	Mac antigen presentation	moved
+CE3	(40, 50]	173	1456	297	Mac antigen presentation	moved
+CE3	(5, 10]	78	522	99	Mac antigen presentation	moved
+CE3	(50, 60]	188	1446	293	Mac antigen presentation	moved
+CE4	(0, 5]	83	314	116	Mac antigen presentation	moved
+CE4	(10, 15]	92	395	89	Mac antigen presentation	moved
+CE4	(15, 20]	89	416	92	Mac antigen presentation	moved
+CE4	(20, 30]	318	1351	268	Mac antigen presentation	moved
+CE4	(30, 40]	343	1518	307	Mac antigen presentation	moved
+CE4	(40, 50]	300	1438	318	Mac antigen presentation	moved
+CE4	(5, 10]	104	438	111	Mac antigen presentation	moved
+CE4	(50, 60]	335	1637	338	Mac antigen presentation	moved
+CE5	(0, 5]	23	225	87	Mac antigen presentation	moved
+CE5	(10, 15]	14	171	87	Mac antigen presentation	moved
+CE5	(15, 20]	20	181	77	Mac antigen presentation	moved
+CE5	(20, 30]	39	502	218	Mac antigen presentation	moved
+CE5	(30, 40]	68	557	229	Mac antigen presentation	moved
+CE5	(40, 50]	53	533	245	Mac antigen presentation	moved
+CE5	(5, 10]	8	185	83	Mac antigen presentation	moved
+CE5	(50, 60]	41	558	236	Mac antigen presentation	moved
+CE6	(0, 5]	1	49	42	Mac antigen presentation	moved
+CE6	(10, 15]	7	70	37	Mac antigen presentation	moved
+CE6	(15, 20]	11	66	35	Mac antigen presentation	moved
+CE6	(20, 30]	29	181	85	Mac antigen presentation	moved
+CE6	(30, 40]	22	146	83	Mac antigen presentation	moved
+CE6	(40, 50]	24	200	80	Mac antigen presentation	moved
+CE6	(5, 10]	1	45	29	Mac antigen presentation	moved
+CE6	(50, 60]	27	178	92	Mac antigen presentation	moved

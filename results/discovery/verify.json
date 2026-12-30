@@ -1,0 +1,46 @@
+{
+  "analysis_centroids": 127177,
+  "assigned_centroids": 127178,
+  "checks": [
+    "Stage I source barcodes, component membership, retained exterior and epithelial bins",
+    "Cell labels, RNA gates, shell counts, source annotations and adhesion exposure",
+    "Rational cross-arm pair weights and brute force profile-specific T neighbors",
+    "Reranked concentration including zero counts, count replay and new cell permutations",
+    "Section inclusion, donor and scan means, bootstrap, leave-one-out and exact signs",
+    "All donor sign flips, BH and Holm over 18 tests, sensitivity aggregation"
+  ],
+  "digest": "af9759223006a9ec7e3759679bee1aee9916cab4d08ac5d003533fd6b42da573",
+  "donor_comparisons": 210,
+  "donors": 8,
+  "limits": [
+    "Fixed segmentation, contour selection, transcript assignments and atlas labels",
+    "No new pixel-area integration or independent decisions about excluded objects",
+    "Sensitivity values reaggregated from existing sections without remeasuring variants",
+    "Numerical agreement cannot establish biological validity or exchangeability"
+  ],
+  "max_statistic_error": 1.1368683772161603e-13,
+  "max_wall_distance_error_um": 0.0,
+  "measurement_checks": 9,
+  "nulls": {
+    "independent_cell_permutations_each": 2048,
+    "independent_seed_prefix": 172341,
+    "max_abs_difference_in_pooled_mc_se": 2.5113353106504275,
+    "replayed_draws_each": 4999,
+    "sections_by_target": 40,
+    "tolerance_mc_se": 6
+  },
+  "primary_tests": 18,
+  "retained_profiles": 4755,
+  "schema": "arborst.discovery.audit.v1",
+  "section_comparisons": 540,
+  "sections": 20,
+  "sensitivity_reductions": 526,
+  "sources": {
+    "discovery/plan.json": "ed4eb458c5108f8cf413a7fdad7014472ee1b185344eecce087a313fec27b4c9",
+    "discovery/verify.py": "9ec513232947befb8c37d3430e4491614c831f654318b25d256d977f6b7224e2",
+    "results/discovery/labels.json": "6864e9855b5a4f2a277fc86eb580690e5402000625beb91cc5ac5512a4a12013",
+    "results/discovery/summary.json": "8948802189028f1d6b1e559a969149751056d2cd6ea0e2b56fae612a4a12b15f",
+    "runs/discovery/plan.json": "fbf2b3d225c872f5020003e39173ed75f8de51b69101d2855d617bca5f831e83"
+  },
+  "status": "verified"
+}

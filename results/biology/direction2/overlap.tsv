@@ -1,0 +1,8 @@
+contrast	published	published_dupilumab_label	published_without_donor_hold	published_dupilumab_label_without_donor_hold	physical	physical_dupilumab_label	physical_without_donor_hold	physical_dupilumab_label_without_donor_hold	registered	registered_dupilumab_label	registered_without_donor_hold	registered_dupilumab_label_without_donor_hold	outer	outer_dupilumab_label	outer_without_donor_hold	outer_dupilumab_label_without_donor_hold	qualified_donors
+lesion	10	9	6	5	6	5	3	2	6	5	3	2	5	4	3	2	0
+nonlesion	10	9	6	5	1	1	0	0	1	1	0	0	0	0	0	0	0
+week12	10	9	6	5	2	1	2	1	2	1	2	1	2	1	2	1	0
+lesion_week12	10	9	6	5	2	1	2	1	2	1	2	1	2	1	2	1	0
+lesion_nonlesion	10	9	6	5	1	1	0	0	1	1	0	0	0	0	0	0	0
+nonlesion_week12	10	9	6	5	0	0	0	0	0	0	0	0	0	0	0	0	0
+legacy_triad	10	9	6	5	0	0	0	0	0	0	0	0	0	0	0	0	0

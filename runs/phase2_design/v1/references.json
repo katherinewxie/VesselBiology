@@ -1,0 +1,280 @@
+{
+  "limits": "Response codes and content types only. Publisher access may vary. No study data sent.",
+  "links": {
+    "2214": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html;charset=UTF-8"
+      }
+    },
+    "2376": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html;charset=UTF-8"
+      }
+    },
+    "312932": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "316387": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "3788": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html;charset=UTF-8"
+      }
+    },
+    "3d": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "3ddata": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "ad_single": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "adventitia": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "atlas": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "bai": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "bai_data": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html;charset=utf-8"
+      }
+    },
+    "crater": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "dm": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "dm_im": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "dm_obj": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "dm_raw": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "dm_table": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "binary/octet-stream"
+      }
+    },
+    "frc": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "hickey": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "hotspots": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "il23": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "jiang": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "key": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "lymph": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "mel": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "mel_table": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "application/octet-stream"
+      }
+    },
+    "mount": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "normal": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "normal_table": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "binary/octet-stream"
+      }
+    },
+    "pnad": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "restrepo": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "rhoj": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html;charset=UTF-8"
+      }
+    },
+    "skin": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "ssc": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "supp": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "application/pdf"
+      }
+    },
+    "typing": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=UTF-8"
+      }
+    },
+    "typing2": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    "yu": {
+      "head": {
+        "exit": 0,
+        "http": "200",
+        "type": "text/html; charset=utf-8"
+      }
+    }
+  },
+  "sha256": "5fd69545fa887ec8fd043910efb6902a848963a555da21218ab8c1b63999fe80",
+  "utc": "2026-12-24T07:37:07.981323+00:00"
+}

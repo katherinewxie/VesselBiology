@@ -1,0 +1,65 @@
+{
+  "base": {
+    "area_um2": 36864,
+    "assigned_um2": 32385.0,
+    "pitch_um": 1.0,
+    "primary_um2": 15921.0
+  },
+  "comparison": [
+    {
+      "assigned_disagreement_um2": 22.75,
+      "assigned_um2": 32381.25,
+      "common_assigned_um2": 32371.75,
+      "common_primary_um2": 15853.5,
+      "factor": 2,
+      "owner_changed_um2": 140.75,
+      "pitch_um": 0.5,
+      "primary_delta_um2": -7.0,
+      "primary_disagreement_um2": 128.0,
+      "primary_owner_changed_um2": 27.25,
+      "primary_um2": 15914.0,
+      "profile_primary_l1_um2": 7.0,
+      "shell_changed_um2": 217.5
+    },
+    {
+      "assigned_disagreement_um2": 23.25,
+      "assigned_um2": 32384.125,
+      "common_assigned_um2": 32372.9375,
+      "common_primary_um2": 15847.875,
+      "factor": 4,
+      "owner_changed_um2": 142.5,
+      "pitch_um": 0.25,
+      "primary_delta_um2": -2.3125,
+      "primary_disagreement_um2": 143.9375,
+      "primary_owner_changed_um2": 26.9375,
+      "primary_um2": 15918.6875,
+      "profile_primary_l1_um2": 5.1875,
+      "shell_changed_um2": 241.4375
+    },
+    {
+      "assigned_disagreement_um2": 23.71875,
+      "assigned_um2": 32385.5625,
+      "common_assigned_um2": 32373.421875,
+      "common_primary_um2": 15843.828125,
+      "factor": 8,
+      "owner_changed_um2": 143.953125,
+      "pitch_um": 0.125,
+      "primary_delta_um2": -4.9375,
+      "primary_disagreement_um2": 149.40625,
+      "primary_owner_changed_um2": 27.578125,
+      "primary_um2": 15916.0625,
+      "profile_primary_l1_um2": 6.09375,
+      "shell_changed_um2": 247.5
+    }
+  ],
+  "description": "One selected display field. Re-evaluate the original exterior contours on regular subpixel centers with unchanged support. Compare each sample with its parent 1 \u00b5m center. Primary means assigned distance in (0, 40] \u00b5m. Disagreement includes gains and losses. Owner changes require assignment on both grids. The refined values remain numerical approximations.",
+  "digest": "ccbbe943af33497d3e12e7f57ce12fee05b89614493ef4c26e25ac1b8b3491f2",
+  "scope": "geometry_only",
+  "sources": {
+    "biology/geometry_qc.py": "86bacdc965a747ec554cbfea8f8a1d48055ecebcb7694b56b11f5613761bac15",
+    "results/biology/technical/allocation.json": "2b05651cfff19a1c1f0419f986ad1ddf47b073e195a1325412ac1de123cc9187",
+    "results/biology/technical/allocation_tile.json": "0ea1b54eef176aa7930fb367fa6234347e6c803e91beef2a820a1ec3ff18e449"
+  },
+  "stage_ii_allowed": false,
+  "status": "verified"
+}

@@ -1,0 +1,4 @@
+panel_id	genes	PECAM1	CDH5	CLDN5	CCL19	metadata_rows	candidate_visit_rows	raw_regions	qc_regions	qc_scope	paired_regions	outer_sections	registered_sections
+EM39Y8	5101	True	True	True	True	14	0	13	1	smallest_file_panel_check	0	0	0
+hAtlas_v1.1	5001	True	True	True	True	125	58	105	23	paired	23	20	28
+hSkin_v1	260	False	True	True	True	12	12	12	1	smallest_file_panel_check	0	0	0

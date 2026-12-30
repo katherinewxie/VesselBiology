@@ -1,0 +1,9 @@
+{
+  "role": "Post hoc technical diagnostic following review of support.json. No clinical or T-cell outcome. No statistical test or candidate selection.",
+  "motivation": "Of 98,401 assigned CCL19 molecules, 21,904 fell in the two atlas compartments. Recount unmodeled label categories and check whether losing molecules at random can reduce apparent dual support.",
+  "support_sha256": "03882817b5c6c5d89b40c5447dc44386606d72aae5fb8fce12272e66fac6dfb0",
+  "denominators": "Reconcile the same 47 pooled sample regions. Recount the 4 micrometer atlas neighborhoods with a second graph algorithm. Summarize assignments across the sample and in cells with polygon distance at most 15 micrometers from any selected venular-label cell, including the anchors and singletons. Keep residual labels pooled without separating immune phenotypes.",
+  "labels": ["Venular endothelial", "Fibroblast", "Mural", "Other blood endothelial", "Lymphatic endothelial", "Sebaceous duct", "Other epithelium", "Remaining labels"],
+  "loss": "Thin each assigned CCL19 molecule independently with the observed retention fraction in its sample and compartment, using all VE3-labeled cells and all fibroblast-labeled cells respectively. For each neighborhood compute the exact probability of at least two distinct positive cells per compartment, multiply the two probabilities and sum over neighborhoods. Retain fixed cells, counts before thinning and topology. Compare expected and observed retained counts descriptively.",
+  "limits": "The technical expectation assumes homogeneous independent losses within a label and sample. Masking depends on cell shape and localization. Retention differences cannot diagnose spillover or validate a source."
+}

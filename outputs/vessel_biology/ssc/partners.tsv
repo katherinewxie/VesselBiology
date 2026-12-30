@@ -1,0 +1,631 @@
+partner	variant	donor	vessels	t_cells	observed	expected_length	expected_cells	log2_length	log2_cells	log2_contrast
+DC	walls	SSc1	12	165	55	51.693	51.075	0.088635	0.10582	0.13448
+DC	walls	SSc10	13	71	17	17.657	15.751	-0.053195	0.10679	-0.074815
+DC	walls	SSc2	15	82	30	18.77	21.447	0.66246	0.47476	0.9319
+DC	walls	SSc3	22	162	51	37.507	44.653	0.43829	0.18975	0.72597
+DC	walls	SSc4	18	90	40	32.053	31.193	0.31515	0.35374	0.73404
+DC	walls	SSc5	15	109	51	32.293	40.725	0.6512	0.32105	1.1931
+DC	walls	SSc6	21	79	33	31.887	34.476	0.04874	-0.062224	0.10842
+DC	walls	SSc7	18	68	21	12.233	13.808	0.75572	0.58754	1.0549
+DC	walls	SSc8	5	16	11	9.0758	8.3548	0.26417		1.0882
+DC	walls	SSc9	20	152	69	38.839	50.537	0.82107	0.44548	1.4058
+DC	one to three T cells	SSc1	5	9	1	1.7364	1.2903	-0.57623		-0.66824
+DC	one to three T cells	SSc10	9	17	5	4.1003	3.6719	0.2577		0.36389
+DC	one to three T cells	SSc2	9	18	6	3.436	3.7231	0.7237		1.0421
+DC	one to three T cells	SSc3	10	15	4	3.5628	4.5438	0.14744		0.19937
+DC	one to three T cells	SSc4	9	13	9	5.168	5.573	0.74509		1.8951
+DC	one to three T cells	SSc5	4	9	4	1.9526	2.3323	0.87558		1.2885
+DC	one to three T cells	SSc6	11	19	10	5.8809	6.554	0.71856		1.2122
+DC	one to three T cells	SSc7	12	19	4	3.7346	3.8947	0.087688		0.11025
+DC	one to three T cells	SSc8	3	3	2	0.56524	0.65476	1.2307		1.6109
+DC	one to three T cells	SSc9	8	12	5	3.7897	4.6456	0.35855		0.54381
+DC	cells over 30 um from epithelium	SSc1	11	164	55	51.448	50.95	0.095431	0.10932	0.14497
+DC	cells over 30 um from epithelium	SSc10	12	70	17	17.456	15.566	-0.037081	0.12333	-0.052269
+DC	cells over 30 um from epithelium	SSc2	14	80	29	18.515	21.339	0.63356	0.43379	0.89247
+DC	cells over 30 um from epithelium	SSc3	21	157	51	35.592	43.31	0.51291	0.2333	0.85513
+DC	cells over 30 um from epithelium	SSc4	17	87	39	31.225	30.943	0.31623	0.32909	0.73738
+DC	cells over 30 um from epithelium	SSc5	15	108	50	30.721	39.543	0.69376	0.33473	1.2509
+DC	cells over 30 um from epithelium	SSc6	18	68	28	27.228	30.766	0.039619	-0.13363	0.092042
+DC	cells over 30 um from epithelium	SSc7	14	57	18	11.285	13.498	0.65063	0.40226	0.92932
+DC	cells over 30 um from epithelium	SSc8	5	16	11	9.0758	8.3548	0.26417		1.0882
+DC	cells over 30 um from epithelium	SSc9	20	139	61	32.75	41.734	0.88723	0.54217	1.4593
+DC	RNA labels	SSc1	12	165	55	51.693	51.075	0.088635	0.10582	0.13448
+DC	RNA labels	SSc10	13	71	17	17.657	15.751	-0.053195	0.10679	-0.074815
+DC	RNA labels	SSc2	15	82	30	18.77	21.447	0.66246	0.47476	0.9319
+DC	RNA labels	SSc3	22	162	51	37.507	44.653	0.43829	0.18975	0.72597
+DC	RNA labels	SSc4	18	90	40	32.053	31.193	0.31515	0.35374	0.73404
+DC	RNA labels	SSc5	15	109	51	32.293	40.725	0.6512	0.32105	1.1931
+DC	RNA labels	SSc6	21	79	33	31.887	34.476	0.04874	-0.062224	0.10842
+DC	RNA labels	SSc7	18	68	21	12.233	13.808	0.75572	0.58754	1.0549
+DC	RNA labels	SSc8	5	16	11	9.0758	8.3548	0.26417		1.0882
+DC	RNA labels	SSc9	20	152	69	38.839	50.537	0.82107	0.44548	1.4058
+DC	centers	SSc1	12	119	38	34.479	28.635	0.13836	0.4021	0.20691
+DC	centers	SSc10	6	27	8	5.4536	5.102	0.51371	0.60152	0.72616
+DC	centers	SSc2	9	65	22	19.764	23.676	0.15101	-0.10367	0.2195
+DC	centers	SSc3	13	76	26	24.05	22.455	0.11026	0.20721	0.18978
+DC	centers	SSc4	10	48	30	21.598	22.649	0.4649	0.39785	1.4034
+DC	centers	SSc5	4	15	9	5.0131	4.1667	0.78507		1.5847
+DC	centers	SSc6	11	42	7	10.273	10.468	-0.52239	-0.54832	-0.80398
+DC	centers	SSc7	16	43	16	10.82	13.25	0.54353	0.26307	0.75527
+DC	centers	SSc8	2	29	15	19.114	24.626	-0.33965	-0.69693	-0.79023
+DC	centers	SSc9	14	103	55	28.949	27.523	0.91427	0.98586	1.7687
+DC	moved	SSc1	5	10	6	2.4884	2.0368	1.1211		1.8541
+DC	moved	SSc10	7	61	20	17.543	17.795	0.18422	0.16418	0.26672
+DC	moved	SSc2	0	0	0					
+DC	moved	SSc3	5	18	10	7.7818	8.4731	0.34237		0.79885
+DC	moved	SSc4	2	2	2	0.38812	1.0829	1.4931		2.0785
+DC	moved	SSc5	31	107	65	42.592	46.282	0.60406	0.48555	1.3947
+DC	moved	SSc6	3	5	1	1.0777	0.72316	-0.072873		-0.087349
+DC	moved	SSc7	2	4	2	1.246	2.7	0.51787		0.72124
+DC	moved	SSc8	3	3	0	0.37865	0.51026	-0.81336		-0.81336
+DC	moved	SSc9	16	124	79	59.309	56.687	0.41058	0.47527	1.0227
+DC	moved, one to three T cells	SSc1	4	5	2	0.82176	0.53678	0.91947		1.1159
+DC	moved, one to three T cells	SSc10	5	7	3	2.03	1.5676	0.46824		0.74268
+DC	moved, one to three T cells	SSc2	0	0	0					
+DC	moved, one to three T cells	SSc3	3	6	2	1.6775	1.8889	0.19928		0.24078
+DC	moved, one to three T cells	SSc4	2	2	2	0.38812	1.0829	1.4931		2.0785
+DC	moved, one to three T cells	SSc5	17	27	14	7.1384	7.7709	0.92471	0.80994	1.5502
+DC	moved, one to three T cells	SSc6	3	5	1	1.0777	0.72316	-0.072873		-0.087349
+DC	moved, one to three T cells	SSc7	2	4	2	1.246	2.7	0.51787		0.72124
+DC	moved, one to three T cells	SSc8	3	3	0	0.37865	0.51026	-0.81336		-0.81336
+DC	moved, one to three T cells	SSc9	9	17	7	5.5101	6.1136	0.31949		0.51017
+Mac	walls	SSc1	18	180	33	41.457	37.435	-0.32477	-0.17937	-0.4387
+Mac	walls	SSc10	17	85	26	23.804	20.972	0.12482	0.30354	0.1935
+Mac	walls	SSc2	13	71	14	11.203	14.831	0.30914	-0.080418	0.36785
+Mac	walls	SSc3	40	245	98	83.739	85.762	0.22564	0.1914	0.44816
+Mac	walls	SSc4	18	90	26	21.881	19.329	0.2437	0.41836	0.35469
+Mac	walls	SSc5	18	75	28	25.567	17.537	0.12876	0.66002	0.22571
+Mac	walls	SSc6	27	101	36	31.415	33.539	0.19368	0.10072	0.32843
+Mac	walls	SSc7	19	64	12	10.716	11.748	0.15635	0.029374	0.19524
+Mac	walls	SSc8	9	34	18	11.184	12.919	0.66297	0.46321	1.3395
+Mac	walls	SSc9	21	141	39	27.327	39.79	0.50536	-0.028568	0.77445
+Mac	one to three T cells	SSc1	11	19	5	6.1719	5.4851	-0.27866		-0.40681
+Mac	one to three T cells	SSc10	13	21	7	7.85	8.6923	-0.15489	-0.29353	-0.25322
+Mac	one to three T cells	SSc2	8	15	4	3.6306	4.266	0.12356		0.15134
+Mac	one to three T cells	SSc3	18	28	12	9.937	10.815	0.26021	0.14364	0.53512
+Mac	one to three T cells	SSc4	9	13	2	2.486	2.0784	-0.25627		-0.29311
+Mac	one to three T cells	SSc5	11	19	8	4.8988	6.1518	0.65482		1.1772
+Mac	one to three T cells	SSc6	15	27	11	7.5262	7.1465	0.51885	0.58877	0.74914
+Mac	one to three T cells	SSc7	14	22	4	4.8448	4.8546	-0.2482	-0.25085	-0.32092
+Mac	one to three T cells	SSc8	5	5	1	1.6513	2.4337	-0.52024		-0.94458
+Mac	one to three T cells	SSc9	11	20	9	5.7614	5.9918	0.60145	0.54932	1.0563
+Mac	cells over 30 um from epithelium	SSc1	18	180	33	41.457	37.703	-0.32477	-0.18952	-0.4387
+Mac	cells over 30 um from epithelium	SSc10	16	84	26	23.602	21.358	0.13684	0.27781	0.21265
+Mac	cells over 30 um from epithelium	SSc2	13	71	14	11.091	14.994	0.32308	-0.095664	0.38482
+Mac	cells over 30 um from epithelium	SSc3	35	228	94	79.73	84.405	0.23617	0.15446	0.47324
+Mac	cells over 30 um from epithelium	SSc4	17	87	26	21.467	19.169	0.27063	0.43004	0.39566
+Mac	cells over 30 um from epithelium	SSc5	18	74	27	24.809	16.712	0.1198	0.67604	0.20477
+Mac	cells over 30 um from epithelium	SSc6	21	83	30	26.419	28.835	0.1802	0.056186	0.31768
+Mac	cells over 30 um from epithelium	SSc7	15	53	11	9.6864	10.711	0.17499	0.03669	0.21858
+Mac	cells over 30 um from epithelium	SSc8	9	34	18	11.184	12.919	0.66297	0.46321	1.3395
+Mac	cells over 30 um from epithelium	SSc9	20	133	36	24.583	32.787	0.5412	0.13294	0.82525
+Mac	RNA labels	SSc1	18	180	33	41.457	37.435	-0.32477	-0.17937	-0.4387
+Mac	RNA labels	SSc10	17	85	26	23.804	20.972	0.12482	0.30354	0.1935
+Mac	RNA labels	SSc2	13	71	14	11.203	14.831	0.30914	-0.080418	0.36785
+Mac	RNA labels	SSc3	40	245	98	83.739	85.762	0.22564	0.1914	0.44816
+Mac	RNA labels	SSc4	18	90	26	21.881	19.329	0.2437	0.41836	0.35469
+Mac	RNA labels	SSc5	18	75	28	25.567	17.537	0.12876	0.66002	0.22571
+Mac	RNA labels	SSc6	27	101	36	31.415	33.539	0.19368	0.10072	0.32843
+Mac	RNA labels	SSc7	19	64	12	10.716	11.748	0.15635	0.029374	0.19524
+Mac	RNA labels	SSc8	9	34	18	11.184	12.919	0.66297	0.46321	1.3395
+Mac	RNA labels	SSc9	21	141	39	27.327	39.79	0.50536	-0.028568	0.77445
+Mac	centers	SSc1	12	115	34	30.737	28.615	0.14333	0.24483	0.22986
+Mac	centers	SSc10	4	15	4	3.5982	3.1732	0.13495		0.19257
+Mac	centers	SSc2	9	57	7	10.332	12.084	-0.53038	-0.74668	-0.66319
+Mac	centers	SSc3	22	108	40	38.266	33.049	0.063114	0.27163	0.11151
+Mac	centers	SSc4	13	53	19	16.158	13.826	0.22725	0.44482	0.35421
+Mac	centers	SSc5	5	16	6	4.4786	3.8063	0.38471		0.69699
+Mac	centers	SSc6	13	49	24	16.318	17.188	0.54277	0.47001	0.96377
+Mac	centers	SSc7	16	42	6	8.1807	10.043	-0.41737	-0.69776	-0.53171
+Mac	centers	SSc8	4	26	4	5.8288	6.3796	-0.492	-0.61239	-0.59924
+Mac	centers	SSc9	22	97	40	24.034	27.941	0.72315	0.50994	1.2188
+Mac	moved	SSc1	4	5	0	0.77662	0.5746	-1.3523		-1.3523
+Mac	moved	SSc10	8	49	11	13.184	10.379	-0.2509	0.080135	-0.32204
+Mac	moved	SSc2	0	0	0					
+Mac	moved	SSc3	11	37	4	5.7961	5.1649	-0.48454	-0.33212	-0.58233
+Mac	moved	SSc4	3	3	2	0.55268	1.4995	1.2479		1.6681
+Mac	moved	SSc5	40	129	52	40.196	41.911	0.36741	0.30789	0.62825
+Mac	moved	SSc6	2	4	1	0.98249	0.72619	0.016945		0.020278
+Mac	moved	SSc7	1	1	1	0.25225	0.5	0.99567		1.3193
+Mac	moved	SSc8	2	2	0	0.26705	0.43333	-0.61738		-0.61738
+Mac	moved	SSc9	14	212	59	62.913	69.316	-0.091885	-0.23067	-0.14904
+Mac	moved, one to three T cells	SSc1	4	5	0	0.77662	0.5746	-1.3523		-1.3523
+Mac	moved, one to three T cells	SSc10	7	9	3	1.3016	1.0453	0.95807		1.1391
+Mac	moved, one to three T cells	SSc2	0	0	0					
+Mac	moved, one to three T cells	SSc3	6	9	2	1.5406	1.3378	0.29297		0.37925
+Mac	moved, one to three T cells	SSc4	3	3	2	0.55268	1.4995	1.2479		1.6681
+Mac	moved, one to three T cells	SSc5	23	39	11	11.088	10.118	-0.011005	0.11517	-0.016
+Mac	moved, one to three T cells	SSc6	2	4	1	0.98249	0.72619	0.016945		0.020278
+Mac	moved, one to three T cells	SSc7	1	1	1	0.25225	0.5	0.99567		1.3193
+Mac	moved, one to three T cells	SSc8	2	2	0	0.26705	0.43333	-0.61738		-0.61738
+Mac	moved, one to three T cells	SSc9	5	7	2	1.4681	1.4529	0.34516		0.46979
+Mast	walls	SSc1	6	87	2	8.6094	6.6476	-1.8654	-1.5155	-1.9298
+Mast	walls	SSc10	7	34	10	5.913	5.4151	0.71132	0.82792	0.92379
+Mast	walls	SSc2	9	55	3	5.8361	7.2938	-0.85624	-1.155	-0.93802
+Mast	walls	SSc3	24	150	20	29.713	29.358	-0.55954	-0.54247	-0.68696
+Mast	walls	SSc4	14	78	13	14.552	13.01	-0.157	-0.0010782	-0.21118
+Mast	walls	SSc5	5	34	4	7.4016	5.1489	-0.81222	-0.32804	-0.98052
+Mast	walls	SSc6	13	49	14	9.9873	8.1501	0.46742	0.74527	0.63772
+Mast	walls	SSc7	17	54	6	5.4641	6.1485	0.12413	-0.03258	0.1486
+Mast	walls	SSc8	5	27	12	10.46	9.2205	0.18964	0.36282	0.34484
+Mast	walls	SSc9	4	43	5	7.3753	19.314	-0.5179	-1.849	-0.61194
+Mast	one to three T cells	SSc1	2	3	0	0.32859	0.33333	-0.72873		-0.72873
+Mast	one to three T cells	SSc10	5	9	4	1.4467	0.91508	1.2089		1.5754
+Mast	one to three T cells	SSc2	5	9	3	1.5545	1.4855	0.76857		0.90728
+Mast	one to three T cells	SSc3	9	16	1	3.0922	2.9255	-1.2599		-1.4207
+Mast	one to three T cells	SSc4	6	8	2	1.4429	1.4996	0.36373		0.4665
+Mast	one to three T cells	SSc5	1	1	0	0.24719	0.17857	-0.57955		-0.57955
+Mast	one to three T cells	SSc6	8	19	5	3.3154	2.2145	0.52758		0.67222
+Mast	one to three T cells	SSc7	13	18	5	3.4851	3.7883	0.46482		0.56691
+Mast	one to three T cells	SSc8	2	2	0	0.4539	0.41667	-0.93191		-0.93191
+Mast	one to three T cells	SSc9	1	2	0	0.15522	0.054054	-0.39006		-0.39006
+Mast	cells over 30 um from epithelium	SSc1	6	87	2	8.6094	6.6476	-1.8654	-1.5155	-1.9298
+Mast	cells over 30 um from epithelium	SSc10	7	34	10	5.913	5.4913	0.71132	0.80946	0.92379
+Mast	cells over 30 um from epithelium	SSc2	7	51	3	4.9333	6.1756	-0.63447	-0.93154	-0.69985
+Mast	cells over 30 um from epithelium	SSc3	23	143	18	28.312	29.224	-0.63912	-0.68412	-0.78258
+Mast	cells over 30 um from epithelium	SSc4	13	75	13	14.131	12.95	-0.11611	0.0053292	-0.15693
+Mast	cells over 30 um from epithelium	SSc5	5	33	4	7.1516	4.5239	-0.76583	-0.15888	-0.92726
+Mast	cells over 30 um from epithelium	SSc6	10	39	13	8.1963	7.6032	0.63449	0.7364	0.89426
+Mast	cells over 30 um from epithelium	SSc7	13	44	4	4.1903	4.9128	-0.059764	-0.26646	-0.071716
+Mast	cells over 30 um from epithelium	SSc8	5	27	12	10.46	9.2205	0.18964	0.36282	0.34484
+Mast	cells over 30 um from epithelium	SSc9	3	36	0	3.6511	3.0639	-3.0535	-2.8334	-3.0535
+Mast	RNA labels	SSc1	6	87	2	8.6094	6.6476	-1.8654	-1.5155	-1.9298
+Mast	RNA labels	SSc10	7	34	10	5.913	5.4151	0.71132	0.82792	0.92379
+Mast	RNA labels	SSc2	9	55	3	5.8361	7.2938	-0.85624	-1.155	-0.93802
+Mast	RNA labels	SSc3	24	150	20	29.713	29.358	-0.55954	-0.54247	-0.68696
+Mast	RNA labels	SSc4	14	78	13	14.552	13.01	-0.157	-0.0010782	-0.21118
+Mast	RNA labels	SSc5	5	34	4	7.4016	5.1489	-0.81222	-0.32804	-0.98052
+Mast	RNA labels	SSc6	13	49	14	9.9873	8.1501	0.46742	0.74527	0.63772
+Mast	RNA labels	SSc7	17	54	6	5.4641	6.1485	0.12413	-0.03258	0.1486
+Mast	RNA labels	SSc8	5	27	12	10.46	9.2205	0.18964	0.36282	0.34484
+Mast	RNA labels	SSc9	4	43	5	7.3753	19.314	-0.5179	-1.849	-0.61194
+Mast	centers	SSc1	4	26	2	6.6186	6.754	-1.5097	-1.5368	-1.8153
+Mast	centers	SSc10	2	4	0	0.62249	0.48026	-1.1667		-1.1667
+Mast	centers	SSc2	3	29	1	4.2975	5.2559	-1.6773	-1.9401	-1.7662
+Mast	centers	SSc3	11	62	13	14.74	13.408	-0.17492	-0.042984	-0.24581
+Mast	centers	SSc4	10	50	8	7.5567	8.079	0.077268	-0.013343	0.093082
+Mast	centers	SSc5	1	5	1	1.2632	1.3889	-0.2332		-0.27616
+Mast	centers	SSc6	5	25	8	3.9052	3.5559	0.94825	1.0674	1.2606
+Mast	centers	SSc7	11	16	6	3.1578	3.6517	0.82946		1.082
+Mast	centers	SSc8	2	22	10	9.0056	12.444	0.14354	-0.30194	0.24146
+Mast	centers	SSc9	3	34	16	9.4971	14.165	0.72288	0.17006	1.1601
+Mast	moved	SSc1	3	8	1	2.5768	1.902	-1.0365		-1.2381
+Mast	moved	SSc10	0	0	0					
+Mast	moved	SSc2	1	1	1	0.10823	0.028571	1.3023		1.4769
+Mast	moved	SSc3	4	20	1	2.3751	1.0619	-0.93867	-0.058344	-0.99945
+Mast	moved	SSc4	1	1	1	0.25	0.64286	1		1.3219
+Mast	moved	SSc5	11	33	9	7.5623	7.8877	0.23673	0.17965	0.31179
+Mast	moved	SSc6	1	1	0	0.14024	0.090909	-0.35669		-0.35669
+Mast	moved	SSc7	1	2	1	0.33766	0.375	0.84052		0.99298
+Mast	moved	SSc8	1	1	0	0.2549	0.071429	-0.59436		-0.59436
+Mast	moved	SSc9	6	65	17	12.535	16.471	0.42498	0.044252	0.54293
+Mast	moved, one to three T cells	SSc1	2	3	0	0.87867	0.90196	-1.4633		-1.4633
+Mast	moved, one to three T cells	SSc10	0	0	0					
+Mast	moved, one to three T cells	SSc2	1	1	1	0.10823	0.028571	1.3023		1.4769
+Mast	moved, one to three T cells	SSc3	1	1	0	0.20325	0.14286	-0.49211		-0.49211
+Mast	moved, one to three T cells	SSc4	1	1	1	0.25	0.64286	1		1.3219
+Mast	moved, one to three T cells	SSc5	8	13	4	2.5777	2.5127	0.54808		0.71345
+Mast	moved, one to three T cells	SSc6	1	1	0	0.14024	0.090909	-0.35669		-0.35669
+Mast	moved, one to three T cells	SSc7	1	2	1	0.33766	0.375	0.84052		0.99298
+Mast	moved, one to three T cells	SSc8	1	1	0	0.2549	0.071429	-0.59436		-0.59436
+Mast	moved, one to three T cells	SSc9	4	6	2	0.84085	1.338	0.89878		1.08
+F1	walls	SSc1	4	74	7	4.713	4.3826	0.52478	0.61925	0.54854
+F1	walls	SSc10	6	11	4	3.8448	5.0227	0.050643		0.072049
+F1	walls	SSc2	5	18	1	3.4319	3.2424	-1.3903		-1.5197
+F1	walls	SSc3	26	161	30	35.039	34.016	-0.2206	-0.17846	-0.2949
+F1	walls	SSc4	8	30	7	5.2895	5.1092	0.37345	0.4191	0.47477
+F1	walls	SSc5	12	69	22	18.534	16.298	0.24138	0.42164	0.38146
+F1	walls	SSc6	12	37	6	6.6022	6.4692	-0.12782	-0.10056	-0.17078
+F1	walls	SSc7	5	9	1	1.3149	1.5418	-0.27494		-0.5392
+F1	walls	SSc8	2	17	2	4.1276	1.8214	-0.88832		-1.0453
+F1	walls	SSc9	5	29	3	5.1565	5.4992	-0.69256	-0.77741	-0.90544
+F1	one to three T cells	SSc1	1	1	0	0.12438	0.16667	-0.32049		-0.32049
+F1	one to three T cells	SSc10	6	11	4	3.8448	5.0227	0.050643		0.072049
+F1	one to three T cells	SSc2	4	8	1	2.0279	2.2424	-0.75295		-0.83933
+F1	one to three T cells	SSc3	10	14	5	5.2036	5.7804	-0.052448		-0.10876
+F1	one to three T cells	SSc4	5	8	1	1.756	2.4147	-0.5888		-0.63851
+F1	one to three T cells	SSc5	3	4	1	1.009	0.78144	-0.0086104		-0.0091812
+F1	one to three T cells	SSc6	7	11	3	2.7118	1.9439	0.12397		0.17306
+F1	one to three T cells	SSc7	4	5	1	1.0624	1.1043	-0.058788		-0.12403
+F1	one to three T cells	SSc8	1	1	0	0.12755	0.10714	-0.3278		-0.3278
+F1	one to three T cells	SSc9	1	1	0	0.25455	0.25	-0.59368		-0.59368
+F1	cells over 30 um from epithelium	SSc1	4	74	7	4.713	4.3826	0.52478	0.61925	0.54854
+F1	cells over 30 um from epithelium	SSc10	6	11	4	3.5897	4.7227	0.13794		0.19888
+F1	cells over 30 um from epithelium	SSc2	5	18	1	3.4319	3.2424	-1.3903		-1.5197
+F1	cells over 30 um from epithelium	SSc3	25	147	29	30.738	29.914	-0.08258	-0.044029	-0.11361
+F1	cells over 30 um from epithelium	SSc4	7	18	4	3.3236	3.7759	0.23499		0.30105
+F1	cells over 30 um from epithelium	SSc5	12	67	21	17.891	15.861	0.22536	0.39403	0.35039
+F1	cells over 30 um from epithelium	SSc6	11	36	6	6.2269	6.3692	-0.049498	-0.07971	-0.066743
+F1	cells over 30 um from epithelium	SSc7	3	4	1	1.0096	1.035	-0.0092451		-0.019882
+F1	cells over 30 um from epithelium	SSc8	2	17	2	4.1276	1.8214	-0.88832		-1.0453
+F1	cells over 30 um from epithelium	SSc9	5	29	3	5.1565	5.4992	-0.69256	-0.77741	-0.90544
+F1	RNA labels	SSc1	4	74	7	4.713	4.3826	0.52478	0.61925	0.54854
+F1	RNA labels	SSc10	6	11	4	3.8448	5.0227	0.050643		0.072049
+F1	RNA labels	SSc2	5	18	1	3.4319	3.2424	-1.3903		-1.5197
+F1	RNA labels	SSc3	26	161	30	35.039	34.016	-0.2206	-0.17846	-0.2949
+F1	RNA labels	SSc4	8	30	7	5.2895	5.1092	0.37345	0.4191	0.47477
+F1	RNA labels	SSc5	12	69	22	18.534	16.298	0.24138	0.42164	0.38146
+F1	RNA labels	SSc6	12	37	6	6.6022	6.4692	-0.12782	-0.10056	-0.17078
+F1	RNA labels	SSc7	5	9	1	1.3149	1.5418	-0.27494		-0.5392
+F1	RNA labels	SSc8	2	17	2	4.1276	1.8214	-0.88832		-1.0453
+F1	RNA labels	SSc9	5	29	3	5.1565	5.4992	-0.69256	-0.77741	-0.90544
+F1	centers	SSc1	3	23	5	5.3683	4.1617	-0.0935	0.23856	-0.12093
+F1	centers	SSc10	1	1	0	0.75	0.625	-1.3219		-1.3219
+F1	centers	SSc2	1	15	0	1.5806	1.4458	-2.057		-2.057
+F1	centers	SSc3	16	67	21	15.901	18.894	0.39055	0.14869	0.56559
+F1	centers	SSc4	8	16	6	3.5788	4.4053	0.6723		0.99919
+F1	centers	SSc5	4	15	5	5.7034	3.2778	-0.17362		-0.32733
+F1	centers	SSc6	6	21	4	3.6961	3.5497	0.10087	0.15212	0.12302
+F1	centers	SSc7	4	6	2	1.4933	1.8894	0.32674		0.61602
+F1	centers	SSc8	1	8	0	1.6119	0.72727	-2.0786		-2.0786
+F1	centers	SSc9	3	8	1	3.163	4.2063	-1.288		-1.6667
+F1	moved	SSc1	6	10	3	1.9655	2.1191	0.50546		0.73592
+F1	moved	SSc10	8	51	2	6.2396	10.275	-1.4307	-2.1077	-1.5482
+F1	moved	SSc2	0	0	0					
+F1	moved	SSc3	15	47	10	11.774	11.171	-0.22525	-0.15248	-0.29585
+F1	moved	SSc4	1	1	1	0.25	0.64286	1		1.3219
+F1	moved	SSc5	25	67	19	16.214	15.018	0.22246	0.32957	0.31341
+F1	moved	SSc6	1	1	1	0.50562	0.2	0.57688		0.99187
+F1	moved	SSc7	2	4	3	1.1251	1.7821	1.1069		2.0218
+F1	moved	SSc8	0	0	0					
+F1	moved	SSc9	13	46	9	9.7221	8.1091	-0.1057	0.14207	-0.13717
+F1	moved, one to three T cells	SSc1	5	5	3	1.1479	0.80955	1.0867		1.8128
+F1	moved, one to three T cells	SSc10	7	11	1	2.2228	2.0401	-0.86014		-0.95469
+F1	moved, one to three T cells	SSc2	0	0	0					
+F1	moved, one to three T cells	SSc3	10	19	4	3.8245	3.9256	0.057376		0.068757
+F1	moved, one to three T cells	SSc4	1	1	1	0.25	0.64286	1		1.3219
+F1	moved, one to three T cells	SSc5	18	30	9	7.3749	7.6115	0.27067	0.22795	0.37107
+F1	moved, one to three T cells	SSc6	1	1	1	0.50562	0.2	0.57688		0.99187
+F1	moved, one to three T cells	SSc7	2	4	3	1.1251	1.7821	1.1069		2.0218
+F1	moved, one to three T cells	SSc8	0	0	0					
+F1	moved, one to three T cells	SSc9	9	17	6	3.4787	3.3302	0.70815		1.0219
+F2	walls	SSc1	5	63	8	6.3237	4.125	0.3169	0.87802	0.3907
+F2	walls	SSc10	1	7	0	0.86634	1.1667	-1.4503		-1.4503
+F2	walls	SSc2	4	11	1	1.1665	0.74311	-0.1519		-0.18576
+F2	walls	SSc3	13	79	15	13.383	9.294	0.15894	0.66229	0.19182
+F2	walls	SSc4	4	15	1	1.4948	1.8512	-0.41129		-0.43271
+F2	walls	SSc5	4	21	5	2.9398	5.6902	0.6771	-0.17056	0.80651
+F2	walls	SSc6	1	3	1	0.4902	1.125	0.59918		0.69296
+F2	walls	SSc7	5	14	2	0.76001	0.43847	0.98849		1.2173
+F2	walls	SSc8	5	8	3	1.871	1.9107	0.56188		0.76219
+F2	walls	SSc9	4	12	4	1.3184	1.5482	1.3073		1.5574
+F2	one to three T cells	SSc1	3	6	1	1.0375	0.96196	-0.035661		-0.041166
+F2	one to three T cells	SSc10	0	0	0					
+F2	one to three T cells	SSc2	3	6	1	0.7169	0.632	0.30175		0.38381
+F2	one to three T cells	SSc3	4	5	2	0.72359	0.73645	1.0308		1.3379
+F2	one to three T cells	SSc4	3	3	0	0.47092	0.90385	-0.95743		-0.95743
+F2	one to three T cells	SSc5	2	5	0	0.82632	1.3891	-1.4074		-1.4074
+F2	one to three T cells	SSc6	1	3	1	0.4902	1.125	0.59918		0.69296
+F2	one to three T cells	SSc7	4	5	2	0.59134	0.38584	1.1958		1.5041
+F2	one to three T cells	SSc8	4	4	1	0.86196	1.244	0.13928		0.16803
+F2	one to three T cells	SSc9	2	2	1	0.45116	0.23897	0.6572		0.7942
+F2	cells over 30 um from epithelium	SSc1	5	63	8	6.3237	4.1714	0.3169	0.8636	0.3907
+F2	cells over 30 um from epithelium	SSc10	1	7	0	0.86634	1.1667	-1.4503		-1.4503
+F2	cells over 30 um from epithelium	SSc2	4	11	1	1.1665	0.86228	-0.1519		-0.18576
+F2	cells over 30 um from epithelium	SSc3	12	77	15	13.216	9.1088	0.17636	0.68983	0.21312
+F2	cells over 30 um from epithelium	SSc4	4	13	1	1.3242	1.8413	-0.28227		-0.29765
+F2	cells over 30 um from epithelium	SSc5	3	19	5	2.7185	5.5364	0.77303		0.9275
+F2	cells over 30 um from epithelium	SSc6	0	0	0					
+F2	cells over 30 um from epithelium	SSc7	5	10	2	0.68505	0.42581	1.077		1.3378
+F2	cells over 30 um from epithelium	SSc8	5	8	3	1.871	1.9107	0.56188		0.76219
+F2	cells over 30 um from epithelium	SSc9	4	9	4	0.98216	1.2682	1.6022		1.9602
+F2	RNA labels	SSc1	5	63	8	6.3237	4.125	0.3169	0.87802	0.3907
+F2	RNA labels	SSc10	1	7	0	0.86634	1.1667	-1.4503		-1.4503
+F2	RNA labels	SSc2	4	11	1	1.1665	0.74311	-0.1519		-0.18576
+F2	RNA labels	SSc3	13	79	15	13.383	9.294	0.15894	0.66229	0.19182
+F2	RNA labels	SSc4	4	15	1	1.4948	1.8512	-0.41129		-0.43271
+F2	RNA labels	SSc5	4	21	5	2.9398	5.6902	0.6771	-0.17056	0.80651
+F2	RNA labels	SSc6	1	3	1	0.4902	1.125	0.59918		0.69296
+F2	RNA labels	SSc7	5	14	2	0.76001	0.43847	0.98849		1.2173
+F2	RNA labels	SSc8	5	8	3	1.871	1.9107	0.56188		0.76219
+F2	RNA labels	SSc9	4	12	4	1.3184	1.5482	1.3073		1.5574
+F2	centers	SSc1	2	4	1	0.7149	1.2235	0.30412		0.33505
+F2	centers	SSc10	1	2	0	0.33333	0.375	-0.73697		-0.73697
+F2	centers	SSc2	1	1	0	0.20339	0.12	-0.4924		-0.4924
+F2	centers	SSc3	4	25	4	3.9445	3.0228	0.017902	0.35321	0.020532
+F2	centers	SSc4	4	10	1	1.4514	0.87608	-0.37952		-0.40969
+F2	centers	SSc5	2	3	0	0.70688	1.1382	-1.2713		-1.2713
+F2	centers	SSc6	1	2	0	0.3937	0.73684	-0.83786		-0.83786
+F2	centers	SSc7	2	3	1	0.42022	0.60345	0.70492		0.90171
+F2	centers	SSc8	1	3	0	0.75	0.088235	-1.3219		-1.3219
+F2	centers	SSc9	2	2	0	0.35997	0.50478	-0.78236		-0.78236
+F2	moved	SSc1	4	5	0	1.0296	1.2145	-1.6132		-1.6132
+F2	moved	SSc10	0	0	0					
+F2	moved	SSc2	2	2	0	0.31083	0.2303	-0.69747		-0.69747
+F2	moved	SSc3	3	17	1	1.9206	2.0436	-0.69041		-0.73864
+F2	moved	SSc4	3	3	1	0.70841	0.98392	0.31185		0.45671
+F2	moved	SSc5	4	6	0	1.0828	0.70521	-1.6625		-1.6625
+F2	moved	SSc6	2	4	1	0.90495	0.73377	0.094444		0.11457
+F2	moved	SSc7	6	8	1	1.2049	1.35	-0.18476		-0.20644
+F2	moved	SSc8	2	2	1	0.61161	0.67692	0.43232		0.70932
+F2	moved	SSc9	5	26	4	3.6122	2.9938	0.13	0.36515	0.15972
+F2	moved, one to three T cells	SSc1	4	5	0	1.0296	1.2145	-1.6132		-1.6132
+F2	moved, one to three T cells	SSc10	0	0	0					
+F2	moved, one to three T cells	SSc2	2	2	0	0.31083	0.2303	-0.69747		-0.69747
+F2	moved, one to three T cells	SSc3	0	0	0					
+F2	moved, one to three T cells	SSc4	3	3	1	0.70841	0.98392	0.31185		0.45671
+F2	moved, one to three T cells	SSc5	4	6	0	1.0828	0.70521	-1.6625		-1.6625
+F2	moved, one to three T cells	SSc6	2	4	1	0.90495	0.73377	0.094444		0.11457
+F2	moved, one to three T cells	SSc7	6	8	1	1.2049	1.35	-0.18476		-0.20644
+F2	moved, one to three T cells	SSc8	2	2	1	0.61161	0.67692	0.43232		0.70932
+F2	moved, one to three T cells	SSc9	3	3	0	0.3867	0.29653	-0.82651		-0.82651
+F3	walls	SSc1	18	185	29	36.408	37.505	-0.32323	-0.36549	-0.42814
+F3	walls	SSc10	8	48	17	14.509	13.675	0.22152	0.30401	0.48096
+F3	walls	SSc2	21	91	38	38.298	45.969	-0.011135	-0.2714	-0.022325
+F3	walls	SSc3	30	197	51	42.618	40.922	0.2563	0.31418	0.3734
+F3	walls	SSc4	14	79	17	19.43	20.421	-0.1876	-0.25761	-0.28024
+F3	walls	SSc5	11	71	22	16.724	23.336	0.38549	-0.083245	0.58392
+F3	walls	SSc6	22	93	37	32.698	32.375	0.17578	0.18989	0.35353
+F3	walls	SSc7	26	75	23	17.899	16.987	0.35306	0.42642	0.49643
+F3	walls	SSc8	9	17	8	5.9528	6.6343	0.39753		0.78439
+F3	walls	SSc9	22	136	45	24.51	38.206	0.86338	0.23329	1.3016
+F3	one to three T cells	SSc1	10	18	6	6.1827	5.1153	-0.03999		-0.078295
+F3	one to three T cells	SSc10	5	6	4	1.2626	1.4397	1.3522		2.0785
+F3	one to three T cells	SSc2	15	27	6	7.2652	7.2334	-0.25658	-0.25066	-0.3254
+F3	one to three T cells	SSc3	14	22	8	5.1144	5.5061	0.59833	0.50103	0.96075
+F3	one to three T cells	SSc4	6	9	2	2.905	3.3101	-0.44574		-0.62039
+F3	one to three T cells	SSc5	3	6	2	1.1819	1.681	0.5718		0.70348
+F3	one to three T cells	SSc6	11	23	6	7.0181	6.6624	-0.20992	-0.14001	-0.31539
+F3	one to three T cells	SSc7	20	28	11	8.6586	8.5933	0.32843	0.33876	0.51784
+F3	one to three T cells	SSc8	7	8	4	2.438	2.5926	0.61509		1.1147
+F3	one to three T cells	SSc9	11	19	10	7.0449	7.992	0.47682		0.97796
+F3	cells over 30 um from epithelium	SSc1	18	185	29	36.408	37.784	-0.32323	-0.37604	-0.42814
+F3	cells over 30 um from epithelium	SSc10	7	47	16	14.316	13.564	0.15533	0.23047	0.34202
+F3	cells over 30 um from epithelium	SSc2	20	88	36	37.431	45.382	-0.055482	-0.33004	-0.11183
+F3	cells over 30 um from epithelium	SSc3	28	188	51	40.914	42.257	0.31446	0.26842	0.46272
+F3	cells over 30 um from epithelium	SSc4	14	77	17	18.113	19.245	-0.088941	-0.17411	-0.13418
+F3	cells over 30 um from epithelium	SSc5	11	70	22	16.174	23.034	0.43235	-0.064815	0.66105
+F3	cells over 30 um from epithelium	SSc6	18	78	31	25.754	25.301	0.26283	0.2879	0.52324
+F3	cells over 30 um from epithelium	SSc7	21	63	19	15.521	15.746	0.28354	0.26336	0.39333
+F3	cells over 30 um from epithelium	SSc8	9	17	8	5.9528	6.6343	0.39753		0.78439
+F3	cells over 30 um from epithelium	SSc9	20	93	35	16.8	21.879	1.0371	0.66566	1.5797
+F3	RNA labels	SSc1	18	185	29	36.408	37.505	-0.32323	-0.36549	-0.42814
+F3	RNA labels	SSc10	8	48	17	14.509	13.675	0.22152	0.30401	0.48096
+F3	RNA labels	SSc2	21	91	38	38.298	45.969	-0.011135	-0.2714	-0.022325
+F3	RNA labels	SSc3	30	197	51	42.618	40.922	0.2563	0.31418	0.3734
+F3	RNA labels	SSc4	14	79	17	19.43	20.421	-0.1876	-0.25761	-0.28024
+F3	RNA labels	SSc5	11	71	22	16.724	23.336	0.38549	-0.083245	0.58392
+F3	RNA labels	SSc6	22	93	37	32.698	32.375	0.17578	0.18989	0.35353
+F3	RNA labels	SSc7	26	75	23	17.899	16.987	0.35306	0.42642	0.49643
+F3	RNA labels	SSc8	9	17	8	5.9528	6.6343	0.39753		0.78439
+F3	RNA labels	SSc9	22	136	45	24.51	38.206	0.86338	0.23329	1.3016
+F3	centers	SSc1	10	61	11	15.922	13.204	-0.51398	-0.25296	-0.68235
+F3	centers	SSc10	5	17	4	2.5096	1.5638	0.58036		0.70424
+F3	centers	SSc2	9	64	23	21.328	25.051	0.10647	-0.1207	0.18374
+F3	centers	SSc3	15	73	20	15.139	15.684	0.39052	0.3411	0.51227
+F3	centers	SSc4	11	55	19	12.951	12.133	0.53579	0.62628	0.87257
+F3	centers	SSc5	5	7	2	1.9032	2.5861	0.056957		0.071644
+F3	centers	SSc6	14	55	25	20.688	21.37	0.26728	0.22154	0.57437
+F3	centers	SSc7	23	52	13	12.866	14.93	0.014426	-0.19278	0.02184
+F3	centers	SSc8	3	5	3	1.9504	2.1708	0.51431		1.0733
+F3	centers	SSc9	18	94	23	20.715	19.201	0.14761	0.25436	0.20835
+F3	moved	SSc1	3	4	2	0.6014	0.26216	1.1826		1.4119
+F3	moved	SSc10	2	41	11	8.1623	2.5625	0.40881	1.9089	0.52093
+F3	moved	SSc2	2	3	2	0.44589	0.21071	1.4022		1.8226
+F3	moved	SSc3	2	9	5	1.9566	1.6538	1.1628		1.6991
+F3	moved	SSc4	3	3	2	0.80268	1.69	0.94045		1.4863
+F3	moved	SSc5	6	24	8	4.5069	5.3599	0.76355	0.53659	1.0561
+F3	moved	SSc6	0	0	0					
+F3	moved	SSc7	4	8	3	2.2855	2.2521	0.32943		0.45081
+F3	moved	SSc8	0	0	0					
+F3	moved	SSc9	6	61	10	12.906	14.807	-0.35253	-0.54379	-0.42122
+F3	moved, one to three T cells	SSc1	3	4	2	0.6014	0.26216	1.1826		1.4119
+F3	moved, one to three T cells	SSc10	1	1	1	0.12887	0.0625	1.2541		1.4554
+F3	moved, one to three T cells	SSc2	2	3	2	0.44589	0.21071	1.4022		1.8226
+F3	moved, one to three T cells	SSc3	1	2	1	0.22326	0.15385	1.0524		1.1827
+F3	moved, one to three T cells	SSc4	3	3	2	0.80268	1.69	0.94045		1.4863
+F3	moved, one to three T cells	SSc5	2	2	1	0.39371	0.71078	0.74708		0.95744
+F3	moved, one to three T cells	SSc6	0	0	0					
+F3	moved, one to three T cells	SSc7	4	8	3	2.2855	2.2521	0.32943		0.45081
+F3	moved, one to three T cells	SSc8	0	0	0					
+F3	moved, one to three T cells	SSc9	3	3	1	0.49464	0.43182	0.59272		0.65288
+Pericyte	walls	SSc1	16	122	39	32.38	30.627	0.26466	0.34368	0.44389
+Pericyte	walls	SSc10	14	52	15	14.339	12.04	0.062828	0.30575	0.090485
+Pericyte	walls	SSc2	22	92	15	21.957	22.991	-0.53489	-0.59982	-0.6843
+Pericyte	walls	SSc3	33	189	59	51.174	47.787	0.20346	0.30126	0.31762
+Pericyte	walls	SSc4	15	86	23	21.811	24.228	0.07489	-0.073499	0.11644
+Pericyte	walls	SSc5	25	129	38	34.548	33.719	0.13553	0.17006	0.2078
+Pericyte	walls	SSc6	22	83	30	28.545	20.043	0.070522	0.57013	0.11577
+Pericyte	walls	SSc7	27	80	36	32.793	34.752	0.13268	0.050177	0.31738
+Pericyte	walls	SSc8	6	10	3	3.6499	4.179	-0.24574		-0.3394
+Pericyte	walls	SSc9	21	113	25	21.117	22.745	0.23831	0.13355	0.32664
+Pericyte	one to three T cells	SSc1	10	18	8	4.4033	4.5373	0.7937		1.4152
+Pericyte	one to three T cells	SSc10	12	17	5	4.0486	3.7198	0.27402		0.36952
+Pericyte	one to three T cells	SSc2	16	28	8	8.7808	8.2906	-0.12678	-0.048501	-0.17098
+Pericyte	one to three T cells	SSc3	16	24	15	8.4364	8.4352	0.7945	0.7947	1.8831
+Pericyte	one to three T cells	SSc4	6	9	3	3.1252	2.5308	-0.05069		-0.081232
+Pericyte	one to three T cells	SSc5	12	22	7	8.1945	9.499	-0.21321	-0.4149	-0.41203
+Pericyte	one to three T cells	SSc6	12	19	7	6.5338	5.8387	0.092576		0.15905
+Pericyte	one to three T cells	SSc7	20	27	8	9.8891	9.7898	-0.28953	-0.27569	-0.49844
+Pericyte	one to three T cells	SSc8	5	6	2	2.6394	2.779	-0.32857		-0.4599
+Pericyte	one to three T cells	SSc9	13	19	4	4.4478	4.1944	-0.13687		-0.2036
+Pericyte	cells over 30 um from epithelium	SSc1	16	122	39	32.38	30.867	0.26466	0.33262	0.44389
+Pericyte	cells over 30 um from epithelium	SSc10	12	49	14	13.358	11.154	0.065304	0.31519	0.093178
+Pericyte	cells over 30 um from epithelium	SSc2	19	87	15	20.11	21.619	-0.41109	-0.51303	-0.53188
+Pericyte	cells over 30 um from epithelium	SSc3	28	176	54	47.729	47.854	0.17635	0.17263	0.27372
+Pericyte	cells over 30 um from epithelium	SSc4	15	84	23	21.142	24.324	0.11881	-0.079098	0.18635
+Pericyte	cells over 30 um from epithelium	SSc5	25	128	38	34.328	33.731	0.14463	0.16955	0.22212
+Pericyte	cells over 30 um from epithelium	SSc6	19	71	28	24.646	17.535	0.18065	0.66012	0.31226
+Pericyte	cells over 30 um from epithelium	SSc7	23	70	35	30.038	32.978	0.21721	0.084591	0.54511
+Pericyte	cells over 30 um from epithelium	SSc8	6	10	3	3.6499	4.179	-0.24574		-0.3394
+Pericyte	cells over 30 um from epithelium	SSc9	18	93	25	18.182	19.893	0.44882	0.32243	0.63434
+Pericyte	RNA labels	SSc1	16	122	39	32.38	30.627	0.26466	0.34368	0.44389
+Pericyte	RNA labels	SSc10	14	52	15	14.339	12.04	0.062828	0.30575	0.090485
+Pericyte	RNA labels	SSc2	22	92	15	21.957	22.991	-0.53489	-0.59982	-0.6843
+Pericyte	RNA labels	SSc3	33	189	59	51.174	47.787	0.20346	0.30126	0.31762
+Pericyte	RNA labels	SSc4	15	86	23	21.811	24.228	0.07489	-0.073499	0.11644
+Pericyte	RNA labels	SSc5	25	129	38	34.548	33.719	0.13553	0.17006	0.2078
+Pericyte	RNA labels	SSc6	22	83	30	28.545	20.043	0.070522	0.57013	0.11577
+Pericyte	RNA labels	SSc7	27	80	36	32.793	34.752	0.13268	0.050177	0.31738
+Pericyte	RNA labels	SSc8	6	10	3	3.6499	4.179	-0.24574		-0.3394
+Pericyte	RNA labels	SSc9	21	113	25	21.117	22.745	0.23831	0.13355	0.32664
+Pericyte	centers	SSc1	14	115	44	41.596	42.264	0.080119	0.057402	0.1477
+Pericyte	centers	SSc10	8	29	10	11.177	9.8527	-0.15331	0.020376	-0.27
+Pericyte	centers	SSc2	13	70	27	28.124	25.63	-0.057801	0.07374	-0.1288
+Pericyte	centers	SSc3	26	128	69	56.892	55.094	0.27617	0.32209	0.73615
+Pericyte	centers	SSc4	15	64	28	21.95	22.74	0.34424	0.29434	0.67863
+Pericyte	centers	SSc5	13	41	16	16.544	17.09	-0.046798	-0.092286	-0.085665
+Pericyte	centers	SSc6	12	44	18	19.295	16.996	-0.097601	0.080512	-0.19176
+Pericyte	centers	SSc7	27	54	31	29.981	30.49	0.047454	0.023564	0.1177
+Pericyte	centers	SSc8	5	27	8	8.5446	10.532	-0.089588	-0.37613	-0.17084
+Pericyte	centers	SSc9	19	103	35	35.467	38.793	-0.018839	-0.14646	-0.036295
+Pericyte	moved	SSc1	2	3	3	0.52959	0.29915	1.7653		2.5707
+Pericyte	moved	SSc10	1	2	1	0.24468	0.375	1.0103		1.1464
+Pericyte	moved	SSc2	0	0	0					
+Pericyte	moved	SSc3	3	9	2	1.4049	1.2	0.39224		0.44487
+Pericyte	moved	SSc4	2	2	0	0.3082	0.61667	-0.69279		-0.69279
+Pericyte	moved	SSc5	1	5	1	1.2613	1.5625	-0.23165		-0.27428
+Pericyte	moved	SSc6	0	0	0					
+Pericyte	moved	SSc7	1	1	0	0.16779	0.1	-0.41746		-0.41746
+Pericyte	moved	SSc8	0	0	0					
+Pericyte	moved	SSc9	2	4	2	0.85388	0.46591	0.88483		1.2229
+Pericyte	moved, one to three T cells	SSc1	2	3	3	0.52959	0.29915	1.7653		2.5707
+Pericyte	moved, one to three T cells	SSc10	1	2	1	0.24468	0.375	1.0103		1.1464
+Pericyte	moved, one to three T cells	SSc2	0	0	0					
+Pericyte	moved, one to three T cells	SSc3	2	2	0	0.50486	0.5	-1.007		-1.007
+Pericyte	moved, one to three T cells	SSc4	2	2	0	0.3082	0.61667	-0.69279		-0.69279
+Pericyte	moved, one to three T cells	SSc5	0	0	0					
+Pericyte	moved, one to three T cells	SSc6	0	0	0					
+Pericyte	moved, one to three T cells	SSc7	1	1	0	0.16779	0.1	-0.41746		-0.41746
+Pericyte	moved, one to three T cells	SSc8	0	0	0					
+Pericyte	moved, one to three T cells	SSc9	2	4	2	0.85388	0.46591	0.88483		1.2229
+SMC	walls	SSc1	1	15	2	0.86009	0.71429	0.87822		0.93756
+SMC	walls	SSc10	0	0	0					
+SMC	walls	SSc2	0	0	0					
+SMC	walls	SSc3	2	5	0	0.24139	0.27564	-0.5683		-0.5683
+SMC	walls	SSc4	0	0	0					
+SMC	walls	SSc5	0	0	0					
+SMC	walls	SSc6	0	0	0					
+SMC	walls	SSc7	1	7	0	0.76364	1.6897	-1.3376		-1.3376
+SMC	walls	SSc8	2	2	0	0.4986	0.54391	-0.99799		-0.99799
+SMC	walls	SSc9	2	2	0	0.18682	0.17097	-0.45801		-0.45801
+SMC	one to three T cells	SSc1	0	0	0					
+SMC	one to three T cells	SSc10	0	0	0					
+SMC	one to three T cells	SSc2	0	0	0					
+SMC	one to three T cells	SSc3	1	1	0	0.063452	0.067308	-0.17236		-0.17236
+SMC	one to three T cells	SSc4	0	0	0					
+SMC	one to three T cells	SSc5	0	0	0					
+SMC	one to three T cells	SSc6	0	0	0					
+SMC	one to three T cells	SSc7	0	0	0					
+SMC	one to three T cells	SSc8	2	2	0	0.4986	0.54391	-0.99799		-0.99799
+SMC	one to three T cells	SSc9	2	2	0	0.18682	0.17097	-0.45801		-0.45801
+SMC	cells over 30 um from epithelium	SSc1	1	15	2	0.86009	0.71429	0.87822		0.93756
+SMC	cells over 30 um from epithelium	SSc10	0	0	0					
+SMC	cells over 30 um from epithelium	SSc2	0	0	0					
+SMC	cells over 30 um from epithelium	SSc3	2	5	0	0.24139	0.27564	-0.5683		-0.5683
+SMC	cells over 30 um from epithelium	SSc4	0	0	0					
+SMC	cells over 30 um from epithelium	SSc5	0	0	0					
+SMC	cells over 30 um from epithelium	SSc6	0	0	0					
+SMC	cells over 30 um from epithelium	SSc7	1	7	0	0.76364	1.6897	-1.3376		-1.3376
+SMC	cells over 30 um from epithelium	SSc8	2	2	0	0.4986	0.54391	-0.99799		-0.99799
+SMC	cells over 30 um from epithelium	SSc9	2	2	0	0.18682	0.17097	-0.45801		-0.45801
+SMC	RNA labels	SSc1	1	15	2	0.86009	0.71429	0.87822		0.93756
+SMC	RNA labels	SSc10	0	0	0					
+SMC	RNA labels	SSc2	0	0	0					
+SMC	RNA labels	SSc3	2	5	0	0.24139	0.27564	-0.5683		-0.5683
+SMC	RNA labels	SSc4	0	0	0					
+SMC	RNA labels	SSc5	0	0	0					
+SMC	RNA labels	SSc6	0	0	0					
+SMC	RNA labels	SSc7	1	7	0	0.76364	1.6897	-1.3376		-1.3376
+SMC	RNA labels	SSc8	2	2	0	0.4986	0.54391	-0.99799		-0.99799
+SMC	RNA labels	SSc9	2	2	0	0.18682	0.17097	-0.45801		-0.45801
+SMC	centers	SSc1	1	9	4	1.2781	1.1739	1.3396		1.7002
+SMC	centers	SSc10	0	0	0					
+SMC	centers	SSc2	0	0	0					
+SMC	centers	SSc3	1	3	0	0.59124	1	-1.126		-1.126
+SMC	centers	SSc4	0	0	0					
+SMC	centers	SSc5	0	0	0					
+SMC	centers	SSc6	1	2	1	0.50485	0.38889	0.57798		0.7295
+SMC	centers	SSc7	0	0	0					
+SMC	centers	SSc8	1	1	0	0.33099	0.2	-0.7329		-0.7329
+SMC	centers	SSc9	2	4	1	0.87577	0.94865	0.12472		0.16243
+SMC	moved	SSc1	0	0	0					
+SMC	moved	SSc10	0	0	0					
+SMC	moved	SSc2	0	0	0					
+SMC	moved	SSc3	0	0	0					
+SMC	moved	SSc4	0	0	0					
+SMC	moved	SSc5	0	0	0					
+SMC	moved	SSc6	3	5	3	1.2089	0.92512	1.0343		1.49
+SMC	moved	SSc7	1	2	0	0.33333	0.16667	-0.73697		-0.73697
+SMC	moved	SSc8	0	0	0					
+SMC	moved	SSc9	0	0	0					
+SMC	moved, one to three T cells	SSc1	0	0	0					
+SMC	moved, one to three T cells	SSc10	0	0	0					
+SMC	moved, one to three T cells	SSc2	0	0	0					
+SMC	moved, one to three T cells	SSc3	0	0	0					
+SMC	moved, one to three T cells	SSc4	0	0	0					
+SMC	moved, one to three T cells	SSc5	0	0	0					
+SMC	moved, one to three T cells	SSc6	3	5	3	1.2089	0.92512	1.0343		1.49
+SMC	moved, one to three T cells	SSc7	1	2	0	0.33333	0.16667	-0.73697		-0.73697
+SMC	moved, one to three T cells	SSc8	0	0	0					
+SMC	moved, one to three T cells	SSc9	0	0	0					
+LEC	walls	SSc1	1	12	1	1.3506	1.8182	-0.30307		-0.32508
+LEC	walls	SSc10	0	0	0					
+LEC	walls	SSc2	3	8	0	0.43178	0.18676	-0.89806		-0.89806
+LEC	walls	SSc3	6	58	5	5.2259	2.7693	-0.058074	0.75043	-0.06511
+LEC	walls	SSc4	1	2	0	0.29508	0.10526	-0.66918		-0.66918
+LEC	walls	SSc5	0	0	0					
+LEC	walls	SSc6	4	15	4	5.041	5.7339	-0.30023		-0.42646
+LEC	walls	SSc7	2	6	3	1.3519	1.4219	0.91835		1.2639
+LEC	walls	SSc8	0	0	0					
+LEC	walls	SSc9	2	4	0	0.8031	0.99179	-1.3819		-1.3819
+LEC	one to three T cells	SSc1	0	0	0					
+LEC	one to three T cells	SSc10	0	0	0					
+LEC	one to three T cells	SSc2	2	3	0	0.2088	0.133	-0.50344		-0.50344
+LEC	one to three T cells	SSc3	2	3	1	0.56875	0.32051	0.48904		0.5815
+LEC	one to three T cells	SSc4	1	2	0	0.29508	0.10526	-0.66918		-0.66918
+LEC	one to three T cells	SSc5	0	0	0					
+LEC	one to three T cells	SSc6	2	2	0	0.44411	0.26786	-0.91702		-0.91702
+LEC	one to three T cells	SSc7	1	2	1	0.99099	1.1429	0.008691		0.012997
+LEC	one to three T cells	SSc8	0	0	0					
+LEC	one to three T cells	SSc9	2	4	0	0.8031	0.99179	-1.3819		-1.3819
+LEC	cells over 30 um from epithelium	SSc1	1	12	1	1.3506	1.8182	-0.30307		-0.32508
+LEC	cells over 30 um from epithelium	SSc10	0	0	0					
+LEC	cells over 30 um from epithelium	SSc2	3	8	0	0.43178	0.18676	-0.89806		-0.89806
+LEC	cells over 30 um from epithelium	SSc3	5	48	4	4.586	2.7079	-0.1766	0.48828	-0.19862
+LEC	cells over 30 um from epithelium	SSc4	1	2	0	0.29508	0.10526	-0.66918		-0.66918
+LEC	cells over 30 um from epithelium	SSc5	0	0	0					
+LEC	cells over 30 um from epithelium	SSc6	3	14	4	4.8445	5.5911	-0.24812		-0.355
+LEC	cells over 30 um from epithelium	SSc7	2	6	3	1.3519	1.4219	0.91835		1.2639
+LEC	cells over 30 um from epithelium	SSc8	0	0	0					
+LEC	cells over 30 um from epithelium	SSc9	1	2	0	0.4	0.89655	-0.848		-0.848
+LEC	RNA labels	SSc1	1	12	1	1.3506	1.8182	-0.30307		-0.32508
+LEC	RNA labels	SSc10	0	0	0					
+LEC	RNA labels	SSc2	3	8	0	0.43178	0.18676	-0.89806		-0.89806
+LEC	RNA labels	SSc3	6	58	5	5.2259	2.7693	-0.058074	0.75043	-0.06511
+LEC	RNA labels	SSc4	1	2	0	0.29508	0.10526	-0.66918		-0.66918
+LEC	RNA labels	SSc5	0	0	0					
+LEC	RNA labels	SSc6	4	15	4	5.041	5.7339	-0.30023		-0.42646
+LEC	RNA labels	SSc7	2	6	3	1.3519	1.4219	0.91835		1.2639
+LEC	RNA labels	SSc8	0	0	0					
+LEC	RNA labels	SSc9	2	4	0	0.8031	0.99179	-1.3819		-1.3819
+LEC	centers	SSc1	0	0	0					
+LEC	centers	SSc10	0	0	0					
+LEC	centers	SSc2	0	0	0					
+LEC	centers	SSc3	3	12	4	2.6786	1.4497	0.50154		0.62532
+LEC	centers	SSc4	1	2	0	0.29091	0.28571	-0.66158		-0.66158
+LEC	centers	SSc5	0	0	0					
+LEC	centers	SSc6	0	0	0					
+LEC	centers	SSc7	1	2	0	0.48421	0.42857	-0.97704		-0.97704
+LEC	centers	SSc8	0	0	0					
+LEC	centers	SSc9	1	1	1	0.24771	0.23333	1.0044		1.3246
+LEC	moved	SSc1	0	0	0					
+LEC	moved	SSc10	0	0	0					
+LEC	moved	SSc2	0	0	0					
+LEC	moved	SSc3	3	7	3	1.3421	2	0.92601		1.2707
+LEC	moved	SSc4	0	0	0					
+LEC	moved	SSc5	5	12	3	2.6841	2.9755	0.13648		0.16992
+LEC	moved	SSc6	0	0	0					
+LEC	moved	SSc7	1	1	1	0.11255	0.025641	1.2921		1.4724
+LEC	moved	SSc8	1	1	0	0.2451	0.21429	-0.5755		-0.5755
+LEC	moved	SSc9	4	42	6	7.2546	6.9737	-0.25462	-0.20139	-0.29121
+LEC	moved, one to three T cells	SSc1	0	0	0					
+LEC	moved, one to three T cells	SSc10	0	0	0					
+LEC	moved, one to three T cells	SSc2	0	0	0					
+LEC	moved, one to three T cells	SSc3	3	7	3	1.3421	2	0.92601		1.2707
+LEC	moved, one to three T cells	SSc4	0	0	0					
+LEC	moved, one to three T cells	SSc5	4	6	1	1.4557	0.97549	-0.38275		-0.4476
+LEC	moved, one to three T cells	SSc6	0	0	0					
+LEC	moved, one to three T cells	SSc7	1	1	1	0.11255	0.025641	1.2921		1.4724
+LEC	moved, one to three T cells	SSc8	1	1	0	0.2451	0.21429	-0.5755		-0.5755
+LEC	moved, one to three T cells	SSc9	0	0	0					

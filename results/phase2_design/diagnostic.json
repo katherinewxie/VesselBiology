@@ -1,0 +1,141 @@
+{
+  "clinical_estimate": false,
+  "code": "525a6e5c99af1b06b87679d966b5645094477f30b1737187b6f083c67f04909d",
+  "design": "cb524b8de4c29716088f09acf19f17047435884ef61cf4b7a695002fbd0932fd",
+  "groups": 3813,
+  "labels": [
+    "Venular endothelial",
+    "Fibroblast",
+    "Mural",
+    "Other blood endothelial",
+    "Lymphatic endothelial",
+    "Sebaceous duct",
+    "Other epithelium",
+    "Remaining labels"
+  ],
+  "masks": {
+    "assigned": {
+      "assigned": [
+        3763,
+        18141,
+        12688,
+        792,
+        184,
+        4001,
+        3752,
+        55080
+      ],
+      "independent_loss": 116.0,
+      "near": [
+        3763,
+        9814,
+        11136,
+        492,
+        43,
+        108,
+        197,
+        24585
+      ],
+      "observed": 116
+    },
+    "interior1": {
+      "assigned": [
+        1849,
+        9472,
+        6391,
+        362,
+        95,
+        1979,
+        2072,
+        24444
+      ],
+      "independent_loss": 51.14649499123903,
+      "near": [
+        1849,
+        5098,
+        5639,
+        221,
+        24,
+        54,
+        124,
+        11064
+      ],
+      "observed": 47
+    },
+    "interior2": {
+      "assigned": [
+        773,
+        3451,
+        2415,
+        113,
+        43,
+        781,
+        935,
+        8754
+      ],
+      "independent_loss": 14.423569501620094,
+      "near": [
+        773,
+        1855,
+        2122,
+        75,
+        12,
+        24,
+        47,
+        3930
+      ],
+      "observed": 13
+    },
+    "nuclear": {
+      "assigned": [
+        1456,
+        8641,
+        5697,
+        293,
+        69,
+        1944,
+        1330,
+        24899
+      ],
+      "independent_loss": 40.127123487459485,
+      "near": [
+        1456,
+        4792,
+        5054,
+        177,
+        16,
+        48,
+        75,
+        11196
+      ],
+      "observed": 43
+    },
+    "nuclear_interior1": {
+      "assigned": [
+        1116,
+        6472,
+        4134,
+        234,
+        56,
+        1420,
+        1062,
+        17068
+      ],
+      "independent_loss": 27.46713530659665,
+      "near": [
+        1116,
+        3564,
+        3673,
+        143,
+        15,
+        36,
+        64,
+        7701
+      ],
+      "observed": 29
+    }
+  },
+  "regions": 47,
+  "scope": "Post hoc technical diagnostic following review of support.json. No clinical or T-cell outcome. No statistical test or candidate selection.",
+  "source": "3781404a0a41fdbf60187a7ccb942cc46a7466bc472a82270bdc9f50d316cd7a"
+}

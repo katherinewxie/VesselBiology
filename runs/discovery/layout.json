@@ -1,0 +1,312 @@
+{
+  "script": "f15b677ded24e7234181f10b16faf0b448915a0b0b500f19fa0e6dbc5cdf467b",
+  "sha256": "87cb119d8cb73897c01ebedd64a05c32f513c1f21ddc50fc8a419cff83761077",
+  "status": "verified",
+  "viewports": {
+    "1024": {
+      "anatomy": {
+        "charts": 11,
+        "controls": 56,
+        "fields": 16,
+        "hover": true,
+        "keyboard": true,
+        "layers": 5,
+        "planes": 80,
+        "rows": 18,
+        "stains": 4
+      },
+      "browser": "Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0",
+      "details": 70,
+      "errors": [],
+      "job": "60831046",
+      "navigation": [
+        "summary",
+        "biology",
+        "stage2",
+        "renew",
+        "wallview",
+        "blood",
+        "revision",
+        "recon",
+        "fields",
+        "results",
+        "methods",
+        "limits",
+        "sources"
+      ],
+      "requests": 0,
+      "retries": [],
+      "screenshots": {
+        "dx-context": {
+          "sha256": "98a7a55a4517efaf1a90baaac830cfaf84300f05332592fb4c2703b1d9c91d3f",
+          "size": [
+            1024,
+            768
+          ]
+        },
+        "dx-immune": {
+          "sha256": "d83b4c6ff54804ced098a4d91b8d3472a6f7915089463b21146b3962440781fc",
+          "size": [
+            1024,
+            768
+          ]
+        },
+        "top": {
+          "sha256": "578123740fe85ba5a6bb870b907545a97345fbe0f9f97c223f0c033b09928d5d",
+          "size": [
+            1024,
+            768
+          ]
+        }
+      },
+      "viewport": [
+        1024,
+        768
+      ]
+    },
+    "1060": {
+      "anatomy": {
+        "charts": 11,
+        "controls": 56,
+        "fields": 16,
+        "hover": true,
+        "keyboard": true,
+        "layers": 5,
+        "planes": 80,
+        "rows": 18,
+        "stains": 4
+      },
+      "browser": "Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0",
+      "details": 70,
+      "errors": [],
+      "job": "60831046",
+      "navigation": [
+        "summary",
+        "biology",
+        "stage2",
+        "renew",
+        "wallview",
+        "blood",
+        "revision",
+        "recon",
+        "fields",
+        "results",
+        "methods",
+        "limits",
+        "sources"
+      ],
+      "requests": 0,
+      "retries": [],
+      "screenshots": {
+        "dx-context": {
+          "sha256": "7a8340ab9d404ed7c393e3566a72900d53a4c3b5574b8a668a26963733d270c0",
+          "size": [
+            1060,
+            830
+          ]
+        },
+        "dx-immune": {
+          "sha256": "57cddf1d2bd6d008ef3ff9889f4c1d31f911356e4f9f32f8cb407abd210de363",
+          "size": [
+            1060,
+            830
+          ]
+        },
+        "top": {
+          "sha256": "6808ef5e2440b5f569362b6450f14067fb935a67d5370641b7b5f23b44fe9212",
+          "size": [
+            1060,
+            830
+          ]
+        }
+      },
+      "viewport": [
+        1060,
+        830
+      ]
+    },
+    "1280": {
+      "anatomy": {
+        "charts": 11,
+        "controls": 56,
+        "fields": 16,
+        "hover": true,
+        "keyboard": true,
+        "layers": 5,
+        "planes": 80,
+        "rows": 18,
+        "stains": 4
+      },
+      "browser": "Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0",
+      "details": 70,
+      "errors": [],
+      "job": "60831046",
+      "navigation": [
+        "summary",
+        "biology",
+        "stage2",
+        "renew",
+        "wallview",
+        "blood",
+        "revision",
+        "recon",
+        "fields",
+        "results",
+        "methods",
+        "limits",
+        "sources"
+      ],
+      "requests": 0,
+      "retries": [],
+      "screenshots": {
+        "dx-context": {
+          "sha256": "9b8e7b3149d4479272d9d544c37b406be6164c08251d23fc80e5a2d73d145a73",
+          "size": [
+            1280,
+            800
+          ]
+        },
+        "dx-immune": {
+          "sha256": "dc4ab4823c49f13191da622675cd5dcf986cc93a07c9bcabc282a92d1c08dc1e",
+          "size": [
+            1280,
+            800
+          ]
+        },
+        "top": {
+          "sha256": "bf57bbe86fc3ef0ba5601f3cb210c37a4a363ffdb17e4eb22ddae0bfc31059f1",
+          "size": [
+            1280,
+            800
+          ]
+        }
+      },
+      "viewport": [
+        1280,
+        800
+      ]
+    },
+    "360": {
+      "anatomy": {
+        "charts": 11,
+        "controls": 56,
+        "fields": 16,
+        "hover": true,
+        "keyboard": true,
+        "layers": 5,
+        "planes": 80,
+        "rows": 18,
+        "stains": 4
+      },
+      "browser": "Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0",
+      "details": 70,
+      "errors": [],
+      "job": "60831046",
+      "navigation": [
+        "summary",
+        "biology",
+        "stage2",
+        "renew",
+        "wallview",
+        "blood",
+        "revision",
+        "recon",
+        "fields",
+        "results",
+        "methods",
+        "limits",
+        "sources"
+      ],
+      "requests": 0,
+      "retries": [],
+      "screenshots": {
+        "dx-context": {
+          "sha256": "519613b8ca68a811abea1c45dbe3c82683382685a5be2938584020319a23e783",
+          "size": [
+            360,
+            800
+          ]
+        },
+        "dx-immune": {
+          "sha256": "29df3c3cdbdda3e66e6f716eb94d786f6419de5149edcc9a93dd7745911ba173",
+          "size": [
+            360,
+            800
+          ]
+        },
+        "top": {
+          "sha256": "9fd1c1664bda4a8be89a37b2996866f2b318ffd31536d718392881cddb0b0a15",
+          "size": [
+            360,
+            800
+          ]
+        }
+      },
+      "viewport": [
+        360,
+        800
+      ]
+    },
+    "768": {
+      "anatomy": {
+        "charts": 11,
+        "controls": 56,
+        "fields": 16,
+        "hover": true,
+        "keyboard": true,
+        "layers": 5,
+        "planes": 80,
+        "rows": 18,
+        "stains": 4
+      },
+      "browser": "Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0",
+      "details": 70,
+      "errors": [],
+      "job": "60831046",
+      "navigation": [
+        "summary",
+        "biology",
+        "stage2",
+        "renew",
+        "wallview",
+        "blood",
+        "revision",
+        "recon",
+        "fields",
+        "results",
+        "methods",
+        "limits",
+        "sources"
+      ],
+      "requests": 0,
+      "retries": [],
+      "screenshots": {
+        "dx-context": {
+          "sha256": "c80231aec133c92e708573e59300fc13ce2e89946dcc54d9b4fa64d5b45c6b08",
+          "size": [
+            768,
+            1024
+          ]
+        },
+        "dx-immune": {
+          "sha256": "691ef5f75b5486bc5a30b82cab95877fd5376b5cd81aff9a9e23f28293aa207f",
+          "size": [
+            768,
+            1024
+          ]
+        },
+        "top": {
+          "sha256": "a62b946e0dacceb72fc47b63a6a6d1a67b35d0362272fb35c1f16ce45fdb0ca2",
+          "size": [
+            768,
+            1024
+          ]
+        }
+      },
+      "viewport": [
+        768,
+        1024
+      ]
+    }
+  }
+}

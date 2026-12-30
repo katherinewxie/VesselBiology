@@ -1,0 +1,132 @@
+region	type	both	expected	tier	qc_only
+b16_10724_tumor	Ambiguous	0	0.725992	A	False
+b16_10724_tumor	Artifact	1	0.115397	A	False
+b16_10724_tumor	Endothelial	3	2.45553	A	False
+b16_10724_tumor	Erythroid	0	0	A	False
+b16_10724_tumor	Fibroblast	1	2.10949	A	False
+b16_10724_tumor	Mural	0	0.41589	A	False
+b16_10724_tumor	Myeloid	2	3.49462	A	False
+b16_10724_tumor	Tumor	111	135.344	A	False
+b16_21225_5e_3	Ambiguous	4	2.07562	A	False
+b16_21225_5e_3	Artifact	6	3.72035	A	False
+b16_21225_5e_3	Endothelial	14	22.3393	A	False
+b16_21225_5e_3	Erythroid	0	1.0858	A	False
+b16_21225_5e_3	Fibroblast	2	5.08665	A	False
+b16_21225_5e_3	Mural	8	9.01921	A	False
+b16_21225_5e_3	Myeloid	1	0.31026	A	False
+b16_21225_5e_3	Tumor	2720	2919.24	A	False
+b16_3e_arn22089	Ambiguous	2	0.904704	A	False
+b16_3e_arn22089	Artifact	2	3.29915	A	False
+b16_3e_arn22089	Endothelial	23	25.6025	A	False
+b16_3e_arn22089	Erythroid	0	0	A	False
+b16_3e_arn22089	Fibroblast	17	14.4837	A	False
+b16_3e_arn22089	Mural	3	3.6744	A	False
+b16_3e_arn22089	Myeloid	34	33.7074	A	False
+b16_3e_arn22089	Tumor	835	926.161	A	False
+yum17_a39_4e_6623	Ambiguous	20	32.0262	A	False
+yum17_a39_4e_6623	Endothelial	29	38.9946	A	False
+yum17_a39_4e_6623	Fibroblast	52	51.0517	A	False
+yum17_a39_4e_6623	Keratinocyte	0	3.55683	A	False
+yum17_a39_4e_6623	Mast	4	4.77722	A	False
+yum17_a39_4e_6623	Mural	4	3.79859	A	False
+yum17_a39_4e_6623	Muscle	1	0.797583	A	False
+yum17_a39_4e_6623	Myeloid	96	105.373	A	False
+yum17_a39_4e_6623	T / NK	72	79.6812	A	False
+yum17_a39_4e_6623	Tumor	714	830.612	A	False
+yumm17_arn22089_6e_10223	Ambiguous	3	2.12784	A	False
+yumm17_arn22089_6e_10223	Endothelial	9	10.5784	A	False
+yumm17_arn22089_6e_10223	Fibroblast	12	13.4197	A	False
+yumm17_arn22089_6e_10223	Keratinocyte	0	0.0386295	A	False
+yumm17_arn22089_6e_10223	Mast	0	0.0326029	A	False
+yumm17_arn22089_6e_10223	Mural	3	4.74478	A	False
+yumm17_arn22089_6e_10223	Myeloid	5	11.4983	A	False
+yumm17_arn22089_6e_10223	T / NK	0	0.340232	A	False
+yumm17_arn22089_6e_10223	Tumor	237	250.787	A	False
+yummer_tumor	Ambiguous	2	3.02291	A	False
+yummer_tumor	Artifact	4	5.59045	A	False
+yummer_tumor	Endothelial	39	41.7963	A	False
+yummer_tumor	Fibroblast	10	6.17623	A	False
+yummer_tumor	Mast	0	0	A	False
+yummer_tumor	Mural	23	25.0519	A	False
+yummer_tumor	Myeloid	64	72.2118	A	False
+yummer_tumor	T / NK	2	2.86761	A	False
+yummer_tumor	Tumor	1200	1259.86	A	False
+yummer_resistance	Ambiguous	4	6.30924	A	False
+yummer_resistance	Artifact	7	7.06514	A	False
+yummer_resistance	Endothelial	50	50.9368	A	False
+yummer_resistance	Fibroblast	211	253.531	A	False
+yummer_resistance	Mast	9	5.35011	A	False
+yummer_resistance	Mural	21	20.255	A	False
+yummer_resistance	Myeloid	69	66.7544	A	False
+yummer_resistance	T / NK	13	11.6099	A	False
+yummer_resistance	Tumor	293	351.635	A	False
+w_v_2e	Ambiguous	0	0	C	True
+w_v_2e	Endothelial	0	0	C	True
+w_v_2e	Epidermis	0	0	C	True
+w_v_2e	Fibroblast	0	0	C	True
+w_v_2e	Hair follicle	0	0	C	True
+w_v_2e	Myeloid	0	0	C	True
+w_v_2e	Sebocyte	0	0	C	True
+w_v_skin	Adipocyte	0	0	B	False
+w_v_skin	Ambiguous	0	0	B	False
+w_v_skin	Endothelial	0	0	B	False
+w_v_skin	Epidermis	0	0	B	False
+w_v_skin	Fibroblast	0	0.323535	B	False
+w_v_skin	Hair follicle	0	0.0649961	B	False
+w_v_skin	Muscle	0	0	B	False
+w_v_skin	Myeloid	0	0.0137852	B	False
+w_v_skin	Sebocyte	0	0	B	False
+w_arn22089	Adipocyte	0	0.153764	B	False
+w_arn22089	Ambiguous	0	0	B	False
+w_arn22089	Endothelial	0	0.165085	B	False
+w_arn22089	Epidermis	0	0.159421	B	False
+w_arn22089	Fibroblast	2	0.313485	B	False
+w_arn22089	Hair follicle	0	0.0386091	B	False
+w_arn22089	Muscle	1	1.36399	B	False
+w_arn22089	Myeloid	0	0.026623	B	False
+w_arn22089	Sebocyte	0	0	B	False
+w_arn22089_6e	Adipocyte	0	0	C	True
+w_arn22089_6e	Ambiguous	0	0	C	True
+w_arn22089_6e	Endothelial	0	0	C	True
+w_arn22089_6e	Epidermis	0	0.0670027	C	True
+w_arn22089_6e	Fibroblast	0	0	C	True
+w_arn22089_6e	Hair follicle	0	0	C	True
+w_arn22089_6e	Muscle	0	0.0621465	C	True
+w_arn22089_6e	Myeloid	0	0	C	True
+w_arn22089_6e	Sebocyte	0	0	C	True
+ll37_v	Adipocyte	0	0.110508	B	False
+ll37_v	Ambiguous	0	0.0393546	B	False
+ll37_v	Endothelial	0	0	B	False
+ll37_v	Epidermis	0	0.484269	B	False
+ll37_v	Fibroblast	5	2.40535	B	False
+ll37_v	Hair follicle	1	1.96847	B	False
+ll37_v	Muscle	1	0.825872	B	False
+ll37_v	Myeloid	0	0.349564	B	False
+ll37_v	Sebocyte	0	0	B	False
+ll37_v_2e	Adipocyte	0	0	C	True
+ll37_v_2e	Ambiguous	0	0	C	True
+ll37_v_2e	Endothelial	0	0	C	True
+ll37_v_2e	Epidermis	0	0.00279363	C	True
+ll37_v_2e	Fibroblast	0	0	C	True
+ll37_v_2e	Hair follicle	0	0	C	True
+ll37_v_2e	Muscle	0	0	C	True
+ll37_v_2e	Myeloid	0	0	C	True
+ll37_v_2e	Sebocyte	0	0	C	True
+ll37_arn22089	Adipocyte	0	0.0412643	B	False
+ll37_arn22089	Ambiguous	0	0	B	False
+ll37_arn22089	Endothelial	0	0.125979	B	False
+ll37_arn22089	Epidermis	2	0.476631	B	False
+ll37_arn22089	Fibroblast	0	0.398927	B	False
+ll37_arn22089	Hair follicle	0	0.0770777	B	False
+ll37_arn22089	Muscle	1	0.674948	B	False
+ll37_arn22089	Myeloid	0	0.0435684	B	False
+ll37_arn22089	Sebocyte	0	0	B	False
+ll37_arn22089_6e	Adipocyte	0	0	C	True
+ll37_arn22089_6e	Ambiguous	0	0	C	True
+ll37_arn22089_6e	Endothelial	0	0.272279	C	True
+ll37_arn22089_6e	Epidermis	0	0.0142234	C	True
+ll37_arn22089_6e	Fibroblast	0	0.124184	C	True
+ll37_arn22089_6e	Hair follicle	0	0.0567542	C	True
+ll37_arn22089_6e	Muscle	0	0.198622	C	True
+ll37_arn22089_6e	Myeloid	0	0.0589243	C	True
+ll37_arn22089_6e	Sebocyte	0	0	C	True

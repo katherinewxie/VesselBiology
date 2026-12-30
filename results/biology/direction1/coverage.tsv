@@ -1,0 +1,12 @@
+condition	time	published_rows	published_donors	provisional_biopsies	numbered_rows	distinct_numbered_levels	unnumbered_rows	replicate_rows	physical_sections	physical_donors	excluded_sections	registered_sections	registered_donors	development_sections	outer_sections	outer_donors	resolved_levels	level_or_repeat_disputes	direct_atlas_drug_sections	direct_atlas_time_sections	slides	runs	scans	panels	software	preservation	shared_scan_sections	shared_region_sections	tissue_um2	valid_tissue_um2	dermis_um2	registered_dermis_um2	supported_fraction	frame_um2	frame_windows	median_field_depth_um	primary_fields	primary_um2	challenge_fields	max_section_p90_registration_um	biological_eligibility
+AD	postRx_other	1	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0		not_qualified
+AD_Lesional	baseline_L	30	10	12	24	23	6	0	16	6	1	15	6	7	8	5	8	0	0	0	2	1	2	hAtlas_v1.1	xenium-3.3.0.1	freshfrozen	8	2	78260800	48200093	69415248	40839212	0.5883320045186614	25231668	886	265.74928283691406	72	2043258	32	1.03047577663351	not_qualified
+AD_Non-lesional	baseline_N	15	10	10	9	9	6	0	1	1	0	1	1	1	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0		not_qualified
+AD_Non-lesional_remission	remission	18	9	18	8	8	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0		not_qualified
+AD_Pre-recurrence	pre_recurrence	3	3	3	1	1	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0		not_qualified
+AD_Relapse	relapse	8	4	4	6	6	2	0	4	1	0	4	1	0	4	1	1	0	0	0	1	1	1	hAtlas_v1.1	xenium-3.3.0.1	freshfrozen	4	1	19039872	10873090	16448368	9262476	0.5631243172574932	6062884	211	173.95401000976562	18	481928	8	2.3362953226832435	not_qualified
+AD_Week 12	week12	25	10	10	19	19	6	0	2	2	0	2	2	0	2	2	2	0	0	0	1	1	1	hAtlas_v1.1	xenium-3.3.0.1	freshfrozen	2	0	20662704	13405312	17449888	10815790	0.6198200240597532	6946016	240	165.54454040527344	18	528609	8	1.0887050212323905	not_qualified
+Healthy	healthy	2	1	1	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0		not_qualified
+PSO_Lesional	lesional	8	4	4	0	0	8	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0		not_qualified
+PSO_Non-lesional	nonlesional_unspecified	38	4	16	6	6	32	16	6	2	0	6	2	0	6	2	2	1	0	0	1	1	1	hAtlas_v1.1	xenium-3.3.0.1	freshfrozen	6	1	39797184	20696116	36623264	18415493	0.5028359296429723	10952507	382	243.41442108154297	36	1004654	16	1.195018392127082	not_qualified
+Relapse	relapse	3	3	3	3	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				0	0	0	0	0	0		0	0		0	0	0		not_qualified

@@ -1,0 +1,14 @@
+{
+  "id": "yummer-response-coordinate-technical-v1",
+  "timing": "Exploratory follow-up to the raw counts, extreme R vs S differences and a partial file schema check. The marker ranking, a preview of the first 1.5 million records and the Igf2bp1 signal were known. No repeat tissue assay is available.",
+  "lead": "Igf2bp1",
+  "secondary": ["Pcdh11x", "Map2", "Dmp1", "Bmp7", "Hmox1", "Has2", "Mmp13", "Igsf11", "Ptges", "Chek1", "Chek2", "Efnb2", "Irf7", "Ifih1", "Ccl12", "Lgals9", "Ptgs1", "Axl", "Ngf", "Ccl2", "Ccl7", "Ccr2", "Mki67", "Ifit1", "Cd274", "Cxcl9", "Cxcl10", "Grem1", "Vegfa", "Mmp12"],
+  "position": "Use the frozen tumor region and all raw Q20 and Q30 calls, irrespective of assignment. Verify all codeword-to-gene links against the panel and cell matrix feature catalog. Tally every selected codeword separately.",
+  "fov": "Use the recorded field ID for each molecule and its genic exposure. Report any field with Q20 gene counts and substantial fields contributing ≥1% of regional Q20 positions. Omit one field in either or both sections. Field footprints can overlap. Use molecular rates for fields, omitting coincident or duplicated area claims.",
+  "min_fraction": 0.01,
+  "z": "Bin native z in half-open 3 µm intervals anchored at zero. Within each field also rank 0.05 µm bins by their cumulative genic mass and assign each bin to one of five depth groups by its midpoint rank. Compare all depth groups and all absolute z intervals contributing ≥1% of regional Q20 counts in each sample. For common intervals standardize both to the harmonic mean of stratum genic counts. The two sections need not align at the same z.",
+  "z_width_um": 3,
+  "z_subbins_per_um": 20,
+  "background": "Keep three distinct panels. Use negative probe codewords to check non-specific detection, negative codewords without a corresponding probe to check decoding, and genomic controls to contextualize DNA-associated signal. Count zeros. Summarize individual control targets. For an exploratory two-codeword comparison with Igf2bp1, enumerate all unordered pairs of distinct codewords within each control class and calculate mean, median, 95th percentile and maximum summed Q20 counts and density. These overlapping combinations have no independent biological degrees of freedom. Do not subtract controls, use as a significance threshold, or assume they calibrate gene-specific errors.",
+  "source": "https://www.10xgenomics.com/support/software/xenium-onboard-analysis/latest/algorithms-overview/xoa-algorithms"
+}

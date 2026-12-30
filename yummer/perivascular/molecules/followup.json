@@ -1,0 +1,14 @@
+{
+  "timing": "Exploratory follow-up defined after the panel search and first local summaries. These are selected signals, not held-out validation.",
+  "selection": "Take the ten highest absolute changes in the consistency screen and the first three increases. Add measured constituents of the pre-existing glycolysis/hypoxia, IFN, mural, inflammatory, division and matrix panels. Preserve the entire screen.",
+  "top": 10,
+  "increasing": 3,
+  "drivers": ["glycolysis_hypoxia", "IFN", "mural", "inflammatory", "division", "matrix"],
+  "contrast": "Apply the same 1 µm native map to each follow-up transcript. Compare original, outer ring, observed wall pixels alone, 200 µm common-area rates, matched tile rates, 800 µm block sensitivity and finer distance strata. Report changes in both the near and far arms. A diluted ratio can arise through broadening away from the wall alone.",
+  "distance_mix": "Standardize S and R to the same 1 µm distance histogram within each arm. Use ceil(distance) shells, with zero reserved for a wall pixel. For RNA rates weight by harmonic mean genic exposure in that shell, and for areal rates by harmonic mean area. Also compare using 0–25 and >50–100 after excluding locations within 10 or 25 µm of uncertain pixels. This changes tissue support and can overcondition on RNA.",
+  "context": "After inspecting high distal stress and the Ccl3, Acod1 and Cd274 reversals, check whether matched local contrasts depend on myeloid marker abundance or on the glycolysis/hypoxia panel. Require the original tile match and a caliper of 0.5 pooled within-specimen SD in square-root normalized RNA rate for each added variable. Rematch from all eligible locations with the same maximum-cardinality rule. Conditioning on a potentially downstream variable can erase real differences or introduce selection. Do not use an endpoint that overlaps its additional matching panel as evidence.",
+  "conditional_caliper_sd": 0.5,
+  "conditional_markers": ["Ccl3","Acod1","Hspa1b","Cd274","Cxcl9","Cxcl10","Ccl2","Ccr2","division","IFN","T_core","cytotoxic","Hmox1","Mmp12","Arg1"],
+  "programs": ["myeloid","glycolysis_hypoxia"],
+  "conditional_blocks": "400 µm within-section blocks, maximum distance 150 µm. Summarize matched local estimates at the original fixed criteria and after adding each or both context panels. These are descriptive location sensitivities."
+}

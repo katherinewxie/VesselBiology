@@ -1,0 +1,1780 @@
+{
+  "bootstrap": {
+    "draws": 20000,
+    "percentiles": [
+      2.5,
+      97.5
+    ],
+    "seed": 989230,
+    "unit": "paired donor"
+  },
+  "checks": {
+    "base": {
+      "adjacent": {
+        "delta": 0.1220138949208702,
+        "eligible": 13432,
+        "eligible_in_scope": 13503,
+        "far": 0.016691616683277937,
+        "far_interval": [
+          0.008943007823512303,
+          0.025885848899547693
+        ],
+        "interval": [
+          0.09646351489159402,
+          0.147868066635185
+        ],
+        "matched_far": 3806,
+        "matched_near": 5054,
+        "matched_strata": 1018,
+        "near": 0.13870551160414812,
+        "near_interval": [
+          0.10663160383379065,
+          0.1714118845072182
+        ]
+      },
+      "delta": 0.20738388081900067,
+      "donors_in_scope": 9,
+      "groups": {
+        "new_ad": {
+          "adjacent": {
+            "delta": 0.09173687396654019,
+            "far": 0.017648537536990735,
+            "far_interval": [
+              0.0,
+              0.0447901511805631
+            ],
+            "interval": [
+              0.05486791459767574,
+              0.14740213203332012
+            ],
+            "near": 0.10938541150353094,
+            "near_interval": [
+              0.05486791459767574,
+              0.19219228321388324
+            ]
+          },
+          "delta": 0.2033524440961277,
+          "donors_in_scope": 3,
+          "interval": [
+            0.13529995013019844,
+            0.33565899798800675
+          ],
+          "n": 3,
+          "negative": 0,
+          "positive": 3,
+          "remote": {
+            "delta": 0.2950893180626679,
+            "far": 0.057773704159856054,
+            "far_interval": [
+              0.013967990164663753,
+              0.11967226673624294
+            ],
+            "interval": [
+              0.21203895943880266,
+              0.3905269125856825
+            ],
+            "near": 0.35286302222252397,
+            "near_interval": [
+              0.22600694960346637,
+              0.4302077681643439
+            ]
+          },
+          "samples": 8,
+          "samples_in_scope": 9,
+          "support": {
+            "adjacent_only": 1,
+            "both": 8,
+            "neither": 0,
+            "remote_only": 0
+          },
+          "ties": 0
+        },
+        "new_psoriasis": {
+          "adjacent": {
+            "delta": 0.15834005068520934,
+            "far": 0.02717915696369702,
+            "far_interval": [
+              0.022316591600137697,
+              0.03204172232725634
+            ],
+            "interval": [
+              0.12088733364363177,
+              0.1957927677267869
+            ],
+            "near": 0.18551920764890634,
+            "near_interval": [
+              0.14320392524376946,
+              0.22783449005404321
+            ]
+          },
+          "delta": 0.2309087513329239,
+          "donors_in_scope": 2,
+          "interval": [
+            0.14898975904868983,
+            0.312827743617158
+          ],
+          "n": 2,
+          "negative": 0,
+          "positive": 2,
+          "remote": {
+            "delta": 0.3892488020181333,
+            "far": 0.027377015022955767,
+            "far_interval": [
+              0.018657481750765148,
+              0.036096548295146386
+            ],
+            "interval": [
+              0.2698770926923216,
+              0.5086205113439449
+            ],
+            "near": 0.416625817041089,
+            "near_interval": [
+              0.30597364098746793,
+              0.52727799309471
+            ]
+          },
+          "samples": 5,
+          "samples_in_scope": 5,
+          "support": {
+            "adjacent_only": 0,
+            "both": 5,
+            "neither": 0,
+            "remote_only": 0
+          },
+          "ties": 0
+        },
+        "new_remission": {
+          "adjacent": {
+            "delta": 0.1265585827544481,
+            "far": 0.010730155902783794,
+            "far_interval": [
+              0.008963653759216261,
+              0.012496658046351326
+            ],
+            "interval": [
+              0.11280085424323771,
+              0.1410576680702116
+            ],
+            "near": 0.1372887386572319,
+            "near_interval": [
+              0.12176450800245399,
+              0.15322931255530123
+            ]
+          },
+          "delta": 0.1986450231041938,
+          "donors_in_scope": 4,
+          "interval": [
+            0.15771551577632728,
+            0.22278711308951596
+          ],
+          "n": 4,
+          "negative": 0,
+          "positive": 4,
+          "remote": {
+            "delta": 0.3252036058586419,
+            "far": 0.03944228574362257,
+            "far_interval": [
+              0.02183910298648028,
+              0.05704546850076485
+            ],
+            "interval": [
+              0.2745373640371718,
+              0.3631034243551745
+            ],
+            "near": 0.36464589160226446,
+            "near_interval": [
+              0.3029081466326999,
+              0.4130481444765803
+            ]
+          },
+          "samples": 8,
+          "samples_in_scope": 8,
+          "support": {
+            "adjacent_only": 0,
+            "both": 8,
+            "neither": 0,
+            "remote_only": 0
+          },
+          "ties": 0
+        }
+      },
+      "interval": [
+        0.16402161594025805,
+        0.25664921433779647
+      ],
+      "minimum_overlap": 5,
+      "n": 9,
+      "negative": 0,
+      "positive": 9,
+      "remote": {
+        "delta": 0.3293977757398709,
+        "eligible": 6223,
+        "eligible_in_scope": 6229,
+        "far": 0.04287158727777444,
+        "far_interval": [
+          0.025499949144455122,
+          0.06568735212297017
+        ],
+        "interval": [
+          0.2772135763460429,
+          0.38814589824700374
+        ],
+        "matched_far": 1352,
+        "matched_near": 2176,
+        "matched_strata": 449,
+        "near": 0.37226936301764524,
+        "near_interval": [
+          0.3164259348546206,
+          0.42802140083318047
+        ]
+      },
+      "samples": 21,
+      "samples_in_scope": 22,
+      "support": {
+        "adjacent_only": 1,
+        "both": 21,
+        "neither": 0,
+        "remote_only": 0
+      },
+      "threshold_um": 150,
+      "ties": 0,
+      "values": [
+        {
+          "adjacent": {
+            "delta": 0.14960981457782566,
+            "far": 0.013065081124270522,
+            "near": 0.1626748957020962
+          },
+          "delta": 0.21995554045323146,
+          "donor": "X01",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.36956535503105714,
+            "far": 0.057265734080185066,
+            "near": 0.4268310891112422
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.11020047993910599,
+            "far": 0.008435972950885641,
+            "near": 0.11863645288999164
+          },
+          "delta": 0.1369688408840259,
+          "donor": "X02",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.24716932082313187,
+            "far": 0.028620389079657502,
+            "near": 0.2757897099027894
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.1957927677267869,
+            "far": 0.03204172232725634,
+            "near": 0.22783449005404321
+          },
+          "delta": 0.312827743617158,
+          "donor": "X03",
+          "group": "new_psoriasis",
+          "remote": {
+            "delta": 0.5086205113439449,
+            "far": 0.018657481750765148,
+            "near": 0.52727799309471
+          },
+          "samples": 3,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 0,
+            "both": 3,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.07294057526862473,
+            "far": 0.008155461430409109,
+            "near": 0.08109603669903383
+          },
+          "delta": 0.13909838417017792,
+          "donor": "X06",
+          "group": "new_ad",
+          "remote": {
+            "delta": 0.21203895943880266,
+            "far": 0.013967990164663753,
+            "near": 0.22600694960346637
+          },
+          "samples": 3,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 0,
+            "both": 3,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.14740213203332012,
+            "far": 0.0447901511805631,
+            "near": 0.19219228321388324
+          },
+          "delta": 0.13529995013019844,
+          "donor": "X07",
+          "group": "new_ad",
+          "remote": {
+            "delta": 0.28270208216351855,
+            "far": 0.11967226673624294,
+            "near": 0.40237434889976154
+          },
+          "samples": 3,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 0,
+            "both": 3,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.13102280795349128,
+            "far": 0.01192823496843213,
+            "near": 0.1429510429219234
+          },
+          "delta": 0.22561868572580046,
+          "donor": "X08",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.35664149367929177,
+            "far": 0.015057816893303055,
+            "near": 0.37169931057259475
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.11540122854736945,
+            "far": 0.009491334567546882,
+            "near": 0.12489256311491634
+          },
+          "delta": 0.21203702535371732,
+          "donor": "X10",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.3274382539010868,
+            "far": 0.05682520292134464,
+            "near": 0.3842634568224314
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.12088733364363177,
+            "far": 0.022316591600137697,
+            "near": 0.14320392524376946
+          },
+          "delta": 0.14898975904868983,
+          "donor": "X11",
+          "group": "new_psoriasis",
+          "remote": {
+            "delta": 0.2698770926923216,
+            "far": 0.036096548295146386,
+            "near": 0.30597364098746793
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.054867914597675746,
+            "far": 0.0,
+            "near": 0.054867914597675746
+          },
+          "delta": 0.33565899798800675,
+          "donor": "X12",
+          "group": "new_ad",
+          "remote": {
+            "delta": 0.3905269125856825,
+            "far": 0.03968085557866146,
+            "near": 0.4302077681643439
+          },
+          "samples": 2,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 1,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        }
+      ]
+    },
+    "cut100": {
+      "adjacent": {
+        "delta": 0.0979277634220362,
+        "eligible": 10125,
+        "eligible_in_scope": 10196,
+        "far": 0.01011409480611787,
+        "far_interval": [
+          0.005697373486180521,
+          0.0149579118111342
+        ],
+        "interval": [
+          0.07320138174495833,
+          0.12319038093411455
+        ],
+        "matched_far": 2993,
+        "matched_near": 3887,
+        "matched_strata": 752,
+        "near": 0.10804185822815408,
+        "near_interval": [
+          0.07981252183674975,
+          0.13735713410065375
+        ]
+      },
+      "delta": 0.19888054802477795,
+      "donors_in_scope": 9,
+      "groups": {
+        "new_ad": {
+          "adjacent": {
+            "delta": 0.07435135555200018,
+            "far": 0.0076533368684459915,
+            "far_interval": [
+              0.0,
+              0.018278566054425252
+            ],
+            "interval": [
+              0.04344391195327352,
+              0.13231862767286498
+            ],
+            "near": 0.08200469242044618,
+            "near_interval": [
+              0.04344391195327352,
+              0.15059719372729027
+            ]
+          },
+          "delta": 0.220114348591301,
+          "donors_in_scope": 3,
+          "interval": [
+            0.15383189254755744,
+            0.3411448241300792
+          ],
+          "n": 3,
+          "negative": 0,
+          "positive": 3,
+          "remote": {
+            "delta": 0.2944657041433012,
+            "far": 0.05854370732663646,
+            "far_interval": [
+              0.02689064284151822,
+              0.11109806197183858
+            ],
+            "interval": [
+              0.2011234195774195,
+              0.3845887360833527
+            ],
+            "near": 0.35300941146993764,
+            "near_interval": [
+              0.2280140624189377,
+              0.4222311532499054
+            ]
+          },
+          "samples": 8,
+          "samples_in_scope": 9,
+          "support": {
+            "adjacent_only": 1,
+            "both": 8,
+            "neither": 0,
+            "remote_only": 0
+          },
+          "ties": 0
+        },
+        "new_psoriasis": {
+          "adjacent": {
+            "delta": 0.13456775159719858,
+            "far": 0.01823715320421551,
+            "far_interval": [
+              0.012519190414331263,
+              0.023955115994099756
+            ],
+            "interval": [
+              0.10620265467900174,
+              0.16293284851539544
+            ],
+            "near": 0.1528049048014141,
+            "near_interval": [
+              0.118721845093333,
+              0.18688796450949519
+            ]
+          },
+          "delta": 0.19916187364264906,
+          "donors_in_scope": 2,
+          "interval": [
+            0.17303929255484735,
+            0.22528445473045078
+          ],
+          "n": 2,
+          "negative": 0,
+          "positive": 2,
+          "remote": {
+            "delta": 0.33372962523984767,
+            "far": 0.03665610219101473,
+            "far_interval": [
+              0.03301692600656477,
+              0.04029527837546469
+            ],
+            "interval": [
+              0.2792419472338491,
+              0.38821730324584625
+            ],
+            "near": 0.37038572743086234,
+            "near_interval": [
+              0.31953722560931375,
+              0.42123422925241094
+            ]
+          },
+          "samples": 5,
+          "samples_in_scope": 5,
+          "support": {
+            "adjacent_only": 0,
+            "both": 5,
+            "neither": 0,
+            "remote_only": 0
+          },
+          "ties": 0
+        },
+        "new_remission": {
+          "adjacent": {
+            "delta": 0.09729007523698202,
+            "far": 0.00789813406032296,
+            "far_interval": [
+              0.004552759737124425,
+              0.011243508383521495
+            ],
+            "interval": [
+              0.07630020253052161,
+              0.12424102940926238
+            ],
+            "near": 0.10518820929730499,
+            "near_interval": [
+              0.08452869641218613,
+              0.12927898669944687
+            ]
+          },
+          "delta": 0.1828145347909501,
+          "donors_in_scope": 4,
+          "interval": [
+            0.14904758137247598,
+            0.21658148820942424
+          ],
+          "n": 4,
+          "negative": 0,
+          "positive": 4,
+          "remote": {
+            "delta": 0.28010461002793213,
+            "far": 0.032052912118591646,
+            "far_interval": [
+              0.023329604508832848,
+              0.04113576229730138
+            ],
+            "interval": [
+              0.25387740701314965,
+              0.30012369189422994
+            ],
+            "near": 0.3121575221465238,
+            "near_interval": [
+              0.2793316159780972,
+              0.3312929933596373
+            ]
+          },
+          "samples": 8,
+          "samples_in_scope": 8,
+          "support": {
+            "adjacent_only": 0,
+            "both": 8,
+            "neither": 0,
+            "remote_only": 0
+          },
+          "ties": 0
+        }
+      },
+      "interval": [
+        0.16593220523533928,
+        0.2413195639445395
+      ],
+      "minimum_overlap": 5,
+      "n": 9,
+      "negative": 0,
+      "positive": 9,
+      "remote": {
+        "delta": 0.2968083114468142,
+        "eligible": 9530,
+        "eligible_in_scope": 9536,
+        "far": 0.041906108315145046,
+        "far_interval": [
+          0.02953291549497395,
+          0.06084297295575935
+        ],
+        "interval": [
+          0.2602274335589519,
+          0.33475331518234686
+        ],
+        "matched_far": 2499,
+        "matched_near": 3799,
+        "matched_strata": 663,
+        "near": 0.3387144197619592,
+        "near_interval": [
+          0.2963040780865447,
+          0.37929905721654805
+        ]
+      },
+      "samples": 21,
+      "samples_in_scope": 22,
+      "support": {
+        "adjacent_only": 1,
+        "both": 21,
+        "neither": 0,
+        "remote_only": 0
+      },
+      "threshold_um": 100,
+      "ties": 0,
+      "values": [
+        {
+          "adjacent": {
+            "delta": 0.1374441120293664,
+            "far": 0.005523154843244562,
+            "near": 0.14296726687261097
+          },
+          "delta": 0.14391558685162387,
+          "donor": "X01",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.2813596988809903,
+            "far": 0.046762056857881686,
+            "near": 0.328121755738872
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.0846317815489503,
+            "far": 0.0035823646310042877,
+            "near": 0.0882141461799546
+          },
+          "delta": 0.15417957589332812,
+          "donor": "X02",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.23881135744227844,
+            "far": 0.02425687861556046,
+            "near": 0.2630682360578389
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.16293284851539544,
+            "far": 0.023955115994099756,
+            "near": 0.18688796450949519
+          },
+          "delta": 0.22528445473045078,
+          "donor": "X03",
+          "group": "new_psoriasis",
+          "remote": {
+            "delta": 0.38821730324584625,
+            "far": 0.03301692600656477,
+            "near": 0.42123422925241094
+          },
+          "samples": 3,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 0,
+            "both": 3,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.047291527029862036,
+            "far": 0.004681444550912721,
+            "near": 0.05197297158077476
+          },
+          "delta": 0.15383189254755744,
+          "donor": "X06",
+          "group": "new_ad",
+          "remote": {
+            "delta": 0.2011234195774195,
+            "far": 0.02689064284151822,
+            "near": 0.2280140624189377
+          },
+          "samples": 3,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 0,
+            "both": 3,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.13231862767286498,
+            "far": 0.018278566054425252,
+            "near": 0.15059719372729027
+          },
+          "delta": 0.1653663290962664,
+          "donor": "X07",
+          "group": "new_ad",
+          "remote": {
+            "delta": 0.29768495676913137,
+            "far": 0.11109806197183858,
+            "near": 0.40878301874096995
+          },
+          "samples": 3,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 0,
+            "both": 3,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.09802620599337386,
+            "far": 0.01070197149886289,
+            "near": 0.10872817749223676
+          },
+          "delta": 0.2031456220693228,
+          "donor": "X08",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.30117182806269666,
+            "far": 0.022402330402105243,
+            "near": 0.32357415846480186
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.06905820137623754,
+            "far": 0.0117850452681801,
+            "near": 0.08084324664441765
+          },
+          "delta": 0.2300173543495257,
+          "donor": "X10",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.2990755557257632,
+            "far": 0.034790382598819204,
+            "near": 0.33386593832458245
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.10620265467900174,
+            "far": 0.012519190414331263,
+            "near": 0.118721845093333
+          },
+          "delta": 0.17303929255484735,
+          "donor": "X11",
+          "group": "new_psoriasis",
+          "remote": {
+            "delta": 0.2792419472338491,
+            "far": 0.04029527837546469,
+            "near": 0.31953722560931375
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.04344391195327352,
+            "far": 0.0,
+            "near": 0.04344391195327352
+          },
+          "delta": 0.3411448241300792,
+          "donor": "X12",
+          "group": "new_ad",
+          "remote": {
+            "delta": 0.38458873608335276,
+            "far": 0.037642417166552596,
+            "near": 0.42223115324990534
+          },
+          "samples": 2,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 1,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        }
+      ]
+    },
+    "cut200": {
+      "adjacent": {
+        "delta": 0.16307430523952127,
+        "eligible": 14030,
+        "eligible_in_scope": 15660,
+        "far": 0.017687618518979667,
+        "far_interval": [
+          0.007224124299501305,
+          0.031039532341351612
+        ],
+        "interval": [
+          0.1391740504869952,
+          0.18496384497485377
+        ],
+        "matched_far": 4150,
+        "matched_near": 5545,
+        "matched_strata": 1037,
+        "near": 0.18076192375850095,
+        "near_interval": [
+          0.1510592117076635,
+          0.2116055575137966
+        ]
+      },
+      "delta": 0.15229014830330379,
+      "donors_in_scope": 9,
+      "groups": {
+        "new_ad": {
+          "adjacent": {
+            "delta": 0.14730778065295205,
+            "far": 0.023636735487272183,
+            "far_interval": [
+              0.0,
+              0.06031714173745493
+            ],
+            "interval": [
+              0.09128958987082732,
+              0.19903180209567925
+            ],
+            "near": 0.17094451614022424,
+            "near_interval": [
+              0.10188265459518893,
+              0.25934894383313417
+            ]
+          },
+          "delta": 0.15864414593725792,
+          "donors_in_scope": 3,
+          "interval": [
+            0.07141993336423046,
+            0.23014177879078856
+          ],
+          "n": 3,
+          "negative": 0,
+          "positive": 3,
+          "remote": {
+            "delta": 0.30595192659021,
+            "far": 0.058353211339125716,
+            "far_interval": [
+              0.027342842907399984,
+              0.10526117652522486
+            ],
+            "interval": [
+              0.26566031552758207,
+              0.38174372878313817
+            ],
+            "near": 0.36430513792933567,
+            "near_interval": [
+              0.29300315843498204,
+              0.4241993433678905
+            ]
+          },
+          "samples": 7,
+          "samples_in_scope": 9,
+          "support": {
+            "adjacent_only": 2,
+            "both": 7,
+            "neither": 0,
+            "remote_only": 0
+          },
+          "ties": 0
+        },
+        "new_psoriasis": {
+          "adjacent": {
+            "delta": 0.20452805949353436,
+            "far": 0.019063248994734855,
+            "far_interval": [
+              0.0,
+              0.03812649798946971
+            ],
+            "interval": [
+              0.20375473465257316,
+              0.20530138433449557
+            ],
+            "near": 0.22359130848826922,
+            "near_interval": [
+              0.20530138433449557,
+              0.24188123264204286
+            ]
+          },
+          "delta": 0.15763099054322932,
+          "donors_in_scope": 2,
+          "interval": [
+            0.14839605278050422,
+            0.16686592830595443
+          ],
+          "n": 2,
+          "negative": 0,
+          "positive": 2,
+          "remote": {
+            "delta": 0.3621590500367637,
+            "far": 0.04995239898097928,
+            "far_interval": [
+              0.03561742505605972,
+              0.06428737290589884
+            ],
+            "interval": [
+              0.3536974371149998,
+              0.3706206629585276
+            ],
+            "near": 0.412111449017743,
+            "near_interval": [
+              0.4062380880145873,
+              0.41798481002089866
+            ]
+          },
+          "samples": 3,
+          "samples_in_scope": 5,
+          "support": {
+            "adjacent_only": 2,
+            "both": 3,
+            "neither": 0,
+            "remote_only": 0
+          },
+          "ties": 0
+        },
+        "new_remission": {
+          "adjacent": {
+            "delta": 0.15417232155244168,
+            "far": 0.012537965554882683,
+            "far_interval": [
+              0.009841377766007414,
+              0.014876450266885818
+            ],
+            "interval": [
+              0.13988317129192698,
+              0.16968318309518732
+            ],
+            "near": 0.16671028710732438,
+            "near_interval": [
+              0.15130476730111997,
+              0.18243204284128126
+            ]
+          },
+          "delta": 0.14485422895787536,
+          "donors_in_scope": 4,
+          "interval": [
+            0.11132803596194933,
+            0.18251706518718902
+          ],
+          "n": 4,
+          "negative": 0,
+          "positive": 4,
+          "remote": {
+            "delta": 0.299026550510317,
+            "far": 0.05468163659999792,
+            "far_interval": [
+              0.026947805590053216,
+              0.08833302962126321
+            ],
+            "interval": [
+              0.25173990834949644,
+              0.34433954149291496
+            ],
+            "near": 0.35370818711031504,
+            "near_interval": [
+              0.3033032435506407,
+              0.39318636234732884
+            ]
+          },
+          "samples": 8,
+          "samples_in_scope": 8,
+          "support": {
+            "adjacent_only": 0,
+            "both": 8,
+            "neither": 0,
+            "remote_only": 0
+          },
+          "ties": 0
+        }
+      },
+      "interval": [
+        0.1215276476957924,
+        0.18234874769107925
+      ],
+      "minimum_overlap": 5,
+      "n": 9,
+      "negative": 0,
+      "positive": 9,
+      "remote": {
+        "delta": 0.31536445354282505,
+        "eligible": 3921,
+        "eligible_in_scope": 4072,
+        "far": 0.054854553153258594,
+        "far_interval": [
+          0.03722891036272654,
+          0.07523620839965127
+        ],
+        "interval": [
+          0.28285641152908664,
+          0.34772269158265223
+        ],
+        "matched_far": 896,
+        "matched_near": 1464,
+        "matched_strata": 273,
+        "near": 0.37021900669608365,
+        "near_interval": [
+          0.33567021843065914,
+          0.40054333800771835
+        ]
+      },
+      "samples": 18,
+      "samples_in_scope": 22,
+      "support": {
+        "adjacent_only": 4,
+        "both": 18,
+        "neither": 0,
+        "remote_only": 0
+      },
+      "threshold_um": 200,
+      "ties": 0,
+      "values": [
+        {
+          "adjacent": {
+            "delta": 0.17866927971777785,
+            "far": 0.012137802162937233,
+            "near": 0.19080708188071507
+          },
+          "delta": 0.12540110508040134,
+          "donor": "X01",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.30407038479817916,
+            "far": 0.10306804095392927,
+            "near": 0.40713842575210846
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.13704144935643825,
+            "far": 0.00826115952282186,
+            "near": 0.1453026088792601
+          },
+          "delta": 0.09725496684349733,
+          "donor": "X02",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.23429641619993558,
+            "far": 0.044127995623265026,
+            "near": 0.2784244118232006
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.20375473465257316,
+            "far": 0.03812649798946971,
+            "near": 0.24188123264204286
+          },
+          "delta": 0.16686592830595443,
+          "donor": "X03",
+          "group": "new_psoriasis",
+          "remote": {
+            "delta": 0.3706206629585276,
+            "far": 0.03561742505605972,
+            "near": 0.4062380880145873
+          },
+          "samples": 2,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 1,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.09128958987082732,
+            "far": 0.010593064724361613,
+            "near": 0.10188265459518894
+          },
+          "delta": 0.17437072565675474,
+          "donor": "X06",
+          "group": "new_ad",
+          "remote": {
+            "delta": 0.26566031552758207,
+            "far": 0.027342842907399988,
+            "near": 0.29300315843498204
+          },
+          "samples": 2,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 1,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.19903180209567925,
+            "far": 0.06031714173745493,
+            "near": 0.25934894383313417
+          },
+          "delta": 0.07141993336423046,
+          "donor": "X07",
+          "group": "new_ad",
+          "remote": {
+            "delta": 0.2704517354599097,
+            "far": 0.10526117652522486,
+            "near": 0.37571291198513457
+          },
+          "samples": 3,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 0,
+            "both": 3,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.1582536639081349,
+            "far": 0.015170868038207561,
+            "near": 0.17342453194634247
+          },
+          "delta": 0.20155571855611826,
+          "donor": "X08",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.35980938246425315,
+            "far": 0.018130356268707747,
+            "near": 0.37793973873296094
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.14272489322741572,
+            "far": 0.014582032495564078,
+            "near": 0.15730692572297983
+          },
+          "delta": 0.15520512535148456,
+          "donor": "X10",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.2979300185789003,
+            "far": 0.05340015355408963,
+            "near": 0.3513301721329899
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.20530138433449557,
+            "far": 0.0,
+            "near": 0.20530138433449557
+          },
+          "delta": 0.14839605278050422,
+          "donor": "X11",
+          "group": "new_psoriasis",
+          "remote": {
+            "delta": 0.3536974371149998,
+            "far": 0.06428737290589884,
+            "near": 0.41798481002089866
+          },
+          "samples": 1,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 1,
+            "both": 1,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.1516019499923496,
+            "far": 0.0,
+            "near": 0.1516019499923496
+          },
+          "delta": 0.23014177879078856,
+          "donor": "X12",
+          "group": "new_ad",
+          "remote": {
+            "delta": 0.38174372878313817,
+            "far": 0.0424556145847523,
+            "near": 0.42419934336789045
+          },
+          "samples": 2,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 1,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        }
+      ]
+    },
+    "mass1": {
+      "adjacent": {
+        "delta": 0.1220138949208702,
+        "eligible": 13432,
+        "eligible_in_scope": 13503,
+        "far": 0.016691616683277937,
+        "far_interval": [
+          0.008943007823512303,
+          0.025885848899547693
+        ],
+        "interval": [
+          0.09646351489159402,
+          0.147868066635185
+        ],
+        "matched_far": 3806,
+        "matched_near": 5054,
+        "matched_strata": 1018,
+        "near": 0.13870551160414812,
+        "near_interval": [
+          0.10663160383379065,
+          0.1714118845072182
+        ]
+      },
+      "delta": 0.20738388081900067,
+      "donors_in_scope": 9,
+      "groups": {
+        "new_ad": {
+          "adjacent": {
+            "delta": 0.09173687396654019,
+            "far": 0.017648537536990735,
+            "far_interval": [
+              0.0,
+              0.0447901511805631
+            ],
+            "interval": [
+              0.05486791459767574,
+              0.14740213203332012
+            ],
+            "near": 0.10938541150353094,
+            "near_interval": [
+              0.05486791459767574,
+              0.19219228321388324
+            ]
+          },
+          "delta": 0.2033524440961277,
+          "donors_in_scope": 3,
+          "interval": [
+            0.13529995013019844,
+            0.33565899798800675
+          ],
+          "n": 3,
+          "negative": 0,
+          "positive": 3,
+          "remote": {
+            "delta": 0.2950893180626679,
+            "far": 0.057773704159856054,
+            "far_interval": [
+              0.013967990164663753,
+              0.11967226673624294
+            ],
+            "interval": [
+              0.21203895943880266,
+              0.3905269125856825
+            ],
+            "near": 0.35286302222252397,
+            "near_interval": [
+              0.22600694960346637,
+              0.4302077681643439
+            ]
+          },
+          "samples": 8,
+          "samples_in_scope": 9,
+          "support": {
+            "adjacent_only": 1,
+            "both": 8,
+            "neither": 0,
+            "remote_only": 0
+          },
+          "ties": 0
+        },
+        "new_psoriasis": {
+          "adjacent": {
+            "delta": 0.15834005068520934,
+            "far": 0.02717915696369702,
+            "far_interval": [
+              0.022316591600137697,
+              0.03204172232725634
+            ],
+            "interval": [
+              0.12088733364363177,
+              0.1957927677267869
+            ],
+            "near": 0.18551920764890634,
+            "near_interval": [
+              0.14320392524376946,
+              0.22783449005404321
+            ]
+          },
+          "delta": 0.2309087513329239,
+          "donors_in_scope": 2,
+          "interval": [
+            0.14898975904868983,
+            0.312827743617158
+          ],
+          "n": 2,
+          "negative": 0,
+          "positive": 2,
+          "remote": {
+            "delta": 0.3892488020181333,
+            "far": 0.027377015022955767,
+            "far_interval": [
+              0.018657481750765148,
+              0.036096548295146386
+            ],
+            "interval": [
+              0.2698770926923216,
+              0.5086205113439449
+            ],
+            "near": 0.416625817041089,
+            "near_interval": [
+              0.30597364098746793,
+              0.52727799309471
+            ]
+          },
+          "samples": 5,
+          "samples_in_scope": 5,
+          "support": {
+            "adjacent_only": 0,
+            "both": 5,
+            "neither": 0,
+            "remote_only": 0
+          },
+          "ties": 0
+        },
+        "new_remission": {
+          "adjacent": {
+            "delta": 0.1265585827544481,
+            "far": 0.010730155902783794,
+            "far_interval": [
+              0.008963653759216261,
+              0.012496658046351326
+            ],
+            "interval": [
+              0.11280085424323771,
+              0.1410576680702116
+            ],
+            "near": 0.1372887386572319,
+            "near_interval": [
+              0.12176450800245399,
+              0.15322931255530123
+            ]
+          },
+          "delta": 0.1986450231041938,
+          "donors_in_scope": 4,
+          "interval": [
+            0.15771551577632728,
+            0.22278711308951596
+          ],
+          "n": 4,
+          "negative": 0,
+          "positive": 4,
+          "remote": {
+            "delta": 0.3252036058586419,
+            "far": 0.03944228574362257,
+            "far_interval": [
+              0.02183910298648028,
+              0.05704546850076485
+            ],
+            "interval": [
+              0.2745373640371718,
+              0.3631034243551745
+            ],
+            "near": 0.36464589160226446,
+            "near_interval": [
+              0.3029081466326999,
+              0.4130481444765803
+            ]
+          },
+          "samples": 8,
+          "samples_in_scope": 8,
+          "support": {
+            "adjacent_only": 0,
+            "both": 8,
+            "neither": 0,
+            "remote_only": 0
+          },
+          "ties": 0
+        }
+      },
+      "interval": [
+        0.16402161594025805,
+        0.25664921433779647
+      ],
+      "minimum_overlap": 1,
+      "n": 9,
+      "negative": 0,
+      "positive": 9,
+      "remote": {
+        "delta": 0.3293977757398709,
+        "eligible": 6223,
+        "eligible_in_scope": 6229,
+        "far": 0.04287158727777444,
+        "far_interval": [
+          0.025499949144455122,
+          0.06568735212297017
+        ],
+        "interval": [
+          0.2772135763460429,
+          0.38814589824700374
+        ],
+        "matched_far": 1352,
+        "matched_near": 2176,
+        "matched_strata": 449,
+        "near": 0.37226936301764524,
+        "near_interval": [
+          0.3164259348546206,
+          0.42802140083318047
+        ]
+      },
+      "samples": 21,
+      "samples_in_scope": 22,
+      "support": {
+        "adjacent_only": 1,
+        "both": 21,
+        "neither": 0,
+        "remote_only": 0
+      },
+      "threshold_um": 150,
+      "ties": 0,
+      "values": [
+        {
+          "adjacent": {
+            "delta": 0.14960981457782566,
+            "far": 0.013065081124270522,
+            "near": 0.1626748957020962
+          },
+          "delta": 0.21995554045323146,
+          "donor": "X01",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.36956535503105714,
+            "far": 0.057265734080185066,
+            "near": 0.4268310891112422
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.11020047993910599,
+            "far": 0.008435972950885641,
+            "near": 0.11863645288999164
+          },
+          "delta": 0.1369688408840259,
+          "donor": "X02",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.24716932082313187,
+            "far": 0.028620389079657502,
+            "near": 0.2757897099027894
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.1957927677267869,
+            "far": 0.03204172232725634,
+            "near": 0.22783449005404321
+          },
+          "delta": 0.312827743617158,
+          "donor": "X03",
+          "group": "new_psoriasis",
+          "remote": {
+            "delta": 0.5086205113439449,
+            "far": 0.018657481750765148,
+            "near": 0.52727799309471
+          },
+          "samples": 3,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 0,
+            "both": 3,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.07294057526862473,
+            "far": 0.008155461430409109,
+            "near": 0.08109603669903383
+          },
+          "delta": 0.13909838417017792,
+          "donor": "X06",
+          "group": "new_ad",
+          "remote": {
+            "delta": 0.21203895943880266,
+            "far": 0.013967990164663753,
+            "near": 0.22600694960346637
+          },
+          "samples": 3,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 0,
+            "both": 3,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.14740213203332012,
+            "far": 0.0447901511805631,
+            "near": 0.19219228321388324
+          },
+          "delta": 0.13529995013019844,
+          "donor": "X07",
+          "group": "new_ad",
+          "remote": {
+            "delta": 0.28270208216351855,
+            "far": 0.11967226673624294,
+            "near": 0.40237434889976154
+          },
+          "samples": 3,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 0,
+            "both": 3,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.13102280795349128,
+            "far": 0.01192823496843213,
+            "near": 0.1429510429219234
+          },
+          "delta": 0.22561868572580046,
+          "donor": "X08",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.35664149367929177,
+            "far": 0.015057816893303055,
+            "near": 0.37169931057259475
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.11540122854736945,
+            "far": 0.009491334567546882,
+            "near": 0.12489256311491634
+          },
+          "delta": 0.21203702535371732,
+          "donor": "X10",
+          "group": "new_remission",
+          "remote": {
+            "delta": 0.3274382539010868,
+            "far": 0.05682520292134464,
+            "near": 0.3842634568224314
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.12088733364363177,
+            "far": 0.022316591600137697,
+            "near": 0.14320392524376946
+          },
+          "delta": 0.14898975904868983,
+          "donor": "X11",
+          "group": "new_psoriasis",
+          "remote": {
+            "delta": 0.2698770926923216,
+            "far": 0.036096548295146386,
+            "near": 0.30597364098746793
+          },
+          "samples": 2,
+          "samples_in_scope": 2,
+          "support": {
+            "adjacent_only": 0,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        },
+        {
+          "adjacent": {
+            "delta": 0.054867914597675746,
+            "far": 0.0,
+            "near": 0.054867914597675746
+          },
+          "delta": 0.33565899798800675,
+          "donor": "X12",
+          "group": "new_ad",
+          "remote": {
+            "delta": 0.3905269125856825,
+            "far": 0.03968085557866146,
+            "near": 0.4302077681643439
+          },
+          "samples": 2,
+          "samples_in_scope": 3,
+          "support": {
+            "adjacent_only": 1,
+            "both": 2,
+            "neither": 0,
+            "remote_only": 0
+          }
+        }
+      ]
+    }
+  },
+  "contrast": "Remote minus adjacent for within-sample near-minus-far F3 shares",
+  "digest": "bc8cc0db33ca538a3aeff79c0f620f66ffb77a879239fbd4bdc470aa39286fa0",
+  "epithelial_proxy": "Distance to nearest keratinocyte or sweat gland centroid, distinct from anatomical depth",
+  "post_hoc": true,
+  "scope": "F3 share among fibroblasts by epithelial proximity, descriptive sensitivity only",
+  "sources": {
+    "discovery/atlas_context.py": "b241bc02ce45f919d7f1c225104ac9d55e4f87b816bb22cd0f7c703c754db53c",
+    "results/discovery/atlas.json": "b5c707ca9cf2f518f05e3db88ef1a91e536414eb94f0c9993d273a373e999669",
+    "results/discovery/atlas_verify.json": "d5acf8fd274c5281122d2e55d383f045ca01ee5745ebea16feb365fcfb0ed933"
+  },
+  "status": "verified"
+}

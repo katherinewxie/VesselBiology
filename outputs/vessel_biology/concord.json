@@ -1,0 +1,70 @@
+{
+ "T": {
+  "genes": 346,
+  "donors": 10,
+  "cells": 4833,
+  "spearman": 0.017192711302059155,
+  "p": 0.3453273363318341,
+  "atlas_hits": 12,
+  "same_direction": 8
+ },
+ "Mac": {
+  "genes": 193,
+  "donors": 10,
+  "cells": 2685,
+  "spearman": 0.2899768308316863,
+  "p": 0.04247876061969016,
+  "atlas_hits": 47,
+  "same_direction": 35
+ },
+ "DC": {
+  "genes": 162,
+  "donors": 8,
+  "cells": 1880,
+  "spearman": 0.1395208034311795,
+  "p": 0.04697651174412794,
+  "atlas_hits": 2,
+  "same_direction": 1
+ },
+ "Mast": {
+  "genes": 0,
+  "donors": 1,
+  "cells": 769
+ },
+ "F1": {
+  "genes": 95,
+  "donors": 9,
+  "cells": 1857,
+  "spearman": 0.546528555431131,
+  "p": 0.00849575212393803,
+  "atlas_hits": 42,
+  "same_direction": 34
+ },
+ "F2": {
+  "genes": 48,
+  "donors": 4,
+  "cells": 993,
+  "spearman": 0.35768562744246635,
+  "p": 0.054972513743128434,
+  "atlas_hits": 30,
+  "same_direction": 22
+ },
+ "F3": {
+  "genes": 112,
+  "donors": 10,
+  "cells": 2340,
+  "spearman": 0.41555335360645096,
+  "p": 0.005997001499250375,
+  "atlas_hits": 20,
+  "same_direction": 16
+ },
+ "Pericyte": {
+  "genes": 110,
+  "donors": 10,
+  "cells": 4041,
+  "spearman": 0.713022113022113,
+  "p": 0.00399800099950025,
+  "atlas_hits": 77,
+  "same_direction": 76
+ }
+}

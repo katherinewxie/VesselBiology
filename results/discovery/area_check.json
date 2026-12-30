@@ -1,0 +1,107 @@
+{
+  "bands_um2": {
+    "0-20": 9198057,
+    "150+": 11457271,
+    "20-40": 9781520,
+    "40-80": 14589378,
+    "80-150": 13664701
+  },
+  "digest": "c37ddfdc7dfc59399e9bcf94878d0d0a2d11c777c70a13fdb6ca5548cad3fd2f",
+  "input_manifest_sha256": "fa0c52f177dd984e94fbfd860beca6f6f98eef8a5b5b5af470a8a29e87dee550",
+  "limits": [
+    "Both search indexes use GEOS. The exhaustive analytical projection is a spot check.",
+    "This verifies numerical consistency on fixed tissue and predicted boundaries. Biological identity and segmentation quality remain unverified.",
+    "Molecular counts describe eligible denominators before statistical matching. Distinct molecules can share a pixel."
+  ],
+  "methods": [
+    "Place each half-open 1 \u00b5m square at its integer native origin. Intersect every component pair within each acquisition.",
+    "Use four-connected components, closed-square contact, explicit filled interior tests and a separate search over individual exterior segments.",
+    "Compare every supported center with the polygon query and the archived per-section shell totals. Project a sample against all segments without an index.",
+    "Keep +80 \u00b5m displacements only inside the same connected domain with valid assignments on both ends. No wrapping.",
+    "Exclude nonfinite and out-of-image positions before locating unit intervals by binary search. Target rows refer to CCL19, CD3E and CD3G."
+  ],
+  "molecules": {
+    "0-20": 11794847,
+    "150+": 902845,
+    "20-40": 4596176,
+    "40-80": 3806954,
+    "80-150": 2246974,
+    "all_genic_q20": 121235669,
+    "assigned": 23347796,
+    "common": 16360889,
+    "definition": "Q20 genic rows excluding the Stage I endothelial marker set. Counted once per native region.",
+    "displaced_far_common": 4918700,
+    "displaced_near_common": 4460855,
+    "duplicate_supported_rows": 0,
+    "int64_risk": 45,
+    "int64_risk_genic_q20": 41,
+    "intact_far_common": 2720009,
+    "intact_near_common": 8166984,
+    "non_input_q20": 120845541,
+    "on_support": 31821088,
+    "outside_native": 77,
+    "outside_native_assigned_to_cell_q20": 64,
+    "outside_native_genic_q20": 70,
+    "outside_native_non_input_q20": 70,
+    "outside_native_target_q20": 0,
+    "raw_rows": 132010897,
+    "regions_with_outside_native": 1
+  },
+  "pitch_um": 1,
+  "pixels": {
+    "assigned_pixels": 58690927,
+    "assigned_profiles": 4755,
+    "censored_pixels": 7095153,
+    "censored_profiles": 2488,
+    "components": 3148,
+    "grid_pixels": 361760352,
+    "input_profiles": 7243,
+    "interior_pixels": 1265146,
+    "off_support_pixels": 283195414,
+    "primary_pixels": 18979577,
+    "tied_pixels": 20131,
+    "unowned_pixels": 11513712,
+    "viable_area_um2": 78564938
+  },
+  "region_intersection": {
+    "assigned": 0,
+    "grid": 2223632,
+    "intersecting_rectangles": 2,
+    "pairs": 8,
+    "supported": 0
+  },
+  "regions": 14,
+  "schema": "arborst.discovery.area.v1",
+  "scope": "Geometric and molecular-denominator checks on the fixed method A support",
+  "sections": 20,
+  "segments": {
+    "assigned_or_excluded_pixels_checked": 78564938,
+    "exhaustive_projection_samples": 140,
+    "max_abs_distance_error_um": {
+      "projection": 1.4210854715202004e-14,
+      "search": 0.0
+    },
+    "owner_or_band_disagreements": 0,
+    "tolerance_um": 1e-08
+  },
+  "shared_regions": 4,
+  "shift_pixels": {
+    "common": 38266058,
+    "destination_unassigned": 20128605,
+    "different_component": 296264,
+    "past_grid_edge": 0,
+    "source": 58690927
+  },
+  "shift_x_um": 80,
+  "sources": {
+    "biology/allocation.py": "8dd5fe3c481b8902fc6b26fd9b276a5d453caf887ac6b7f05dd7009b5b5258e4",
+    "biology/geometry.py": "d4c25c0455970b7dccff401f1bda0806c690aab40f2c1f21c456a287a80b675b",
+    "discovery/area_check.py": "ac86372069c1d663d4448e36d77ab54cc69649d178cb0a97fdc9e1726b9797ce",
+    "refinement/records.py": "9f141143fe8ea668c29be0f0938b014af17e452801e4278efcef6b1bb12192d6",
+    "results/biology/technical/allocation.json": "2b05651cfff19a1c1f0419f986ad1ddf47b073e195a1325412ac1de123cc9187",
+    "src/arborst/common.py": "ef96ed2f6981dad81764864cbf5e75f5d677b3dfc8de6b34ce61025f2000a443",
+    "src/arborst/metadata.py": "b7dc96685e96e3165b61e90083a0532898210c14a9f140c52ed3f9edf4bf4f04",
+    "visual_review/extract.py": "287e0f7ee87e69c3f5087d51a56c6aafa11faf0845e879c6827861887f9cd1ea"
+  },
+  "status": "verified"
+}

@@ -1,0 +1,27 @@
+{
+  "timing":"Exploratory after the held-out 12 tests. Two differences for Rhoj had BH q < 0.05. Rhoq in fibroblast and myeloid labels rose less decisively. The sign of Rhoj in original day-4 myeloid cells does not match, counts are low and clean marker support is unknown.",
+  "questions":"Does the increase in fibroblast Rhoj and Rhoq hold under independent markers, controls for depth, ambient-like RNA and a high RNA output in wound cells? Is the apparent fall in myeloid Rhoj robust to removing cells with matrix markers or is the contrast attached to RNA admixture or subtypes? Do different paralogs track distinct fibroblast programs within the same library and population?",
+  "features":{
+    "fib":"Pdgfra Dcn Lum Col1a1 Col1a2 Col3a1 Dpt Col14a1 Pcolce",
+    "my":"Ptprc Lyz2 Tyrobp Csf1r Aif1 Adgre1 Fcgr1 Ctss C1qa Lst1",
+    "epi":"Epcam Krt14 Krt5 Krt1 Krt10 Krt17 Krt6a Krt15",
+    "ec":"Pecam1 Cdh5 Kdr Egfl7 Vwf Ecscr Tek Esam",
+    "mural":"Rgs5 Kcnj8 Mcam Abcc9 Cspg4 Pdgfrb",
+    "neutrophil":"Ly6g S100a8 S100a9 Retnlg Mmp8 Cxcr2",
+    "macrophage":"C1qa C1qb C1qc Adgre1 Mertk Fcgr1 Cd68",
+    "monocyte":"Ly6c2 Ccr2 Plac8 Chil3 Vcan Sell",
+    "resident":"Cd207 Cd74 H2-Aa H2-Ab1 Fcer1a Itgax",
+    "interstitial":"Pi16 Dpp4 Mfap5 Ly6a Cd34 Col14a1 Dpt Ackr3",
+    "matrix":"Postn Tnc Cthrc1 Fn1 Col12a1 Thbs2 Lox Plod2 Mmp14",
+    "contractile":"Acta2 Tagln Myl9 Mylk Cald1 Cnn1 Des Tpm2",
+    "chemokine":"Il6 Ccl2 Ccl7 Cxcl1 Cxcl2 Cxcl12 Ccl8 Ptgs2",
+    "adhesion":"Git1 Git2 Arhgef6 Arhgef7 Pxn Vcl Itgb1 Ptk2 Tln1",
+    "exocyst":"Exoc1 Exoc2 Exoc3 Exoc4 Exoc5 Exoc6 Exoc7 Exoc8 Rab11a Rab11b",
+    "polarity":"Pard3 Pard6a Pard6b Prkci Wasl Arpc3 Arpc2 Arpc1a Cfl1",
+    "division":"Mki67 Cdk1 Top2a Cenpf Ccnb1 Aurka Birc5 Cdc20",
+    "ribosome_control":"Eef1a1 Eef2 Rps19 Rpl13 Rplp0 Rps27a Rps3 Rpl10"
+  },
+  "labels":"At least three distinct positive lineage markers for an independent call, requiring Pdgfra, Dcn or Lum for fibroblasts and Ptprc, Csf1r, Tyrobp, Adgre1 or Lyz2 for myeloid. Exclude any two distinct markers for other sources in fib, my, epi, ec and mural panels. Also show stricter removal of any alternative marker RNA, alternate depth caps, sorting labels, classified cells without filters and unresolved cells. Compare the RNA fraction to the theoretical detection probability at fixed depth, to per-cell estimates, to RNA ratios within the family, and to within-cell associations. Report the fraction of reads in mixed cells. Contrast strongest day 4 with day 7 and late outcomes. No correction of raw counts by a guessed contamination parameter.",
+  "coexpression":"Within each library and broad type compare the continuous log-normalized abundance of each panel in target-detected versus undetected cells, conditioning on depth from RNA outside all selected genes. Standardize to overlap in depth strata, also condition on annotation subtype for the supplied atlas. Do not treat cells as replicates. For the 14 additional mice report agreement and two-sided sign test with BH over three paralogs by eight programs in the fibroblast marker call. Gene panels represent RNA context only."
+}
+

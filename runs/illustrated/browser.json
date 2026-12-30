@@ -1,0 +1,424 @@
+{
+  "firefox": "Mozilla Firefox 162.0.1",
+  "retries": [],
+  "screenshots": {
+    "1440-mouse-biology.png": {
+      "sha256": "83d44d20a3d95ab987c1370d6a804bae8803dfc1a26c8b19a4ec6ff32b453252",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-mouse-endothelium.png": {
+      "sha256": "479043abafb33ee1c07ff723ae788f28e77adb58c361817c3897a75f9600de4c",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-mouse-geometry.png": {
+      "sha256": "2e381fc3725b6466759bb2ce58888ac746cc5fe51277d1b0908f8e17654fcca0",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-mouse-maps.png": {
+      "sha256": "c336f353725ab8488baa6283e1cb13db98487b67ee9db290543d32222228a9cc",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-mouse-matching.png": {
+      "sha256": "44790b50e9f57bb665ec494d69e320cf177d1831cdaaf9e238b3ef32fde6ab0a",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-mouse-measures.png": {
+      "sha256": "c6c337222cda1ce5d731f1851d95926a4c4197efb7b448715fa719cc71403462",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-mouse-mural.png": {
+      "sha256": "1d18f2fa30565ca3fb0c21ac62e4f11fa3ea2f23765f6a8ea05795c9e888d631",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-mouse-rna.png": {
+      "sha256": "8363e035a168c0c124d41891a57b130baaf154372249d3c222d1de6ee727f738",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-mouse-sensitivity.png": {
+      "sha256": "1e73e22eefe82c2f9619694f3226f0ec549726b44469585c1c4ed974b37f9b93",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-mouse.png": {
+      "sha256": "38561f173ab0336388e07542eb6a2821eef6f27329c982813acbc01818721143",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-mu-balance.png": {
+      "sha256": "242e27c080b9f5e03fa5e3092a6bb4d99aecf036373c406c54daad072e6ba489",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-mu-definitions.png": {
+      "sha256": "caa6a2435283db827c98bad4e518f3f4055a6c9348193227b5c5dc0dde9dac63",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-mu-pair.png": {
+      "sha256": "83f1f94a0c9324d13ae699ca522c3cd7f79746edb2a43d20043af0ef8f64b7be",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-mu-stains.png": {
+      "sha256": "d1f61f46d4a6d6abf96d1cbc28bb6f4cd0a1a9a0889373340e4d135c365a4198",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-overview.png": {
+      "sha256": "563d0de60565c81ac279221bb7f02833bb499d2fafc4ad89e0b332b10cfd722d",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-sources.png": {
+      "sha256": "7c7741d8ccd733624cda78f394cf40a6420542e2c9581ea63c34ea349f8e20d9",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-st-evidence.png": {
+      "sha256": "4c1380aa750a59a72e6039dc8b85fc4279146032a6c5efb98b01e13221f60da6",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-st-fields.png": {
+      "sha256": "63b4ecccdef54f51899bec503e77af223827915f47e6ffea37f9bf8d051badcb",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-st-widths.png": {
+      "sha256": "343b1f9ca76ea832e3d294d3c03834d95b9c8a80dd6c280a840f71966148c085",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-steele-residency.png": {
+      "sha256": "1af2a56755726c4b52f723f821d0b6ec847149fea4ef867892764ccde3b162f3",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-steele-veins.png": {
+      "sha256": "c47c65f198d3bf3b1170ea4ac7923f90b40b0f2474cdb54ead3fd8c5cdfc2130",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-steele-walls.png": {
+      "sha256": "f1a3760ac5dfc2c1ad2077f66f0b90107cf9cb0576caa3cd00111353af0168fd",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-steele-width.png": {
+      "sha256": "3e3b1311dbca3386a4272f66c02947ae691a44e78d365a38b98c1461b97a5e3a",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-steele.png": {
+      "sha256": "fc5bd887a9ef6a5b19a70bc3917c62498b717a4fbd6ff1bea023d07d406e6d07",
+      "size": [
+        1440,
+        960
+      ]
+    },
+    "1440-top.png": {
+      "sha256": "fc5bd887a9ef6a5b19a70bc3917c62498b717a4fbd6ff1bea023d07d406e6d07",
+      "size": [
+        1440,
+        960
+      ]
+    }
+  },
+  "sha256": "df8b42bf3aa0ff4d70f24aa9179cd9e53ac99504dda7a8727b9486c5271232e6",
+  "viewports": [
+    {
+      "details": 22,
+      "errors": [],
+      "interactions": {
+        "mouse": {
+          "cellCounts": 2,
+          "enlarged": true,
+          "expressionRatios": 5,
+          "fields": 593,
+          "focusChannels": 48,
+          "keyboard": true,
+          "mapMatches": 64,
+          "markerPanels": 2,
+          "matchedFields": 64,
+          "matchedOverlayChecks": 256,
+          "matchedPairs": 32,
+          "muralShares": 2,
+          "overlayChecks": 60,
+          "pairClick": true,
+          "plots": 5,
+          "pointer": true,
+          "thresholdMeasures": 8
+        },
+        "steele": {
+          "details": 3,
+          "donorLink": true,
+          "donorTests": 5,
+          "layerToggles": 2,
+          "markerKeys": 3,
+          "markerPick": true,
+          "nearFar": 8,
+          "residency": 5,
+          "stainViews": 64,
+          "tissueFields": 16,
+          "veinDonors": 14,
+          "widthSettings": 3
+        }
+      },
+      "navigation": [
+        "#steele",
+        "#steele-walls",
+        "#steele-width",
+        "#steele-residency",
+        "#steele-veins",
+        "#mouse",
+        "#mouse-biology",
+        "#mouse-mural",
+        "#mouse-endothelium",
+        "#mouse-rna",
+        "#top",
+        "#overview",
+        "#sources"
+      ],
+      "plots": {
+        "mu-endothelium": 3,
+        "mu-neighbors": 1,
+        "mu-plot": 2,
+        "mu-thresholds": 3,
+        "mu-tumor": 2,
+        "st-density": 2,
+        "st-gene-chart": 4,
+        "st-pairs": 2,
+        "st-resident": 5,
+        "st-veins": 1
+      },
+      "resourceRequests": 0,
+      "tabs": {
+        "arrows": true,
+        "bookmarks": true,
+        "compact": false,
+        "count": 10,
+        "history": true,
+        "keyboard": true,
+        "resize": true
+      },
+      "viewport": [
+        1440,
+        960
+      ]
+    },
+    {
+      "details": 22,
+      "errors": [],
+      "interactions": {
+        "mouse": {
+          "cellCounts": 2,
+          "enlarged": true,
+          "expressionRatios": 5,
+          "fields": 593,
+          "focusChannels": 48,
+          "keyboard": true,
+          "mapMatches": 64,
+          "markerPanels": 2,
+          "matchedFields": 64,
+          "matchedOverlayChecks": 256,
+          "matchedPairs": 32,
+          "muralShares": 2,
+          "overlayChecks": 60,
+          "pairClick": true,
+          "plots": 5,
+          "pointer": true,
+          "thresholdMeasures": 8
+        },
+        "steele": {
+          "details": 3,
+          "donorLink": true,
+          "donorTests": 5,
+          "layerToggles": 2,
+          "markerKeys": 3,
+          "markerPick": true,
+          "nearFar": 8,
+          "residency": 5,
+          "stainViews": 64,
+          "tissueFields": 16,
+          "veinDonors": 14,
+          "widthSettings": 3
+        }
+      },
+      "navigation": [
+        "#steele",
+        "#steele-walls",
+        "#steele-width",
+        "#steele-residency",
+        "#steele-veins",
+        "#mouse",
+        "#mouse-biology",
+        "#mouse-mural",
+        "#mouse-endothelium",
+        "#mouse-rna",
+        "#top",
+        "#overview",
+        "#sources"
+      ],
+      "plots": {
+        "mu-endothelium": 3,
+        "mu-neighbors": 1,
+        "mu-plot": 2,
+        "mu-thresholds": 3,
+        "mu-tumor": 2,
+        "st-density": 2,
+        "st-gene-chart": 4,
+        "st-pairs": 2,
+        "st-resident": 5,
+        "st-veins": 1
+      },
+      "resourceRequests": 0,
+      "tabs": {
+        "arrows": true,
+        "bookmarks": true,
+        "compact": false,
+        "count": 10,
+        "history": true,
+        "keyboard": true,
+        "resize": true
+      },
+      "viewport": [
+        1280,
+        800
+      ]
+    },
+    {
+      "details": 22,
+      "errors": [],
+      "interactions": {
+        "mouse": {
+          "cellCounts": 2,
+          "enlarged": true,
+          "expressionRatios": 5,
+          "fields": 593,
+          "focusChannels": 48,
+          "keyboard": true,
+          "mapMatches": 64,
+          "markerPanels": 2,
+          "matchedFields": 64,
+          "matchedOverlayChecks": 256,
+          "matchedPairs": 32,
+          "muralShares": 2,
+          "overlayChecks": 60,
+          "pairClick": true,
+          "plots": 5,
+          "pointer": true,
+          "thresholdMeasures": 8
+        },
+        "steele": {
+          "details": 3,
+          "donorLink": true,
+          "donorTests": 5,
+          "layerToggles": 2,
+          "markerKeys": 3,
+          "markerPick": true,
+          "nearFar": 8,
+          "residency": 5,
+          "stainViews": 64,
+          "tissueFields": 16,
+          "veinDonors": 14,
+          "widthSettings": 3
+        }
+      },
+      "navigation": [
+        "#steele",
+        "#steele-walls",
+        "#steele-width",
+        "#steele-residency",
+        "#steele-veins",
+        "#mouse",
+        "#mouse-biology",
+        "#mouse-mural",
+        "#mouse-endothelium",
+        "#mouse-rna",
+        "#top",
+        "#overview",
+        "#sources"
+      ],
+      "plots": {
+        "mu-endothelium": 3,
+        "mu-neighbors": 1,
+        "mu-plot": 2,
+        "mu-thresholds": 3,
+        "mu-tumor": 2,
+        "st-density": 2,
+        "st-gene-chart": 4,
+        "st-pairs": 2,
+        "st-resident": 5,
+        "st-veins": 1
+      },
+      "resourceRequests": 0,
+      "tabs": {
+        "arrows": true,
+        "bookmarks": true,
+        "compact": false,
+        "count": 10,
+        "history": true,
+        "keyboard": true,
+        "resize": true
+      },
+      "viewport": [
+        1024,
+        768
+      ]
+    }
+  ]
+}

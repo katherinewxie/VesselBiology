@@ -1,0 +1,535 @@
+{
+  "full_screenshots": true,
+  "payload_sha256": "7716e4653ae3a926fb03aef8d2153758734f9de4cf9f5b246e4018f36ff39996",
+  "report_sha256": "ca089b7c2e1bf85aa08ce4998b3f983e7b67228a57e716da3b71621888e4f024",
+  "retries": [
+    {
+      "check": "1440-controls",
+      "reason": "Firefox returned no result (exit code -15). Exiting due to channel error. Exiting due to channel error. Exiting due to channel error. Exiting due to channel error."
+    },
+    {
+      "check": "390-controls",
+      "reason": "Firefox returned no result (exit code -15). Exiting due to channel error. Exiting due to channel error. Crash Annotation GraphicsCriticalError: |[C0][GFX1-]: CompositorBridgeChild receives IPC close with reason=AbnormalShutdown (t=4.12617) Exiting due to channel error. Exiting due to channel error."
+    }
+  ],
+  "sizes": {
+    "1440": {
+      "interactive": {
+        "associations": 416,
+        "cells": 1300,
+        "comparison": {
+          "details": 9,
+          "downloads": 30,
+          "hovers": 2,
+          "payload": "7716e4653ae3a926fb03aef8d2153758734f9de4cf9f5b246e4018f36ff39996",
+          "scopeViews": 36,
+          "skinViews": 7,
+          "version": "35c146e15a2534fe9cf1c14ccf904f49ed16d67ab462f8b7a186983f5677e42c"
+        },
+        "contrasts": 16,
+        "details": 23,
+        "errors": [],
+        "hovers": 12,
+        "lineages": 13,
+        "modules": 43,
+        "nav": 12,
+        "overflow": -12,
+        "plots": 12,
+        "ratios": 8,
+        "stateViews": 56,
+        "states": 12,
+        "tiles": 30,
+        "toggles": 7,
+        "viewport": [
+          1440,
+          960
+        ]
+      },
+      "screenshots": {
+        "atitle": {
+          "sha256": "fd4fec5b0f2260d05e038801c57c94f1d56485947da02373d4457a52911ff584",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "c1": {
+          "sha256": "2eddcbb4b817a700398f894a985d4af4f86c2daa21ce1492750372a76d5b0b4b",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "c2": {
+          "sha256": "a4f45c11385d5f9d88ca948740f9810816e15fc0e9d2ac9b41c97ddc0c377d0e",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "c5": {
+          "sha256": "628ddfc0142a0fec31219c4de3ddba1173670e18e17b5a78146a4184aeaebf95",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "c6": {
+          "sha256": "fa8358b918c06bb63006604116d43a88d663c068f60937470a7e21482f72d82c",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "c8": {
+          "sha256": "fc40b82d3694043da76b64c2a519b2eaf438f6dc0215a53ef00ca8756aeec2ab",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "c9": {
+          "sha256": "6351387f9437266db1c35f1542ad96ad4b1117e0d04d9610769bde790794fe57",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "celltypes": {
+          "sha256": "79a8cb676ae2b657625c5f43b2a15fa5ad7929a60abbf9ad0762dacf1c86689a",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "compare": {
+          "sha256": "3977801804ae42d46b889a4575f6a72fd492de9d634e5b4133f6af3219850193",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "gt-compare": {
+          "sha256": "3f2f7c0fc059404ac86ab0bdb3b71295eabf4a91cc31ef3151410382abf6e1c4",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "limits": {
+          "sha256": "96436df89e342594d75d0a936b24de82e97bcbe92820589536d7138b9bdb0da6",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "maps": {
+          "sha256": "2a1e7bfb0754fa2dc9d641cca0064d8f042b0c25e2ab78e8d864d979079e5f11",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "methods": {
+          "sha256": "cf34064fe13c442238461770c03bfa6976ded919e74e987a00e6e97e9f075256",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "mp": {
+          "sha256": "a445e7639a06bec081c28461f41c7d095c25e6f6434964a1b92cbfca45c7c4db",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "pathways": {
+          "sha256": "9e73f4cfd221cb845efa3602c0270ccb096a9a33783bae5bbb544b1faeba613b",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "qt": {
+          "sha256": "bad4f21eaaf6bd238037136ad020ae9845e2c030db75374d32a7bda9829827ef",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "quality": {
+          "sha256": "f4bf9221741f397de38426d3517dfaa3157e686aedcae63f72cb4c03d277642c",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "robust": {
+          "sha256": "74a310c12e9af2a47d679883f3ade8aa1dfb5a32db1fde5536953e107f0e39f3",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "states": {
+          "sha256": "9d3d19c4e50b703cdfb4c19b8ec307049fdc39a4f4e64f2cb1678a6be256d6aa",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "top": {
+          "sha256": "76d439b22ffdb504699d67b14d1695500affbbaec370abde2fe044ff4c35dd19",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "top-heat": {
+          "sha256": "af09b04b747639b09e0c5e05570859944f5a52d16818b84fefd65cd49fe0ee97",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "xr-evidence": {
+          "sha256": "b73f893028723a83aab4ad666653c1dce17963c1ce3ce2f90a9306e2328dcead",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "xr-expression": {
+          "sha256": "abc5dea6cb03970aff2431eb0bdbe4c0c03f9bbf984e0f05dcdc59025beb8ebc",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "xr-origin": {
+          "sha256": "99a37561b86112dc9d1011abb15e4002fd50e58be62b883169ce99b122ff7145",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "xr-programs": {
+          "sha256": "5fda1b679c6ffa597a3fa62076c91b5de96c96542a9f60b6503696443173f38c",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "xr-skin": {
+          "sha256": "8530a82f698eef53f7a9c2b3ae7046f0bd61ce8987cc9823ce23f12312e99165",
+          "size": [
+            1440,
+            960
+          ]
+        },
+        "xr-skinfigure": {
+          "sha256": "b2294a64dcc5c66163ff64cabda639fd2bb5ac34037f7dc7caf42cc50c96176c",
+          "size": [
+            1440,
+            960
+          ]
+        }
+      }
+    },
+    "390": {
+      "interactive": {
+        "associations": 416,
+        "cells": 1300,
+        "comparison": {
+          "details": 9,
+          "downloads": 30,
+          "hovers": 2,
+          "payload": "7716e4653ae3a926fb03aef8d2153758734f9de4cf9f5b246e4018f36ff39996",
+          "scopeViews": 36,
+          "skinViews": 7,
+          "version": "35c146e15a2534fe9cf1c14ccf904f49ed16d67ab462f8b7a186983f5677e42c"
+        },
+        "contrasts": 16,
+        "details": 23,
+        "errors": [],
+        "hovers": 12,
+        "lineages": 13,
+        "modules": 43,
+        "nav": 12,
+        "overflow": -12,
+        "plots": 12,
+        "ratios": 8,
+        "stateViews": 56,
+        "states": 12,
+        "tiles": 30,
+        "toggles": 7,
+        "viewport": [
+          390,
+          844
+        ]
+      },
+      "screenshots": {
+        "atitle": {
+          "sha256": "a6fd38c99d464be280fee1277beb200d01d11e9086d7b7cfec9b089a4af1fdd2",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "c1": {
+          "sha256": "e53c267434ec3b68df8966e12edf967de62f6471ed5035878b25a8407c96e660",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "c2": {
+          "sha256": "b4e0290651fd4174b5b4e72402f2656371fec73ae8448fa98b7682697bd8bd64",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "c5": {
+          "sha256": "0f2348228af47f69befd62296821d1e4d48106177eff32f043ddc32897569156",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "c6": {
+          "sha256": "55dc6c36a4b4b97610790761a1ed8410d7a36d2d5cd7afba9cd79e9f378bd67a",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "c8": {
+          "sha256": "f462381739ff7b318ef413e39df468a7bfa9be23501026049f003b3f13000f09",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "c9": {
+          "sha256": "4751a13815e8f8257c6a737a5c55744742b6c1478bc5cf2c1815d6a782e41bce",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "celltypes": {
+          "sha256": "8f8696d7a3bcf7a2422bcebb22ba65b55d5df18ae73d2e81487536dad549388d",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "compare": {
+          "sha256": "23f23be7b5ae74a36d769fbe1f2ae2738378a334d5f41f175d9619a88115cf8b",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "gt-compare": {
+          "sha256": "d353bf52393c7c51ce7fdee9d3da8362a94560992aa64cd7efe50f5a5898e9f0",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "limits": {
+          "sha256": "47e06422905fa10a621ebfd50c10a8675861b63c40c6df9a3344689eee96f348",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "maps": {
+          "sha256": "5b260260b7c43ed8c86b708b3d407279a8abbcda290385d72075457521c9ee8b",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "methods": {
+          "sha256": "81366b342dd8688a207fc3f104815feb3e5a8d489b35dba8981fa40b8197e063",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "mp": {
+          "sha256": "7ecfeed2fd8683840c65a040bf91f3771a7c7fc101fac40e16bf6266c77f1dbf",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "pathways": {
+          "sha256": "32a663874d805fc4254b67db1f0b8063309a866be60676a2e09ec0eb15c020b4",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "qt": {
+          "sha256": "c2d8cafc7f286d6d7fb928c792607cef4d85d9fdfe68e91a2322a4a28269e2e6",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "quality": {
+          "sha256": "f12006035e8893de17b4b506a562aecab1093e2549b96399cb3d411937b8e1a8",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "robust": {
+          "sha256": "8ed982f67f5a6e1de8375cfe6463337e027787825cbd5ad1c4b044a08b7fc25c",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "states": {
+          "sha256": "36c4e658f6af765ddf94a916e419198636c06a626b23fad325f7bb51c765900f",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "top": {
+          "sha256": "356a5df2b2dd1cbf290a62f0e811320e9daf00d526dd7aa0d4aecb90564695d7",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "top-heat": {
+          "sha256": "b31165084ffcb81efb3a7eca44b6447c76bdfd54f331429f07033f4c70cbb66d",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "xr-evidence": {
+          "sha256": "a4d4633f4d31f3db8b40557de111f6d7682b3c063d8a533a6d3c7c362186eda9",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "xr-expression": {
+          "sha256": "58dcefffec09eb6cf8ca2331734653c8a67879700556d8b910eca2c54e5facb2",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "xr-origin": {
+          "sha256": "d03d448a31aae4745f1f469f119bacfaafa84ee75b9f9b8f77cf1f60611e5f7a",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "xr-programs": {
+          "sha256": "583de58ee30f614c46e6ab8ae81d9cd671e1e90a826613ba3cd5c07fd3a9671d",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "xr-skin": {
+          "sha256": "be07746ec93ec713487292489614126e012e066157f23187f1cd368e3304f175",
+          "size": [
+            390,
+            844
+          ]
+        },
+        "xr-skinfigure": {
+          "sha256": "69746c3ecf7d09114445e95e5a7428b5a4fce70263748d53982f6887902d67bb",
+          "size": [
+            390,
+            844
+          ]
+        }
+      }
+    }
+  },
+  "sources": {
+    "gtpase_skin_tumor/README.md": "942c00ad4e6049ef983a41827aebc4bb01ffd2821da22d4965b3c8741dba245f",
+    "gtpase_skin_tumor/browser_check.py": "18f77dd445f825efdeefdf390dc5dde59fbe7864763ddf43109d8874656d854c",
+    "gtpase_skin_tumor/browser_probe.js": "84e3e7e5bc9913fe6ddfee8156bb57efa29f0ce3ca1ecfb7e617fd79941cb7d3",
+    "gtpase_skin_tumor/check_pages.py": "47f26d6da67c6f190c432568985cd79e0974321b06279fbf844ae06409794ae8",
+    "gtpase_skin_tumor/common.py": "7de606f18fc4beeedddbc5c6a65fb8f03aeae843762367f8b6c9bdebcacbd0d6",
+    "gtpase_skin_tumor/cross_checks.py": "29542bfb846d5da3b5c588fdd2ec294764405b89c7481faa7074207e41187280",
+    "gtpase_skin_tumor/extract.py": "c0397538de2014c0496f42cf8eb397635c7e44c8cd8d98041a60e460642f2163",
+    "gtpase_skin_tumor/history.py": "75cd3cff622ea4f5e0032a2d0026c5615604dd9eb00254c31282ddaf692c9894",
+    "gtpase_skin_tumor/inputs.py": "e6760739c6416f6d8f39d8b53df3e367d07d2507a6d55e3ba63e56abf0f58e80",
+    "gtpase_skin_tumor/page.html": "1b83446963efe3fe281d7deed27b5fd4791e48e34d3e049254dd14ff27374dd4",
+    "gtpase_skin_tumor/pathway_coverage.json": "07bba677a0389b8fb750b5345086f1a42504a75d73ee6df8e6b39a46fef18414",
+    "gtpase_skin_tumor/pathway_sets.py": "5cf828db7d627e8336f355d01acea2a174892583dfd896d3c42491fcf5ecbc6b",
+    "gtpase_skin_tumor/pathways.py": "685a354fedd1a9b9814fd5f2aa35ff81c3342f35407f3836d8f1e57153897db6",
+    "gtpase_skin_tumor/plots.js": "6cb77ad3ab92c813e2427de821c4ba45b36eb2212d3c5c27bbc35f41ab799eb4",
+    "gtpase_skin_tumor/portability.py": "835d1595e1f0ac84720728891ab8de092faed39d282ad20349e8fba826685256",
+    "gtpase_skin_tumor/reconcile.py": "31028d60cdab90a1943af572e3298612dedd66b50b8e879dde66891b89a688d2",
+    "gtpase_skin_tumor/report.py": "a1fc6f5e7f18cb253c2bf653067b45721f6a2837d8671b94449e1feca855159d",
+    "gtpase_skin_tumor/robustness.py": "159a81baf623f2a0ebda41cdd699b5d1dd093c4f6febcb85cb92561390858d10",
+    "gtpase_skin_tumor/run.sh": "a1c89f3f738e7ac7ecf54706e0c604fdb03d0dfa5aff7dc23c97ca1c7e83c454",
+    "gtpase_skin_tumor/states.py": "ed9f5103fa7ed67538c65fc1d8bda8ef4a074deaa8d50bbedb7a4a3b6c16ff39",
+    "gtpase_skin_tumor/stats.py": "27f56088049a70d4af9f3e9c222090ada28fbd03ad9bd338335d1e426cff3f03",
+    "gtpase_skin_tumor/style.css": "9c26ce94026c45d53b1bf5a9aeea246c1d7cf28dfcdb5d5f683ceb05bb53a029",
+    "gtpase_skin_tumor/typing_cells.py": "8ca25e68369de0036a160a7f78bd612b1dc95aa0bb9e72759b7272f072ccc0b8",
+    "gtpase_skin_tumor/within.py": "e30918332c0a60737d5a54d6505a2b30052f48e5a2ef8efe12909f2ba51c1267",
+    "reporting/browser_check.py": "eb548273d10026b6c2df91fdb22111fb8bd603e5dba9d87f93be76d7d9735ac5",
+    "reporting/reconciliation.css": "2fd192759dacc788523b6e9aa4b7fdc907539428f23068024a00887d7a85c2d1",
+    "reporting/reconciliation.html": "91e3ff69b60d197fcc175cf31a101c61a2cffc236a2c9dc974052d63021aaf91",
+    "reporting/reconciliation.js": "6c8cbe0e90a195310b140584a30b63d57e81957ea383ca1de1b3a9b0629c1f1a",
+    "reporting/reconciliation.py": "22a319364369ffb3405c5e08c792c1ca9b0ce63273a50eecb33574d22e726af0",
+    "reporting/reconciliation_probe.js": "3d3382ae82f9157ff65a09b22b9d2cbebf8fe673453dc25ccfb40d1795494562",
+    "reporting/serve.py": "a20a297bfe865b3d9e2a13d7de6e0463e07f2a21cf1652550e015e3e26c71d06",
+    "reporting/vendor/LICENSE.plotly": "67a26cf80f03ff388f26945dfc1f6caed1a0746ff43871190339b3aee49b94bb",
+    "reporting/vendor/plotly-basic-2.35.2.min.js": "138c2e81014b979dc00867a93da55b7605a17495ee78dd7afb433b7f021dfcfa",
+    "results/gtpase_skin_tumor/agreement.tsv": "55bd94a2d97867241f74c465a4679e6a2768a78997af5a9290aeab842550bd5b",
+    "results/gtpase_skin_tumor/background.tsv": "85ac13ff6ff1583a4cd9221fa78ff4ccb73752ed4a23130b4c36a8969d4343c2",
+    "results/gtpase_skin_tumor/block_sensitivity.tsv": "70955f7427c4a2d7d7a1535c890bb4450e8f291bb6fcbd05ab7997a39966973c",
+    "results/gtpase_skin_tumor/codetection.tsv": "87c33c557a3accd1de81ea56b0a1275c7c7106b3107109f75fd7f1b43e52a2b5",
+    "results/gtpase_skin_tumor/contrasts.tsv": "3c79de533664990fb5fbf4d9f8b03e046e02ead70c60a71b54915eb2882d82a9",
+    "results/gtpase_skin_tumor/cross_labels.tsv": "ea07ad4a7c95d44c092714d306714230d0b073e7a8c80ea256a1d8eaffd34cbc",
+    "results/gtpase_skin_tumor/decomposition.tsv": "8ab9c8bc5687ea8e9a704304ea20d59d81f2a9570fa08012a1c21e14c1458fdf",
+    "results/gtpase_skin_tumor/depth.tsv": "1779a47cddd73d9eed63b924c079eb115579f6a230a2f091441d32b33d9a8751",
+    "results/gtpase_skin_tumor/extraction.tsv": "40d9e00792969af7b83511ef96370a78e7ad617fcbf5a65aa7f2e916f70e1e85",
+    "results/gtpase_skin_tumor/history.json": "b6b643341de0fe9a6992fc691882c579fdcb3fe2485c6fb9d9ed5802a0a99164",
+    "results/gtpase_skin_tumor/inputs.json": "1522120f9896c4fe9390aa00c67b178e00fb0adf6769bc87781151a42a41b012",
+    "results/gtpase_skin_tumor/landmarks.tsv": "06b2266061b02b4b91d807a1496b1093fc74581418cdeb51df9e28f2209eb0af",
+    "results/gtpase_skin_tumor/lineages.tsv": "400c4e62204d6a4ff1ecdac3321289616dc2dbb55e647ab2147f8ea66f8951a2",
+    "results/gtpase_skin_tumor/map_bins.tsv": "7c09a34c8fadbdbec69313f41aa099a42077f7b35080c28f60deaca888abf057",
+    "results/gtpase_skin_tumor/module_association.tsv": "68c1a7f026bbfc401634c40c9073fb58124b92d083aa43930b94f4d434c0050f",
+    "results/gtpase_skin_tumor/module_contrasts.tsv": "f04c09213c72ece1e950ce019eed3fbe1e8d46b25b2f4ad981da1dce798dbbe8",
+    "results/gtpase_skin_tumor/module_levels.tsv": "f91ca39bc4f1d5ed094e3b90e96d9e79ef97ff0258674940cea7680ed1704527",
+    "results/gtpase_skin_tumor/portability.json": "63642c0eff8d7c3812c1385cd1f5cef0099fdc60e48b15d820cb2dc4d4ff016a",
+    "results/gtpase_skin_tumor/programs.tsv": "a7fa701f55d3bc4fa1e202aff87736c5b8e79597f2821402cd3b4ad0b470635c",
+    "results/gtpase_skin_tumor/quality_correlation.tsv": "b9d5e5ecdecd0ac2fbf175cdbbe3c86eb783f39dd8b242eb6162c9a74915dea0",
+    "results/gtpase_skin_tumor/recount.tsv": "329d5c3dbf125a4112d6dda3af22bfa0dd4951df203092f055935572743225de",
+    "results/gtpase_skin_tumor/robustness.tsv": "45c47f5251215c947e2d97f0fcb4f2c65b69ce700ee9fd745df63e75e5742f7f",
+    "results/gtpase_skin_tumor/scale_check.tsv": "6147601e971263acf78d551181b1f55d4fdfb3d553f6ac033a92469f4b31d7cf",
+    "results/gtpase_skin_tumor/scopes.tsv": "5f988c1553bb06e30cad5d04c032c43ef1c20c7bc85f8da1ff2fc31668b5812b",
+    "results/gtpase_skin_tumor/sections.tsv": "8d5bcb11ec248c1a32d3a3e22516aeb274cc554583805ac67774590bb678c055",
+    "results/gtpase_skin_tumor/shared_states.tsv": "70d4e159e6da87be709d7e337f09300cb34e72a419b3935406785294540b766f",
+    "results/gtpase_skin_tumor/skin_labels.tsv": "168d3fb5b3b23dceaae206e39ee1cdf39b8b190b0ab104f19de7417db216a37e",
+    "results/gtpase_skin_tumor/skin_reference.tsv": "c7bfe263b3ad8e65d9dd567de35dcb772d2066506f3dd0aa06fa09d173105a76",
+    "results/gtpase_skin_tumor/state_decomposition.tsv": "20b18627c5830ce90bd2fc3201c01c3ce4e330a8710f741ffdd201a4e26a952d",
+    "results/gtpase_skin_tumor/states.tsv": "1db05f4935e3191b632121f7eca9adb153588769a4d3e301ad39e93a189411a5",
+    "results/gtpase_skin_tumor/typing_validation.tsv": "9e004c0e0134f13b5aa87f5643e6f983f4ef6fbd3706d829d46132e9cbf9b67c",
+    "results/gtpase_skin_tumor/verify.json": "35c146e15a2534fe9cf1c14ccf904f49ed16d67ab462f8b7a186983f5677e42c",
+    "results/gtpase_skin_tumor/vessel_distance.tsv": "d47d32aeee2d4eaef999a0f282edfd02dfce27c24d78cf328b23ff9eabb1504d",
+    "results/gtpase_skin_tumor/within.tsv": "aed97f3e51a5b6b64e0bce72169c7eff94aa8bb31f5877a1cbd3656dbf535258"
+  },
+  "status": "verified"
+}

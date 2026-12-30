@@ -1,0 +1,46 @@
+{
+  "yummer_resistance": {
+    "angle_ccw": 90,
+    "fields": 351,
+    "levels": 16,
+    "map_receipt": "4dc2e2dccbb93c4ffb42c344b7ae7d028f70b570acde84cc3d652cee8c27b15d",
+    "pixel_um": 1,
+    "power": 0.65,
+    "quantiles": [
+      0.01,
+      0.995
+    ],
+    "range": [
+      0.0,
+      393.0
+    ],
+    "sha256": "d767d525d278012d277659c84f12c2806dde819dfc89ed90216a252c64b34432",
+    "shape": [
+      200,
+      200
+    ],
+    "source_intake": "b03365e4ebb3e55a6e19125406a487bc5ab7cb3eeabe027368f896b5c5882c1f"
+  },
+  "yummer_tumor": {
+    "angle_ccw": 0,
+    "fields": 242,
+    "levels": 16,
+    "map_receipt": "9766c31c904853bfe1890714e38bca8901e880effac666472931bd8aa56ff560",
+    "pixel_um": 1,
+    "power": 0.65,
+    "quantiles": [
+      0.01,
+      0.995
+    ],
+    "range": [
+      0.0,
+      409.0
+    ],
+    "sha256": "71485905a450f60d298749f139154f1fa695c0c973d6ee1f5283f86f059a4047",
+    "shape": [
+      200,
+      200
+    ],
+    "source_intake": "470f08c14ba364c5e3966a5978640196f831ba0bdf0c1443e12c229d0892d41c"
+  }
+}

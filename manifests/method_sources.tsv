@@ -1,0 +1,10 @@
+key	citation	url	use
+steele	Steele et al. Single-cell and spatial transcriptomic atlas of skin pathological niches. Nature Medicine 32, 4766–4779 (2026).	https://doi.org/10.1038/s41591-026-04738-3	Steele study, cohort plan, original alignment and validation design
+supplement	Steele et al. Supplementary Tables 2, 3 and 6. Nature Medicine (2026).	https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-026-04738-3/MediaObjects/41591_2026_4738_MOESM1_ESM.pdf	Therapy ledger, published tissue sections, protein panel
+bia	BioImage Archive. S-BIAD3788. Xenium and post-Xenium skin images (2026).	https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD3788	Raw inputs and GeoJSON boxes
+atlas	Haniffa Lab. Spatial skin atlas. CellAtlas.io, Xenium release with validation.	https://cellatlas.io/spatial-skin-atlas	Processed observations, labels and observation coordinates
+code	Haniffa Lab. Analysis code for the spatial skin atlas, revision 312b87e1ad.	https://github.com/haniffalab/spatial_skin_atlas/tree/312b87e1adcb2e687b76632878e84265b88c8437	Atlas preprocessing and label transfer provenance
+lowe	Lowe DG. Distinctive image features from scale-invariant keypoints. International Journal of Computer Vision 60, 91–110 (2004).	https://doi.org/10.1023/B:VISI.0000029664.99615.94	SIFT
+root	Arandjelović R and Zisserman A. Three things everyone should know to improve object retrieval. CVPR (2012).	https://doi.org/10.1109/CVPR.2012.6248018	RootSIFT
+ransac	Fischler MA and Bolles RC. Random sample consensus: a paradigm for model fitting with applications to image analysis and automated cartography. Communications of the ACM 24, 381–395 (1981).	https://doi.org/10.1145/358669.358692	Robust geometric initialization
+huber	Huber PJ. Robust estimation of a location parameter. Annals of Mathematical Statistics 35, 73–101 (1964).	https://doi.org/10.1214/aoms/1177703732	Bounded influence for affine residuals

@@ -1,0 +1,876 @@
+{
+  "acquisition": {
+    "archive": "S-BIAD3788",
+    "bytes": 1028289241,
+    "channels": [
+      "CD3e",
+      "CD45"
+    ],
+    "embedded_error_strips": 1,
+    "initial_decode_failures": 1,
+    "level": 1,
+    "recovered_strips": 1,
+    "repeat_bytes": 18283210,
+    "scans": 2,
+    "strips": 182,
+    "tiles": 4550
+  },
+  "agreement": {
+    "atlas_immune": {
+      "all": {
+        "above_half": 5,
+        "mean": 0.5391523794479118,
+        "n": 8,
+        "range": [
+          0.47645855189660624,
+          0.63524620681103
+        ],
+        "sections": 20
+      },
+      "negative": 57434,
+      "positive": 36255,
+      "shift40": {
+        "above_half": 6,
+        "mean": 0.5483348064973529,
+        "n": 8,
+        "range": [
+          0.48784218303951327,
+          0.6075618033071617
+        ],
+        "sections": 20
+      },
+      "shift_common": {
+        "above_half": 6,
+        "mean": 0.5499526985643365,
+        "n": 8,
+        "range": [
+          0.48563053111456567,
+          0.6386028457840975
+        ],
+        "sections": 20
+      },
+      "shift_negative": 40604,
+      "shift_positive": 29761
+    },
+    "atlas_t": {
+      "all": {
+        "above_half": 7,
+        "mean": 0.5653604042350142,
+        "n": 8,
+        "range": [
+          0.4922429906097796,
+          0.6504540133622272
+        ],
+        "sections": 20
+      },
+      "negative": 75372,
+      "positive": 18317,
+      "shift40": {
+        "above_half": 8,
+        "mean": 0.581676596662901,
+        "n": 8,
+        "range": [
+          0.5056805125334708,
+          0.6202384964852541
+        ],
+        "sections": 20
+      },
+      "shift_common": {
+        "above_half": 7,
+        "mean": 0.5580315478325442,
+        "n": 8,
+        "range": [
+          0.48869092512005174,
+          0.6428777592797951
+        ],
+        "sections": 20
+      },
+      "shift_negative": 54847,
+      "shift_positive": 15518
+    },
+    "rna_t": {
+      "all": {
+        "above_half": 8,
+        "mean": 0.636315289603343,
+        "n": 8,
+        "range": [
+          0.5630527510452005,
+          0.7412891453863333
+        ],
+        "sections": 20
+      },
+      "negative": 118482,
+      "positive": 7989,
+      "shift40": {
+        "above_half": 8,
+        "mean": 0.6015994540193924,
+        "n": 8,
+        "range": [
+          0.5402426797437009,
+          0.6550048756265648
+        ],
+        "sections": 20
+      },
+      "shift_common": {
+        "above_half": 7,
+        "mean": 0.6041830300789854,
+        "n": 8,
+        "range": [
+          0.48875601903443666,
+          0.7104579176396735
+        ],
+        "sections": 20
+      },
+      "shift_negative": 82437,
+      "shift_positive": 7095
+    }
+  },
+  "dapi": {
+    "available": 71694,
+    "eligible": 71694,
+    "left": 0.5544971935111545,
+    "mean": 0.11054189234860992,
+    "n": 8,
+    "neg": 0,
+    "pos": 8,
+    "right": 0.44395530116254456,
+    "sections": 20,
+    "strata": 1995,
+    "total_sections": 20,
+    "used0": 20095,
+    "used1": 42524
+  },
+  "design": {
+    "block_um": 250,
+    "bootstrap": 20000,
+    "depth_um": [
+      50,
+      150,
+      300,
+      600
+    ],
+    "family": "Two-sided donor sign tests with two-marker Holm adjustment",
+    "far_um": [
+      40,
+      80
+    ],
+    "min_support": 0.8,
+    "minimum_weight": 5,
+    "near_um": [
+      0,
+      20
+    ],
+    "radius_um": 4,
+    "seed": 583492,
+    "shift_directions": 4,
+    "shift_um": 40,
+    "units": "Within-section midrank fractions. Multiply by 100 for percentile points."
+  },
+  "digest": "8afd4e435cfcaec0659cf700e4472d61192995a2278a54bd19974b7e47da56b7",
+  "donors": 8,
+  "evidence": "Separate measurements on the same tissue. No cell counts or patient endpoints.",
+  "inventory_manifest_sha256": "0dabae2b8b439901d991248afa9d39adfa0e4049e96837b54fd3ac751438bcb8",
+  "markers": {
+    "cd3e": {
+      "auc": {
+        "above_half": 8,
+        "mean": 0.6570703895579262,
+        "n": 8,
+        "range": [
+          0.555245720683087,
+          0.7463104547163817
+        ],
+        "sections": 20
+      },
+      "primary": {
+        "available": 71694,
+        "ci": [
+          0.10231749120225558,
+          0.15553177589300515
+        ],
+        "donors": [
+          {
+            "delta": 0.1862882473709047,
+            "donor": "D1",
+            "left": 0.6036866123143848,
+            "right": 0.4173983649434801,
+            "scan": "S2",
+            "sections": 3,
+            "used0": 1502,
+            "used1": 3644
+          },
+          {
+            "delta": 0.11922758895464941,
+            "donor": "D2",
+            "left": 0.5843100891439988,
+            "right": 0.46508250018934943,
+            "scan": "S2",
+            "sections": 3,
+            "used0": 3559,
+            "used1": 6807
+          },
+          {
+            "delta": 0.13923353158662233,
+            "donor": "D3",
+            "left": 0.610960505504345,
+            "right": 0.47172697391772267,
+            "scan": "S1",
+            "sections": 2,
+            "used0": 2022,
+            "used1": 4711
+          },
+          {
+            "delta": 0.13694407471488002,
+            "donor": "D4",
+            "left": 0.5805168858425686,
+            "right": 0.44357281112768854,
+            "scan": "S1",
+            "sections": 2,
+            "used0": 2416,
+            "used1": 6180
+          },
+          {
+            "delta": 0.04522022586668284,
+            "donor": "D5",
+            "left": 0.5271056889624847,
+            "right": 0.4818854630958018,
+            "scan": "S1",
+            "sections": 1,
+            "used0": 1257,
+            "used1": 3138
+          },
+          {
+            "delta": 0.16458288183606734,
+            "donor": "D6",
+            "left": 0.5780061764277948,
+            "right": 0.4134232945917275,
+            "scan": "S2",
+            "sections": 4,
+            "used0": 2698,
+            "used1": 6293
+          },
+          {
+            "delta": 0.12710081084197244,
+            "donor": "D7",
+            "left": 0.5622012756826453,
+            "right": 0.4351004648406729,
+            "scan": "S1",
+            "sections": 2,
+            "used0": 3052,
+            "used1": 7598
+          },
+          {
+            "delta": 0.13103501589582012,
+            "donor": "D8",
+            "left": 0.6124259017728365,
+            "right": 0.4813908858770164,
+            "scan": "S2",
+            "sections": 3,
+            "used0": 3589,
+            "used1": 4153
+          }
+        ],
+        "eligible": 71694,
+        "flip": 0.0078125,
+        "holm": 0.015625,
+        "left": 0.5824016419563822,
+        "loo": [
+          0.12333487567095637,
+          0.1434874501715595
+        ],
+        "mean": 0.1312040471334499,
+        "n": 8,
+        "neg": 0,
+        "pos": 8,
+        "range": [
+          0.04522022586668284,
+          0.1862882473709047
+        ],
+        "right": 0.4511975948229324,
+        "scan_means": [
+          0.1121246607525394,
+          0.1502834335143604
+        ],
+        "sections": 20,
+        "sign": 0.0078125,
+        "strata": 1995,
+        "ties": 0,
+        "total_sections": 20,
+        "used0": 20095,
+        "used1": 42524
+      },
+      "sensitivity": {
+        "AD_Lesional": {
+          "available": 34109,
+          "eligible": 34109,
+          "left": 0.577497394859727,
+          "mean": 0.10471205683697304,
+          "n": 5,
+          "neg": 0,
+          "pos": 5,
+          "right": 0.47278533802275396,
+          "sections": 8,
+          "strata": 943,
+          "total_sections": 8,
+          "used0": 9620,
+          "used1": 20436
+        },
+        "S1": {
+          "available": 34931,
+          "eligible": 34931,
+          "left": 0.5701960889980109,
+          "mean": 0.1121246607525394,
+          "n": 4,
+          "neg": 0,
+          "pos": 4,
+          "right": 0.4580714282454715,
+          "sections": 7,
+          "strata": 936,
+          "total_sections": 7,
+          "used0": 8747,
+          "used1": 21627
+        },
+        "S2": {
+          "available": 36763,
+          "eligible": 36763,
+          "left": 0.5946071949147538,
+          "mean": 0.1502834335143604,
+          "n": 4,
+          "neg": 0,
+          "pos": 4,
+          "right": 0.44432376140039337,
+          "sections": 13,
+          "strata": 1059,
+          "total_sections": 13,
+          "used0": 11348,
+          "used1": 20897
+        },
+        "adhesion": {
+          "available": 70667,
+          "eligible": 70667,
+          "left": 0.5776947266164978,
+          "mean": 0.012533434328019816,
+          "n": 8,
+          "neg": 2,
+          "pos": 6,
+          "right": 0.5651612922884779,
+          "sections": 20,
+          "strata": 1619,
+          "total_sections": 20,
+          "used0": 10514,
+          "used1": 7687
+        },
+        "match_dapi": {
+          "available": 71694,
+          "eligible": 71694,
+          "left": 0.5703393930784916,
+          "mean": 0.10728747512992873,
+          "n": 8,
+          "neg": 0,
+          "pos": 8,
+          "right": 0.4630519179485629,
+          "sections": 20,
+          "strata": 5294,
+          "total_sections": 20,
+          "used0": 17119,
+          "used1": 29137
+        },
+        "omit5": {
+          "available": 56926,
+          "eligible": 56926,
+          "left": 0.5600219907828073,
+          "mean": 0.10481296987420302,
+          "n": 8,
+          "neg": 0,
+          "pos": 8,
+          "right": 0.4552090209086044,
+          "sections": 20,
+          "strata": 1958,
+          "total_sections": 20,
+          "used0": 19914,
+          "used1": 29730
+        },
+        "r2": {
+          "available": 71815,
+          "eligible": 71815,
+          "left": 0.565005775661608,
+          "mean": 0.09500968446481584,
+          "n": 8,
+          "neg": 0,
+          "pos": 8,
+          "right": 0.4699960911967923,
+          "sections": 20,
+          "strata": 1996,
+          "total_sections": 20,
+          "used0": 20152,
+          "used1": 42565
+        },
+        "r6": {
+          "available": 71566,
+          "eligible": 71566,
+          "left": 0.6006545075780002,
+          "mean": 0.17007229237176588,
+          "n": 8,
+          "neg": 0,
+          "pos": 8,
+          "right": 0.4305822152062344,
+          "sections": 20,
+          "strata": 1993,
+          "total_sections": 20,
+          "used0": 20043,
+          "used1": 42474
+        },
+        "shift40": {
+          "available": 55382,
+          "eligible": 55382,
+          "left": 0.5186176871341923,
+          "mean": 0.07107001700188026,
+          "n": 8,
+          "neg": 0,
+          "pos": 8,
+          "right": 0.4475476701323121,
+          "sections": 20,
+          "strata": 1454,
+          "total_sections": 20,
+          "used0": 13555,
+          "used1": 30828
+        },
+        "shift_common": {
+          "available": 55382,
+          "eligible": 55382,
+          "left": 0.5690167114199509,
+          "mean": 0.12946923864990795,
+          "n": 8,
+          "neg": 0,
+          "pos": 8,
+          "right": 0.439547472770043,
+          "sections": 20,
+          "strata": 1454,
+          "total_sections": 20,
+          "used0": 13555,
+          "used1": 30828
+        },
+        "type": {
+          "available": 35942,
+          "eligible": 35942,
+          "left": 0.48478250061356964,
+          "mean": 0.029446716935502243,
+          "n": 8,
+          "neg": 1,
+          "pos": 7,
+          "right": 0.4553357836780674,
+          "sections": 20,
+          "strata": 678,
+          "total_sections": 20,
+          "used0": 2786,
+          "used1": 6416
+        }
+      }
+    },
+    "cd45": {
+      "auc": {
+        "above_half": 8,
+        "mean": 0.6373416776914486,
+        "n": 8,
+        "range": [
+          0.6087075378088791,
+          0.6942448676713519
+        ],
+        "sections": 20
+      },
+      "primary": {
+        "available": 71694,
+        "ci": [
+          0.10537704878585663,
+          0.14632962672745967
+        ],
+        "donors": [
+          {
+            "delta": 0.13795164803918908,
+            "donor": "D1",
+            "left": 0.5583557106927414,
+            "right": 0.4204040626535523,
+            "scan": "S2",
+            "sections": 3,
+            "used0": 1502,
+            "used1": 3644
+          },
+          {
+            "delta": 0.15254965668609116,
+            "donor": "D2",
+            "left": 0.5809761111105977,
+            "right": 0.4284264544245065,
+            "scan": "S2",
+            "sections": 3,
+            "used0": 3559,
+            "used1": 6807
+          },
+          {
+            "delta": 0.09829412723837494,
+            "donor": "D3",
+            "left": 0.6127661393508306,
+            "right": 0.5144720121124556,
+            "scan": "S1",
+            "sections": 2,
+            "used0": 2022,
+            "used1": 4711
+          },
+          {
+            "delta": 0.1112389933068037,
+            "donor": "D4",
+            "left": 0.5501023162837265,
+            "right": 0.4388633229769228,
+            "scan": "S1",
+            "sections": 2,
+            "used0": 2416,
+            "used1": 6180
+          },
+          {
+            "delta": 0.0892848022273583,
+            "donor": "D5",
+            "left": 0.5402231860966089,
+            "right": 0.4509383838692506,
+            "scan": "S1",
+            "sections": 1,
+            "used0": 1257,
+            "used1": 3138
+          },
+          {
+            "delta": 0.18444016397757135,
+            "donor": "D6",
+            "left": 0.5610964191779746,
+            "right": 0.37665625520040324,
+            "scan": "S2",
+            "sections": 4,
+            "used0": 2698,
+            "used1": 6293
+          },
+          {
+            "delta": 0.11220957310484658,
+            "donor": "D7",
+            "left": 0.5525314409283688,
+            "right": 0.44032186782352223,
+            "scan": "S1",
+            "sections": 2,
+            "used0": 3052,
+            "used1": 7598
+          },
+          {
+            "delta": 0.1070502526386431,
+            "donor": "D8",
+            "left": 0.5528397926701102,
+            "right": 0.4457895400314671,
+            "scan": "S2",
+            "sections": 3,
+            "used0": 3589,
+            "used1": 4153
+          }
+        ],
+        "eligible": 71694,
+        "flip": 0.0078125,
+        "holm": 0.015625,
+        "left": 0.5636113895388699,
+        "loo": [
+          0.11551129332018671,
+          0.12910491642736002
+        ],
+        "mean": 0.12412740215235979,
+        "n": 8,
+        "neg": 0,
+        "pos": 8,
+        "range": [
+          0.0892848022273583,
+          0.18444016397757135
+        ],
+        "right": 0.43948398738651007,
+        "scan_means": [
+          0.10275687396934588,
+          0.14549793033537367
+        ],
+        "sections": 20,
+        "sign": 0.0078125,
+        "strata": 1995,
+        "ties": 0,
+        "total_sections": 20,
+        "used0": 20095,
+        "used1": 42524
+      },
+      "sensitivity": {
+        "AD_Lesional": {
+          "available": 34109,
+          "eligible": 34109,
+          "left": 0.5816991429155325,
+          "mean": 0.11214465054521697,
+          "n": 5,
+          "neg": 0,
+          "pos": 5,
+          "right": 0.4695544923703155,
+          "sections": 8,
+          "strata": 943,
+          "total_sections": 8,
+          "used0": 9620,
+          "used1": 20436
+        },
+        "S1": {
+          "available": 34931,
+          "eligible": 34931,
+          "left": 0.5639057706648838,
+          "mean": 0.10275687396934588,
+          "n": 4,
+          "neg": 0,
+          "pos": 4,
+          "right": 0.4611488966955378,
+          "sections": 7,
+          "strata": 936,
+          "total_sections": 7,
+          "used0": 8747,
+          "used1": 21627
+        },
+        "S2": {
+          "available": 36763,
+          "eligible": 36763,
+          "left": 0.5633170084128559,
+          "mean": 0.14549793033537367,
+          "n": 4,
+          "neg": 0,
+          "pos": 4,
+          "right": 0.4178190780774823,
+          "sections": 13,
+          "strata": 1059,
+          "total_sections": 13,
+          "used0": 11348,
+          "used1": 20897
+        },
+        "adhesion": {
+          "available": 70667,
+          "eligible": 70667,
+          "left": 0.5834168139447115,
+          "mean": 0.029274590442334256,
+          "n": 8,
+          "neg": 1,
+          "pos": 7,
+          "right": 0.5541422235023772,
+          "sections": 20,
+          "strata": 1619,
+          "total_sections": 20,
+          "used0": 10514,
+          "used1": 7687
+        },
+        "match_dapi": {
+          "available": 71694,
+          "eligible": 71694,
+          "left": 0.5496523974598192,
+          "mean": 0.09882563073869369,
+          "n": 8,
+          "neg": 0,
+          "pos": 8,
+          "right": 0.45082676672112554,
+          "sections": 20,
+          "strata": 5294,
+          "total_sections": 20,
+          "used0": 17119,
+          "used1": 29137
+        },
+        "omit5": {
+          "available": 56926,
+          "eligible": 56926,
+          "left": 0.545120879884872,
+          "mean": 0.10610066929256837,
+          "n": 8,
+          "neg": 0,
+          "pos": 8,
+          "right": 0.4390202105923037,
+          "sections": 20,
+          "strata": 1958,
+          "total_sections": 20,
+          "used0": 19914,
+          "used1": 29730
+        },
+        "r2": {
+          "available": 71815,
+          "eligible": 71815,
+          "left": 0.5491479732879527,
+          "mean": 0.09303469947638318,
+          "n": 8,
+          "neg": 0,
+          "pos": 8,
+          "right": 0.4561132738115695,
+          "sections": 20,
+          "strata": 1996,
+          "total_sections": 20,
+          "used0": 20152,
+          "used1": 42565
+        },
+        "r6": {
+          "available": 71566,
+          "eligible": 71566,
+          "left": 0.576586864084835,
+          "mean": 0.15316847052097182,
+          "n": 8,
+          "neg": 0,
+          "pos": 8,
+          "right": 0.4234183935638631,
+          "sections": 20,
+          "strata": 1993,
+          "total_sections": 20,
+          "used0": 20043,
+          "used1": 42474
+        },
+        "shift40": {
+          "available": 55382,
+          "eligible": 55382,
+          "left": 0.508878866597484,
+          "mean": 0.048962918794747005,
+          "n": 8,
+          "neg": 0,
+          "pos": 8,
+          "right": 0.45991594780273704,
+          "sections": 20,
+          "strata": 1454,
+          "total_sections": 20,
+          "used0": 13555,
+          "used1": 30828
+        },
+        "shift_common": {
+          "available": 55382,
+          "eligible": 55382,
+          "left": 0.545046224647552,
+          "mean": 0.1199440487703645,
+          "n": 8,
+          "neg": 0,
+          "pos": 8,
+          "right": 0.4251021758771876,
+          "sections": 20,
+          "strata": 1454,
+          "total_sections": 20,
+          "used0": 13555,
+          "used1": 30828
+        },
+        "type": {
+          "available": 35942,
+          "eligible": 35942,
+          "left": 0.5280189392542616,
+          "mean": 0.01238320931681771,
+          "n": 8,
+          "neg": 3,
+          "pos": 5,
+          "right": 0.5156357299374439,
+          "sections": 20,
+          "strata": 678,
+          "total_sections": 20,
+          "used0": 2786,
+          "used1": 6416
+        }
+      }
+    }
+  },
+  "private_output_manifest_sha256": "6320cde7dfbf658eb016a25cabcc967943136389b100105c7ed399ebab05221d",
+  "qc": {
+    "assigned": 127177,
+    "assigned_coverage": {
+      "max": 0.9975583864118895,
+      "median": 0.9940244947511248,
+      "min": 0.9903719912472647
+    },
+    "audit": 2560,
+    "cd31_replay": 20,
+    "far": 23599,
+    "far_valid": 23432,
+    "images": {
+      "cd3e": {
+        "constant_sections": 0,
+        "maximum": 64991,
+        "p50": {
+          "max": 1300.0,
+          "median": 745.0,
+          "min": 354.0
+        },
+        "p99": {
+          "max": 44531.0,
+          "median": 5349.429999999935,
+          "min": 2001.0
+        },
+        "pixels": 93174611,
+        "saturated": 0,
+        "zero_fraction": {
+          "max": 0.0006041253128506084,
+          "median": 5.913404596049383e-05,
+          "min": 3.7880452322905096e-06
+        }
+      },
+      "cd45": {
+        "constant_sections": 0,
+        "maximum": 55432,
+        "p50": {
+          "max": 14.0,
+          "median": 2.5,
+          "min": 0.0
+        },
+        "p99": {
+          "max": 247.0,
+          "median": 96.0,
+          "min": 51.0
+        },
+        "pixels": 93174611,
+        "saturated": 0,
+        "zero_fraction": {
+          "max": 0.5739472210952362,
+          "median": 0.3268189102640115,
+          "min": 0.1435334320781723
+        }
+      },
+      "dapi": {
+        "constant_sections": 0,
+        "maximum": 65391,
+        "p50": {
+          "max": 3769.0,
+          "median": 2627.5,
+          "min": 1689.0
+        },
+        "p99": {
+          "max": 65391.0,
+          "median": 65391.0,
+          "min": 65089.0
+        },
+        "pixels": 93174611,
+        "saturated": 0,
+        "zero_fraction": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        }
+      }
+    },
+    "measured": 267914,
+    "near": 48370,
+    "near_valid": 48262,
+    "total": 344696,
+    "tre_p90_um": {
+      "max": 2.3362953226832435,
+      "median": 1.0184597855786561,
+      "min": 0.8469033400345182
+    },
+    "valid": 126471
+  },
+  "registration_manifest_sha256": "baba661b369e59bdf7190ef022a19bfec42e76a8915195807e4cfca11d3f7555",
+  "schema": "arborst.discovery.protein.v1",
+  "scope": "Exploratory same-section CD3e and CD45 fluorescence at centroids under geometry A",
+  "sections": 20,
+  "sources": {
+    "discovery/core.py": "0c5d1e27cd1bb3e3a03830e88285dfedc9620ee5a789d0ed7d95e3f18e49fbfb",
+    "discovery/labels.py": "deefb5c24393eaabef0d31356f5d69ee2ed8da87732982a1f568264fd47a974f",
+    "discovery/plan.json": "ed4eb458c5108f8cf413a7fdad7014472ee1b185344eecce087a313fec27b4c9",
+    "discovery/protein.py": "f9f8b52cd61fb1b7ccdc96e9e9b52542e7186f9fb8c0343efdc3e17ebaeb6922",
+    "discovery/protein_checked.py": "5930a227361a188e65ccb8f63a71835b2195f8a1ac0948369bd891260ae07c46",
+    "discovery/protein_ranges.py": "ef3abe74316444d5b0c9c4cb694e831b897340b3239e40c3b7ecc17088bf1c9a",
+    "discovery/protein_review.py": "c11db70e646a19ff43b9d49f04822c86a3194b8d9cd4954877b578cade825669",
+    "discovery/protein_stats.py": "c71c83974590f0047e3d4c46018bebc1d00a925ccd247bd1e285ef339155c11e",
+    "discovery/protein_tiles.py": "1f355435cb4ecb4b2b4f059a1c6214d7ad57d2a75c72b16a840c7c874d096712",
+    "discovery/space.py": "08688d1a3d06223de7b5dc4904171d9a6dc31d2a011caf651153a353314a3131",
+    "discovery/stats.py": "736a6e604bf8cc0f946d3143657b2be6fd85402e5fe11e9a13f2f1b3c00f5196",
+    "refinement/records.py": "9f141143fe8ea668c29be0f0938b014af17e452801e4278efcef6b1bb12192d6",
+    "runs/discovery/plan.json": "fbf2b3d225c872f5020003e39173ed75f8de51b69101d2855d617bca5f831e83",
+    "visual_review/extract.py": "287e0f7ee87e69c3f5087d51a56c6aafa11faf0845e879c6827861887f9cd1ea"
+  },
+  "status": "verified"
+}

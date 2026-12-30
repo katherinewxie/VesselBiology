@@ -1,0 +1,72 @@
+{
+  "array": null,
+  "biological_status": "blocked",
+  "commands": [
+    "python -B -m biology.lock",
+    "python -B -m biology.sim calibrate",
+    "python -B -m biology.sim validate",
+    "python -B -m biology.sim_checks",
+    "python -B -m biology.allocation --index INDEX for INDEX in 0..19",
+    "python -B -m biology.allocation_tile",
+    "python -B -m biology.geometry_qc",
+    "python -B -m biology.cohort",
+    "python -B -m biology.extension",
+    "python -B -m biology.separation",
+    "python -B -m biology.gate"
+  ],
+  "completed": "2026-12-20T19:30:34+00:00",
+  "deviations": [
+    "HTML only by investigator request.",
+    "Technical allocation and synthetic tests only. No patient outcome estimates. See runs/biology/status.md for current status. The original runs/status.md remains part of the archived Stage I release."
+  ],
+  "digest": "b48723fdc71fda510dbb9babf11939bd963e00a89c6b2d8ec8b8f6cce1ada7e5",
+  "elapsed_s": 5.613218229962513,
+  "inputs": {
+    "biology/gate.py": "cf6467398889462521fb1aacf658a80a494902dba4265a0aede43258738994be",
+    "biology/profile_schema.py": "2444c882dbb24ca213df6df67f108521b802a6fdd84eefd7868b048e41082ee8",
+    "biology/stats.py": "259432f06a78802c739776c666ff7ed21a2ab61f9ba1605880faf7048b718131",
+    "configs/biology.yaml": "8fd4de8e4451e544c5a1701c150a66f4103990e0c42c4c050ed011b14e02ee1b",
+    "reports/methods/ArborST_methods.pdf": "1ed2b50b2a8a37ccd294f6db121dd80bcc58455a1d0202a44524af8edb8e477d",
+    "results/biology/coverage.json": "1120f905a8051f277f1362c6e1f58d459e0503103b66ca837a14b9722988591c",
+    "results/biology/extension.json": "029e4a4e72039c420b8d2a73617bba8387ccc010f64d28c8c5798f9ba521c796",
+    "results/biology/separation.json": "a91b3cbb998e9263c1968c7854a568807a31ac937c886f2833c6f87f6a34d087",
+    "results/biology/synthetic/calibration.json": "e9c70a90630607c061cda3506e8d4b3b7760a4b3c450584012bc43f7ff371f25",
+    "results/biology/synthetic/diagnostics.json": "e5b5af18041da866d40fd88be1f1f6448cad705a69d305de0a251ea123508a73",
+    "results/biology/synthetic/validation.json": "50a5bab58f203ddc719563f67c9797e5e1ea2c4587a1e054ef5c149738d9ff82",
+    "results/biology/technical/allocation.json": "2b05651cfff19a1c1f0419f986ad1ddf47b073e195a1325412ac1de123cc9187",
+    "results/biology/technical/geometry_qc.json": "2e60966acff72954906c09071335a3151bec8dc9b1a5481dd2075ecf37ca379b",
+    "results/decision.json": "e44ecf50c6ebe5bb109788cc5b3b28b54f554a19554dcf9d2abdc0ae43a7410d",
+    "results/renewal/bands.json": "278de296d00938183bcff49a84eeba93d16269d190cad4efd99dd4f75c57939e",
+    "results/renewal/discordance.json": "fa422c5b779fb42a4e2db916c6052a780ca2698c4a428769846a10fddfd686e4",
+    "results/renewal/verified_proxy.json": "795bdc9feac5c15ea6747b6c3449b76f04142a79a3efd3d13cc3bfe7c408e4ca",
+    "results/renewal/verified_scores.json": "a63bb00c4df05c17890eaad7920926ce388f60cb9d80de4febccce3c417afbc0",
+    "results/stage1_release.json": "a1721d5d701c35298a48a2ea63d5ca9c6d1ac9c2dd648213adacfa0a5c4b3398",
+    "runs/biology/plan.json": "cdc128d9b816f243b21f183661e53ed5ca501574492976154d0bd97fe878e294",
+    "runs/renewal/evaluation.json": "678b32182c02b236f67081d927df4e5f421727fbb36bed6b24a4a85aaafdef6e",
+    "src/arborst/readers.py": "3d5b42bf9ce2806b1313a6b5b4d9ddcb40b31590f6c2b5e8900328529ce951ef"
+  },
+  "job": "60827143",
+  "next": "Obtain independently verified contours and signed negative fields, repeat qualification on fresh donors, and verify the required cohort and condition-specific error limits before reading outcomes.",
+  "outputs": {
+    "results/biology/direction2/decision.json": "9b749fee0e0eda3723ccb6eabda0f8c88d1f60766e80e9994dd5818c7c75e857",
+    "results/biology/profile_schema.json": "f878c33d5e1fbda0e9b6bd5f932cfd7bfc659ce8805c3af573239a0b748205d4"
+  },
+  "patient_inference": false,
+  "peak_mib": 232.25390625,
+  "python": "3.13.11",
+  "stage": "II",
+  "started": "2026-12-20T19:30:29+00:00",
+  "status": "partial",
+  "step": 9,
+  "task": null,
+  "technical_status": "verified",
+  "test_record": "runs/biology/status.md",
+  "unresolved": [
+    "Independent blinded wall readings, signed negatives, adjudication and agreement estimates are missing.",
+    "The frozen selection policy supplied no qualified donor-excluded predictor. Revised weak supervision cannot qualify an endpoint.",
+    "Tissue QC, contour support and signed measurement errors by condition remain unverified.",
+    "Of 2 donor pairs with held-out maps, 1 carries a dupilumab label. At least 6 verified pairs are required.",
+    "Table 2 and the atlas label BK27 as methotrexate. No pair has independently verified exposure, matched biopsy site and visit timing.",
+    "Technical comparability and condition-specific measurement bias remain unresolved. The primary pair does not require a non-lesional visit."
+  ]
+}

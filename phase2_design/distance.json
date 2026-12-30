@@ -1,0 +1,13 @@
+{
+  "scope": "Follow-up to the arc audit. Technical geometry on the same 20 archived sections only. No immune or injury labels, no disease contrast, no reconstruction training, no clinical estimate.",
+  "geometry": "Use the same connected tissue masks and the same archived A outer blood silhouettes as the arc audit. Include only sites with an uncensored winning profile, outside all silhouettes, with a blood-call centroid in that tissue component. Require positive distance to every raw blood-cell polygon among those with centroid in this component. Use this identical exterior support for every comparison. Do not redistribute missing sites.",
+  "grid_um": 5,
+  "offsets_at_1um_pixels": [2, 0],
+  "distance": "Compare exact distance from a fixed 5 micrometer lattice of pixel centers to the nearest archived A silhouette, the nearest raw blood-call supplied centroid and the nearest raw blood-call polygon. Record area counts, absolute micrometer discrepancies, changes in 40 micrometer band membership and overlap in the furthest decile. Within a section select ceil(n/10) most distant sites for each representation, break ties by row-major grid order. Pool counts. Record 90th percentile distances in 250 micrometer square tiles with at least half support.",
+  "tile_um": 250,
+  "technical_loss": "As a sensitivity only, remove one tenth of raw candidate blood cells independently of position by uniform sampling without replacement within section, rounding half up. Retain all original query sites where a remaining centroid exists in the same tissue component. Compare complete vs reduced centroid distances on this common support, recording exclusions separately. Use 20 fixed draws, summarize across draws. This simulation does not estimate biological dropout, rerun a reconstruction, calibrate the wall or estimate power.",
+  "loss": 0.10,
+  "draws": 20,
+  "seed": 962713,
+  "prior": "9c41d8f95b1ca5386308a9c4fa501b0261445904397dfecc2691517cb47cf459"
+}

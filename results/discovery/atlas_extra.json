@@ -1,0 +1,1251 @@
+{
+  "audit": {
+    "any_event": 10670,
+    "cells": 274182,
+    "direct_neighbor_replays": 20294,
+    "eligible_anchors": 9715,
+    "eligible_f3": 3727,
+    "eligible_fibroblasts": 20294,
+    "eligible_t": 12642,
+    "macrophages": 7111,
+    "samples": 22,
+    "samples_with_mac": 22,
+    "shared_event": 7160
+  },
+  "checks": {
+    "local_band": {
+      "primary": {
+        "delta": 0.06621453969207329,
+        "donors_in_scope": 9,
+        "eligible": 20214,
+        "eligible_in_scope": 20294,
+        "leave_donor": [
+          0.05836600365199705,
+          0.07144952656365645
+        ],
+        "leave_run": [
+          0.05836600365199705,
+          0.07987727253298602
+        ],
+        "leave_sample": [
+          0.05734222600776363,
+          0.07508685337638293
+        ],
+        "leave_slide": [
+          0.057830722510505486,
+          0.08014628189910253
+        ],
+        "left": 0.483832043913797,
+        "matched_left": 2950,
+        "matched_right": 4888,
+        "matched_strata": 1517,
+        "n": 9,
+        "negative": 0,
+        "overlap_floor": 5,
+        "positive": 9,
+        "right": 0.4176175042217236,
+        "runs": 4,
+        "samples": 21,
+        "samples_in_scope": 22,
+        "single": {
+          "delta": 0.07090128161099726,
+          "donors_in_scope": 9,
+          "eligible": 15353,
+          "eligible_in_scope": 15433,
+          "left": 0.48905444020435457,
+          "matched_left": 2233,
+          "matched_right": 3793,
+          "n": 9,
+          "negative": 0,
+          "positive": 9,
+          "right": 0.4181531585933573,
+          "samples": 15,
+          "samples_in_scope": 16,
+          "ties": 0
+        },
+        "slides": 5,
+        "strata": {
+          "new_ad": {
+            "delta": 0.10174200411723118,
+            "donors_in_scope": 3,
+            "eligible": 6346,
+            "eligible_in_scope": 6426,
+            "left": 0.4466281786951433,
+            "matched_left": 884,
+            "matched_right": 1314,
+            "n": 3,
+            "negative": 0,
+            "positive": 3,
+            "right": 0.3448861745779121,
+            "samples": 8,
+            "samples_in_scope": 9,
+            "ties": 0
+          },
+          "new_psoriasis": {
+            "delta": 0.047080175156618276,
+            "donors_in_scope": 2,
+            "eligible": 4310,
+            "eligible_in_scope": 4310,
+            "left": 0.45943468509468177,
+            "matched_left": 720,
+            "matched_right": 1279,
+            "n": 2,
+            "negative": 0,
+            "positive": 2,
+            "right": 0.41235450993806344,
+            "samples": 5,
+            "samples_in_scope": 5,
+            "ties": 0
+          },
+          "new_remission": {
+            "delta": 0.04913612364093234,
+            "donors_in_scope": 4,
+            "eligible": 9558,
+            "eligible_in_scope": 9558,
+            "left": 0.5239336222373447,
+            "matched_left": 1346,
+            "matched_right": 2295,
+            "n": 4,
+            "negative": 0,
+            "positive": 4,
+            "right": 0.4747974985964124,
+            "samples": 8,
+            "samples_in_scope": 8,
+            "ties": 0
+          }
+        },
+        "ties": 0,
+        "total_weight": 1538.6611056596196,
+        "values": [
+          {
+            "delta": 0.08441666630803796,
+            "donor": "X01",
+            "group": "new_remission",
+            "left": 0.5231499342177232,
+            "right": 0.4387332679096852
+          },
+          {
+            "delta": 0.024334644719407883,
+            "donor": "X02",
+            "group": "new_remission",
+            "left": 0.563469807672867,
+            "right": 0.5391351629534591
+          },
+          {
+            "delta": 0.05151501821785459,
+            "donor": "X03",
+            "group": "new_psoriasis",
+            "left": 0.42153567651088614,
+            "right": 0.3700206582930316
+          },
+          {
+            "delta": 0.12900282801268306,
+            "donor": "X06",
+            "group": "new_ad",
+            "left": 0.5851393034914143,
+            "right": 0.4561364754787312
+          },
+          {
+            "delta": 0.09464422022747813,
+            "donor": "X07",
+            "group": "new_ad",
+            "left": 0.4621749214056665,
+            "right": 0.3675307011781883
+          },
+          {
+            "delta": 0.025944572261014154,
+            "donor": "X08",
+            "group": "new_remission",
+            "left": 0.42081827414814066,
+            "right": 0.3948737018871265
+          },
+          {
+            "delta": 0.06184861127526936,
+            "donor": "X10",
+            "group": "new_remission",
+            "left": 0.5882964729106482,
+            "right": 0.5264478616353789
+          },
+          {
+            "delta": 0.04264533209538196,
+            "donor": "X11",
+            "group": "new_psoriasis",
+            "left": 0.49733369367847735,
+            "right": 0.45468836158309534
+          },
+          {
+            "delta": 0.0815789641115324,
+            "donor": "X12",
+            "group": "new_ad",
+            "left": 0.2925703111883491,
+            "right": 0.2109913470768167
+          }
+        ],
+        "varying_strata": 906,
+        "varying_weight": 1074.9870436105575
+      },
+      "sensitivity": {
+        "any": {
+          "delta": 0.08843022435829002,
+          "donors_in_scope": 9,
+          "eligible": 20214,
+          "eligible_in_scope": 20294,
+          "left": 0.7256611304512038,
+          "matched_left": 2950,
+          "matched_right": 4888,
+          "n": 9,
+          "negative": 0,
+          "positive": 9,
+          "right": 0.6372309060929139,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        }
+      }
+    },
+    "radial_mac_immune": {
+      "primary": {
+        "delta": -0.12958282583778402,
+        "donors_in_scope": 9,
+        "eligible": 23387,
+        "eligible_in_scope": 23437,
+        "leave_donor": [
+          -0.13635272689400957,
+          -0.1179418418037818
+        ],
+        "leave_run": [
+          -0.14199942453555525,
+          -0.116147929668116
+        ],
+        "leave_sample": [
+          -0.13498967311217047,
+          -0.12130079976775446
+        ],
+        "leave_slide": [
+          -0.14199942453555525,
+          -0.11756718975681948
+        ],
+        "left": 0.1617827140989813,
+        "matched_left": 9511,
+        "matched_right": 3144,
+        "matched_strata": 863,
+        "n": 9,
+        "negative": 9,
+        "overlap_floor": 5.0,
+        "positive": 0,
+        "right": 0.29136553993676534,
+        "runs": 4,
+        "samples": 21,
+        "samples_in_scope": 22,
+        "single": {
+          "delta": -0.1489851095186182,
+          "donors_in_scope": 9,
+          "eligible": 17378,
+          "eligible_in_scope": 17428,
+          "left": 0.16867715770705066,
+          "matched_left": 6759,
+          "matched_right": 2019,
+          "n": 9,
+          "negative": 9,
+          "positive": 0,
+          "right": 0.31766226722566887,
+          "samples": 15,
+          "samples_in_scope": 16,
+          "ties": 0
+        },
+        "slides": 5,
+        "strata": {
+          "new_ad": {
+            "delta": -0.13616339584980355,
+            "donors_in_scope": 3,
+            "eligible": 7154,
+            "eligible_in_scope": 7204,
+            "left": 0.1417759626308435,
+            "matched_left": 3011,
+            "matched_right": 1268,
+            "n": 3,
+            "negative": 3,
+            "positive": 0,
+            "right": 0.27793935848064705,
+            "samples": 8,
+            "samples_in_scope": 9,
+            "ties": 0
+          },
+          "new_psoriasis": {
+            "delta": -0.08612473039558464,
+            "donors_in_scope": 2,
+            "eligible": 4348,
+            "eligible_in_scope": 4348,
+            "left": 0.1690131877937061,
+            "matched_left": 2027,
+            "matched_right": 647,
+            "n": 2,
+            "negative": 2,
+            "positive": 0,
+            "right": 0.25513791818929077,
+            "samples": 5,
+            "samples_in_scope": 5,
+            "ties": 0
+          },
+          "new_remission": {
+            "delta": -0.14637644604986905,
+            "donors_in_scope": 4,
+            "eligible": 11885,
+            "eligible_in_scope": 11885,
+            "left": 0.17317254085272227,
+            "matched_left": 4473,
+            "matched_right": 1229,
+            "n": 4,
+            "negative": 4,
+            "positive": 0,
+            "right": 0.3195489869025913,
+            "samples": 8,
+            "samples_in_scope": 8,
+            "ties": 0
+          }
+        },
+        "ties": 0,
+        "values": [
+          {
+            "delta": -0.09823704011953402,
+            "donor": "X01",
+            "group": "new_remission",
+            "left": 0.17334081263900905,
+            "right": 0.27157785275854307
+          },
+          {
+            "delta": -0.13275691119322253,
+            "donor": "X02",
+            "group": "new_remission",
+            "left": 0.17711237413965508,
+            "right": 0.3098692853328776
+          },
+          {
+            "delta": -0.07542361738797955,
+            "donor": "X03",
+            "group": "new_psoriasis",
+            "left": 0.1957541307253299,
+            "right": 0.27117774811330947
+          },
+          {
+            "delta": -0.10234587060733195,
+            "donor": "X06",
+            "group": "new_ad",
+            "left": 0.10611540602585755,
+            "right": 0.20846127663318947
+          },
+          {
+            "delta": -0.1764501339536977,
+            "donor": "X07",
+            "group": "new_ad",
+            "left": 0.17542212080912434,
+            "right": 0.3518722547628221
+          },
+          {
+            "delta": -0.22271069810980176,
+            "donor": "X08",
+            "group": "new_remission",
+            "left": 0.20098633386556963,
+            "right": 0.4236970319753714
+          },
+          {
+            "delta": -0.13180113477691788,
+            "donor": "X10",
+            "group": "new_remission",
+            "left": 0.1412506427666554,
+            "right": 0.27305177754357324
+          },
+          {
+            "delta": -0.09682584340318974,
+            "donor": "X11",
+            "group": "new_psoriasis",
+            "left": 0.14227224486208234,
+            "right": 0.2390980882652721
+          },
+          {
+            "delta": -0.129694182988381,
+            "donor": "X12",
+            "group": "new_ad",
+            "left": 0.14379036105754858,
+            "right": 0.2734845440459296
+          }
+        ]
+      },
+      "sensitivity": {
+        "alternative": {
+          "delta": -0.14196868352042571,
+          "donors_in_scope": 9,
+          "eligible": 20860,
+          "eligible_in_scope": 20907,
+          "left": 0.15381617276395892,
+          "matched_left": 9123,
+          "matched_right": 3726,
+          "n": 9,
+          "negative": 9,
+          "positive": 0,
+          "right": 0.2957848562843846,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "block125": {
+          "delta": -0.1270919985241013,
+          "donors_in_scope": 9,
+          "eligible": 23387,
+          "eligible_in_scope": 23437,
+          "left": 0.15932874487471715,
+          "matched_left": 4885,
+          "matched_right": 2345,
+          "n": 9,
+          "negative": 9,
+          "positive": 0,
+          "right": 0.2864207433988184,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "block500": {
+          "delta": -0.14064917693572426,
+          "donors_in_scope": 9,
+          "eligible": 23387,
+          "eligible_in_scope": 23437,
+          "left": 0.1602958401128189,
+          "matched_left": 13136,
+          "matched_right": 3489,
+          "n": 9,
+          "negative": 9,
+          "positive": 0,
+          "right": 0.3009450170485432,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "epi40": {
+          "delta": -0.15173870518533325,
+          "donors_in_scope": 9,
+          "eligible": 19893,
+          "eligible_in_scope": 19921,
+          "left": 0.17113789819120317,
+          "matched_left": 8026,
+          "matched_right": 2492,
+          "n": 9,
+          "negative": 9,
+          "positive": 0,
+          "right": 0.32287660337653645,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "exclude5": {
+          "delta": -0.1295679818929253,
+          "donors_in_scope": 9,
+          "eligible": 23270,
+          "eligible_in_scope": 23320,
+          "left": 0.1621341976296537,
+          "matched_left": 9460,
+          "matched_right": 3144,
+          "n": 9,
+          "negative": 9,
+          "positive": 0,
+          "right": 0.29170217952257893,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "shift125": {
+          "delta": -0.13455449585696766,
+          "donors_in_scope": 9,
+          "eligible": 23387,
+          "eligible_in_scope": 23437,
+          "left": 0.16183272347379585,
+          "matched_left": 9773,
+          "matched_right": 3082,
+          "n": 9,
+          "negative": 9,
+          "positive": 0,
+          "right": 0.2963872193307635,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        }
+      }
+    },
+    "radial_t_tmac": {
+      "primary": {
+        "delta": 0.17336239761401623,
+        "donors_in_scope": 9,
+        "eligible": 15241,
+        "eligible_in_scope": 15267,
+        "leave_donor": [
+          0.16171028599712306,
+          0.18258819322845568
+        ],
+        "leave_run": [
+          0.15357224466899866,
+          0.1807016858933185
+        ],
+        "leave_sample": [
+          0.1631394272571575,
+          0.18358536797087494
+        ],
+        "leave_slide": [
+          0.16377242206823223,
+          0.1807016858933185
+        ],
+        "left": 0.7344632499707819,
+        "matched_left": 5518,
+        "matched_right": 1874,
+        "matched_strata": 644,
+        "n": 9,
+        "negative": 0,
+        "overlap_floor": 5.0,
+        "positive": 9,
+        "right": 0.5611008523567658,
+        "runs": 4,
+        "samples": 21,
+        "samples_in_scope": 22,
+        "single": {
+          "delta": 0.19439925477490916,
+          "donors_in_scope": 9,
+          "eligible": 11291,
+          "eligible_in_scope": 11317,
+          "left": 0.7157131623560449,
+          "matched_left": 3869,
+          "matched_right": 1199,
+          "n": 9,
+          "negative": 0,
+          "positive": 9,
+          "right": 0.5213139075811356,
+          "samples": 15,
+          "samples_in_scope": 16,
+          "ties": 0
+        },
+        "slides": 5,
+        "strata": {
+          "new_ad": {
+            "delta": 0.1575038153573589,
+            "donors_in_scope": 3,
+            "eligible": 4530,
+            "eligible_in_scope": 4556,
+            "left": 0.737259719804315,
+            "matched_left": 1739,
+            "matched_right": 730,
+            "n": 3,
+            "negative": 0,
+            "positive": 3,
+            "right": 0.579755904446956,
+            "samples": 8,
+            "samples_in_scope": 9,
+            "ties": 0
+          },
+          "new_psoriasis": {
+            "delta": 0.14767488863645828,
+            "donors_in_scope": 2,
+            "eligible": 2833,
+            "eligible_in_scope": 2833,
+            "left": 0.7421627741099008,
+            "matched_left": 1197,
+            "matched_right": 388,
+            "n": 2,
+            "negative": 0,
+            "positive": 2,
+            "right": 0.5944878854734426,
+            "samples": 5,
+            "samples_in_scope": 5,
+            "ties": 0
+          },
+          "new_remission": {
+            "delta": 0.19810008879528818,
+            "donors_in_scope": 4,
+            "eligible": 7878,
+            "eligible_in_scope": 7878,
+            "left": 0.7285161355260728,
+            "matched_left": 2582,
+            "matched_right": 756,
+            "n": 4,
+            "negative": 0,
+            "positive": 4,
+            "right": 0.5304160467307845,
+            "samples": 8,
+            "samples_in_scope": 8,
+            "ties": 0
+          }
+        },
+        "ties": 0,
+        "values": [
+          {
+            "delta": 0.16965498662868567,
+            "donor": "X01",
+            "group": "new_remission",
+            "left": 0.735521580244247,
+            "right": 0.5658665936155612
+          },
+          {
+            "delta": 0.21164104033764705,
+            "donor": "X02",
+            "group": "new_remission",
+            "left": 0.7020596957440732,
+            "right": 0.49041865540642615
+          },
+          {
+            "delta": 0.1072589684726642,
+            "donor": "X03",
+            "group": "new_psoriasis",
+            "left": 0.6901737216194831,
+            "right": 0.582914753146819
+          },
+          {
+            "delta": 0.13470703517501956,
+            "donor": "X06",
+            "group": "new_ad",
+            "left": 0.8171984260509442,
+            "right": 0.6824913908759246
+          },
+          {
+            "delta": 0.23824837819855668,
+            "donor": "X07",
+            "group": "new_ad",
+            "left": 0.7255731509675983,
+            "right": 0.4873247727690417
+          },
+          {
+            "delta": 0.2665792905491614,
+            "donor": "X08",
+            "group": "new_remission",
+            "left": 0.6987339245006303,
+            "right": 0.4321546339514689
+          },
+          {
+            "delta": 0.14452503766565855,
+            "donor": "X10",
+            "group": "new_remission",
+            "left": 0.7777493416153403,
+            "right": 0.6332243039496817
+          },
+          {
+            "delta": 0.18809080880025236,
+            "donor": "X11",
+            "group": "new_psoriasis",
+            "left": 0.7941518266003186,
+            "right": 0.6060610178000663
+          },
+          {
+            "delta": 0.09955603269850052,
+            "donor": "X12",
+            "group": "new_ad",
+            "left": 0.6690075823944024,
+            "right": 0.5694515496959018
+          }
+        ]
+      },
+      "sensitivity": {
+        "alternative": {
+          "delta": 0.19390649385280587,
+          "donors_in_scope": 9,
+          "eligible": 13694,
+          "eligible_in_scope": 13718,
+          "left": 0.7474309148485658,
+          "matched_left": 5253,
+          "matched_right": 2248,
+          "n": 9,
+          "negative": 0,
+          "positive": 9,
+          "right": 0.55352442099576,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "block125": {
+          "delta": 0.16122708471263247,
+          "donors_in_scope": 9,
+          "eligible": 15037,
+          "eligible_in_scope": 15267,
+          "left": 0.7468897880624172,
+          "matched_left": 2678,
+          "matched_right": 1288,
+          "n": 9,
+          "negative": 1,
+          "positive": 8,
+          "right": 0.5856627033497848,
+          "samples": 20,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "block500": {
+          "delta": 0.19900793932399272,
+          "donors_in_scope": 9,
+          "eligible": 15241,
+          "eligible_in_scope": 15267,
+          "left": 0.7419872131874207,
+          "matched_left": 7983,
+          "matched_right": 2135,
+          "n": 9,
+          "negative": 0,
+          "positive": 9,
+          "right": 0.5429792738634278,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "epi40": {
+          "delta": 0.20171187210091424,
+          "donors_in_scope": 9,
+          "eligible": 13285,
+          "eligible_in_scope": 13299,
+          "left": 0.7363149154940156,
+          "matched_left": 4762,
+          "matched_right": 1553,
+          "n": 9,
+          "negative": 0,
+          "positive": 9,
+          "right": 0.5346030433931014,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "exclude5": {
+          "delta": 0.17289373068519484,
+          "donors_in_scope": 9,
+          "eligible": 15160,
+          "eligible_in_scope": 15186,
+          "left": 0.7337187651055589,
+          "matched_left": 5485,
+          "matched_right": 1874,
+          "n": 9,
+          "negative": 0,
+          "positive": 9,
+          "right": 0.5608250344203641,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "shift125": {
+          "delta": 0.17432560650879672,
+          "donors_in_scope": 9,
+          "eligible": 15241,
+          "eligible_in_scope": 15267,
+          "left": 0.7538895725570499,
+          "matched_left": 5668,
+          "matched_right": 1861,
+          "n": 9,
+          "negative": 0,
+          "positive": 9,
+          "right": 0.5795639660482531,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        }
+      }
+    },
+    "same_band": {
+      "primary": {
+        "delta": 0.0030653913548744447,
+        "donors_in_scope": 9,
+        "eligible": 20214,
+        "eligible_in_scope": 20294,
+        "leave_donor": [
+          -0.0006169160787584437,
+          0.011296225040210339
+        ],
+        "leave_run": [
+          -0.007600910461077573,
+          0.013246493111164761
+        ],
+        "leave_sample": [
+          -0.0046683473382156775,
+          0.010799130047964567
+        ],
+        "leave_slide": [
+          0.0012554589732492818,
+          0.013246493111164761
+        ],
+        "left": 0.5261378130618908,
+        "matched_left": 1094,
+        "matched_right": 1281,
+        "matched_strata": 937,
+        "n": 9,
+        "negative": 3,
+        "overlap_floor": 1,
+        "positive": 6,
+        "right": 0.5230724217070164,
+        "runs": 4,
+        "samples": 21,
+        "samples_in_scope": 22,
+        "single": {
+          "delta": 0.014682799401850959,
+          "donors_in_scope": 9,
+          "eligible": 15353,
+          "eligible_in_scope": 15433,
+          "left": 0.5333825394872913,
+          "matched_left": 806,
+          "matched_right": 938,
+          "n": 9,
+          "negative": 4,
+          "positive": 5,
+          "right": 0.5186997400854403,
+          "samples": 15,
+          "samples_in_scope": 16,
+          "ties": 0
+        },
+        "slides": 5,
+        "strata": {
+          "new_ad": {
+            "delta": 0.009044125759631825,
+            "donors_in_scope": 3,
+            "eligible": 6346,
+            "eligible_in_scope": 6426,
+            "left": 0.48430905189222256,
+            "matched_left": 299,
+            "matched_right": 352,
+            "n": 3,
+            "negative": 0,
+            "positive": 3,
+            "right": 0.47526492613259075,
+            "samples": 8,
+            "samples_in_scope": 9,
+            "ties": 0
+          },
+          "new_psoriasis": {
+            "delta": -0.03256846479214167,
+            "donors_in_scope": 2,
+            "eligible": 4310,
+            "eligible_in_scope": 4310,
+            "left": 0.5301756462458682,
+            "matched_left": 277,
+            "matched_right": 319,
+            "n": 2,
+            "negative": 2,
+            "positive": 0,
+            "right": 0.5627441110380098,
+            "samples": 5,
+            "samples_in_scope": 5,
+            "ties": 0
+          },
+          "new_remission": {
+            "delta": 0.016398268624814465,
+            "donors_in_scope": 4,
+            "eligible": 9558,
+            "eligible_in_scope": 9558,
+            "left": 0.5554904673471533,
+            "matched_left": 518,
+            "matched_right": 610,
+            "n": 4,
+            "negative": 1,
+            "positive": 3,
+            "right": 0.5390921987223388,
+            "samples": 8,
+            "samples_in_scope": 8,
+            "ties": 0
+          }
+        },
+        "ties": 0,
+        "total_weight": 551.0357142857142,
+        "values": [
+          {
+            "delta": 0.010540765204944319,
+            "donor": "X01",
+            "group": "new_remission",
+            "left": 0.49422056488287824,
+            "right": 0.4836797996779339
+          },
+          {
+            "delta": 0.03252385082393755,
+            "donor": "X02",
+            "group": "new_remission",
+            "left": 0.6339891995128599,
+            "right": 0.6014653486889223
+          },
+          {
+            "delta": -0.0023556514564706346,
+            "donor": "X03",
+            "group": "new_psoriasis",
+            "left": 0.48381149565490983,
+            "right": 0.4861671471113804
+          },
+          {
+            "delta": 0.008332067897770449,
+            "donor": "X06",
+            "group": "new_ad",
+            "left": 0.5553826912937719,
+            "right": 0.5470506233960015
+          },
+          {
+            "delta": 0.005271427498454125,
+            "donor": "X07",
+            "group": "new_ad",
+            "left": 0.4975050544065416,
+            "right": 0.49223362690808753
+          },
+          {
+            "delta": -0.0029120559114734768,
+            "donor": "X08",
+            "group": "new_remission",
+            "left": 0.450650148135018,
+            "right": 0.4535622040464915
+          },
+          {
+            "delta": 0.025440514381849466,
+            "donor": "X10",
+            "group": "new_remission",
+            "left": 0.6431019568578571,
+            "right": 0.6176614424760076
+          },
+          {
+            "delta": -0.0627812781278127,
+            "donor": "X11",
+            "group": "new_psoriasis",
+            "left": 0.5765397968368267,
+            "right": 0.6393210749646393
+          },
+          {
+            "delta": 0.013528881882670901,
+            "donor": "X12",
+            "group": "new_ad",
+            "left": 0.40003940997635407,
+            "right": 0.38651052809368314
+          }
+        ],
+        "varying_strata": 88,
+        "varying_weight": 59.028571428571425
+      },
+      "sensitivity": {
+        "any": {
+          "delta": 0.04454044529200751,
+          "donors_in_scope": 9,
+          "eligible": 20214,
+          "eligible_in_scope": 20294,
+          "left": 0.7176358445898319,
+          "matched_left": 1094,
+          "matched_right": 1281,
+          "n": 9,
+          "negative": 1,
+          "positive": 8,
+          "right": 0.6730953992978245,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "bin10": {
+          "delta": 0.00991326684113741,
+          "donors_in_scope": 9,
+          "eligible": 20214,
+          "eligible_in_scope": 20294,
+          "left": 0.5104998343356861,
+          "matched_left": 842,
+          "matched_right": 942,
+          "n": 9,
+          "negative": 2,
+          "positive": 7,
+          "right": 0.5005865674945487,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "overlap5": {
+          "delta": 0.0030653913548744447,
+          "donors_in_scope": 9,
+          "eligible": 20214,
+          "eligible_in_scope": 20294,
+          "left": 0.5261378130618908,
+          "matched_left": 1094,
+          "matched_right": 1281,
+          "n": 9,
+          "negative": 3,
+          "positive": 6,
+          "right": 0.5230724217070164,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "r20": {
+          "delta": -0.00349847031845377,
+          "donors_in_scope": 9,
+          "eligible": 20214,
+          "eligible_in_scope": 20294,
+          "left": 0.4200897229313892,
+          "matched_left": 1094,
+          "matched_right": 1281,
+          "n": 9,
+          "negative": 6,
+          "positive": 3,
+          "right": 0.4235881932498429,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "r40": {
+          "delta": 0.008555897929633313,
+          "donors_in_scope": 9,
+          "eligible": 20214,
+          "eligible_in_scope": 20294,
+          "left": 0.5739943413307835,
+          "matched_left": 1094,
+          "matched_right": 1281,
+          "n": 9,
+          "negative": 1,
+          "positive": 7,
+          "right": 0.5654384434011502,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 1
+        },
+        "same_only_restricted": {
+          "delta": 0.004058225892533474,
+          "donors_in_scope": 9,
+          "eligible": 2375,
+          "eligible_in_scope": 2375,
+          "left": 0.5277539718746795,
+          "matched_left": 1094,
+          "matched_right": 1281,
+          "n": 9,
+          "negative": 3,
+          "positive": 6,
+          "right": 0.5236957459821461,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        }
+      }
+    },
+    "same_only": {
+      "primary": {
+        "delta": 0.03862924979068738,
+        "donors_in_scope": 9,
+        "eligible": 20294,
+        "eligible_in_scope": 20294,
+        "leave_donor": [
+          0.03476700150242757,
+          0.04136264460804575
+        ],
+        "leave_run": [
+          0.03776282667243891,
+          0.039252901794285734
+        ],
+        "leave_sample": [
+          0.03392007313515039,
+          0.04281675965553374
+        ],
+        "leave_slide": [
+          0.037659058366477365,
+          0.04097623771230204
+        ],
+        "left": 0.48408984402980665,
+        "matched_left": 2063,
+        "matched_right": 3068,
+        "matched_strata": 1516,
+        "n": 9,
+        "negative": 0,
+        "overlap_floor": 1,
+        "positive": 9,
+        "right": 0.4454605942391192,
+        "runs": 4,
+        "samples": 22,
+        "samples_in_scope": 22,
+        "single": {
+          "delta": 0.050589420454145065,
+          "donors_in_scope": 9,
+          "eligible": 15433,
+          "eligible_in_scope": 15433,
+          "left": 0.48736700734232374,
+          "matched_left": 1540,
+          "matched_right": 2318,
+          "n": 9,
+          "negative": 0,
+          "positive": 9,
+          "right": 0.4367775868881787,
+          "samples": 16,
+          "samples_in_scope": 16,
+          "ties": 0
+        },
+        "slides": 5,
+        "strata": {
+          "new_ad": {
+            "delta": 0.03948452343095383,
+            "donors_in_scope": 3,
+            "eligible": 6426,
+            "eligible_in_scope": 6426,
+            "left": 0.40233086054535594,
+            "matched_left": 592,
+            "matched_right": 849,
+            "n": 3,
+            "negative": 0,
+            "positive": 3,
+            "right": 0.3628463371144021,
+            "samples": 9,
+            "samples_in_scope": 9,
+            "ties": 0
+          },
+          "new_psoriasis": {
+            "delta": 0.03667952176338819,
+            "donors_in_scope": 2,
+            "eligible": 4310,
+            "eligible_in_scope": 4310,
+            "left": 0.511853712192666,
+            "matched_left": 495,
+            "matched_right": 761,
+            "n": 2,
+            "negative": 0,
+            "positive": 2,
+            "right": 0.4751741904292778,
+            "samples": 5,
+            "samples_in_scope": 5,
+            "ties": 0
+          },
+          "new_remission": {
+            "delta": 0.038962658574137145,
+            "donors_in_scope": 4,
+            "eligible": 9558,
+            "eligible_in_scope": 9558,
+            "left": 0.5315271475617149,
+            "matched_left": 976,
+            "matched_right": 1458,
+            "n": 4,
+            "negative": 0,
+            "positive": 4,
+            "right": 0.4925644889875778,
+            "samples": 8,
+            "samples_in_scope": 8,
+            "ties": 0
+          }
+        },
+        "ties": 0,
+        "total_weight": 1092.6868326118326,
+        "values": [
+          {
+            "delta": 0.04259363330694771,
+            "donor": "X01",
+            "group": "new_remission",
+            "left": 0.5273929341288484,
+            "right": 0.4847993008219007
+          },
+          {
+            "delta": 0.06952723609676587,
+            "donor": "X02",
+            "group": "new_remission",
+            "left": 0.6111474458105661,
+            "right": 0.5416202097138003
+          },
+          {
+            "delta": 0.03832899833487069,
+            "donor": "X03",
+            "group": "new_psoriasis",
+            "left": 0.4711102343367077,
+            "right": 0.43278123600183704
+          },
+          {
+            "delta": 0.045560634736675154,
+            "donor": "X06",
+            "group": "new_ad",
+            "left": 0.5494779374863579,
+            "right": 0.5039173027496827
+          },
+          {
+            "delta": 0.054255415221619974,
+            "donor": "X07",
+            "group": "new_ad",
+            "left": 0.4488706902309047,
+            "right": 0.39461527500928467
+          },
+          {
+            "delta": 0.026967673641014572,
+            "donor": "X08",
+            "group": "new_remission",
+            "left": 0.41362419725088967,
+            "right": 0.3866565236098751
+          },
+          {
+            "delta": 0.016762091251820432,
+            "donor": "X10",
+            "group": "new_remission",
+            "left": 0.5739440130565556,
+            "right": 0.5571819218047351
+          },
+          {
+            "delta": 0.035030045191905695,
+            "donor": "X11",
+            "group": "new_psoriasis",
+            "left": 0.5525971900486242,
+            "right": 0.5175671448567185
+          },
+          {
+            "delta": 0.018637520334566355,
+            "donor": "X12",
+            "group": "new_ad",
+            "left": 0.20864395391880527,
+            "right": 0.19000643358423894
+          }
+        ],
+        "varying_strata": 241,
+        "varying_weight": 209.5716810966811
+      },
+      "sensitivity": {
+        "any": {
+          "delta": 0.08486147159901311,
+          "donors_in_scope": 9,
+          "eligible": 20294,
+          "eligible_in_scope": 20294,
+          "left": 0.6707686126733508,
+          "matched_left": 2063,
+          "matched_right": 3068,
+          "n": 9,
+          "negative": 0,
+          "positive": 9,
+          "right": 0.5859071410743377,
+          "samples": 22,
+          "samples_in_scope": 22,
+          "ties": 0
+        },
+        "overlap5": {
+          "delta": 0.03966466758705218,
+          "donors_in_scope": 9,
+          "eligible": 20214,
+          "eligible_in_scope": 20294,
+          "left": 0.4956811748030735,
+          "matched_left": 2060,
+          "matched_right": 3064,
+          "n": 9,
+          "negative": 0,
+          "positive": 9,
+          "right": 0.4560165072160214,
+          "samples": 21,
+          "samples_in_scope": 22,
+          "ties": 0
+        }
+      }
+    }
+  },
+  "digest": "41ede454d4b57fd633a00159c2c97c6da41b8f39ffb7552abfd6a39112ef4322",
+  "mac_labels": {
+    "Mac1": 18,
+    "Mac2": 7060,
+    "Mac2_CCL14hi": 6,
+    "Mac_CX3CR1+": 2,
+    "Mac_TREM2+LPL+": 25
+  },
+  "new_inference": false,
+  "parent_plan_sha256": "6b2a36f43459b0c0c37b2d13f299880c6cd565eabd5d6cd845032801dce4c733",
+  "plan": {
+    "band_um": 15,
+    "distance_um": 45,
+    "local_band": "Same 250 \u00b5m block, island, epithelial stratum and fibroblast distance bin",
+    "local_minimum_overlap": 5,
+    "macrophage": "Atlas annotation starts with Mac",
+    "neighbor_um": 30,
+    "radial": "Identical to the original centroid check, including matched overlap mass >= 5",
+    "response": "T cell and fibroblast each within 45 \u00b5m of the same nearest VE centroid",
+    "same_anchor_minimum_overlap": 1,
+    "same_band": "Same nearest blood VE centroid and fibroblast distance bin",
+    "same_only": "Same nearest blood VE centroid without distance matching",
+    "scan_sensitivity": "No paired protein scan. Delete a Xenium run, slide, donor or sample at a time.",
+    "stromal": "F3: FRC-like minus other fibroblasts, fraction with one or more nearby T cells",
+    "support_check": "Added after seeing attenuation. Repeat same VE only on the fibroblasts with joint support."
+  },
+  "post_hoc": true,
+  "scope": "post hoc descriptive checks in the nine additional atlas donors",
+  "sources": {
+    "discovery/atlas_extra.py": "d70b3bae47c2da8d26152155f28266d7fff68289e5a0481d7d9b7eeb7a15fad7",
+    "results/discovery/atlas.json": "b5c707ca9cf2f518f05e3db88ef1a91e536414eb94f0c9993d273a373e999669",
+    "results/discovery/atlas_verify.json": "d5acf8fd274c5281122d2e55d383f045ca01ee5745ebea16feb365fcfb0ed933"
+  },
+  "status": "verified"
+}

@@ -1,0 +1,24 @@
+{
+ "outlines": 200,
+ "supported": 101,
+ "share": 0.505,
+ "by_quarter": {
+  "0": 0.08,
+  "1": 0.36,
+  "2": 0.68,
+  "3": 0.9
+ },
+ "by_sample": {
+  "NS1": 0.45,
+  "NS2": 0.571,
+  "NS3": 0.545,
+  "NS4": 0.522,
+  "SCLE1": 0.625,
+  "SCLE2": 0.348,
+  "SCLE3": 0.478,
+  "irAE-SCLE1": 0.429,
+  "irAE-SCLE2": 0.565
+ },
+ "passed": false,
+ "judged_by": "Claude, blinded to sample and results"
+}

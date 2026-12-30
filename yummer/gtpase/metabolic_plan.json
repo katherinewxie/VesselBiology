@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "status": "Exploratory transfer test defined after examining six YUMMER libraries (GSE208205) and two local sections. Chosen before inspecting target associations in GSE279468. Design, barcodes, feature names and Matrix Market header with five unlabelled entries were available. No public preregistration. This is a cross-model test of an expression association, with no local drug information.",
+  "question": "Is the within-cell association of Rhoj with glycolysis and hypoxia RNA lower than that of Cdc42 in neural crest-derived cells from an independent set of primary murine Braf melanomas?",
+  "source": "GSE279468, neural crest-derived subset in the deposited transplanted matrix. Match S identifiers to GEO and SRA by the original submitted FASTQ names, case-insensitive. Keep the supplied processed expression on its own scale. Do not recover raw UMIs. Nine original primary tumor libraries and six transplants are represented. The transplants are related and used descriptively only. No tumor response labels. Only the original primaries, with at least 200 cells per sample and nonconstant outcomes, are eligible for inference. Include incomplete and excluded libraries in the tables. Require at least six evaluable primary libraries. Equal weight per library. No assumption that all neural crest-derived cells are malignant.",
+  "genes": {
+    "glycolysis": [
+      "Slc2a1",
+      "Hk2",
+      "Pdk1",
+      "Bnip3",
+      "Ero1l",
+      "Adm",
+      "Bhlhe40"
+    ],
+    "synthesis": [
+      "Pclaf",
+      "Hells",
+      "Uhrf1",
+      "Gmnn",
+      "Dhfr",
+      "Dnmt1",
+      "Rad51",
+      "Fen1",
+      "Cdc6",
+      "Brca1"
+    ],
+    "targets": [
+      "Cdc42",
+      "Rhoj",
+      "Rhoq"
+    ],
+    "lineage": [
+      "Dct",
+      "Pmel",
+      "Tyr",
+      "Mlana",
+      "Mitf",
+      "Sox10",
+      "S100b"
+    ],
+    "competing": [
+      "Cdh5",
+      "Kdr",
+      "Pecam1",
+      "Esam",
+      "Emcn",
+      "Ptprc",
+      "Lyz2",
+      "Itgam",
+      "Col3a1",
+      "Col1a1",
+      "Pdgfra",
+      "Pdgfrb"
+    ]
+  },
+  "labels": "Ldha is absent, so remove it from the original eight-gene panel for all transfer summaries. Use the ten-gene DNA synthesis program as a separate cell-cycle marker. Use all three GTPases where measured. Rhoq remains missing in Xenium.",
+  "statistic": "Within each library rank each normalized expression value across cells using midranks for ties including zeros. In count data use the within-cell share of RNA before ranking. Average the seven gene ranks for the metabolic score and the ten ranks for DNA synthesis. Center each score and each GTPase rank within 20 equal-frequency bins of the number of other detected features, excluding both panels and measured GTPases. Assign tied complexity to one bin by its middle rank. Use Pearson correlations of these centered ranks. Report each library separately. The single primary contrast is metabolic r(Rhoj) minus metabolic r(Cdc42).",
+  "inference": "Two-sided exact sign-flip test of the equal-library mean gap against zero under independent symmetric library effects. Enumerate every sign assignment, include ties. Require a negative mean, two-sided p < 0.05, negative mean on leaving out any one eligible library and on omitting any one metabolic gene. Report an exact two-sided sign test separately, including discordance. Secondary individual correlations with each of the two panels use six two-sided sign-flip tests and BH over six. Do not treat cells, transplants, internal resplits, local fields, or the discovery samples as additional primary units.",
+  "checks": "Show results with no complexity controls, binary expression, residualizing the metabolic correlation for synthesis, and using cells positive for any lineage marker and fewer than two competing markers. Repeat with each metabolic gene omitted. Apply eligibility separately to the restricted samples. Sensitivities are descriptive. Recompute the primary statistic in the six YUMMER tumor-like populations and the two local spatial tumor-like groups for scale comparison, with no new inferential claim in discovery data. Include the originally observed correlation and its depth sensitivity. Report failures and controls that weaken the contrast."
+}

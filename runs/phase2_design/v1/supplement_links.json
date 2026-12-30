@@ -1,0 +1,16 @@
+{
+  "biology_sha256": "65facd9f5c10f229d054d683db0e3df79cf0de83e78e025ba47538fc5954aab1",
+  "denied_paths": 8,
+  "html_editions": {
+    "reports/biology/index.html": "65facd9f5c10f229d054d683db0e3df79cf0de83e78e025ba47538fc5954aab1",
+    "reports/index.html": "7dfb426d46bf10539c089c00643d100bb4cb2d12028a7ac70a705ffc9c4114d5",
+    "reports/supplements/a_variants.html": "23f30e617a83654185202d537202b872c4bb623671ca04c70c35de65c2f56784",
+    "reports/supplements/index.html": "a6d5bc25ba8fbc05f4939948bb1487982f83a09d5f1845b029b0cea8414c4c02",
+    "reports/supplements/method_m.html": "c54bf535892c99a75376510606ec4d0d803b62299f9fc09ec7489bec3d301baf",
+    "reports/supplements/method_m_fields.html": "cd03883d30655a53deadfc3febf6974508e29de749f94afa61a3c11c78f9f298"
+  },
+  "linked_files_checked": 513,
+  "loopback": "127.0.0.1",
+  "served_sha256": "7dfb426d46bf10539c089c00643d100bb4cb2d12028a7ac70a705ffc9c4114d5",
+  "status": "verified"
+}

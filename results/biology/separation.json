@@ -1,0 +1,1772 @@
+{
+  "all": {
+    "anchor_fraction": 0.6696592104095338,
+    "anchors": 248988,
+    "atlas": 248993,
+    "atlas_fraction": 0.9999799191141919,
+    "connectivity": {
+      "150": {
+        "components": 539,
+        "mixed_components": 2,
+        "raw_in_mixed": 79119,
+        "raw_without_anchor_component": 13852
+      },
+      "20": {
+        "components": 34062,
+        "mixed_components": 0,
+        "raw_in_mixed": 0,
+        "raw_without_anchor_component": 73991
+      },
+      "40": {
+        "components": 11898,
+        "mixed_components": 1,
+        "raw_in_mixed": 22403,
+        "raw_without_anchor_component": 60416
+      },
+      "80": {
+        "components": 1411,
+        "mixed_components": 1,
+        "raw_in_mixed": 53990,
+        "raw_without_anchor_component": 27909
+      }
+    },
+    "groups": 18,
+    "guards": {
+      "150": {
+        "far": 49536,
+        "held_union": 50899,
+        "remaining": 320914
+      },
+      "20": {
+        "far": 83151,
+        "held_union": 83154,
+        "remaining": 288659
+      },
+      "40": {
+        "far": 69239,
+        "held_union": 69242,
+        "remaining": 302571
+      },
+      "80": {
+        "far": 56679,
+        "held_union": 56775,
+        "remaining": 315038
+      }
+    },
+    "incidental": 3,
+    "raw": 371813,
+    "regions": 15,
+    "unanchored": 122825,
+    "unmatched": 122822
+  },
+  "biological_estimates": null,
+  "columns": {
+    "atlas": [
+      "cell_id",
+      "x_um",
+      "y_um",
+      "sample"
+    ],
+    "centroids": [
+      "cell_id",
+      "x_centroid",
+      "y_centroid"
+    ]
+  },
+  "deployment_allowed": false,
+  "digest": "54eed54e4e64dce03c7d1d4c3003cf9304fa660ec85621c24e5582a9c8bdfc55",
+  "guard_um": [
+    20,
+    40,
+    80,
+    150
+  ],
+  "interpretation": [
+    "All distances use released centroid coordinates in micrometres. Atlas group identity is a spatial anchor, with no independent tissue truth.",
+    "At radius g, far means nearest accepted anchor farther than g. Uncertified means half the absolute difference between group distances is at most g. Single regions have no competing group to test.",
+    "Held union combines far, uncertified and incidental links. Remaining is descriptive geometric coverage only. Every unanchored cell still lacks verified identity.",
+    "Connectivity joins raw centroids at most g apart. A mixed component contains both supported groups, even through unmatched intermediates.",
+    "No clinical or tissue qualification follows. Blinded spatial holdout tests anchor consistency only. Existing coverage ceilings and exclusions remain unchanged."
+  ],
+  "max_global_match_error_um": 3.2155493553843715e-13,
+  "metadata_sources": {
+    "manifests/atlas_crosswalk.tsv": "2d57d5a4705c9e8d07cd85130c3bac589b3a246905033289a8f866fcbe2c2877",
+    "manifests/atlas_samples.tsv": "5af8f89b0894e41f36519f3aae505d9583a13f1c4d531259ba18fd01d92d8edc",
+    "manifests/files.parquet": "b15608034ff9ad2a0907fb52a13fc56f5101beea47b7c3b20866c079fe68b2ab",
+    "manifests/global_crosswalk.tsv": "f626c3d9d0e75c6694d14b9c4b309cd8cdba68a3633d953c7dc987a4513ba96f",
+    "manifests/section_map.tsv": "440932cfe24c5914bdaaf96521a644edea9138f883c18274aeaa6100f668d4f1",
+    "results/stage1_release.json": "a1721d5d701c35298a48a2ea63d5ca9c6d1ac9c2dd648213adacfa0a5c4b3398",
+    "runs/07.json": "af6563b157cdce502022bb9e798b4e16d8645119eee4b6bf446b4b79916282da"
+  },
+  "new_data_acquired": false,
+  "private_files": 16,
+  "private_sha256": "ae65f2471af3c5e344b43a934610a01d8f89a844d57c4e9a1cf30c87dd38dfb8",
+  "qualified_tissues": 0,
+  "regions": [
+    {
+      "anchor_fraction": 0.400547195622435,
+      "anchors": 21960,
+      "atlas": 21961,
+      "connectivity": {
+        "150": {
+          "components": 77,
+          "mixed_components": 1,
+          "raw_in_mixed": 54647,
+          "raw_without_anchor_component": 165
+        },
+        "20": {
+          "components": 7067,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 26102
+        },
+        "40": {
+          "components": 2664,
+          "mixed_components": 1,
+          "raw_in_mixed": 22403,
+          "raw_without_anchor_component": 23622
+        },
+        "80": {
+          "components": 250,
+          "mixed_components": 1,
+          "raw_in_mixed": 53990,
+          "raw_without_anchor_component": 462
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 15090,
+          "atlas": 15091
+        },
+        "B": {
+          "anchors": 6870,
+          "atlas": 6870
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 20634,
+          "held_union": 21365,
+          "opposite_within": 0,
+          "remaining": 33460,
+          "uncertified": 748,
+          "uncertified_anchors": 273,
+          "uncertified_unanchored": 475
+        },
+        "20": {
+          "far": 27672,
+          "held_union": 27672,
+          "opposite_within": 0,
+          "remaining": 27153,
+          "uncertified": 42,
+          "uncertified_anchors": 0,
+          "uncertified_unanchored": 42
+        },
+        "40": {
+          "far": 25575,
+          "held_union": 25575,
+          "opposite_within": 0,
+          "remaining": 29250,
+          "uncertified": 77,
+          "uncertified_anchors": 0,
+          "uncertified_unanchored": 77
+        },
+        "80": {
+          "far": 22801,
+          "held_union": 22885,
+          "opposite_within": 0,
+          "remaining": 31940,
+          "uncertified": 172,
+          "uncertified_anchors": 0,
+          "uncertified_unanchored": 172
+        }
+      },
+      "id": "M01",
+      "incidental": 0,
+      "raw": 54825,
+      "two_groups": {
+        "blocked": {
+          "A": {
+            "correct": 15090,
+            "ties": 0,
+            "unscored": 0,
+            "wrong": 0
+          },
+          "B": {
+            "correct": 6870,
+            "ties": 0,
+            "unscored": 0,
+            "wrong": 0
+          },
+          "total": {
+            "correct": 21960,
+            "ties": 0,
+            "unscored": 0,
+            "wrong": 0
+          }
+        },
+        "linear": {
+          "disjoint": true,
+          "guards": {
+            "150": {
+              "anchor_inside": 234,
+              "inside": 620
+            },
+            "20": {
+              "anchor_inside": 0,
+              "inside": 42
+            },
+            "40": {
+              "anchor_inside": 0,
+              "inside": 73
+            },
+            "80": {
+              "anchor_inside": 35,
+              "inside": 177
+            }
+          },
+          "hull_gap_um": 108.07118627737823
+        },
+        "margin_lower_bound_um": {
+          "max": 2633.7191893471177,
+          "median": 1709.116810097111,
+          "min": 0.765565241009682,
+          "p01": 130.10545040518812,
+          "p05": 354.55857843400685,
+          "p95": 2565.93605225606
+        },
+        "nearest_other_um": {
+          "max": 5267.438378694235,
+          "median": 2415.680308802297,
+          "min": 167.3221602717016,
+          "p01": 280.42034259664484,
+          "p05": 596.241713749524,
+          "p95": 4074.1283362778045
+        },
+        "ties": 0
+      },
+      "unanchored": 32865,
+      "unanchored_nearest_um": {
+        "max": 3828.5094334716678,
+        "median": 687.9734004979198,
+        "min": 1.8343143227271903,
+        "p01": 4.95809759382137,
+        "p05": 7.48334221897056,
+        "p95": 3155.3157345152163
+      },
+      "unmatched": 32865
+    },
+    {
+      "anchor_fraction": 0.8025079375260575,
+      "anchors": 25023,
+      "atlas": 25023,
+      "connectivity": {
+        "150": {
+          "components": 57,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 120
+        },
+        "20": {
+          "components": 2601,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 3130
+        },
+        "40": {
+          "components": 807,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 1499
+        },
+        "80": {
+          "components": 127,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 226
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 12069,
+          "atlas": 12069
+        },
+        "B": {
+          "anchors": 12954,
+          "atlas": 12954
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 490,
+          "held_union": 490,
+          "opposite_within": 0,
+          "remaining": 30691,
+          "uncertified": 0,
+          "uncertified_anchors": 0,
+          "uncertified_unanchored": 0
+        },
+        "20": {
+          "far": 3809,
+          "held_union": 3809,
+          "opposite_within": 0,
+          "remaining": 27372,
+          "uncertified": 0,
+          "uncertified_anchors": 0,
+          "uncertified_unanchored": 0
+        },
+        "40": {
+          "far": 2645,
+          "held_union": 2645,
+          "opposite_within": 0,
+          "remaining": 28536,
+          "uncertified": 0,
+          "uncertified_anchors": 0,
+          "uncertified_unanchored": 0
+        },
+        "80": {
+          "far": 1273,
+          "held_union": 1273,
+          "opposite_within": 0,
+          "remaining": 29908,
+          "uncertified": 0,
+          "uncertified_anchors": 0,
+          "uncertified_unanchored": 0
+        }
+      },
+      "id": "M02",
+      "incidental": 0,
+      "raw": 31181,
+      "two_groups": {
+        "blocked": {
+          "A": {
+            "correct": 12069,
+            "ties": 0,
+            "unscored": 0,
+            "wrong": 0
+          },
+          "B": {
+            "correct": 12954,
+            "ties": 0,
+            "unscored": 0,
+            "wrong": 0
+          },
+          "total": {
+            "correct": 25023,
+            "ties": 0,
+            "unscored": 0,
+            "wrong": 0
+          }
+        },
+        "linear": {
+          "disjoint": true,
+          "guards": {
+            "150": {
+              "anchor_inside": 0,
+              "inside": 0
+            },
+            "20": {
+              "anchor_inside": 0,
+              "inside": 0
+            },
+            "40": {
+              "anchor_inside": 0,
+              "inside": 0
+            },
+            "80": {
+              "anchor_inside": 0,
+              "inside": 0
+            }
+          },
+          "hull_gap_um": 3942.9374407849227
+        },
+        "margin_lower_bound_um": {
+          "max": 3713.8766034334294,
+          "median": 2868.8547755992436,
+          "min": 1511.5227743448334,
+          "p01": 2012.804614778355,
+          "p05": 2097.2313303161686,
+          "p95": 3634.52890281263
+        },
+        "nearest_other_um": {
+          "max": 7427.753206866859,
+          "median": 5735.265352643313,
+          "min": 3942.9374407849227,
+          "p01": 4048.978057073249,
+          "p05": 4184.531923322912,
+          "p95": 7279.7945271283
+        },
+        "ties": 0
+      },
+      "unanchored": 6158,
+      "unanchored_nearest_um": {
+        "max": 740.5188005827928,
+        "median": 30.967604022797794,
+        "min": 2.399778407516387,
+        "p01": 4.1238473407385206,
+        "p05": 5.793204462052373,
+        "p95": 208.72880214210446
+      },
+      "unmatched": 6158
+    },
+    {
+      "anchor_fraction": 0.671801140994295,
+      "anchors": 16486,
+      "atlas": 16486,
+      "connectivity": {
+        "150": {
+          "components": 32,
+          "mixed_components": 1,
+          "raw_in_mixed": 24472,
+          "raw_without_anchor_component": 46
+        },
+        "20": {
+          "components": 3956,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 4204
+        },
+        "40": {
+          "components": 1690,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 2584
+        },
+        "80": {
+          "components": 145,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 291
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 7907,
+          "atlas": 7907
+        },
+        "B": {
+          "anchors": 8579,
+          "atlas": 8579
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 714,
+          "held_union": 1343,
+          "opposite_within": 0,
+          "remaining": 23197,
+          "uncertified": 674,
+          "uncertified_anchors": 494,
+          "uncertified_unanchored": 180
+        },
+        "20": {
+          "far": 4730,
+          "held_union": 4730,
+          "opposite_within": 0,
+          "remaining": 19810,
+          "uncertified": 24,
+          "uncertified_anchors": 0,
+          "uncertified_unanchored": 24
+        },
+        "40": {
+          "far": 3426,
+          "held_union": 3426,
+          "opposite_within": 0,
+          "remaining": 21114,
+          "uncertified": 35,
+          "uncertified_anchors": 0,
+          "uncertified_unanchored": 35
+        },
+        "80": {
+          "far": 1875,
+          "held_union": 1884,
+          "opposite_within": 0,
+          "remaining": 22656,
+          "uncertified": 58,
+          "uncertified_anchors": 0,
+          "uncertified_unanchored": 58
+        }
+      },
+      "id": "M03",
+      "incidental": 0,
+      "raw": 24540,
+      "two_groups": {
+        "blocked": {
+          "A": {
+            "correct": 7907,
+            "ties": 0,
+            "unscored": 0,
+            "wrong": 0
+          },
+          "B": {
+            "correct": 8579,
+            "ties": 0,
+            "unscored": 0,
+            "wrong": 0
+          },
+          "total": {
+            "correct": 16486,
+            "ties": 0,
+            "unscored": 0,
+            "wrong": 0
+          }
+        },
+        "linear": {
+          "disjoint": false,
+          "guards": null,
+          "hull_gap_um": 0.0
+        },
+        "margin_lower_bound_um": {
+          "max": 2792.388587816982,
+          "median": 746.8430027812492,
+          "min": 0.10200280245481963,
+          "p01": 117.25582980198313,
+          "p05": 210.55079502599762,
+          "p95": 2195.4349764781064
+        },
+        "nearest_other_um": {
+          "max": 5584.777175633964,
+          "median": 1265.0315312553207,
+          "min": 171.84030166446684,
+          "p01": 247.0987113938453,
+          "p05": 415.86799389011424,
+          "p95": 4164.69609254639
+        },
+        "ties": 0
+      },
+      "unanchored": 8054,
+      "unanchored_nearest_um": {
+        "max": 928.363938718405,
+        "median": 29.24468638416684,
+        "min": 2.293429170877458,
+        "p01": 4.050620001347022,
+        "p05": 5.417408414562391,
+        "p95": 201.15261701724074
+      },
+      "unmatched": 8054
+    },
+    {
+      "anchor_fraction": 0.5277388164373751,
+      "anchors": 17684,
+      "atlas": 17684,
+      "connectivity": {
+        "150": {
+          "components": 67,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 163
+        },
+        "20": {
+          "components": 2905,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 13633
+        },
+        "40": {
+          "components": 1080,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 13253
+        },
+        "80": {
+          "components": 164,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 12972
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 17684,
+          "atlas": 17684
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 12946,
+          "held_union": 12946,
+          "opposite_within": null,
+          "remaining": 20563,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "20": {
+          "far": 13758,
+          "held_union": 13758,
+          "opposite_within": null,
+          "remaining": 19751,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "40": {
+          "far": 13345,
+          "held_union": 13345,
+          "opposite_within": null,
+          "remaining": 20164,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "80": {
+          "far": 13051,
+          "held_union": 13051,
+          "opposite_within": null,
+          "remaining": 20458,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        }
+      },
+      "id": "S01",
+      "incidental": 0,
+      "raw": 33509,
+      "unanchored": 15825,
+      "unanchored_nearest_um": {
+        "max": 3474.004023539883,
+        "median": 2023.8578496547157,
+        "min": 2.4710460801762295,
+        "p01": 5.160664974491999,
+        "p05": 7.5147340806798715,
+        "p95": 3171.914758457318
+      },
+      "unmatched": 15825
+    },
+    {
+      "anchor_fraction": 0.7592132247840407,
+      "anchors": 24433,
+      "atlas": 24433,
+      "connectivity": {
+        "150": {
+          "components": 42,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 91
+        },
+        "20": {
+          "components": 2378,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 1408
+        },
+        "40": {
+          "components": 846,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 633
+        },
+        "80": {
+          "components": 119,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 178
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 24433,
+          "atlas": 24433
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 166,
+          "held_union": 166,
+          "opposite_within": null,
+          "remaining": 32016,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "20": {
+          "far": 2172,
+          "held_union": 2172,
+          "opposite_within": null,
+          "remaining": 30010,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "40": {
+          "far": 924,
+          "held_union": 924,
+          "opposite_within": null,
+          "remaining": 31258,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "80": {
+          "far": 352,
+          "held_union": 352,
+          "opposite_within": null,
+          "remaining": 31830,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        }
+      },
+      "id": "S02",
+      "incidental": 0,
+      "raw": 32182,
+      "unanchored": 7749,
+      "unanchored_nearest_um": {
+        "max": 938.7517244235688,
+        "median": 11.599130375721309,
+        "min": 2.6268811184115046,
+        "p01": 4.126631471236876,
+        "p05": 5.342178871068801,
+        "p95": 74.81550307243744
+      },
+      "unmatched": 7749
+    },
+    {
+      "anchor_fraction": 0.9020497403662203,
+      "anchors": 16503,
+      "atlas": 16503,
+      "connectivity": {
+        "150": {
+          "components": 24,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 70
+        },
+        "20": {
+          "components": 525,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 388
+        },
+        "40": {
+          "components": 124,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 251
+        },
+        "80": {
+          "components": 39,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 83
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 16503,
+          "atlas": 16503
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 143,
+          "held_union": 143,
+          "opposite_within": null,
+          "remaining": 18152,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "20": {
+          "far": 528,
+          "held_union": 528,
+          "opposite_within": null,
+          "remaining": 17767,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "40": {
+          "far": 332,
+          "held_union": 332,
+          "opposite_within": null,
+          "remaining": 17963,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "80": {
+          "far": 228,
+          "held_union": 228,
+          "opposite_within": null,
+          "remaining": 18067,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        }
+      },
+      "id": "S03",
+      "incidental": 0,
+      "raw": 18295,
+      "unanchored": 1792,
+      "unanchored_nearest_um": {
+        "max": 930.8286707487463,
+        "median": 11.183198049186863,
+        "min": 3.0415193193271417,
+        "p01": 4.0109250638885205,
+        "p05": 5.072734671888512,
+        "p95": 218.62006056023736
+      },
+      "unmatched": 1792
+    },
+    {
+      "anchor_fraction": 0.8261615295363971,
+      "anchors": 16377,
+      "atlas": 16377,
+      "connectivity": {
+        "150": {
+          "components": 41,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 112
+        },
+        "20": {
+          "components": 1366,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 1136
+        },
+        "40": {
+          "components": 476,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 633
+        },
+        "80": {
+          "components": 129,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 210
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 16377,
+          "atlas": 16377
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 225,
+          "held_union": 226,
+          "opposite_within": null,
+          "remaining": 19597,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "20": {
+          "far": 1455,
+          "held_union": 1456,
+          "opposite_within": null,
+          "remaining": 18367,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "40": {
+          "far": 876,
+          "held_union": 877,
+          "opposite_within": null,
+          "remaining": 18946,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "80": {
+          "far": 466,
+          "held_union": 467,
+          "opposite_within": null,
+          "remaining": 19356,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        }
+      },
+      "id": "S04",
+      "incidental": 1,
+      "raw": 19823,
+      "unanchored": 3446,
+      "unanchored_nearest_um": {
+        "max": 719.4804866249453,
+        "median": 15.719146103946319,
+        "min": 1.3422732167078948,
+        "p01": 4.124517840741261,
+        "p05": 5.221529633211756,
+        "p95": 170.83724593870397
+      },
+      "unmatched": 3445
+    },
+    {
+      "anchor_fraction": 0.6367523194664159,
+      "anchors": 14893,
+      "atlas": 14893,
+      "connectivity": {
+        "150": {
+          "components": 21,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 27
+        },
+        "20": {
+          "components": 3402,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 2938
+        },
+        "40": {
+          "components": 1064,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 1308
+        },
+        "80": {
+          "components": 47,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 86
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 14893,
+          "atlas": 14893
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 298,
+          "held_union": 299,
+          "opposite_within": null,
+          "remaining": 23090,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "20": {
+          "far": 4069,
+          "held_union": 4070,
+          "opposite_within": null,
+          "remaining": 19319,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "40": {
+          "far": 2361,
+          "held_union": 2362,
+          "opposite_within": null,
+          "remaining": 21027,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "80": {
+          "far": 874,
+          "held_union": 875,
+          "opposite_within": null,
+          "remaining": 22514,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        }
+      },
+      "id": "S05",
+      "incidental": 1,
+      "raw": 23389,
+      "unanchored": 8496,
+      "unanchored_nearest_um": {
+        "max": 756.1763948709892,
+        "median": 18.487645155651308,
+        "min": 1.813069303486198,
+        "p01": 4.029660528657758,
+        "p05": 5.290981481827086,
+        "p95": 121.34669276131514
+      },
+      "unmatched": 8495
+    },
+    {
+      "anchor_fraction": 0.8281261486436815,
+      "anchors": 11265,
+      "atlas": 11265,
+      "connectivity": {
+        "150": {
+          "components": 42,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 89
+        },
+        "20": {
+          "components": 1615,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 1452
+        },
+        "40": {
+          "components": 562,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 679
+        },
+        "80": {
+          "components": 82,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 127
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 11265,
+          "atlas": 11265
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 126,
+          "held_union": 126,
+          "opposite_within": null,
+          "remaining": 13477,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "20": {
+          "far": 1582,
+          "held_union": 1582,
+          "opposite_within": null,
+          "remaining": 12021,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "40": {
+          "far": 1075,
+          "held_union": 1075,
+          "opposite_within": null,
+          "remaining": 12528,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "80": {
+          "far": 398,
+          "held_union": 398,
+          "opposite_within": null,
+          "remaining": 13205,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        }
+      },
+      "id": "S06",
+      "incidental": 0,
+      "raw": 13603,
+      "unanchored": 2338,
+      "unanchored_nearest_um": {
+        "max": 801.4086067285542,
+        "median": 35.7809441065325,
+        "min": 2.0098385079368946,
+        "p01": 4.101068177813327,
+        "p05": 5.869625742970273,
+        "p95": 163.89046985398974
+      },
+      "unmatched": 2338
+    },
+    {
+      "anchor_fraction": 0.6986638767191962,
+      "anchors": 32054,
+      "atlas": 32058,
+      "connectivity": {
+        "150": {
+          "components": 34,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 12772
+        },
+        "20": {
+          "components": 1471,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 13114
+        },
+        "40": {
+          "components": 415,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 12947
+        },
+        "80": {
+          "components": 69,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 12791
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 32054,
+          "atlas": 32058
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 12817,
+          "held_union": 12817,
+          "opposite_within": null,
+          "remaining": 33062,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "20": {
+          "far": 13195,
+          "held_union": 13195,
+          "opposite_within": null,
+          "remaining": 32684,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "40": {
+          "far": 13025,
+          "held_union": 13025,
+          "opposite_within": null,
+          "remaining": 32854,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "80": {
+          "far": 12880,
+          "held_union": 12880,
+          "opposite_within": null,
+          "remaining": 32999,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        }
+      },
+      "id": "S07",
+      "incidental": 0,
+      "raw": 45879,
+      "unanchored": 13825,
+      "unanchored_nearest_um": {
+        "max": 5931.28101276706,
+        "median": 3955.903645391146,
+        "min": 2.420665946774672,
+        "p01": 5.858817902729352,
+        "p05": 25.640586546592523,
+        "p95": 5363.0078803109145
+      },
+      "unmatched": 13825
+    },
+    {
+      "anchor_fraction": 0.5004370629370629,
+      "anchors": 2290,
+      "atlas": 2290,
+      "connectivity": {
+        "150": {
+          "components": 23,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 30
+        },
+        "20": {
+          "components": 373,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 620
+        },
+        "40": {
+          "components": 153,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 377
+        },
+        "80": {
+          "components": 45,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 118
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 2290,
+          "atlas": 2290
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 165,
+          "held_union": 166,
+          "opposite_within": null,
+          "remaining": 4410,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "20": {
+          "far": 1119,
+          "held_union": 1120,
+          "opposite_within": null,
+          "remaining": 3456,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "40": {
+          "far": 778,
+          "held_union": 779,
+          "opposite_within": null,
+          "remaining": 3797,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "80": {
+          "far": 408,
+          "held_union": 409,
+          "opposite_within": null,
+          "remaining": 4167,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        }
+      },
+      "id": "S08",
+      "incidental": 1,
+      "raw": 4576,
+      "unanchored": 2286,
+      "unanchored_nearest_um": {
+        "max": 907.3310134608395,
+        "median": 19.049162757188792,
+        "min": 2.918408147572581,
+        "p01": 4.29946730482146,
+        "p05": 5.579596244440179,
+        "p95": 176.52143496762903
+      },
+      "unmatched": 2285
+    },
+    {
+      "anchor_fraction": 0.6319860279441117,
+      "anchors": 17731,
+      "atlas": 17731,
+      "connectivity": {
+        "150": {
+          "components": 30,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 54
+        },
+        "20": {
+          "components": 2068,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 2131
+        },
+        "40": {
+          "components": 607,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 599
+        },
+        "80": {
+          "components": 72,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 91
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 17731,
+          "atlas": 17731
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 114,
+          "held_union": 114,
+          "opposite_within": null,
+          "remaining": 27942,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "20": {
+          "far": 4526,
+          "held_union": 4526,
+          "opposite_within": null,
+          "remaining": 23530,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "40": {
+          "far": 1991,
+          "held_union": 1991,
+          "opposite_within": null,
+          "remaining": 26065,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "80": {
+          "far": 491,
+          "held_union": 491,
+          "opposite_within": null,
+          "remaining": 27565,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        }
+      },
+      "id": "S09",
+      "incidental": 0,
+      "raw": 28056,
+      "unanchored": 10325,
+      "unanchored_nearest_um": {
+        "max": 721.1746331807867,
+        "median": 17.20365436512129,
+        "min": 2.645288412544374,
+        "p01": 4.379438664571948,
+        "p05": 5.765920056818531,
+        "p95": 78.46813123301698
+      },
+      "unmatched": 10325
+    },
+    {
+      "anchor_fraction": 0.7429425440053139,
+      "anchors": 13422,
+      "atlas": 13422,
+      "connectivity": {
+        "150": {
+          "components": 17,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 41
+        },
+        "20": {
+          "components": 1769,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 2067
+        },
+        "40": {
+          "components": 664,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 1336
+        },
+        "80": {
+          "components": 55,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 140
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 13422,
+          "atlas": 13422
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 429,
+          "held_union": 429,
+          "opposite_within": null,
+          "remaining": 17637,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "20": {
+          "far": 2340,
+          "held_union": 2340,
+          "opposite_within": null,
+          "remaining": 15726,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "40": {
+          "far": 1740,
+          "held_union": 1740,
+          "opposite_within": null,
+          "remaining": 16326,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "80": {
+          "far": 1099,
+          "held_union": 1099,
+          "opposite_within": null,
+          "remaining": 16967,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        }
+      },
+      "id": "S10",
+      "incidental": 0,
+      "raw": 18066,
+      "unanchored": 4644,
+      "unanchored_nearest_um": {
+        "max": 937.1745959438248,
+        "median": 20.32973936165426,
+        "min": 2.2497706958697576,
+        "p01": 4.2679533938548815,
+        "p05": 5.696864842895575,
+        "p95": 194.83921316155204
+      },
+      "unmatched": 4644
+    },
+    {
+      "anchor_fraction": 0.7097615499254843,
+      "anchors": 7620,
+      "atlas": 7620,
+      "connectivity": {
+        "150": {
+          "components": 11,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 16
+        },
+        "20": {
+          "components": 1749,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 962
+        },
+        "40": {
+          "components": 479,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 259
+        },
+        "80": {
+          "components": 19,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 21
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 7620,
+          "atlas": 7620
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 18,
+          "held_union": 18,
+          "opposite_within": null,
+          "remaining": 10718,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "20": {
+          "far": 1258,
+          "held_union": 1258,
+          "opposite_within": null,
+          "remaining": 9478,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "40": {
+          "far": 521,
+          "held_union": 521,
+          "opposite_within": null,
+          "remaining": 10215,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "80": {
+          "far": 94,
+          "held_union": 94,
+          "opposite_within": null,
+          "remaining": 10642,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        }
+      },
+      "id": "S11",
+      "incidental": 0,
+      "raw": 10736,
+      "unanchored": 3116,
+      "unanchored_nearest_um": {
+        "max": 689.5518785661396,
+        "median": 15.392039080063363,
+        "min": 2.0986921791068918,
+        "p01": 3.6378854676239145,
+        "p05": 5.0581561124511865,
+        "p95": 65.7725656227978
+      },
+      "unmatched": 3116
+    },
+    {
+      "anchor_fraction": 0.8550900935147875,
+      "anchors": 11247,
+      "atlas": 11247,
+      "connectivity": {
+        "150": {
+          "components": 21,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 56
+        },
+        "20": {
+          "components": 817,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 706
+        },
+        "40": {
+          "components": 267,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 436
+        },
+        "80": {
+          "components": 49,
+          "mixed_components": 0,
+          "raw_in_mixed": 0,
+          "raw_without_anchor_component": 113
+        }
+      },
+      "groups": {
+        "A": {
+          "anchors": 11247,
+          "atlas": 11247
+        }
+      },
+      "guards": {
+        "150": {
+          "far": 251,
+          "held_union": 251,
+          "opposite_within": null,
+          "remaining": 12902,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "20": {
+          "far": 938,
+          "held_union": 938,
+          "opposite_within": null,
+          "remaining": 12215,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "40": {
+          "far": 625,
+          "held_union": 625,
+          "opposite_within": null,
+          "remaining": 12528,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        },
+        "80": {
+          "far": 389,
+          "held_union": 389,
+          "opposite_within": null,
+          "remaining": 12764,
+          "uncertified": null,
+          "uncertified_anchors": null,
+          "uncertified_unanchored": null
+        }
+      },
+      "id": "S12",
+      "incidental": 0,
+      "raw": 13153,
+      "unanchored": 1906,
+      "unanchored_nearest_um": {
+        "max": 969.3087229585932,
+        "median": 19.551831444847252,
+        "min": 2.9477782615728403,
+        "p01": 4.007668883777541,
+        "p05": 5.152854436225787,
+        "p95": 252.0593634013452
+      },
+      "unmatched": 1906
+    }
+  ],
+  "scope": "exploratory_coordinate_only",
+  "shared": {
+    "anchor_fraction": 0.5741410815407161,
+    "anchors": 63469,
+    "atlas": 63470,
+    "atlas_fraction": 0.9999842445249725,
+    "blocked": {
+      "correct": 63469,
+      "ties": 0,
+      "unscored": 0,
+      "wrong": 0
+    },
+    "connectivity": {
+      "150": {
+        "components": 166,
+        "mixed_components": 2,
+        "raw_in_mixed": 79119,
+        "raw_without_anchor_component": 331
+      },
+      "20": {
+        "components": 13624,
+        "mixed_components": 0,
+        "raw_in_mixed": 0,
+        "raw_without_anchor_component": 33436
+      },
+      "40": {
+        "components": 5161,
+        "mixed_components": 1,
+        "raw_in_mixed": 22403,
+        "raw_without_anchor_component": 27705
+      },
+      "80": {
+        "components": 522,
+        "mixed_components": 1,
+        "raw_in_mixed": 53990,
+        "raw_without_anchor_component": 979
+      }
+    },
+    "groups": 6,
+    "guards": {
+      "150": {
+        "far": 21838,
+        "held_union": 23198,
+        "opposite_within": 0,
+        "remaining": 87348,
+        "uncertified": 1422,
+        "uncertified_anchors": 767,
+        "uncertified_unanchored": 655
+      },
+      "20": {
+        "far": 36211,
+        "held_union": 36211,
+        "opposite_within": 0,
+        "remaining": 74335,
+        "uncertified": 66,
+        "uncertified_anchors": 0,
+        "uncertified_unanchored": 66
+      },
+      "40": {
+        "far": 31646,
+        "held_union": 31646,
+        "opposite_within": 0,
+        "remaining": 78900,
+        "uncertified": 112,
+        "uncertified_anchors": 0,
+        "uncertified_unanchored": 112
+      },
+      "80": {
+        "far": 25949,
+        "held_union": 26042,
+        "opposite_within": 0,
+        "remaining": 84504,
+        "uncertified": 230,
+        "uncertified_anchors": 0,
+        "uncertified_unanchored": 230
+      }
+    },
+    "incidental": 0,
+    "linear_separable": 2,
+    "raw": 110546,
+    "regions": 3,
+    "unanchored": 47077,
+    "unmatched": 47077
+  },
+  "single": {
+    "anchor_fraction": 0.7100743683664603,
+    "anchors": 185519,
+    "atlas": 185523,
+    "atlas_fraction": 0.9999784393309724,
+    "connectivity": {
+      "150": {
+        "components": 373,
+        "mixed_components": 0,
+        "raw_in_mixed": 0,
+        "raw_without_anchor_component": 13521
+      },
+      "20": {
+        "components": 20438,
+        "mixed_components": 0,
+        "raw_in_mixed": 0,
+        "raw_without_anchor_component": 40555
+      },
+      "40": {
+        "components": 6737,
+        "mixed_components": 0,
+        "raw_in_mixed": 0,
+        "raw_without_anchor_component": 32711
+      },
+      "80": {
+        "components": 889,
+        "mixed_components": 0,
+        "raw_in_mixed": 0,
+        "raw_without_anchor_component": 26930
+      }
+    },
+    "groups": 12,
+    "guards": {
+      "150": {
+        "far": 27698,
+        "held_union": 27701,
+        "remaining": 233566
+      },
+      "20": {
+        "far": 46940,
+        "held_union": 46943,
+        "remaining": 214324
+      },
+      "40": {
+        "far": 37593,
+        "held_union": 37596,
+        "remaining": 223671
+      },
+      "80": {
+        "far": 30730,
+        "held_union": 30733,
+        "remaining": 230534
+      }
+    },
+    "incidental": 3,
+    "raw": 261267,
+    "regions": 12,
+    "unanchored": 75748,
+    "unmatched": 75745
+  },
+  "sources": {
+    "biology/cohort.py": "ce01b1959f32d25f61e8e9b5102b510bf78e4adff49d401fe719d8d87e2693c9",
+    "biology/extension.py": "05e5d986ad43b8a862d10bd913cb8712099074ff1e2af2891b7c065c2d0d6b56",
+    "biology/separation.py": "4a3250f7485203264ac55c8f051452492aa3e3a43bbc9380ff60afe3debec459",
+    "configs/biology.yaml": "8fd4de8e4451e544c5a1701c150a66f4103990e0c42c4c050ed011b14e02ee1b",
+    "configs/protocol.yaml": "5275e6ed1e613d95e5efbaca2cf25f8d5e5c2e5990b01c846b4fca46fdd952e9",
+    "refinement/records.py": "9f141143fe8ea668c29be0f0938b014af17e452801e4278efcef6b1bb12192d6",
+    "results/biology/coverage.json": "1120f905a8051f277f1362c6e1f58d459e0503103b66ca837a14b9722988591c",
+    "results/biology/direction1/coverage.tsv": "6945102fc77a1b4b5aefd1c5ec532402fde50f7b65ee5987dd0d0ff0cd437ae0",
+    "results/biology/direction1/panels.tsv": "450014fb9fda2288d708a3cdf93ced94ffe2861eac3a14e053665b84143bca79",
+    "results/biology/direction2/candidates.tsv": "7c652b976de0c9ef10cb6dcebdedb1045048b6dbf20ee7f659a0157a1d348e80",
+    "results/biology/direction2/inventory.tsv": "508348eadbcea7cbf4ee1b1f76cfc000ff38e53ba184ddfaf769292fa3155d33",
+    "results/biology/direction2/overlap.tsv": "3bf1670e2782a44f84b706d0b6229478042aee022602ebd10fbb43227bc6d721",
+    "results/biology/extension.json": "029e4a4e72039c420b8d2a73617bba8387ccc010f64d28c8c5798f9ba521c796",
+    "runs/01.json": "e54d472550053dec1926f8fc46e4431deb6c784ef8ecee568a0733bdb984c874",
+    "runs/biology/plan.json": "cdc128d9b816f243b21f183661e53ed5ca501574492976154d0bd97fe878e294",
+    "src/arborst/common.py": "ef96ed2f6981dad81764864cbf5e75f5d677b3dfc8de6b34ce61025f2000a443",
+    "src/arborst/crosswalk.py": "ac3f91e61d26c470063d1faa7645a90410ad6ef53458dbf97349dd655831c0c0",
+    "visual_review/extract.py": "287e0f7ee87e69c3f5087d51a56c6aafa11faf0845e879c6827861887f9cd1ea"
+  },
+  "stage_ii_allowed": false,
+  "status": "verified",
+  "tile_um": 150
+}

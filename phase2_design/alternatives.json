@@ -1,0 +1,8 @@
+{
+  "scope": "Post hoc check after very high overlap of Method A with raw cell outlines. Test whether the choice of geometry changes the farthest decile when using neural blood-only models. No choice of winner, ground truth, biological outcomes or new maps.",
+  "distance": "31e0872bec3cdaeb48a1a9fe89c55240c132871e74e0dd3dd6c96e3de2e50efe",
+  "freeze": "9e778a62d16f1c101937557ad0332bf4217a32f59d3a119698e594a608f519aa",
+  "methods": ["G", "H"],
+  "analysis": "Original and revised training targets of the frozen renewal study. Same 20 outer sections, no guided rules. Verify every held-out fold and the original support grids. Follow the 5 micrometer lattice design and both offsets. Intersect exterior eligibility of A, G, H, the raw source polygon and the supplied centroid. Retain exact nearest distances on that common subset. Re-rank within section after intersecting support. Also report the available site counts and comparison of each model with raw polygons on its own support.",
+  "limits": "All three predictions depend on the same underlying image or RNA sampling. Agreement among them only measures sensitivity to representation. No inference for dermatomyositis. The common subset conditions on the methods and omits sites where identity or support is most uncertain."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "yummer-response-pathway-followup-1",
+  "timing": "Exploratory follow-up after the primary Reactome screen and review of leading gene names. No animal replication. External array metadata and public annotations were inspected before these follow-up contrasts.",
+  "question": "Is homology-directed repair RNA explained by cycling? Are decreases in selected stress genes consistent with independent melanoma oxygen-responsive transcripts? Are changes distributed across a chromosome?",
+  "repair": "Compare R-MMU-5693538 after removing every synthesis and division marker, and after also removing all members of R-MMU-1640170. Compare with the disjoint portion of R-MMU-2555396, R-MMU-909733, R-MMU-1234174, R-MMU-70171 and a B16-derived expression panel. Calculate mean equal-cell RNA rates at depth >=50. Pool shared strata using minimum common cell counts, with at least 5 cells per section per bin. Compare depth only, depth and division plus synthesis, and depth and their separate scores. Always remove the matching genes from outcomes. These post-treatment variables may mediate biology. These adjustments are diagnostic rather than causal.",
+  "depth_cuts": [50, 100, 200, 400, 800, 1600, 3200],
+  "cycle_rate_cuts": [0.000001, 10, 20, 40, 80, 160],
+  "cycle_positive_genes": [1,2,4,6,8],
+  "min_stratum": 5,
+  "sources": {
+    "wgEncodeGencodeAttrsVM39.txt.gz": ["https://hgdownload.soe.ucsc.edu/goldenPath/mm39/database/wgEncodeGencodeAttrsVM39.txt.gz", "e75dc2b52f7edd652bb81410e394644b77002b3c38008ed9f5312357c61b95f5"],
+    "wgEncodeGencodeCompVM39.txt.gz": ["https://hgdownload.soe.ucsc.edu/goldenPath/mm39/database/wgEncodeGencodeCompVM39.txt.gz", "d73b3fb4580759ebcdda674fb7227b8a19184e8fdabeda95b02f669d0e6e174a"],
+    "GSE33607_family.soft.gz": ["https://ftp.ncbi.nlm.nih.gov/geo/series/GSE33nnn/GSE33607/soft/GSE33607_family.soft.gz", "dc60ffc3f778d49b41fca20da01ab02cad20d3ce859deb94b9392453b496542d"],
+    "GSE14727_family.soft.gz": ["https://ftp.ncbi.nlm.nih.gov/geo/series/GSE14nnn/GSE14727/soft/GSE14727_family.soft.gz", "d6eabb868102f1a97e50e76217ba7b1876e19547b25b75fd7e53279d3425dec6"]
+  },
+  "oxygen": "Within each of three GSE33607 experiments compare mean RMA expression under low oxygen in B16-F10 vs controls, using exact unique symbols per probe and median across probes per gene and sample. Exclude chemical mimics and their controls. Use the genes induced at least 1.5-fold on geometric average with a positive shift of at least 1.2-fold in every experiment. Separately examine the genes repressed by the same criteria. Check the direction in non-reoxygenated chronic and cyclic B16 conditions from GSE14727 vs its normoxic baseline, with median-centered log2(GCOS+1). A further sensitivity restricts to homologous directions in both GSE14727 contrasts. No YUMMER response label enters this gene selection. Use the same panel support and exclusions as the pathway screen except that Reactome membership is not required. Repeat without prior targeted genes. This is cross-model directional evidence, not a measurement of oxygen.",
+  "loci": "Hprt, Ogt, Phf6 and Dlg3 were among the strongest R-high transcripts. Use exact stable Ensembl IDs against GENCODE M39 and the union of transcript coordinates. Compare each chromosome with at least 40 eligible panel genes. Keep support and exclusions as for Reactome but allow genes outside Reactome. Check the tumor-to-myeloid difference of R/S log changes in shared genes. Separately omit the four X-linked triggers, prespecified readout genes and annotated cell-cycle genes. Scan centered 25 Mb bins with at least 12 genes. Calibrate against abundance-matched shuffles and maximum over each family. A regional expression pattern cannot identify DNA dosage, animal sex, clonality or mutation.",
+  "triggers": ["Hprt","Ogt","Phf6","Dlg3"],
+  "chromosome_minimum": 40, "band_bp": 25000000, "band_minimum": 12
+}

@@ -1,0 +1,293 @@
+source	sample	population	subset	cells	gene	positive	with_marker	several_markers	supported
+GSE208205	GSM6338762	tumor-like	main	2197	Cdc42	2127	1838	1374	True
+GSE208205	GSM6338762	tumor-like	main	2197	Rhoj	1329	1838	1374	True
+GSE208205	GSM6338762	tumor-like	main	2197	Rhoq	693	1838	1374	True
+GSE208205	GSM6338763	tumor-like	main	1856	Cdc42	1789	1593	1243	True
+GSE208205	GSM6338763	tumor-like	main	1856	Rhoj	1105	1593	1243	True
+GSE208205	GSM6338763	tumor-like	main	1856	Rhoq	660	1593	1243	True
+GSE208205	GSM6338764	tumor-like	main	4002	Cdc42	3759	2916	1913	True
+GSE208205	GSM6338764	tumor-like	main	4002	Rhoj	2136	2916	1913	True
+GSE208205	GSM6338764	tumor-like	main	4002	Rhoq	1592	2916	1913	True
+GSE208205	GSM6338765	tumor-like	main	2220	Cdc42	2168	1926	1497	True
+GSE208205	GSM6338765	tumor-like	main	2220	Rhoj	1083	1926	1497	True
+GSE208205	GSM6338765	tumor-like	main	2220	Rhoq	737	1926	1497	True
+GSE208205	GSM6338766	tumor-like	main	4010	Cdc42	3896	3348	2567	True
+GSE208205	GSM6338766	tumor-like	main	4010	Rhoj	2474	3348	2567	True
+GSE208205	GSM6338766	tumor-like	main	4010	Rhoq	1182	3348	2567	True
+GSE208205	GSM6338767	tumor-like	main	4374	Cdc42	4135	3225	2036	True
+GSE208205	GSM6338767	tumor-like	main	4374	Rhoj	2607	3225	2036	True
+GSE208205	GSM6338767	tumor-like	main	4374	Rhoq	1655	3225	2036	True
+GSE279468	S104	NC-derived	main	2392	Cdc42	2214	1029	390	True
+GSE279468	S104	NC-derived	main	2392	Rhoj	1127	1029	390	True
+GSE279468	S104	NC-derived	main	2392	Rhoq	1336	1029	390	True
+GSE279468	S104	NC-derived	lineage	8	Cdc42	5	2	0	False
+GSE279468	S104	NC-derived	lineage	8	Rhoj	3	2	0	False
+GSE279468	S104	NC-derived	lineage	8	Rhoq	3	2	0	False
+GSE279468	S107	NC-derived	main	1688	Cdc42	1536	656	127	True
+GSE279468	S107	NC-derived	main	1688	Rhoj	832	656	127	True
+GSE279468	S107	NC-derived	main	1688	Rhoq	773	656	127	True
+GSE279468	S107	NC-derived	lineage	149	Cdc42	134	55	16	False
+GSE279468	S107	NC-derived	lineage	149	Rhoj	75	55	16	False
+GSE279468	S107	NC-derived	lineage	149	Rhoq	62	55	16	False
+GSE279468	S111	NC-derived	main	813	Cdc42	755	410	138	True
+GSE279468	S111	NC-derived	main	813	Rhoj	451	410	138	True
+GSE279468	S111	NC-derived	main	813	Rhoq	427	410	138	True
+GSE279468	S111	NC-derived	lineage	15	Cdc42	14	7	4	False
+GSE279468	S111	NC-derived	lineage	15	Rhoj	11	7	4	False
+GSE279468	S111	NC-derived	lineage	15	Rhoq	7	7	4	False
+GSE279468	S72	NC-derived	main	4051	Cdc42	3778	1680	533	True
+GSE279468	S72	NC-derived	main	4051	Rhoj	1525	1680	533	True
+GSE279468	S72	NC-derived	main	4051	Rhoq	1697	1680	533	True
+GSE279468	S72	NC-derived	lineage	1469	Cdc42	1370	624	205	True
+GSE279468	S72	NC-derived	lineage	1469	Rhoj	586	624	205	True
+GSE279468	S72	NC-derived	lineage	1469	Rhoq	609	624	205	True
+GSE279468	S74	NC-derived	main	6030	Cdc42	5799	2864	883	True
+GSE279468	S74	NC-derived	main	6030	Rhoj	2689	2864	883	True
+GSE279468	S74	NC-derived	main	6030	Rhoq	2814	2864	883	True
+GSE279468	S74	NC-derived	lineage	519	Cdc42	497	248	87	True
+GSE279468	S74	NC-derived	lineage	519	Rhoj	261	248	87	True
+GSE279468	S74	NC-derived	lineage	519	Rhoq	247	248	87	True
+GSE279468	S76	NC-derived	main	1018	Cdc42	890	473	195	True
+GSE279468	S76	NC-derived	main	1018	Rhoj	243	473	195	True
+GSE279468	S76	NC-derived	main	1018	Rhoq	459	473	195	True
+GSE279468	S76	NC-derived	lineage	615	Cdc42	534	305	137	True
+GSE279468	S76	NC-derived	lineage	615	Rhoj	135	305	137	True
+GSE279468	S76	NC-derived	lineage	615	Rhoq	267	305	137	True
+GSE279468	S78	NC-derived	main	3905	Cdc42	3703	1766	536	True
+GSE279468	S78	NC-derived	main	3905	Rhoj	1687	1766	536	True
+GSE279468	S78	NC-derived	main	3905	Rhoq	1674	1766	536	True
+GSE279468	S78	NC-derived	lineage	1012	Cdc42	956	454	146	True
+GSE279468	S78	NC-derived	lineage	1012	Rhoj	460	454	146	True
+GSE279468	S78	NC-derived	lineage	1012	Rhoq	430	454	146	True
+GSE279468	S92	NC-derived	main	2513	Cdc42	2327	1148	530	True
+GSE279468	S92	NC-derived	main	2513	Rhoj	892	1148	530	True
+GSE279468	S92	NC-derived	main	2513	Rhoq	915	1148	530	True
+GSE279468	S92	NC-derived	lineage	1037	Cdc42	956	486	213	True
+GSE279468	S92	NC-derived	lineage	1037	Rhoj	367	486	213	True
+GSE279468	S92	NC-derived	lineage	1037	Rhoq	392	486	213	True
+Skin atlas	FIB_PWD18_G20	Endothelial	main	41	Cdc42	26	10	4	False
+Skin atlas	FIB_PWD18_G20	Endothelial	main	41	Rhoj	17	10	4	False
+Skin atlas	FIB_PWD18_G20	Endothelial	main	41	Rhoq	1	10	4	False
+Skin atlas	FIB_PWD18_G20	Fibroblast	main	916	Cdc42	697	318	121	True
+Skin atlas	FIB_PWD18_G20	Fibroblast	main	916	Rhoj	568	318	121	True
+Skin atlas	FIB_PWD18_G20	Fibroblast	main	916	Rhoq	459	318	121	True
+Skin atlas	FIB_PWD18_G20	Myeloid	main	1385	Cdc42	1119	290	92	True
+Skin atlas	FIB_PWD18_G20	Myeloid	main	1385	Rhoj	22	290	92	True
+Skin atlas	FIB_PWD18_G20	Myeloid	main	1385	Rhoq	80	290	92	True
+Skin atlas	LW_C_PWD14_A20	Endothelial	main	58	Cdc42	48	21	9	False
+Skin atlas	LW_C_PWD14_A20	Endothelial	main	58	Rhoj	36	21	9	False
+Skin atlas	LW_C_PWD14_A20	Endothelial	main	58	Rhoq	6	21	9	False
+Skin atlas	LW_C_PWD14_A20	Epidermal	main	105	Cdc42	94	34	11	False
+Skin atlas	LW_C_PWD14_A20	Epidermal	main	105	Rhoj	3	34	11	False
+Skin atlas	LW_C_PWD14_A20	Epidermal	main	105	Rhoq	4	34	11	False
+Skin atlas	LW_C_PWD14_A20	Fibroblast	main	1408	Cdc42	1354	516	220	True
+Skin atlas	LW_C_PWD14_A20	Fibroblast	main	1408	Rhoj	1046	516	220	True
+Skin atlas	LW_C_PWD14_A20	Fibroblast	main	1408	Rhoq	633	516	220	True
+Skin atlas	LW_C_PWD14_A20	Melanocyte	main	3	Cdc42	3	1	0	False
+Skin atlas	LW_C_PWD14_A20	Melanocyte	main	3	Rhoj	0	1	0	False
+Skin atlas	LW_C_PWD14_A20	Melanocyte	main	3	Rhoq	1	1	0	False
+Skin atlas	LW_C_PWD14_A20	Myeloid	main	486	Cdc42	466	151	34	True
+Skin atlas	LW_C_PWD14_A20	Myeloid	main	486	Rhoj	7	151	34	False
+Skin atlas	LW_C_PWD14_A20	Myeloid	main	486	Rhoq	53	151	34	True
+Skin atlas	LW_PWD12_GJ19	Endothelial	main	1615	Cdc42	843	293	91	True
+Skin atlas	LW_PWD12_GJ19	Endothelial	main	1615	Rhoj	466	293	91	True
+Skin atlas	LW_PWD12_GJ19	Endothelial	main	1615	Rhoq	91	293	91	True
+Skin atlas	LW_PWD12_GJ19	Fibroblast	main	12717	Cdc42	6974	1745	395	True
+Skin atlas	LW_PWD12_GJ19	Fibroblast	main	12717	Rhoj	2663	1745	395	True
+Skin atlas	LW_PWD12_GJ19	Fibroblast	main	12717	Rhoq	2410	1745	395	True
+Skin atlas	LW_PWD12_GJ19	Myeloid	main	2951	Cdc42	1488	277	44	True
+Skin atlas	LW_PWD12_GJ19	Myeloid	main	2951	Rhoj	71	277	44	True
+Skin atlas	LW_PWD12_GJ19	Myeloid	main	2951	Rhoq	147	277	44	True
+Skin atlas	LW_P_PWD14_A20	Endothelial	main	49	Cdc42	46	12	5	False
+Skin atlas	LW_P_PWD14_A20	Endothelial	main	49	Rhoj	27	12	5	False
+Skin atlas	LW_P_PWD14_A20	Endothelial	main	49	Rhoq	0	12	5	False
+Skin atlas	LW_P_PWD14_A20	Epidermal	main	149	Cdc42	127	62	24	False
+Skin atlas	LW_P_PWD14_A20	Epidermal	main	149	Rhoj	7	62	24	False
+Skin atlas	LW_P_PWD14_A20	Epidermal	main	149	Rhoq	4	62	24	False
+Skin atlas	LW_P_PWD14_A20	Fibroblast	main	2358	Cdc42	2309	857	256	True
+Skin atlas	LW_P_PWD14_A20	Fibroblast	main	2358	Rhoj	1895	857	256	True
+Skin atlas	LW_P_PWD14_A20	Fibroblast	main	2358	Rhoq	1287	857	256	True
+Skin atlas	LW_P_PWD14_A20	Myeloid	main	517	Cdc42	505	156	44	True
+Skin atlas	LW_P_PWD14_A20	Myeloid	main	517	Rhoj	22	156	44	True
+Skin atlas	LW_P_PWD14_A20	Myeloid	main	517	Rhoq	66	156	44	True
+Skin atlas	REG_PWD18_G20	Endothelial	main	49	Cdc42	24	13	5	False
+Skin atlas	REG_PWD18_G20	Endothelial	main	49	Rhoj	9	13	5	False
+Skin atlas	REG_PWD18_G20	Endothelial	main	49	Rhoq	1	13	5	False
+Skin atlas	REG_PWD18_G20	Epidermal	main	3	Cdc42	2	1	1	False
+Skin atlas	REG_PWD18_G20	Epidermal	main	3	Rhoj	0	1	1	False
+Skin atlas	REG_PWD18_G20	Epidermal	main	3	Rhoq	0	1	1	False
+Skin atlas	REG_PWD18_G20	Fibroblast	main	7134	Cdc42	4882	1648	596	True
+Skin atlas	REG_PWD18_G20	Fibroblast	main	7134	Rhoj	3018	1648	596	True
+Skin atlas	REG_PWD18_G20	Fibroblast	main	7134	Rhoq	1963	1648	596	True
+Skin atlas	REG_PWD18_G20	Myeloid	main	1130	Cdc42	750	164	40	True
+Skin atlas	REG_PWD18_G20	Myeloid	main	1130	Rhoj	19	164	40	True
+Skin atlas	REG_PWD18_G20	Myeloid	main	1130	Rhoq	32	164	40	True
+Skin atlas	SW_PWD4_1_H20	Endothelial	main	97	Cdc42	93	41	12	False
+Skin atlas	SW_PWD4_1_H20	Endothelial	main	97	Rhoj	65	41	12	False
+Skin atlas	SW_PWD4_1_H20	Endothelial	main	97	Rhoq	7	41	12	False
+Skin atlas	SW_PWD4_1_H20	Epidermal	main	3285	Cdc42	2845	856	220	True
+Skin atlas	SW_PWD4_1_H20	Epidermal	main	3285	Rhoj	222	856	220	True
+Skin atlas	SW_PWD4_1_H20	Epidermal	main	3285	Rhoq	73	856	220	True
+Skin atlas	SW_PWD4_1_H20	Fibroblast	main	2315	Cdc42	2072	453	101	True
+Skin atlas	SW_PWD4_1_H20	Fibroblast	main	2315	Rhoj	1546	453	101	True
+Skin atlas	SW_PWD4_1_H20	Fibroblast	main	2315	Rhoq	664	453	101	True
+Skin atlas	SW_PWD4_1_H20	Melanocyte	main	5	Cdc42	3	3	0	False
+Skin atlas	SW_PWD4_1_H20	Melanocyte	main	5	Rhoj	0	3	0	False
+Skin atlas	SW_PWD4_1_H20	Melanocyte	main	5	Rhoq	0	3	0	False
+Skin atlas	SW_PWD4_1_H20	Myeloid	main	741	Cdc42	711	164	64	True
+Skin atlas	SW_PWD4_1_H20	Myeloid	main	741	Rhoj	11	164	64	True
+Skin atlas	SW_PWD4_1_H20	Myeloid	main	741	Rhoq	53	164	64	True
+Skin atlas	SW_PWD4_2_H20	Endothelial	main	26	Cdc42	21	7	3	False
+Skin atlas	SW_PWD4_2_H20	Endothelial	main	26	Rhoj	11	7	3	False
+Skin atlas	SW_PWD4_2_H20	Endothelial	main	26	Rhoq	4	7	3	False
+Skin atlas	SW_PWD4_2_H20	Epidermal	main	322	Cdc42	207	90	30	True
+Skin atlas	SW_PWD4_2_H20	Epidermal	main	322	Rhoj	29	90	30	True
+Skin atlas	SW_PWD4_2_H20	Epidermal	main	322	Rhoq	18	90	30	True
+Skin atlas	SW_PWD4_2_H20	Fibroblast	main	1882	Cdc42	1623	281	41	True
+Skin atlas	SW_PWD4_2_H20	Fibroblast	main	1882	Rhoj	1064	281	41	True
+Skin atlas	SW_PWD4_2_H20	Fibroblast	main	1882	Rhoq	472	281	41	True
+Skin atlas	SW_PWD4_2_H20	Melanocyte	main	5	Cdc42	1	0	0	False
+Skin atlas	SW_PWD4_2_H20	Melanocyte	main	5	Rhoj	0	0	0	False
+Skin atlas	SW_PWD4_2_H20	Melanocyte	main	5	Rhoq	0	0	0	False
+Skin atlas	SW_PWD4_2_H20	Myeloid	main	1578	Cdc42	1472	342	86	True
+Skin atlas	SW_PWD4_2_H20	Myeloid	main	1578	Rhoj	31	342	86	True
+Skin atlas	SW_PWD4_2_H20	Myeloid	main	1578	Rhoq	144	342	86	True
+Skin atlas	SW_PWD4_3_H20	Endothelial	main	78	Cdc42	70	24	11	False
+Skin atlas	SW_PWD4_3_H20	Endothelial	main	78	Rhoj	43	24	11	False
+Skin atlas	SW_PWD4_3_H20	Endothelial	main	78	Rhoq	7	24	11	False
+Skin atlas	SW_PWD4_3_H20	Epidermal	main	459	Cdc42	403	156	52	True
+Skin atlas	SW_PWD4_3_H20	Epidermal	main	459	Rhoj	28	156	52	True
+Skin atlas	SW_PWD4_3_H20	Epidermal	main	459	Rhoq	7	156	52	False
+Skin atlas	SW_PWD4_3_H20	Fibroblast	main	1397	Cdc42	1285	350	80	True
+Skin atlas	SW_PWD4_3_H20	Fibroblast	main	1397	Rhoj	941	350	80	True
+Skin atlas	SW_PWD4_3_H20	Fibroblast	main	1397	Rhoq	435	350	80	True
+Skin atlas	SW_PWD4_3_H20	Melanocyte	main	2	Cdc42	1	0	0	False
+Skin atlas	SW_PWD4_3_H20	Melanocyte	main	2	Rhoj	0	0	0	False
+Skin atlas	SW_PWD4_3_H20	Melanocyte	main	2	Rhoq	0	0	0	False
+Skin atlas	SW_PWD4_3_H20	Myeloid	main	1481	Cdc42	1419	306	85	True
+Skin atlas	SW_PWD4_3_H20	Myeloid	main	1481	Rhoj	28	306	85	True
+Skin atlas	SW_PWD4_3_H20	Myeloid	main	1481	Rhoq	111	306	85	True
+Skin atlas	SW_PWD7_1_P20	Endothelial	main	251	Cdc42	159	58	14	True
+Skin atlas	SW_PWD7_1_P20	Endothelial	main	251	Rhoj	96	58	14	True
+Skin atlas	SW_PWD7_1_P20	Endothelial	main	251	Rhoq	10	58	14	True
+Skin atlas	SW_PWD7_1_P20	Epidermal	main	11563	Cdc42	6041	4240	1685	True
+Skin atlas	SW_PWD7_1_P20	Epidermal	main	11563	Rhoj	159	4240	1685	True
+Skin atlas	SW_PWD7_1_P20	Epidermal	main	11563	Rhoq	243	4240	1685	True
+Skin atlas	SW_PWD7_1_P20	Fibroblast	main	677	Cdc42	285	141	36	True
+Skin atlas	SW_PWD7_1_P20	Fibroblast	main	677	Rhoj	200	141	36	True
+Skin atlas	SW_PWD7_1_P20	Fibroblast	main	677	Rhoq	48	141	36	True
+Skin atlas	SW_PWD7_1_P20	Melanocyte	main	195	Cdc42	125	70	27	False
+Skin atlas	SW_PWD7_1_P20	Melanocyte	main	195	Rhoj	15	70	27	False
+Skin atlas	SW_PWD7_1_P20	Melanocyte	main	195	Rhoq	19	70	27	False
+Skin atlas	SW_PWD7_1_P20	Myeloid	main	194	Cdc42	132	69	20	False
+Skin atlas	SW_PWD7_1_P20	Myeloid	main	194	Rhoj	3	69	20	False
+Skin atlas	SW_PWD7_1_P20	Myeloid	main	194	Rhoq	5	69	20	False
+Skin atlas	SW_PWD7_2_P20	Endothelial	main	73	Cdc42	59	29	9	False
+Skin atlas	SW_PWD7_2_P20	Endothelial	main	73	Rhoj	42	29	9	False
+Skin atlas	SW_PWD7_2_P20	Endothelial	main	73	Rhoq	9	29	9	False
+Skin atlas	SW_PWD7_2_P20	Epidermal	main	6457	Cdc42	4512	3262	1722	True
+Skin atlas	SW_PWD7_2_P20	Epidermal	main	6457	Rhoj	122	3262	1722	True
+Skin atlas	SW_PWD7_2_P20	Epidermal	main	6457	Rhoq	241	3262	1722	True
+Skin atlas	SW_PWD7_2_P20	Fibroblast	main	678	Cdc42	425	117	31	True
+Skin atlas	SW_PWD7_2_P20	Fibroblast	main	678	Rhoj	272	117	31	True
+Skin atlas	SW_PWD7_2_P20	Fibroblast	main	678	Rhoq	176	117	31	True
+Skin atlas	SW_PWD7_2_P20	Melanocyte	main	78	Cdc42	63	50	22	False
+Skin atlas	SW_PWD7_2_P20	Melanocyte	main	78	Rhoj	6	50	22	False
+Skin atlas	SW_PWD7_2_P20	Melanocyte	main	78	Rhoq	20	50	22	False
+Skin atlas	SW_PWD7_2_P20	Myeloid	main	144	Cdc42	118	39	13	False
+Skin atlas	SW_PWD7_2_P20	Myeloid	main	144	Rhoj	2	39	13	False
+Skin atlas	SW_PWD7_2_P20	Myeloid	main	144	Rhoq	16	39	13	False
+Skin atlas	SW_PWD7_3_P20	Endothelial	main	180	Cdc42	87	38	8	False
+Skin atlas	SW_PWD7_3_P20	Endothelial	main	180	Rhoj	51	38	8	False
+Skin atlas	SW_PWD7_3_P20	Endothelial	main	180	Rhoq	8	38	8	False
+Skin atlas	SW_PWD7_3_P20	Epidermal	main	8584	Cdc42	4066	2798	939	True
+Skin atlas	SW_PWD7_3_P20	Epidermal	main	8584	Rhoj	162	2798	939	True
+Skin atlas	SW_PWD7_3_P20	Epidermal	main	8584	Rhoq	210	2798	939	True
+Skin atlas	SW_PWD7_3_P20	Fibroblast	main	1576	Cdc42	678	251	69	True
+Skin atlas	SW_PWD7_3_P20	Fibroblast	main	1576	Rhoj	454	251	69	True
+Skin atlas	SW_PWD7_3_P20	Fibroblast	main	1576	Rhoq	187	251	69	True
+Skin atlas	SW_PWD7_3_P20	Melanocyte	main	206	Cdc42	136	68	24	True
+Skin atlas	SW_PWD7_3_P20	Melanocyte	main	206	Rhoj	12	68	24	True
+Skin atlas	SW_PWD7_3_P20	Melanocyte	main	206	Rhoq	25	68	24	True
+Skin atlas	SW_PWD7_3_P20	Myeloid	main	658	Cdc42	373	148	40	True
+Skin atlas	SW_PWD7_3_P20	Myeloid	main	658	Rhoj	11	148	40	True
+Skin atlas	SW_PWD7_3_P20	Myeloid	main	658	Rhoq	16	148	40	True
+Skin atlas	UW_1_H20	Endothelial	main	8	Cdc42	7	2	1	False
+Skin atlas	UW_1_H20	Endothelial	main	8	Rhoj	2	2	1	False
+Skin atlas	UW_1_H20	Endothelial	main	8	Rhoq	0	2	1	False
+Skin atlas	UW_1_H20	Epidermal	main	4422	Cdc42	3702	1222	295	True
+Skin atlas	UW_1_H20	Epidermal	main	4422	Rhoj	296	1222	295	True
+Skin atlas	UW_1_H20	Epidermal	main	4422	Rhoq	79	1222	295	True
+Skin atlas	UW_1_H20	Fibroblast	main	475	Cdc42	388	48	0	True
+Skin atlas	UW_1_H20	Fibroblast	main	475	Rhoj	191	48	0	True
+Skin atlas	UW_1_H20	Fibroblast	main	475	Rhoq	44	48	0	True
+Skin atlas	UW_1_H20	Melanocyte	main	1	Cdc42	0	0	0	False
+Skin atlas	UW_1_H20	Melanocyte	main	1	Rhoj	0	0	0	False
+Skin atlas	UW_1_H20	Melanocyte	main	1	Rhoq	0	0	0	False
+Skin atlas	UW_1_H20	Myeloid	main	95	Cdc42	92	20	3	False
+Skin atlas	UW_1_H20	Myeloid	main	95	Rhoj	1	20	3	False
+Skin atlas	UW_1_H20	Myeloid	main	95	Rhoq	1	20	3	False
+Skin atlas	UW_1_P20	Endothelial	main	457	Cdc42	297	66	5	True
+Skin atlas	UW_1_P20	Endothelial	main	457	Rhoj	243	66	5	True
+Skin atlas	UW_1_P20	Endothelial	main	457	Rhoq	28	66	5	True
+Skin atlas	UW_1_P20	Epidermal	main	182	Cdc42	129	65	29	False
+Skin atlas	UW_1_P20	Epidermal	main	182	Rhoj	5	65	29	False
+Skin atlas	UW_1_P20	Epidermal	main	182	Rhoq	11	65	29	False
+Skin atlas	UW_1_P20	Fibroblast	main	609	Cdc42	408	50	8	True
+Skin atlas	UW_1_P20	Fibroblast	main	609	Rhoj	352	50	8	True
+Skin atlas	UW_1_P20	Fibroblast	main	609	Rhoq	91	50	8	True
+Skin atlas	UW_1_P20	Melanocyte	main	3	Cdc42	1	1	1	False
+Skin atlas	UW_1_P20	Melanocyte	main	3	Rhoj	0	1	1	False
+Skin atlas	UW_1_P20	Melanocyte	main	3	Rhoq	0	1	1	False
+Skin atlas	UW_1_P20	Myeloid	main	38	Cdc42	21	6	1	False
+Skin atlas	UW_1_P20	Myeloid	main	38	Rhoj	0	6	1	False
+Skin atlas	UW_1_P20	Myeloid	main	38	Rhoq	1	6	1	False
+Skin atlas	UW_2_H20	Endothelial	main	23	Cdc42	18	5	0	False
+Skin atlas	UW_2_H20	Endothelial	main	23	Rhoj	8	5	0	False
+Skin atlas	UW_2_H20	Endothelial	main	23	Rhoq	0	5	0	False
+Skin atlas	UW_2_H20	Epidermal	main	2680	Cdc42	2027	834	246	True
+Skin atlas	UW_2_H20	Epidermal	main	2680	Rhoj	232	834	246	True
+Skin atlas	UW_2_H20	Epidermal	main	2680	Rhoq	93	834	246	True
+Skin atlas	UW_2_H20	Fibroblast	main	2037	Cdc42	1809	309	32	True
+Skin atlas	UW_2_H20	Fibroblast	main	2037	Rhoj	1126	309	32	True
+Skin atlas	UW_2_H20	Fibroblast	main	2037	Rhoq	295	309	32	True
+Skin atlas	UW_2_H20	Melanocyte	main	30	Cdc42	19	5	0	False
+Skin atlas	UW_2_H20	Melanocyte	main	30	Rhoj	0	5	0	False
+Skin atlas	UW_2_H20	Melanocyte	main	30	Rhoq	0	5	0	False
+Skin atlas	UW_2_H20	Myeloid	main	160	Cdc42	143	30	9	False
+Skin atlas	UW_2_H20	Myeloid	main	160	Rhoj	2	30	9	False
+Skin atlas	UW_2_H20	Myeloid	main	160	Rhoq	4	30	9	False
+Skin atlas	UW_2_P20	Endothelial	main	260	Cdc42	188	34	5	True
+Skin atlas	UW_2_P20	Endothelial	main	260	Rhoj	145	34	5	True
+Skin atlas	UW_2_P20	Endothelial	main	260	Rhoq	6	34	5	False
+Skin atlas	UW_2_P20	Epidermal	main	369	Cdc42	283	152	64	True
+Skin atlas	UW_2_P20	Epidermal	main	369	Rhoj	13	152	64	True
+Skin atlas	UW_2_P20	Epidermal	main	369	Rhoq	23	152	64	True
+Skin atlas	UW_2_P20	Fibroblast	main	391	Cdc42	285	40	3	True
+Skin atlas	UW_2_P20	Fibroblast	main	391	Rhoj	232	40	3	True
+Skin atlas	UW_2_P20	Fibroblast	main	391	Rhoq	60	40	3	True
+Skin atlas	UW_2_P20	Melanocyte	main	4	Cdc42	3	0	0	False
+Skin atlas	UW_2_P20	Melanocyte	main	4	Rhoj	0	0	0	False
+Skin atlas	UW_2_P20	Melanocyte	main	4	Rhoq	0	0	0	False
+Skin atlas	UW_2_P20	Myeloid	main	40	Cdc42	29	11	2	False
+Skin atlas	UW_2_P20	Myeloid	main	40	Rhoj	0	11	2	False
+Skin atlas	UW_2_P20	Myeloid	main	40	Rhoq	1	11	2	False
+Skin atlas	UW_3_P20	Endothelial	main	304	Cdc42	200	52	2	True
+Skin atlas	UW_3_P20	Endothelial	main	304	Rhoj	161	52	2	True
+Skin atlas	UW_3_P20	Endothelial	main	304	Rhoq	11	52	2	True
+Skin atlas	UW_3_P20	Epidermal	main	104	Cdc42	74	33	13	False
+Skin atlas	UW_3_P20	Epidermal	main	104	Rhoj	9	33	13	False
+Skin atlas	UW_3_P20	Epidermal	main	104	Rhoq	10	33	13	False
+Skin atlas	UW_3_P20	Fibroblast	main	397	Cdc42	261	39	4	True
+Skin atlas	UW_3_P20	Fibroblast	main	397	Rhoj	242	39	4	True
+Skin atlas	UW_3_P20	Fibroblast	main	397	Rhoq	62	39	4	True
+Skin atlas	UW_3_P20	Melanocyte	main	3	Cdc42	2	1	0	False
+Skin atlas	UW_3_P20	Melanocyte	main	3	Rhoj	0	1	0	False
+Skin atlas	UW_3_P20	Melanocyte	main	3	Rhoq	0	1	0	False
+Skin atlas	UW_3_P20	Myeloid	main	31	Cdc42	26	5	2	False
+Skin atlas	UW_3_P20	Myeloid	main	31	Rhoj	2	5	2	False
+Skin atlas	UW_3_P20	Myeloid	main	31	Rhoq	3	5	2	False
+Xenium	S	tumor-like	main	56809	Cdc42	3733	27009	11293	True
+Xenium	S	tumor-like	main	56809	Rhoj	13332	27009	11293	True
+Xenium	R	tumor-like	main	32677	Cdc42	1880	21592	12008	True
+Xenium	R	tumor-like	main	32677	Rhoj	3500	21592	12008	True

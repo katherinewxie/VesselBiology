@@ -1,0 +1,22 @@
+{
+  "version": "ArborST exploratory design 1",
+  "purpose": "Assay feasibility only. How many RNA neighborhoods could even support a two-sided spatial comparison? No clinical, T-cell, association or reconstruction outcomes.",
+  "evidence": "The prior atlas screens, clinical decisions, technical records and gene totals were already available. This is a new design audit, not a confirmatory registration or change to configs/biology.yaml.",
+  "selection": "Use the 47 eligible sample/acquisition pairs in stage2_review v1. Pool all states, use technical group counts only, report donor counts with support, never individual records. No analysis by disease, exposure or time.",
+  "assay": "Q20 CCL19 on each side and, separately, endothelial SELE or SELE plus ICAM1 opposite stromal CCL19. Include CLEC14A and PDGFRA as retention comparators only. RNA assignment and nuclear overlap cannot show cell of origin.",
+  "genes": ["CCL19", "SELE", "ICAM1", "CLEC14A", "PDGFRA"],
+  "venular": ["VE3_Ven", "VE3_Ven_APLN+"],
+  "stromal": ["F1", "F2", "F2/3", "F3", "Fib_other"],
+  "endothelial_markers": ["PECAM1", "CLDN5", "CDH5", "ADGRL4", "ERG", "KDR", "TIE1"],
+  "stromal_markers": ["DPT", "PI16", "COL5A1", "COL5A2", "CDH11"],
+  "marker_logic": "At least two different detected genes. Fibroblast candidates require DPT or PI16. Drop dual hits. Veto detected PROX1 or FLT4 in endothelial candidates. Neither the five assayed genes nor any T-cell labels define marker groups.",
+  "neighborhoods": "Form connected components of candidate endothelial cell polygons in one sample, retaining groups of two or more. Each stromal candidate can join only one nearest group. Omit ties between groups and censor nearest singletons. Require at least two assigned stromal candidates for two-sided support.",
+  "gap_um": [2, 4, 8],
+  "main_gap_um": 4,
+  "exterior_um": 15,
+  "groups": ["atlas venular", "markers only", "concordant"],
+  "group_logic": "Atlas uses VE3 annotations and fibroblast annotations. Markers only uses broad endothelial and stromal candidates irrespective of atlas labels. Concordant requires both. Marker-only components have no venular identity. Do not interpret any group as a vessel.",
+  "masks": ["assigned", "interior1", "interior2", "nuclear", "nuclear_interior1"],
+  "support": "Count groups with one, two or three distinct positive cells on each side and people with at least one, five or ten such groups. These thresholds describe spatial sampling, not adequacy for inference. Inspect retention by gene and assigned compartment. Do not select a best gap or mask.",
+  "safety": "Do not load any wall model or T cell counts, assign a clinical phenotype, compare donors, infer signaling, release coordinates, or change the qualification analysis. Formal testing requires an independent new design and relevant qualifications."
+}

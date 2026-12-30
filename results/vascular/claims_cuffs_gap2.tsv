@@ -1,0 +1,409 @@
+cohort	cells	group	feature	donors	sections	cuffed_units	uncuffed_units	log2RR	lo	hi	pos	p_flip	null_mean	p_perm
+primary	all venular EC	all	activation	18	51	1389	1350	0.77354	0.56629	0.97927	17		-0.015362	0.000999
+primary	all venular EC	all	T spill	18	51	1389	1350	0.79431	0.24196	1.3883	13		-0.022195	0.000999
+primary	all venular EC	all	matrix	18	51	1389	1350	0.037421	-0.16542	0.22928	10		-0.0053721	0.60939
+primary	all venular EC	all	identity	18	51	1389	1350	-0.015398	-0.095911	0.066101	8		-0.00068798	0.68332
+primary	all venular EC	all	SELE	18	51	1389	1350	1.5458	1.0877	2.008	16		-0.0089907	0.000999
+primary	all venular EC	all	SELP	18	51	1389	1350	0.85195	0.47495	1.2241	16		-0.021259	0.000999
+primary	all venular EC	all	ICAM1	18	51	1389	1350	0.99097	0.50949	1.4792	15		0.043929	0.000999
+primary	all venular EC	all	VCAM1	18	51	1389	1350	1.0332	0.64475	1.4587	15		0.011909	0.000999
+primary	all venular EC	all	NFKB2	18	51	1389	1350	0.63252	0.4306	0.84126	17		-0.02279	0.000999
+primary	all venular EC	all	RELB	18	51	1389	1350	0.97454	0.46882	1.5012	11		-0.020078	0.000999
+primary	all venular EC	all	CD3E	18	51	1389	1350	1.35	0.74138	1.9567	16		0.096932	0.000999
+primary	all venular EC	all	CD3G	18	51	1389	1350	0.77186	0.38306	1.2099	11		0.12962	0.000999
+primary	all venular EC	all	CD2	18	51	1389	1350	0.38765	-0.11606	0.8265	11		0.094602	0.16484
+primary	all venular EC	all	CD4	18	51	1389	1350	0.48577	-0.045887	1.0496	11		-0.037844	0.012987
+primary	all venular EC	all	CD8A	18	51	1389	1350	0.50861	-0.070775	1.052	10		0.083285	0.058941
+primary	all venular EC	all	COL4A1	18	51	1389	1350	0.20076	-0.096589	0.4979	11		-0.017653	0.071928
+primary	all venular EC	all	COL4A2	18	51	1389	1350	-0.10136	-0.39782	0.11029	9		-0.023626	0.44655
+primary	all venular EC	all	ADAMTS4	18	51	1389	1350	0.40217	-0.01087	0.84525	9		0.094822	0.1988
+primary	all venular EC	all	ALPL	18	51	1389	1350	-0.2737	-0.79947	0.22357	8		0.014106	0.31568
+primary	all venular EC	all	PLVAP	18	51	1389	1350	-0.063435	-0.1722	0.05242	6		-0.0020718	0.25075
+primary	all venular EC	all	CDH5	18	51	1389	1350	0.10104	-0.2126	0.46751	9		-0.015689	0.31169
+primary	all venular EC	all	CLEC14A	18	51	1389	1350	-0.086947	-0.30108	0.13784	6		-0.0053147	0.50949
+primary	all venular EC	all	ENG	18	51	1389	1350	0.10251	-0.033647	0.24551	13		-0.0030272	0.10789
+primary	all venular EC	all	MMRN2	18	51	1389	1350	-0.056728	-0.14729	0.027417	6		-0.0043257	0.43956
+primary	all venular EC	lesional	activation	11	11	405	327	0.69832	0.37532	0.99764	10	0.0039062	0.015403	0.000999
+primary	all venular EC	lesional	T spill	11	11	405	327	0.98288	0.28401	1.7307	8	0.030273	0.03715	0.000999
+primary	all venular EC	lesional	matrix	11	11	405	327	0.48303	0.27658	0.71547	11	0.00097656	0.019995	0.000999
+primary	all venular EC	lesional	identity	11	11	405	327	0.0097114	-0.1649	0.21607	4	0.9375	0.005968	0.93706
+primary	all venular EC	lesional	SELE	11	11	405	327	1.1666	0.44447	1.9863	10	0.012695	0.087674	0.001998
+primary	all venular EC	lesional	SELP	11	11	405	327	0.80152	0.53542	1.0673	10	0.0019531	0.025003	0.003996
+primary	all venular EC	lesional	ICAM1	11	11	405	327	0.58254	0.069742	1.0844	9	0.051758	0.073085	0.0999
+primary	all venular EC	lesional	VCAM1	11	11	405	327	2.133	0.95202	3.2821	8	0.014648	0.19451	0.002997
+primary	all venular EC	lesional	NFKB2	11	11	405	327	0.15432	-0.18572	0.48057	6	0.39941	0.024658	0.54545
+primary	all venular EC	lesional	RELB	11	11	405	327	0.44446	-0.15244	1.0831	5	0.20703	0.079488	0.3986
+primary	all venular EC	lesional	CD3E	11	11	405	327	2.3325	1.2908	3.3255	9	0.0039062	0.27642	0.001998
+primary	all venular EC	lesional	CD3G	11	11	405	327	0.91723	0.19157	1.7646	4	0.125	0.036929	0.033966
+primary	all venular EC	lesional	CD2	11	11	405	327	1.2216	0.11528	2.1914	7	0.0625	0.19322	0.11089
+primary	all venular EC	lesional	CD4	11	11	405	327	0.5653	-0.16565	1.3013	7	0.17578	0.047837	0.074925
+primary	all venular EC	lesional	CD8A	11	11	405	327	1.1967	0.23752	2.2075	6	0.046875	0.21109	0.071928
+primary	all venular EC	lesional	COL4A1	11	11	405	327	0.60375	0.31366	0.9084	10	0.0019531	0.027925	0.000999
+primary	all venular EC	lesional	COL4A2	11	11	405	327	0.44296	0.25558	0.66742	11	0.00097656	0.015324	0.000999
+primary	all venular EC	lesional	ADAMTS4	11	11	405	327	0.62003	-0.35083	1.6506	6	0.28125	0.23539	0.52847
+primary	all venular EC	lesional	ALPL	11	11	405	327	0.0055783	-0.5618	0.63932	6	0.98242	0.060503	0.9031
+primary	all venular EC	lesional	PLVAP	11	11	405	327	-0.098264	-0.28363	0.089829	4	0.3418	0.0091415	0.22378
+primary	all venular EC	lesional	CDH5	11	11	405	327	0.22837	-0.073167	0.51539	8	0.16895	0.046558	0.28771
+primary	all venular EC	lesional	CLEC14A	11	11	405	327	-0.24153	-0.58194	0.10632	4	0.21094	0.02233	0.13986
+primary	all venular EC	lesional	ENG	11	11	405	327	0.32545	0.02722	0.722	8	0.073242	0.009636	0.002997
+primary	all venular EC	lesional	MMRN2	11	11	405	327	-0.16486	-0.35983	0.03239	3	0.15234	0.011494	0.1968
+primary	all venular EC	treated	activation	11	13	325	316	0.82047	0.48859	1.1567	10	0.0019531	-0.051149	0.001998
+primary	all venular EC	treated	T spill	11	13	325	316	0.96623	0.044533	2.1084	7	0.091797	-0.058378	0.004995
+primary	all venular EC	treated	matrix	11	13	325	316	-0.0016696	-0.4197	0.45027	5	0.99316	-0.011753	0.95804
+primary	all venular EC	treated	identity	11	13	325	316	0.0085807	-0.086597	0.11865	5	0.89844	-0.0010555	0.91708
+primary	all venular EC	treated	SELE	11	13	325	316	2.3269	1.3911	3.2075	10	0.0019531	-0.066282	0.000999
+primary	all venular EC	treated	SELP	11	13	325	316	0.76468	0.029137	1.5815	7	0.089844	-0.080648	0.022977
+primary	all venular EC	treated	ICAM1	11	13	325	316	1.8535	0.6722	3.1444	9	0.016602	0.049877	0.000999
+primary	all venular EC	treated	VCAM1	11	13	325	316	-0.53826	-1.1862	0.030356	3	0.14062	0.018198	0.22577
+primary	all venular EC	treated	NFKB2	11	13	325	316	0.85924	0.18156	1.7599	9	0.015625	-0.041416	0.008991
+primary	all venular EC	treated	RELB	11	13	325	316	1.7128	0.4274	3.0957	9	0.032227	-0.095309	0.000999
+primary	all venular EC	treated	CD3E	11	13	325	316	1.572	0.37729	2.8638	8	0.029297	0.048402	0.005994
+primary	all venular EC	treated	CD3G	11	13	325	316	0.60989	0.12848	1.1393	4	0.125	0.29095	0.51049
+primary	all venular EC	treated	CD2	11	13	325	316	0.026701	-0.7701	0.78307	3	0.9375	0.090134	0.69131
+primary	all venular EC	treated	CD4	11	13	325	316	0.67604	-0.11656	1.603	7	0.17969	-0.10164	0.041958
+primary	all venular EC	treated	CD8A	11	13	325	316	0.80251	-0.34934	1.922	5	0.21875	0.064564	0.15984
+primary	all venular EC	treated	COL4A1	11	13	325	316	0.3766	-0.27885	1.0683	6	0.32031	-0.052073	0.13387
+primary	all venular EC	treated	COL4A2	11	13	325	316	-0.46115	-1.0415	0.013506	3	0.12305	-0.014517	0.03996
+primary	all venular EC	treated	ADAMTS4	11	13	325	316	-0.3473	-1.4881	0.70752	2	0.5625	0.047476	0.3976
+primary	all venular EC	treated	ALPL	11	13	325	316	-0.48397	-1.2106	0.22838	3	0.23535	-0.086477	0.45255
+primary	all venular EC	treated	PLVAP	11	13	325	316	0.073528	-0.11493	0.27087	5	0.48633	0.0044431	0.52647
+primary	all venular EC	treated	CDH5	11	13	325	316	-0.049013	-0.28955	0.24096	5	0.75977	-0.045745	0.99001
+primary	all venular EC	treated	CLEC14A	11	13	325	316	-0.34103	-0.6925	-0.0083159	2	0.083984	0.004175	0.2048
+primary	all venular EC	treated	ENG	11	13	325	316	0.13821	-0.07996	0.40022	6	0.3457	-0.00092599	0.25475
+primary	all venular EC	treated	MMRN2	11	13	325	316	-0.12783	-0.30574	0.052272	5	0.22656	-0.016033	0.40959
+primary	all venular EC	non-lesional	activation	10	10	157	238	0.94732	0.30263	1.6062	8	0.025391	-0.075419	0.002997
+primary	all venular EC	non-lesional	T spill	10	10	157	238	0.64761	-0.46491	1.9556	6	0.38867	-0.15301	0.085914
+primary	all venular EC	non-lesional	matrix	10	10	157	238	-0.4175	-1.0729	0.1911	5	0.26562	-0.049111	0.084915
+primary	all venular EC	non-lesional	identity	10	10	157	238	-0.14896	-0.32517	0.010187	3	0.14062	-0.010199	0.095904
+primary	all venular EC	non-lesional	SELE	10	10	157	238	0.13911	-0.90527	1.2484	4	0.81641	-0.1608	0.57542
+primary	all venular EC	non-lesional	SELP	10	10	157	238	1.2176	0.27707	2.1219	7	0.046875	-0.15184	0.012987
+primary	all venular EC	non-lesional	ICAM1	10	10	157	238	0.81665	-0.12523	1.898	7	0.16992	-0.21145	0.062937
+primary	all venular EC	non-lesional	VCAM1	10	10	157	238	1.3009	0.22137	2.5485	5	0.0625	-0.19122	0.003996
+primary	all venular EC	non-lesional	NFKB2	10	10	157	238	0.85274	0.22109	1.4538	7	0.037109	-0.22342	0.025974
+primary	all venular EC	non-lesional	RELB	10	10	157	238	0.7243	-0.67646	2.1036	6	0.35547	-0.26381	0.15485
+primary	all venular EC	non-lesional	CD3E	10	10	157	238	0.1211	-1.332	1.6612	4	0.85938	-0.046546	0.76024
+primary	all venular EC	non-lesional	CD3G	10	10	157	238	0.32432	0	0.8518	2	0.5	0.12703	0.74026
+primary	all venular EC	non-lesional	CD2	10	10	157	238	0.32432	0	0.8518	2	0.5	0.1303	0.75824
+primary	all venular EC	non-lesional	CD4	10	10	157	238	0.59098	-0.38595	1.709	5	0.35156	-0.17479	0.14585
+primary	all venular EC	non-lesional	CD8A	10	10	157	238	-0.51658	-1.2576	0	0	0.5	-0.027089	0.26074
+primary	all venular EC	non-lesional	COL4A1	10	10	157	238	-0.46947	-1.4091	0.4258	4	0.35547	-0.1022	0.22777
+primary	all venular EC	non-lesional	COL4A2	10	10	157	238	-0.56914	-1.5975	0.12106	3	0.29102	-0.10525	0.12388
+primary	all venular EC	non-lesional	ADAMTS4	10	10	157	238	-0.02093	-0.67718	0.63077	4	0.95312	-0.04005	0.97602
+primary	all venular EC	non-lesional	ALPL	10	10	157	238	-0.76674	-2.053	0.49291	3	0.30469	-0.19447	0.37962
+primary	all venular EC	non-lesional	PLVAP	10	10	157	238	-0.22511	-0.53272	0.029382	4	0.17188	-0.033799	0.17782
+primary	all venular EC	non-lesional	CDH5	10	10	157	238	-0.17436	-0.717	0.46439	4	0.5918	-0.071123	0.71828
+primary	all venular EC	non-lesional	CLEC14A	10	10	157	238	-0.43773	-0.91966	0.075152	3	0.13086	-0.093207	0.22977
+primary	all venular EC	non-lesional	ENG	10	10	157	238	-0.12492	-0.48676	0.20529	5	0.50977	-0.04409	0.66533
+primary	all venular EC	non-lesional	MMRN2	10	10	157	238	-0.030332	-0.42951	0.35052	5	0.89844	-0.013986	0.9011
+primary	all venular EC	remission/never	activation	7	12	321	355	0.75126	0.45829	1.0581	7	0.015625	-0.001125	0.000999
+primary	all venular EC	remission/never	T spill	7	12	321	355	1.0781	0.11483	2.4936	6	0.09375	-0.029123	0.00999
+primary	all venular EC	remission/never	matrix	7	12	321	355	0.095406	-0.23123	0.44199	3	0.64062	-0.022146	0.62438
+primary	all venular EC	remission/never	identity	7	12	321	355	-0.052847	-0.20249	0.080967	3	0.51562	-0.0027763	0.55045
+primary	all venular EC	remission/never	SELE	7	12	321	355	1.6238	0.70396	2.5761	6	0.03125	0.034055	0.000999
+primary	all venular EC	remission/never	SELP	7	12	321	355	0.54574	-0.031504	1.0994	6	0.14062	-0.0040948	0.065934
+primary	all venular EC	remission/never	ICAM1	7	12	321	355	1.2175	0.048539	2.5402	6	0.14062	0.061654	0.055944
+primary	all venular EC	remission/never	VCAM1	7	12	321	355	0.9117	0.25153	1.6779	5	0.0625	-0.12206	0.026973
+primary	all venular EC	remission/never	NFKB2	7	12	321	355	0.89282	0.48973	1.4661	7	0.015625	0.021476	0.01998
+primary	all venular EC	remission/never	RELB	7	12	321	355	1.2427	0.1766	2.6068	5	0.09375	-0.053519	0.015984
+primary	all venular EC	remission/never	CD3E	7	12	321	355	1.3625	0.68057	2.107	7	0.015625	0.047349	0.013986
+primary	all venular EC	remission/never	CD3G	7	12	321	355	0.49203	-0.29356	1.5085	2	0.5	-0.017434	0.15285
+primary	all venular EC	remission/never	CD2	7	12	321	355	0.68621	0.08612	1.6129	3	0.25	0.095482	0.23876
+primary	all venular EC	remission/never	CD4	7	12	321	355	0.81104	-0.28087	2.2424	5	0.3125	-0.041524	0.13387
+primary	all venular EC	remission/never	CD8A	7	12	321	355	0.62896	-0.31538	1.6345	3	0.375	0.04341	0.19181
+primary	all venular EC	remission/never	COL4A1	7	12	321	355	0.088281	-0.21747	0.37856	4	0.5625	-0.01944	0.71828
+primary	all venular EC	remission/never	COL4A2	7	12	321	355	0.041957	-0.49555	0.50116	5	0.84375	-0.053682	0.70529
+primary	all venular EC	remission/never	ADAMTS4	7	12	321	355	0.44624	0	1.0585	2	0.5	0.04336	0.0999
+primary	all venular EC	remission/never	ALPL	7	12	321	355	0.45405	-1.0911	1.8595	4	0.5625	0.17974	0.64336
+primary	all venular EC	remission/never	PLVAP	7	12	321	355	-0.082768	-0.33723	0.17402	3	0.5625	-0.005453	0.52348
+primary	all venular EC	remission/never	CDH5	7	12	321	355	0.18517	-0.54412	1.0237	5	0.64062	-0.0307	0.50549
+primary	all venular EC	remission/never	CLEC14A	7	12	321	355	0.11089	-0.10481	0.32761	4	0.40625	-0.024596	0.67233
+primary	all venular EC	remission/never	ENG	7	12	321	355	0.027689	-0.2973	0.35268	4	0.76562	0.0023666	0.88412
+primary	all venular EC	remission/never	MMRN2	7	12	321	355	-0.099079	-0.22498	0.030686	2	0.20312	-0.0080765	0.55045
+primary	EC >15 um from any T	all	activation	15	32	298	781	0.71235	0.29947	1.0807	13	0.005188	-0.13321	0.000999
+primary	EC >15 um from any T	all	T spill	15	32	298	781	-0.046161	-0.49892	0.40094	7	0.84845	-0.35878	0.37463
+primary	EC >15 um from any T	all	matrix	15	32	298	781	-0.16679	-0.6031	0.19526	7	0.5072	-0.076843	0.54945
+primary	EC >15 um from any T	all	identity	15	32	298	781	-0.071399	-0.22085	0.072278	6	0.37238	-0.016074	0.47852
+primary	EC >15 um from any T	all	SELE	15	32	298	781	1.2836	0.40518	2.207	10	0.015991	-0.16971	0.000999
+primary	EC >15 um from any T	all	SELP	15	32	298	781	0.36285	-0.57096	1.0942	12	0.46143	-0.13529	0.16484
+primary	EC >15 um from any T	all	ICAM1	15	32	298	781	0.38337	-0.36588	1.0165	10	0.31396	-0.51604	0.028971
+primary	EC >15 um from any T	all	VCAM1	15	32	298	781	0.21297	-0.29671	0.81954	5	0.55859	-0.25105	0.12288
+primary	EC >15 um from any T	all	NFKB2	15	32	298	781	0.11565	-0.69554	0.86455	8	0.7868	-0.27671	0.30669
+primary	EC >15 um from any T	all	RELB	15	32	298	781	0.25366	-0.81886	1.3016	10	0.65021	-0.38894	0.12987
+primary	EC >15 um from any T	all	CD3E	15	32	298	781	0.20864	-0.49535	0.9147	6	0.58105	-0.27805	0.19181
+primary	EC >15 um from any T	all	CD3G	15	32	298	781	0.27491	-0.044573	0.81474	2	0.5	0.031268	0.31469
+primary	EC >15 um from any T	all	CD2	15	32	298	781	-0.29508	-0.71388	0	0	0.5	-0.036654	0.035964
+primary	EC >15 um from any T	all	CD4	15	32	298	781	-0.51838	-1.2095	0.10976	5	0.16296	-0.43507	0.81219
+primary	EC >15 um from any T	all	CD8A	15	32	298	781	0.14608	-0.19108	0.53997	2	0.5	-0.11745	0.051948
+primary	EC >15 um from any T	all	COL4A1	15	32	298	781	-0.46631	-1.3196	0.21739	6	0.30621	-0.16325	0.19081
+primary	EC >15 um from any T	all	COL4A2	15	32	298	781	-0.20885	-0.79787	0.37388	6	0.49683	-0.12729	0.69431
+primary	EC >15 um from any T	all	ADAMTS4	15	32	298	781	0.043367	-0.52521	0.70637	4	0.90527	-0.21885	0.40759
+primary	EC >15 um from any T	all	ALPL	15	32	298	781	-0.49287	-1.1641	0.10098	4	0.15869	-0.29767	0.53047
+primary	EC >15 um from any T	all	PLVAP	15	32	298	781	-0.1086	-0.36382	0.13888	8	0.42279	-0.036031	0.52547
+primary	EC >15 um from any T	all	CDH5	15	32	298	781	-0.82954	-1.5966	-0.20091	2	0.024963	-0.18703	0.02997
+primary	EC >15 um from any T	all	CLEC14A	15	32	298	781	-0.45114	-1.3249	0.23425	6	0.34967	-0.19005	0.36963
+primary	EC >15 um from any T	all	ENG	15	32	298	781	0.15258	0.0067807	0.3112	10	0.079834	-0.064679	0.13187
+primary	EC >15 um from any T	all	MMRN2	15	32	298	781	-0.19949	-0.43166	0.0038729	7	0.10931	-0.057169	0.37762
+primary	EC >15 um from any T	lesional	activation	8	8	95	219	0.72847	0.2343	1.1953	7	0.039062	-0.027448	0.010989
+primary	EC >15 um from any T	lesional	T spill	8	8	95	219	-0.67626	-1.9062	0.31757	3	0.375	-0.23104	0.47353
+primary	EC >15 um from any T	lesional	matrix	8	8	95	219	0.39021	-0.10447	0.97549	4	0.34375	-0.065536	0.080919
+primary	EC >15 um from any T	lesional	identity	8	8	95	219	0.14145	-0.065156	0.42564	5	0.41406	-0.025664	0.27972
+primary	EC >15 um from any T	lesional	SELE	8	8	95	219	0.79129	-0.2863	1.8909	5	0.25	-0.076439	0.19081
+primary	EC >15 um from any T	lesional	SELP	8	8	95	219	1.0353	0.23623	1.9778	7	0.039062	-0.048393	0.021978
+primary	EC >15 um from any T	lesional	ICAM1	8	8	95	219	0.13056	-0.98924	1.1051	5	0.82812	-0.35595	0.51648
+primary	EC >15 um from any T	lesional	VCAM1	8	8	95	219	1.342	0.43226	2.404	5	0.0625	-0.28851	0.01998
+primary	EC >15 um from any T	lesional	NFKB2	8	8	95	219	0.27753	-0.14109	0.76568	4	0.32812	-0.034563	0.50849
+primary	EC >15 um from any T	lesional	RELB	8	8	95	219	1.0556	-0.74972	2.7676	6	0.30469	-0.36785	0.077922
+primary	EC >15 um from any T	lesional	CD3E	8	8	95	219	0.13269	-0.96107	1.1427	2	1	-0.034111	0.77123
+primary	EC >15 um from any T	lesional	CD3G	8	8	95	219	0.28817	0	0.86451	1	1	0.066065	0.48751
+primary	EC >15 um from any T	lesional	CD2	8	8	95	219	-0.74425	-1.7955	0	0	0.5	-0.11933	0.084915
+primary	EC >15 um from any T	lesional	CD4	8	8	95	219	-0.7633	-1.973	0.21128	3	0.28125	-0.27737	0.47852
+primary	EC >15 um from any T	lesional	CD8A	8	8	95	219	0.45255	0	1.3576	1	1	-0.062227	0.028971
+primary	EC >15 um from any T	lesional	COL4A1	8	8	95	219	0.49458	-0.10581	1.2107	4	0.32812	-0.077516	0.064935
+primary	EC >15 um from any T	lesional	COL4A2	8	8	95	219	0.31072	-0.072759	0.74092	5	0.24219	-0.064902	0.12488
+primary	EC >15 um from any T	lesional	ADAMTS4	8	8	95	219	-0.17715	-1.706	1.5822	3	0.83594	-0.45134	0.7003
+primary	EC >15 um from any T	lesional	ALPL	8	8	95	219	-0.41312	-1.4286	0.91556	3	0.5625	-0.2609	0.82318
+primary	EC >15 um from any T	lesional	PLVAP	8	8	95	219	0.079775	-0.19616	0.38836	4	0.65625	-0.041015	0.60539
+primary	EC >15 um from any T	lesional	CDH5	8	8	95	219	0.077903	-0.30939	0.47024	4	0.76562	-0.032125	0.74126
+primary	EC >15 um from any T	lesional	CLEC14A	8	8	95	219	-0.34097	-1.0616	0.22083	2	0.4375	-0.09287	0.47952
+primary	EC >15 um from any T	lesional	ENG	8	8	95	219	0.2824	-0.10272	0.81033	6	0.33594	-0.059164	0.18581
+primary	EC >15 um from any T	lesional	MMRN2	8	8	95	219	0.065445	-0.3451	0.42451	5	0.74219	0.016778	0.87612
+primary	EC >15 um from any T	treated	activation	7	7	73	169	0.71455	0.21635	1.1422	6	0.046875	-0.091915	0.033966
+primary	EC >15 um from any T	treated	T spill	7	7	73	169	0.66147	-0.037615	1.4395	5	0.21875	-0.47323	0.14685
+primary	EC >15 um from any T	treated	matrix	7	7	73	169	-0.29574	-0.74363	0.21401	2	0.28125	-0.023428	0.43257
+primary	EC >15 um from any T	treated	identity	7	7	73	169	-0.12285	-0.31804	0.040373	3	0.25	-0.0073756	0.34865
+primary	EC >15 um from any T	treated	SELE	7	7	73	169	1.5281	0.098799	2.9498	5	0.09375	-0.16437	0.014985
+primary	EC >15 um from any T	treated	SELP	7	7	73	169	0.62613	-0.018678	1.2298	5	0.10938	-0.1487	0.2048
+primary	EC >15 um from any T	treated	ICAM1	7	7	73	169	-0.23296	-1.7657	1.0168	3	0.8125	-0.36911	0.91309
+primary	EC >15 um from any T	treated	VCAM1	7	7	73	169	-1.158	-2.1824	-0.25585	0	0.125	-0.11935	0.14086
+primary	EC >15 um from any T	treated	NFKB2	7	7	73	169	1.6513	0.41062	2.9872	6	0.046875	-0.12455	0.004995
+primary	EC >15 um from any T	treated	RELB	7	7	73	169	0.49898	-1.7448	2.6238	4	0.75	-0.19628	0.36064
+primary	EC >15 um from any T	treated	CD3E	7	7	73	169	0.30403	-1.5385	2.2919	2	0.875	-0.27522	0.46553
+primary	EC >15 um from any T	treated	CD3G	7	7	73	169	0	0	0	0	1	0	1
+primary	EC >15 um from any T	treated	CD2	7	7	73	169	-0.41404	-1.2421	0	0	1	-0.020706	0.55445
+primary	EC >15 um from any T	treated	CD4	7	7	73	169	0.035487	-1.2875	1.0113	5	0.96875	-0.52244	0.46653
+primary	EC >15 um from any T	treated	CD8A	7	7	73	169	0	0	0	0	1	0	1
+primary	EC >15 um from any T	treated	COL4A1	7	7	73	169	0.35444	-0.3659	1.122	4	0.46875	-0.071137	0.37862
+primary	EC >15 um from any T	treated	COL4A2	7	7	73	169	-1.5928	-3.0337	-0.54241	1	0.03125	-0.062183	0.001998
+primary	EC >15 um from any T	treated	ADAMTS4	7	7	73	169	-0.9974	-2.2754	-0.17886	0	0.25	-0.14051	0.071928
+primary	EC >15 um from any T	treated	ALPL	7	7	73	169	-0.23525	-1.0176	0.43656	3	0.59375	-0.15154	0.8991
+primary	EC >15 um from any T	treated	PLVAP	7	7	73	169	0.060873	-0.3634	0.50238	3	0.84375	-0.0065957	0.73726
+primary	EC >15 um from any T	treated	CDH5	7	7	73	169	-0.51659	-1.1185	0.0010065	2	0.14062	-0.074391	0.38362
+primary	EC >15 um from any T	treated	CLEC14A	7	7	73	169	-0.85961	-2.212	0.077438	4	0.25	-0.1636	0.21479
+primary	EC >15 um from any T	treated	ENG	7	7	73	169	-0.1413	-0.51798	0.26075	3	0.53125	-0.047597	0.65834
+primary	EC >15 um from any T	treated	MMRN2	7	7	73	169	-0.33791	-0.64995	-0.058417	2	0.09375	-0.048135	0.15684
+primary	EC >15 um from any T	non-lesional	activation	4	4	29	83	1.494	-0.13082	3.3196	3	0.25	-0.29592	0.025974
+primary	EC >15 um from any T	non-lesional	T spill	4	4	29	83	-0.10777	-0.6092	0.39366	2	0.75	-0.3467	0.78521
+primary	EC >15 um from any T	non-lesional	matrix	4	4	29	83	-0.37145	-0.8829	0.14	1	0.375	-0.020512	0.41858
+primary	EC >15 um from any T	non-lesional	identity	4	4	29	83	0.09854	-0.30144	0.32414	3	0.625	-0.012515	0.55345
+primary	EC >15 um from any T	non-lesional	SELE	4	4	29	83	-0.011384	-1.3831	1.3603	2	1	-0.40948	0.7013
+primary	EC >15 um from any T	non-lesional	SELP	4	4	29	83	1.4114	0.11085	2.466	3	0.25	0.14328	0.15684
+primary	EC >15 um from any T	non-lesional	ICAM1	4	4	29	83	2.1088	-0.25458	5.0784	3	0.375	-0.70576	0.028971
+primary	EC >15 um from any T	non-lesional	VCAM1	4	4	29	83	1.5384	0	4.6151	1	1	-0.53404	0.014985
+primary	EC >15 um from any T	non-lesional	NFKB2	4	4	29	83	0.21069	-2.6084	2.2591	3	0.875	-0.48239	0.47652
+primary	EC >15 um from any T	non-lesional	RELB	4	4	29	83	0.31636	-1.303	1.6973	3	0.625	-0.23427	0.6044
+primary	EC >15 um from any T	non-lesional	CD3E	4	4	29	83	0.41795	0	1.2538	1	1	-0.06418	0.64835
+primary	EC >15 um from any T	non-lesional	CD3G	4	4	29	83	0	0	0	0	1	0	1
+primary	EC >15 um from any T	non-lesional	CD2	4	4	29	83	0	0	0	0	1	0	1
+primary	EC >15 um from any T	non-lesional	CD4	4	4	29	83	-0.19485	-0.52418	0.14831	1	0.375	-0.37214	0.87113
+primary	EC >15 um from any T	non-lesional	CD8A	4	4	29	83	-0.39914	-1.1974	0	0	1	-0.18696	0.56044
+primary	EC >15 um from any T	non-lesional	COL4A1	4	4	29	83	-1.8685	-4.191	-0.50117	0	0.125	-0.099739	0.004995
+primary	EC >15 um from any T	non-lesional	COL4A2	4	4	29	83	0.1511	-0.69002	0.82301	3	0.875	-0.059982	0.66733
+primary	EC >15 um from any T	non-lesional	ADAMTS4	4	4	29	83	0.62246	-1.4364	2.6814	2	0.75	-0.19154	0.33866
+primary	EC >15 um from any T	non-lesional	ALPL	4	4	29	83	-0.35667	-1.8714	0.80142	1	1	-0.42418	0.82218
+primary	EC >15 um from any T	non-lesional	PLVAP	4	4	29	83	-0.18977	-1.0577	0.3677	3	1	-0.069602	0.68631
+primary	EC >15 um from any T	non-lesional	CDH5	4	4	29	83	-0.73907	-0.97247	-0.46856	0	0.125	-0.24118	0.47153
+primary	EC >15 um from any T	non-lesional	CLEC14A	4	4	29	83	-0.12093	-1.2426	1.2201	1	0.875	-0.14287	0.96803
+primary	EC >15 um from any T	non-lesional	ENG	4	4	29	83	0.37219	-0.046565	0.6102	3	0.25	-0.020559	0.18182
+primary	EC >15 um from any T	non-lesional	MMRN2	4	4	29	83	0.35679	-0.17039	1.1332	2	0.75	-0.087349	0.37962
+primary	EC >15 um from any T	remission/never	activation	6	10	76	254	0.42681	-0.41834	1.1784	4	0.34375	-0.15172	0.18382
+primary	EC >15 um from any T	remission/never	T spill	6	10	76	254	-0.36104	-1.2236	0.55116	2	0.46875	-0.4656	0.87812
+primary	EC >15 um from any T	remission/never	matrix	6	10	76	254	-0.49592	-1.3943	0.1363	3	0.40625	-0.12739	0.23077
+primary	EC >15 um from any T	remission/never	identity	6	10	76	254	-0.18406	-0.49371	0.12987	2	0.34375	-0.017748	0.28971
+primary	EC >15 um from any T	remission/never	SELE	6	10	76	254	1.2231	-0.30648	2.7527	4	0.25	-0.026234	0.080919
+primary	EC >15 um from any T	remission/never	SELP	6	10	76	254	-0.40579	-2.4523	1.2616	3	0.8125	-0.26982	0.83916
+primary	EC >15 um from any T	remission/never	ICAM1	6	10	76	254	1.0971	-0.14495	2.3311	4	0.25	-0.59338	0.015984
+primary	EC >15 um from any T	remission/never	VCAM1	6	10	76	254	-0.23691	-0.71074	0	0	1	-0.12125	0.20979
+primary	EC >15 um from any T	remission/never	NFKB2	6	10	76	254	-0.80326	-2.3696	0.83274	2	0.375	-0.47167	0.65235
+primary	EC >15 um from any T	remission/never	RELB	6	10	76	254	-0.53167	-1.2851	0.15121	2	0.375	-0.44399	0.89211
+primary	EC >15 um from any T	remission/never	CD3E	6	10	76	254	-0.23888	-0.94327	0.63804	1	0.625	-0.46611	0.65534
+primary	EC >15 um from any T	remission/never	CD3G	6	10	76	254	0.5355	-0.3343	1.9408	1	1	0.029502	0.35864
+primary	EC >15 um from any T	remission/never	CD2	6	10	76	254	0	0	0	0	1	0	1
+primary	EC >15 um from any T	remission/never	CD4	6	10	76	254	-0.72077	-1.5491	0.036454	1	0.25	-0.49773	0.73526
+primary	EC >15 um from any T	remission/never	CD8A	6	10	76	254	0.13003	-0.53466	0.92476	1	1	-0.22098	0.13986
+primary	EC >15 um from any T	remission/never	COL4A1	6	10	76	254	-1.405	-2.9488	-0.30398	1	0.0625	-0.33992	0.042957
+primary	EC >15 um from any T	remission/never	COL4A2	6	10	76	254	-0.050229	-1.1079	1.1269	3	0.9375	-0.20761	0.76823
+primary	EC >15 um from any T	remission/never	ADAMTS4	6	10	76	254	0	0	0	0	1	0	1
+primary	EC >15 um from any T	remission/never	ALPL	6	10	76	254	-0.47508	-2.168	1.0559	1	0.75	-0.26919	0.82318
+primary	EC >15 um from any T	remission/never	PLVAP	6	10	76	254	-0.27018	-0.85611	0.22761	3	0.46875	-0.044864	0.34765
+primary	EC >15 um from any T	remission/never	CDH5	6	10	76	254	-1.2664	-2.6232	0.065319	1	0.15625	-0.25193	0.18881
+primary	EC >15 um from any T	remission/never	CLEC14A	6	10	76	254	-0.66163	-2.6176	0.58223	3	0.78125	-0.27674	0.45055
+primary	EC >15 um from any T	remission/never	ENG	6	10	76	254	0.19059	-0.046221	0.42741	4	0.1875	-0.13178	0.35365
+primary	EC >15 um from any T	remission/never	MMRN2	6	10	76	254	-0.29494	-0.66889	0.051742	2	0.1875	-0.091931	0.50949
+replicate	all venular EC	all	activation	4	13	258	377	0.48236	0.31142	0.58184	4	0.125	-0.058776	0.016983
+replicate	all venular EC	all	T spill	4	13	258	377	0.36678	-0.0071761	0.80289	3	0.375	-0.20765	0.1988
+replicate	all venular EC	all	matrix	4	13	258	377	0.31519	-0.14666	0.83387	3	0.375	-0.045205	0.055944
+replicate	all venular EC	all	identity	4	13	258	377	0.053354	-0.0064162	0.11312	3	0.375	-0.0040455	0.47652
+replicate	all venular EC	all	SELE	4	13	258	377	0.65483	0.17723	1.1324	3	0.25	-0.1184	0.1029
+replicate	all venular EC	all	SELP	4	13	258	377	0.25194	-0.033555	0.4915	3	0.25	-0.06344	0.31069
+replicate	all venular EC	all	ICAM1	4	13	258	377	0.51594	-0.74357	1.2302	3	0.625	-0.32045	0.098901
+replicate	all venular EC	all	VCAM1	4	13	258	377	0.12933	-0.77629	0.69433	3	0.875	-0.099972	0.71329
+replicate	all venular EC	all	NFKB2	4	13	258	377	0.43402	0.18094	0.81271	4	0.125	-0.17126	0.075924
+replicate	all venular EC	all	RELB	4	13	258	377	0.72995	-0.16241	2.0878	3	0.5	-0.35829	0.026973
+replicate	all venular EC	all	CD3E	4	13	258	377	0.98952	-0.15501	1.8249	3	0.25	-0.044854	0.036963
+replicate	all venular EC	all	CD3G	4	13	258	377	0.096422	0	0.28927	1	1	0.073135	0.83217
+replicate	all venular EC	all	CD2	4	13	258	377	0.094048	-0.18302	0.46516	1	1	0.095639	1
+replicate	all venular EC	all	CD4	4	13	258	377	0.30295	-0.006784	0.62154	3	0.375	-0.2094	0.28671
+replicate	all venular EC	all	CD8A	4	13	258	377	-0.092242	-0.46469	0.33484	1	0.75	-0.17605	0.92208
+replicate	all venular EC	all	COL4A1	4	13	258	377	0.53116	0.021609	1.2148	3	0.25	-0.098874	0.010989
+replicate	all venular EC	all	COL4A2	4	13	258	377	-0.14169	-0.99774	0.49889	2	0.875	-0.11449	0.93107
+replicate	all venular EC	all	ADAMTS4	4	13	258	377	0.30885	-1.073	1.0658	3	0.625	0.035601	0.53247
+replicate	all venular EC	all	ALPL	4	13	258	377	-0.3324	-0.92735	0.26256	2	0.5	-0.43806	0.85614
+replicate	all venular EC	all	PLVAP	4	13	258	377	0.16713	-0.056236	0.42106	2	0.5	-0.024767	0.14885
+replicate	all venular EC	all	CDH5	4	13	258	377	-0.4237	-0.74612	-0.10128	0	0.125	-0.044551	0.12188
+replicate	all venular EC	all	CLEC14A	4	13	258	377	-0.64767	-1.3643	-0.047083	1	0.25	-0.11131	0.071928
+replicate	all venular EC	all	ENG	4	13	258	377	0.15377	-0.018772	0.32183	3	0.25	-0.012096	0.33766
+replicate	all venular EC	all	MMRN2	4	13	258	377	-0.050705	-0.393	0.28748	2	0.75	-0.017492	0.78821
+replicate	all venular EC	lesional	activation	4	4	161	123	0.7245	0.3516	1.0974	4	0.125	0.022968	0.007992
+replicate	all venular EC	lesional	T spill	4	4	161	123	0.86046	0.094542	1.4639	3	0.25	0.131	0.12088
+replicate	all venular EC	lesional	matrix	4	4	161	123	0.60554	-0.042694	1.2002	3	0.25	0.019579	0.001998
+replicate	all venular EC	lesional	identity	4	4	161	123	0.0099647	-0.29096	0.21947	3	1	0.00027412	0.90909
+replicate	all venular EC	lesional	SELE	4	4	161	123	1.5722	0.54418	2.6003	4	0.125	0.12029	0.010989
+replicate	all venular EC	lesional	SELP	4	4	161	123	0.4457	0.04968	0.84172	3	0.25	0.038171	0.24575
+replicate	all venular EC	lesional	ICAM1	4	4	161	123	0.69778	-0.15761	1.6765	3	0.375	0.030166	0.2018
+replicate	all venular EC	lesional	VCAM1	4	4	161	123	2.7191	0.79564	4.0273	3	0.25	0.28744	0.027972
+replicate	all venular EC	lesional	NFKB2	4	4	161	123	0.21732	-0.16886	0.688	2	0.75	0.011766	0.50949
+replicate	all venular EC	lesional	RELB	4	4	161	123	1.4821	0.1559	3.3428	3	0.25	0.066916	0.038961
+replicate	all venular EC	lesional	CD3E	4	4	161	123	-0.24387	-1.4188	0.93111	2	0.875	0.31739	0.58042
+replicate	all venular EC	lesional	CD3G	4	4	161	123	0.52777	0	1.5833	1	1	0.27064	0.53646
+replicate	all venular EC	lesional	CD2	4	4	161	123	0.57886	0	1.1577	2	0.5	0.26271	0.87313
+replicate	all venular EC	lesional	CD4	4	4	161	123	1.1032	0.18837	2.0181	3	0.25	0.18153	0.14386
+replicate	all venular EC	lesional	CD8A	4	4	161	123	1.0853	0	2.1706	2	0.5	0.28773	0.4985
+replicate	all venular EC	lesional	COL4A1	4	4	161	123	0.82694	-0.006655	1.6605	3	0.375	0.023661	0.000999
+replicate	all venular EC	lesional	COL4A2	4	4	161	123	0.37864	0.035521	0.69052	3	0.25	0.026591	0.053946
+replicate	all venular EC	lesional	ADAMTS4	4	4	161	123	0.63256	-3.0153	3.1924	3	0.75	0.44829	0.84416
+replicate	all venular EC	lesional	ALPL	4	4	161	123	0.59246	-0.47528	1.6602	2	0.5	0.094098	0.2987
+replicate	all venular EC	lesional	PLVAP	4	4	161	123	0.06044	-0.43831	0.50978	3	0.625	0.0013249	0.69131
+replicate	all venular EC	lesional	CDH5	4	4	161	123	0.22761	-0.29403	0.95469	2	0.875	0.010692	0.42458
+replicate	all venular EC	lesional	CLEC14A	4	4	161	123	-0.97877	-1.5091	-0.55943	0	0.125	0.066165	0.003996
+replicate	all venular EC	lesional	ENG	4	4	161	123	0.26065	0.21881	0.30175	4	0.125	0.015998	0.12687
+replicate	all venular EC	lesional	MMRN2	4	4	161	123	-0.42883	-0.80563	-0.052026	1	0.25	0.0082011	0.022977
+replicate	all venular EC	treated	activation	4	4	37	117	0.50033	0.073707	0.87466	3	0.25	-0.042061	0.15185
+replicate	all venular EC	treated	T spill	4	4	37	117	-0.58159	-1.6086	0.44543	2	0.5	-0.4024	0.85514
+replicate	all venular EC	treated	matrix	4	4	37	117	-0.57674	-1.4586	0.3205	1	0.375	-0.063187	0.16084
+replicate	all venular EC	treated	identity	4	4	37	117	0.11008	-0.049217	0.26938	2	0.5	-0.00050637	0.38162
+replicate	all venular EC	treated	SELE	4	4	37	117	0.23071	-0.88869	1.4924	2	0.75	-0.19212	0.7003
+replicate	all venular EC	treated	SELP	4	4	37	117	0.77968	0.048886	1.598	3	0.25	-0.062835	0.15584
+replicate	all venular EC	treated	ICAM1	4	4	37	117	0.074768	-0.69351	0.96435	1	1	-0.4951	0.56144
+replicate	all venular EC	treated	VCAM1	4	4	37	117	-0.92384	-1.8477	0	0	0.5	-0.34295	0.47253
+replicate	all venular EC	treated	NFKB2	4	4	37	117	0.24048	-0.046261	0.49585	3	0.375	-0.2275	0.49051
+replicate	all venular EC	treated	RELB	4	4	37	117	0.057393	-1.2961	1.4109	2	1	-0.55259	0.53347
+replicate	all venular EC	treated	CD3E	4	4	37	117	1.501	0	3.623	2	0.5	-0.37789	0.011988
+replicate	all venular EC	treated	CD3G	4	4	37	117	0	0	0	0	1	0	1
+replicate	all venular EC	treated	CD2	4	4	37	117	0	0	0	0	1	0	1
+replicate	all venular EC	treated	CD4	4	4	37	117	-0.6906	-1.6086	0.2274	2	0.5	-0.44608	0.83217
+replicate	all venular EC	treated	CD8A	4	4	37	117	-1.1605	-2.4559	0	0	0.5	-0.60272	0.5984
+replicate	all venular EC	treated	COL4A1	4	4	37	117	-0.43172	-1.2649	0.78599	1	0.625	-0.1212	0.50849
+replicate	all venular EC	treated	COL4A2	4	4	37	117	-1.6209	-4.3719	0.18747	1	0.375	-0.11511	0.006993
+replicate	all venular EC	treated	ADAMTS4	4	4	37	117	-0.13603	-1.5235	1.1154	1	1	-0.23103	0.9021
+replicate	all venular EC	treated	ALPL	4	4	37	117	-0.55215	-2.6297	1.5254	2	0.75	-0.96481	0.78821
+replicate	all venular EC	treated	PLVAP	4	4	37	117	0.29449	0.15579	0.4414	4	0.125	-0.012535	0.16683
+replicate	all venular EC	treated	CDH5	4	4	37	117	-0.42305	-0.7027	-0.0722	1	0.25	-0.037493	0.22877
+replicate	all venular EC	treated	CLEC14A	4	4	37	117	-0.060712	-0.34168	0.25125	1	0.625	-0.13266	0.87413
+replicate	all venular EC	treated	ENG	4	4	37	117	-0.10217	-0.33221	0.17432	1	0.625	0.012	0.71329
+replicate	all venular EC	treated	MMRN2	4	4	37	117	0.21101	-0.20683	0.62885	2	0.625	-0.0168	0.28172
+replicate	all venular EC	remission/never	activation	3	3	30	74	0.30054	0.10316	0.50858	3	0.25	-0.074734	0.2957
+replicate	all venular EC	remission/never	T spill	3	3	30	74	0.3995	-1.0051	1.8213	2	0.75	-0.18081	0.54046
+replicate	all venular EC	remission/never	matrix	3	3	30	74	0.63123	0.092657	1.6838	3	0.25	-0.08036	0.10589
+replicate	all venular EC	remission/never	identity	3	3	30	74	0.059445	-0.072692	0.19742	2	0.75	-0.0056215	0.68032
+replicate	all venular EC	remission/never	SELE	3	3	30	74	0.25665	-0.98543	1.7554	1	1	-0.41443	0.70529
+replicate	all venular EC	remission/never	SELP	3	3	30	74	-0.13304	-0.47512	0.44077	1	0.75	-0.077544	0.90909
+replicate	all venular EC	remission/never	ICAM1	3	3	30	74	1.7274	-0.60099	4.7593	2	0.5	-0.44332	0.058941
+replicate	all venular EC	remission/never	VCAM1	3	3	30	74	-1.7498	-3.6528	0	0	0.5	-0.28714	0.37463
+replicate	all venular EC	remission/never	NFKB2	3	3	30	74	0.61332	-1.0652	1.88	2	0.75	-0.17751	0.3047
+replicate	all venular EC	remission/never	RELB	3	3	30	74	-0.050025	-0.97261	0.82254	1	1	-0.43911	0.88312
+replicate	all venular EC	remission/never	CD3E	3	3	30	74	2.125	0	4.1472	2	0.5	-0.19419	0.035964
+replicate	all venular EC	remission/never	CD3G	3	3	30	74	0	0	0	0	1	0	1
+replicate	all venular EC	remission/never	CD2	3	3	30	74	-0.6837	-2.0511	0	0	1	0.050107	0.14286
+replicate	all venular EC	remission/never	CD4	3	3	30	74	-0.18284	-1.7877	1.8213	1	1	-0.20383	0.98701
+replicate	all venular EC	remission/never	CD8A	3	3	30	74	0	0	0	0	1	0	1
+replicate	all venular EC	remission/never	COL4A1	3	3	30	74	0.98139	0.71871	1.1251	3	0.25	-0.16386	0.080919
+replicate	all venular EC	remission/never	COL4A2	3	3	30	74	0.050658	-0.99237	1.8153	1	1	-0.21683	0.72827
+replicate	all venular EC	remission/never	ADAMTS4	3	3	30	74	-0.7504	-2.2512	0	0	1	-0.21152	0.44356
+replicate	all venular EC	remission/never	ALPL	3	3	30	74	0.00959	-2.3642	3.3656	1	1	-0.4795	0.73526
+replicate	all venular EC	remission/never	PLVAP	3	3	30	74	-0.12751	-0.48314	0.28586	1	0.75	-0.015254	0.62338
+replicate	all venular EC	remission/never	CDH5	3	3	30	74	-0.79228	-2.4369	0.57039	1	0.75	-0.060106	0.2987
+replicate	all venular EC	remission/never	CLEC14A	3	3	30	74	0.17712	-0.50565	0.61993	2	0.75	-0.16601	0.59341
+replicate	all venular EC	remission/never	ENG	3	3	30	74	0.26098	0.13959	0.40511	3	0.25	-0.018385	0.32268
+replicate	all venular EC	remission/never	MMRN2	3	3	30	74	0.22371	-0.097337	0.73549	2	0.75	-0.020946	0.44156
+validation	all venular EC	all	activation	9	17	456	502	0.88349	0.34305	1.3735	8	0.015625	0.040557	0.000999
+validation	all venular EC	all	T spill	9	17	456	502	0.94542	-0.071133	2.1047	6	0.15625	0.038347	0.025974
+validation	all venular EC	all	matrix	9	17	456	502	-0.045109	-0.38758	0.28753	4	0.80859	-0.00012612	0.7992
+validation	all venular EC	all	identity	9	17	456	502	-0.019117	-0.10801	0.063333	5	0.70312	0.0011017	0.75225
+validation	all venular EC	all	SELE	9	17	456	502	1.9051	1.1073	2.8473	8	0.0078125	0.11069	0.000999
+validation	all venular EC	all	SELP	9	17	456	502	0.89037	-0.1411	1.7723	8	0.12109	0.028207	0.001998
+validation	all venular EC	all	ICAM1	9	17	456	502	0.056947	-0.98029	0.89227	5	0.91797	0.074378	0.96603
+validation	all venular EC	all	VCAM1	9	17	456	502	-0.1206	-1.168	0.82796	5	0.80078	0.15472	0.64336
+validation	all venular EC	all	NFKB2	9	17	456	502	0.82919	0.31937	1.388	7	0.015625	0.049549	0.012987
+validation	all venular EC	all	RELB	9	17	456	502	0.78963	-0.072595	1.7223	7	0.14844	-0.071112	0.06993
+validation	all venular EC	all	CD3E	9	17	456	502	1.7828	0.29711	2.974	7	0.054688	0.12329	0.004995
+validation	all venular EC	all	CD3G	9	17	456	502	0.15134	0	0.45401	1	1	-0.0095565	0.48651
+validation	all venular EC	all	CD2	9	17	456	502	0.0068272	-0.37487	0.39535	1	1	0.049314	0.8002
+validation	all venular EC	all	CD4	9	17	456	502	0.57633	-0.37711	1.6191	6	0.30859	0.059126	0.26374
+validation	all venular EC	all	CD8A	9	17	456	502	0.68418	0.24173	1.1901	5	0.0625	0.17713	0.21079
+validation	all venular EC	all	COL4A1	9	17	456	502	-0.024627	-0.34252	0.28218	4	0.89453	-0.017735	0.97802
+validation	all venular EC	all	COL4A2	9	17	456	502	0.090523	-0.37561	0.62628	3	0.76562	-0.0090649	0.67233
+validation	all venular EC	all	ADAMTS4	9	17	456	502	-0.020907	-0.48596	0.38861	5	0.9375	0.10598	0.78322
+validation	all venular EC	all	ALPL	9	17	456	502	0.15154	-0.92906	1.3695	3	0.80469	0.16377	0.98601
+validation	all venular EC	all	PLVAP	9	17	456	502	-0.056259	-0.13934	0.011972	4	0.24219	0.00057343	0.55245
+validation	all venular EC	all	CDH5	9	17	456	502	-0.042342	-0.29712	0.16937	6	0.74609	-0.00017616	0.80819
+validation	all venular EC	all	CLEC14A	9	17	456	502	-0.34021	-0.63244	-0.053341	4	0.089844	-0.030471	0.15285
+validation	all venular EC	all	ENG	9	17	456	502	0.1018	-0.082607	0.28027	6	0.32031	0.0066515	0.38561
+validation	all venular EC	all	MMRN2	9	17	456	502	0.03483	-0.24366	0.27351	6	0.82812	0.015545	0.88012
+validation	all venular EC	lesional	activation	4	6	133	104	1.08	0.89368	1.2406	4	0.125	0.065884	0.001998
+validation	all venular EC	lesional	T spill	4	6	133	104	1.637	-1.1029	4.3768	2	0.5	0.18753	0.091908
+validation	all venular EC	lesional	matrix	4	6	133	104	0.13554	-0.13496	0.40605	2	0.5	0.034155	0.75524
+validation	all venular EC	lesional	identity	4	6	133	104	0.031059	-0.17592	0.23803	2	0.875	0.0010192	0.78621
+validation	all venular EC	lesional	SELE	4	6	133	104	1.4079	0.93474	1.7082	4	0.125	0.23083	0.052947
+validation	all venular EC	lesional	SELP	4	6	133	104	1.611	0.99294	2.2881	4	0.125	0.098853	0.000999
+validation	all venular EC	lesional	ICAM1	4	6	133	104	0.49776	-0.57709	1.3305	3	0.5	0.075295	0.51648
+validation	all venular EC	lesional	VCAM1	4	6	133	104	0.83555	-0.061487	1.9325	3	0.375	0.03938	0.38462
+validation	all venular EC	lesional	NFKB2	4	6	133	104	0.81622	-0.22985	1.9656	3	0.375	0.15116	0.24875
+validation	all venular EC	lesional	RELB	4	6	133	104	0.81569	0.27438	1.4834	4	0.125	-0.019175	0.40959
+validation	all venular EC	lesional	CD3E	4	6	133	104	2.5457	2.0991	2.8625	4	0.125	0.13669	0.027972
+validation	all venular EC	lesional	CD3G	4	6	133	104	0	0	0	0	1	0	1
+validation	all venular EC	lesional	CD2	4	6	133	104	0	0	0	0	1	0	1
+validation	all venular EC	lesional	CD4	4	6	133	104	1.1742	-1.4309	3.7793	2	0.5	0.2535	0.27473
+validation	all venular EC	lesional	CD8A	4	6	133	104	0.59012	0	1.1802	2	0.5	0.29899	0.65335
+validation	all venular EC	lesional	COL4A1	4	6	133	104	0.11427	-0.14949	0.37803	2	0.5	0.027338	0.80719
+validation	all venular EC	lesional	COL4A2	4	6	133	104	0.38661	-0.16983	1.3304	2	0.875	0.063814	0.42058
+validation	all venular EC	lesional	ADAMTS4	4	6	133	104	-0.12315	-0.85749	0.61119	2	0.875	0.0071934	0.87512
+validation	all venular EC	lesional	ALPL	4	6	133	104	1.5741	-0.62253	3.1666	3	0.375	0.15284	0.19081
+validation	all venular EC	lesional	PLVAP	4	6	133	104	0.010991	-0.033509	0.047048	3	0.625	0.0037447	0.95405
+validation	all venular EC	lesional	CDH5	4	6	133	104	0.34038	0.14385	0.5369	4	0.125	0.02398	0.33866
+validation	all venular EC	lesional	CLEC14A	4	6	133	104	-0.7278	-1.4515	-0.1136	1	0.25	0.026832	0.022977
+validation	all venular EC	lesional	ENG	4	6	133	104	0.22132	-0.32055	0.78204	3	0.625	0.024292	0.29371
+validation	all venular EC	lesional	MMRN2	4	6	133	104	0.060611	-0.54056	0.48225	3	0.875	0.033304	0.9041
+validation	all venular EC	non-lesional	activation	3	5	100	216	0.46359	-0.85922	1.2376	2	0.5	-0.037825	0.088911
+validation	all venular EC	non-lesional	T spill	3	5	100	216	0.05149	-0.36897	0.29277	2	1	-0.20151	0.74126
+validation	all venular EC	non-lesional	matrix	3	5	100	216	-0.16357	-0.37901	0.052196	1	0.5	-0.072414	0.71528
+validation	all venular EC	non-lesional	identity	3	5	100	216	-0.10458	-0.25338	0.025958	1	0.5	-0.0049204	0.41459
+validation	all venular EC	non-lesional	SELE	3	5	100	216	1.1104	-0.29824	2.046	2	0.5	-0.14821	0.02997
+validation	all venular EC	non-lesional	SELP	3	5	100	216	-0.11556	-2.4478	1.0601	2	1	-0.15287	0.94306
+validation	all venular EC	non-lesional	ICAM1	3	5	100	216	-0.48245	-3.3273	1.5149	2	1	-0.1949	0.67033
+validation	all venular EC	non-lesional	VCAM1	3	5	100	216	-1.4175	-3.6035	0.044878	1	0.5	0.0091788	0.18382
+validation	all venular EC	non-lesional	NFKB2	3	5	100	216	0.3382	-0.22626	0.63753	2	0.5	-0.1157	0.43457
+validation	all venular EC	non-lesional	RELB	3	5	100	216	1.5544	-1.343	3.7216	2	0.5	-0.36662	0.038961
+validation	all venular EC	non-lesional	CD3E	3	5	100	216	-0.69341	-3.1634	1.0832	1	1	0.065037	0.58042
+validation	all venular EC	non-lesional	CD3G	3	5	100	216	0	0	0	0	1	0	1
+validation	all venular EC	non-lesional	CD2	3	5	100	216	0	0	0	0	1	0	1
+validation	all venular EC	non-lesional	CD4	3	5	100	216	0.050896	-1.1523	1.0744	2	1	-0.27557	0.70829
+validation	all venular EC	non-lesional	CD8A	3	5	100	216	0.72033	0	2.161	1	1	0.076491	0.98302
+validation	all venular EC	non-lesional	COL4A1	3	5	100	216	-0.15115	-0.52241	0.19741	1	0.75	-0.12225	0.93606
+validation	all venular EC	non-lesional	COL4A2	3	5	100	216	-0.16042	-0.1741	-0.15093	0	0.25	-0.14162	0.95704
+validation	all venular EC	non-lesional	ADAMTS4	3	5	100	216	0.12431	0	0.37293	1	1	0.11063	0.99001
+validation	all venular EC	non-lesional	ALPL	3	5	100	216	-0.84146	-2.0228	0	0	0.5	-0.090441	0.51848
+validation	all venular EC	non-lesional	PLVAP	3	5	100	216	-0.1295	-0.33588	0.042708	1	0.5	-0.014813	0.57343
+validation	all venular EC	non-lesional	CDH5	3	5	100	216	-0.059274	-0.65001	0.37186	2	1	-0.059814	0.999
+validation	all venular EC	non-lesional	CLEC14A	3	5	100	216	-0.55645	-0.97951	0.092456	1	0.5	-0.15721	0.43157
+validation	all venular EC	non-lesional	ENG	3	5	100	216	-0.14621	-0.41245	0.089	1	0.5	-0.023738	0.6024
+validation	all venular EC	non-lesional	MMRN2	3	5	100	216	-0.0070734	-0.33083	0.18156	2	1	-0.016349	0.95804

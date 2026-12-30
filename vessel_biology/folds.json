@@ -1,0 +1,203 @@
+[
+ {
+  "fold": 0,
+  "test": "BK21",
+  "validation": "BK22",
+  "train": [
+   "BK23",
+   "BK27",
+   "BK30",
+   "BK39",
+   "BK51",
+   "CE3",
+   "CE4"
+  ],
+  "test_sections": [
+   "BK21-SKI-27-FO-1-S13-C2",
+   "BK21-SKI-27-FO-1-S8-A3",
+   "BK21-SKI-27-FO1-S11-C1"
+  ],
+  "scored_sections": [
+   "BK21-SKI-27-FO-1-S13-C2",
+   "BK21-SKI-27-FO-1-S8-A3",
+   "BK21-SKI-27-FO1-S11-C1"
+  ]
+ },
+ {
+  "fold": 1,
+  "test": "BK22",
+  "validation": "BK23",
+  "train": [
+   "BK21",
+   "BK27",
+   "BK30",
+   "BK39",
+   "BK51",
+   "CE3",
+   "CE4"
+  ],
+  "test_sections": [
+   "BK22-SKI-27-FO-1-S17-A1",
+   "BK22-SKI-27-FO-1-S23-B1",
+   "BK22-SKI-27-FO-1-S34-D1",
+   "BK22-SKI-27-FO-1-S41-A2",
+   "BK22-SKI-27-FO-1-S46-B2",
+   "BK22-SKI-27-FO-1-S51-C2",
+   "BK22-SKI-27-FO-1-S57-D2",
+   "BK22-SKI-27-FO-2-S7-A1"
+  ],
+  "scored_sections": [
+   "BK22-SKI-27-FO-2-S7-A1"
+  ]
+ },
+ {
+  "fold": 2,
+  "test": "BK23",
+  "validation": "BK27",
+  "train": [
+   "BK21",
+   "BK22",
+   "BK30",
+   "BK39",
+   "BK51",
+   "CE3",
+   "CE4"
+  ],
+  "test_sections": [
+   "BK23-SKI-27-FO-1-S8-B1",
+   "BK23-SKI-27-FO-5-S9-A2"
+  ],
+  "scored_sections": [
+   "BK23-SKI-27-FO-1-S8-B1",
+   "BK23-SKI-27-FO-5-S9-A2"
+  ]
+ },
+ {
+  "fold": 3,
+  "test": "BK27",
+  "validation": "BK30",
+  "train": [
+   "BK21",
+   "BK22",
+   "BK23",
+   "BK39",
+   "BK51",
+   "CE3",
+   "CE4"
+  ],
+  "test_sections": [
+   "BK27-SKI-27-FO-1-S6-C1",
+   "BK27-SKI-27-FO-5-S9-D1"
+  ],
+  "scored_sections": [
+   "BK27-SKI-27-FO-1-S6-C1",
+   "BK27-SKI-27-FO-5-S9-D1"
+  ]
+ },
+ {
+  "fold": 4,
+  "test": "BK30",
+  "validation": "BK39",
+  "train": [
+   "BK21",
+   "BK22",
+   "BK23",
+   "BK27",
+   "BK51",
+   "CE3",
+   "CE4"
+  ],
+  "test_sections": [
+   "BK30-SKI-28-FO-1-S14-C2",
+   "BK30-SKI-28-FO-1-S6-B2"
+  ],
+  "scored_sections": [
+   "BK30-SKI-28-FO-1-S14-C2",
+   "BK30-SKI-28-FO-1-S6-B2"
+  ]
+ },
+ {
+  "fold": 5,
+  "test": "BK39",
+  "validation": "BK51",
+  "train": [
+   "BK21",
+   "BK22",
+   "BK23",
+   "BK27",
+   "BK30",
+   "CE3",
+   "CE4"
+  ],
+  "test_sections": [
+   "BK39-SKI-27-FO-1-S8-D2"
+  ],
+  "scored_sections": [
+   "BK39-SKI-27-FO-1-S8-D2"
+  ]
+ },
+ {
+  "fold": 6,
+  "test": "BK51",
+  "validation": "CE3",
+  "train": [
+   "BK21",
+   "BK22",
+   "BK23",
+   "BK27",
+   "BK30",
+   "BK39",
+   "CE4"
+  ],
+  "test_sections": [
+   "BK51-SKI-27-FO-2-S4-S8-S6",
+   "BK51-SKI-27-FO-2-S9-B2"
+  ],
+  "scored_sections": [
+   "BK51-SKI-27-FO-2-S4-S8-S6",
+   "BK51-SKI-27-FO-2-S9-B2"
+  ]
+ },
+ {
+  "fold": 7,
+  "test": "CE3",
+  "validation": "CE4",
+  "train": [
+   "BK21",
+   "BK22",
+   "BK23",
+   "BK27",
+   "BK30",
+   "BK39",
+   "BK51"
+  ],
+  "test_sections": [
+   "CE3-SKI-28-FO-1-S25-D1",
+   "CE3-SKI-28-FO-1-S28-D2"
+  ],
+  "scored_sections": [
+   "CE3-SKI-28-FO-1-S25-D1",
+   "CE3-SKI-28-FO-1-S28-D2"
+  ]
+ },
+ {
+  "fold": 8,
+  "test": "CE4",
+  "validation": "BK21",
+  "train": [
+   "BK22",
+   "BK23",
+   "BK27",
+   "BK30",
+   "BK39",
+   "BK51",
+   "CE3"
+  ],
+  "test_sections": [
+   "CE4-SKI-27-FO-1-S25-S29-S32"
+  ],
+  "scored_sections": [
+   "CE4-SKI-27-FO-1-S25-S29-S32"
+  ]
+ }
+]

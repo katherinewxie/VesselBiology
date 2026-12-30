@@ -1,0 +1,324 @@
+{
+  "source": "MSigDB v2024.1 as identified in the installed expression/SETS.md",
+  "url": "https://www.gsea-msigdb.org/gsea/msigdb/",
+  "mapping": {
+    "MH": "Mouse Hallmark symbols intersected with mouse panel symbols.",
+    "C2:CP:REACTOME": "Human Reactome symbols matched to uppercase mouse symbols. Orthology unverified.",
+    "manual": "Hand-curated lists in common.CUSTOM. Unsigned transcript pools."
+  },
+  "source_sha256": {
+    "mouse.sets.tsv": "76316d486b0f95e4190a75dd26912f01a228b67fdfe057239d34870a99ef7d34",
+    "human.sets.tsv": "5ddf30468cf0807d65afd0a11c141e9129e8361353bfe10f7e1ee12d4708ef02"
+  },
+  "panel_genes": 5006,
+  "panel_sha256": "29e77e5e256b50d09c0fcacd000ee7b4e5b34a0ed707a3f22d59da7a3d5329ad",
+  "excluded": [
+    "Cdc42",
+    "Rhoj"
+  ],
+  "minimum_genes": 8,
+  "hash_order": "UTF-8 symbols in input order, each followed by LF. Modules retain source order.",
+  "modules": [
+    {
+      "module": "Hallmark: Angiogenesis",
+      "source": "MH",
+      "source_genes": 36,
+      "panel_genes": 23,
+      "panel_members_sha256": "3e90b833473ed18c59ff686ef4b7a9ae24b06462b6d37183efa092b22b3870b6"
+    },
+    {
+      "module": "Hallmark: Apical junction",
+      "source": "MH",
+      "source_genes": 199,
+      "panel_genes": 109,
+      "panel_members_sha256": "0a01238120697cd8318803852d77a47a69e0a41f77e7c04034568af7d5144ad9"
+    },
+    {
+      "module": "Hallmark: Apoptosis",
+      "source": "MH",
+      "source_genes": 161,
+      "panel_genes": 98,
+      "panel_members_sha256": "2bdaba609854515dc87e4eb66cded12c2b619ef8e3e77ffa289c3a3125d588d0"
+    },
+    {
+      "module": "Hallmark: E2F targets",
+      "source": "MH",
+      "source_genes": 199,
+      "panel_genes": 90,
+      "panel_members_sha256": "eb7da28a9a616a636848836e84b76dddcc5faf5383dd3f8d611aec453ff27033"
+    },
+    {
+      "module": "Hallmark: Epithelial mesenchymal transition",
+      "source": "MH",
+      "source_genes": 194,
+      "panel_genes": 115,
+      "panel_members_sha256": "8ed1c677dcde896388334276b272089a88eacddc624e97a3f39e8f9424f8e6df"
+    },
+    {
+      "module": "Hallmark: G2M checkpoint",
+      "source": "MH",
+      "source_genes": 195,
+      "panel_genes": 100,
+      "panel_members_sha256": "5df24b7c7ba6782ee12e0f645b038a851eb8e7ec51370962646270f723aa8ac0"
+    },
+    {
+      "module": "Hallmark: Glycolysis",
+      "source": "MH",
+      "source_genes": 200,
+      "panel_genes": 81,
+      "panel_members_sha256": "9078e9bd10eaa88eaf744348c453c0ea29477829570fe7c8908c823b16f8bf55"
+    },
+    {
+      "module": "Hallmark: Hypoxia",
+      "source": "MH",
+      "source_genes": 199,
+      "panel_genes": 99,
+      "panel_members_sha256": "c7dfea9b8fcb40de103d668d725ccf0adca2001857efeaff913355bf426d4565"
+    },
+    {
+      "module": "Hallmark: Inflammatory response",
+      "source": "MH",
+      "source_genes": 197,
+      "panel_genes": 140,
+      "panel_members_sha256": "683713a5c44103abb201ae95a8670ae8c57aa9920b13bf00e59a2091594f9f07"
+    },
+    {
+      "module": "Hallmark: Interferon gamma response",
+      "source": "MH",
+      "source_genes": 188,
+      "panel_genes": 91,
+      "panel_members_sha256": "95631bf2c34b846ef32c132067f86990c768f35c976289748c68cf7c218c2083"
+    },
+    {
+      "module": "Hallmark: KRAS signaling up",
+      "source": "MH",
+      "source_genes": 198,
+      "panel_genes": 105,
+      "panel_members_sha256": "a57b4d1676f527566f6156a4590456f9bd6dc033e32ea4d70ecf94d8f94e7229"
+    },
+    {
+      "module": "Hallmark: mTORC1 signaling",
+      "source": "MH",
+      "source_genes": 199,
+      "panel_genes": 72,
+      "panel_members_sha256": "dc3bd571f6186c08da8e9872ec5a535bc2fd040b107d5790fdcb0973e8e5dba6"
+    },
+    {
+      "module": "Hallmark: MYC targets",
+      "source": "MH",
+      "source_genes": 197,
+      "panel_genes": 62,
+      "panel_members_sha256": "203363ee3cd1a3c6ae03e8a9cf70c0639d45f7b8aabf429aecec47c3b7518625"
+    },
+    {
+      "module": "Hallmark: P53 pathway",
+      "source": "MH",
+      "source_genes": 200,
+      "panel_genes": 88,
+      "panel_members_sha256": "f9636dba2a322f9f09a00855f12c8f3b7e534b04e68f7218700104cee65a7aa5"
+    },
+    {
+      "module": "Hallmark: PI3K AKT mTOR signaling",
+      "source": "MH",
+      "source_genes": 105,
+      "panel_genes": 69,
+      "panel_members_sha256": "b1d2260b258103d0979b806c9530f5d2ff9c04ebcec6dd148424a943490a58c6"
+    },
+    {
+      "module": "Hallmark: TNFα signaling via NF-κB",
+      "source": "MH",
+      "source_genes": 196,
+      "panel_genes": 119,
+      "panel_members_sha256": "4e982b6221ebc8df762e7dab38924bc7b97ded22cdb78cad024e7eee879a6605"
+    },
+    {
+      "module": "Reactome: CDC42 GTPase cycle",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 155,
+      "panel_genes": 51,
+      "panel_members_sha256": "a6cc771613f622ae95b3d19d2127715ee7781a02b8e1d3a2b691b7231b180f74"
+    },
+    {
+      "module": "Reactome: ERK MAPK targets",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 22,
+      "panel_genes": 15,
+      "panel_members_sha256": "d71cc288c0b711491e011023f415a51e46169f4a9e9cb1319bf0cb9d596552f6"
+    },
+    {
+      "module": "Reactome: MAP2K and MAPK activation",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 40,
+      "panel_genes": 30,
+      "panel_members_sha256": "b96d870b7bdd9c0159353b907e696d0be73b2812d7861eec5492ba6d92452258"
+    },
+    {
+      "module": "Reactome: MAPK targets nuclear events mediated by map kinases",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 31,
+      "panel_genes": 22,
+      "panel_members_sha256": "c5d1066e78591dbe69b41970ddcc223df136fc177b1a5c49e43596451f399707"
+    },
+    {
+      "module": "Reactome: mTORC1 mediated signalling",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 24,
+      "panel_genes": 14,
+      "panel_members_sha256": "0b23c7cbd8c7b636022e6db2c1bf558783b26ba273737ea38699dec8e9211dd4"
+    },
+    {
+      "module": "Reactome: mTOR signalling",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 41,
+      "panel_genes": 23,
+      "panel_members_sha256": "92c42beae95d71f9205c55f477a159057ca93397eccac13006a8fb587e38fa5b"
+    },
+    {
+      "module": "Reactome: Negative regulation of MAPK pathway",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 43,
+      "panel_genes": 21,
+      "panel_members_sha256": "586aa28271620e34d5c36f6a878941aece31f69bdad3f8746a9a875530f269a5"
+    },
+    {
+      "module": "Reactome: Oncogenic MAPK signaling",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 82,
+      "panel_genes": 49,
+      "panel_members_sha256": "48d23baed9e76d61055eb7aeeeba31bf88fc3e0d6fedd977ea6f316875f4d761"
+    },
+    {
+      "module": "Reactome: RAC1 GTPase cycle",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 184,
+      "panel_genes": 71,
+      "panel_members_sha256": "39b578b98a64f0d34987cc2a7e8a0450c40bdb6ea3ecbfe11f5885444792d8a2"
+    },
+    {
+      "module": "Reactome: RAF activation",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 34,
+      "panel_genes": 22,
+      "panel_members_sha256": "67b05355e2e565c8b432cb4cfba2efbbb413fca0755b9fd7efd03a89af365acc"
+    },
+    {
+      "module": "Reactome: RHOA GTPase cycle",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 149,
+      "panel_genes": 54,
+      "panel_members_sha256": "2af7fb3301f3c2ec92a1f899ef92e570801697d007bd52a80f72700be5649a57"
+    },
+    {
+      "module": "Reactome: RHOJ GTPase cycle",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 55,
+      "panel_genes": 25,
+      "panel_members_sha256": "d921c0ba8b72a83d1c7ef6e63a9c8de7afe75f7475303e6ad534bc1281ed053f"
+    },
+    {
+      "module": "Reactome: Rho GTPases activate formins",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 140,
+      "panel_genes": 59,
+      "panel_members_sha256": "7f916617d82ef9c0d82ee473bbfeb064f7c32e3c7a24c5ee08e3f3693abf14bc"
+    },
+    {
+      "module": "Reactome: Rho GTPases activate IQGAPs",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 32,
+      "panel_genes": 11,
+      "panel_members_sha256": "fd5ce0b73b4be50b379a4847de2e438eee30cb01b0a1068a58ece2064594838e"
+    },
+    {
+      "module": "Reactome: Rho GTPases activate PAKs",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 21,
+      "panel_genes": 11,
+      "panel_members_sha256": "08a718dc181fb6d67abe9c2d74ad4e594b1cd5b42913d07ef47a3bfb351fd8f2"
+    },
+    {
+      "module": "Reactome: Rho GTPases activate ROCKs",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 19,
+      "panel_genes": 10,
+      "panel_members_sha256": "19fe61971893490d68dd43faa5e7d4a5523f2e68c1439ad08ffc9a48732941a3"
+    },
+    {
+      "module": "Reactome: Rho GTPases activate WASPs and WAVEs",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 36,
+      "panel_genes": 16,
+      "panel_members_sha256": "437288ae6bd988333d196f602e83ed2c1c7b549018376db3236b6cb623bb69ae"
+    },
+    {
+      "module": "Reactome: SEMA4D induced cell migration and growth cone collapse",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 20,
+      "panel_genes": 13,
+      "panel_members_sha256": "2285b0a68be7e0ba25c68f1c467b072a961b97af38561dd214ebe369b5211928"
+    },
+    {
+      "module": "Reactome: YAP1 and WWTR1 TAZ stimulated gene expression",
+      "source": "C2:CP:REACTOME",
+      "source_genes": 15,
+      "panel_genes": 13,
+      "panel_members_sha256": "847a8d5711cf213cb0402c591c758f72b52d525055fe31993e92bf7d772194f1"
+    },
+    {
+      "module": "CDC42/RhoJ effectors (direct)",
+      "source": "manual",
+      "source_genes": 23,
+      "panel_genes": 23,
+      "panel_members_sha256": "79cdf2333cc22b884ad1727e1dd70e49bbc47e834527b12d5c2ae7da0e2fe10f"
+    },
+    {
+      "module": "ERK output genes",
+      "source": "manual",
+      "source_genes": 15,
+      "panel_genes": 15,
+      "panel_members_sha256": "8ae6f310e6424377d2a7c632ea0c4db1d98700486fa01a5e3cc9cb306aa092bc"
+    },
+    {
+      "module": "mTORC1 / S6 output",
+      "source": "manual",
+      "source_genes": 16,
+      "panel_genes": 16,
+      "panel_members_sha256": "6962d6882ee5d9a73b84d7ded03a44dc52444afe29f51fb640c0eaeca22755a1"
+    },
+    {
+      "module": "NF-kB and inflammation",
+      "source": "manual",
+      "source_genes": 19,
+      "panel_genes": 17,
+      "panel_members_sha256": "0746a53cb77917fe440a76b81ef10dbc4c96b2bb065d09eaf17c029d6b274ea7"
+    },
+    {
+      "module": "Apoptosis",
+      "source": "manual",
+      "source_genes": 15,
+      "panel_genes": 15,
+      "panel_members_sha256": "7eb0ae87320639f3d2ac6ba94de3da64b3a8160f3e8011ca06880df8378f0617"
+    },
+    {
+      "module": "Actomyosin and adhesion",
+      "source": "manual",
+      "source_genes": 17,
+      "panel_genes": 17,
+      "panel_members_sha256": "6aec287949c9c51fc38a6984cd47cd892b00f6c30cf2e5c5d7337e616534ca7c"
+    },
+    {
+      "module": "Tip-cell and sprouting",
+      "source": "manual",
+      "source_genes": 15,
+      "panel_genes": 15,
+      "panel_members_sha256": "f19af95fe8e7f8149262023c412b4be8edcceec642f9cad8cb7a3fd540644c7b"
+    },
+    {
+      "module": "Cell cycle",
+      "source": "manual",
+      "source_genes": 17,
+      "panel_genes": 17,
+      "panel_members_sha256": "9979dd879c0b01ba7edeb3d09c74ea5ccc80e811e3bf2d709aae1902be07eb8e"
+    }
+  ]
+}

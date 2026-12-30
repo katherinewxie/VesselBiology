@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "configs/biology.yaml": "8fd4de8e4451e544c5a1701c150a66f4103990e0c42c4c050ed011b14e02ee1b",
+    "results/decision.json": "e44ecf50c6ebe5bb109788cc5b3b28b54f554a19554dcf9d2abdc0ae43a7410d",
+    "results/stage1_release.json": "a1721d5d701c35298a48a2ea63d5ca9c6d1ac9c2dd648213adacfa0a5c4b3398",
+    "runs/biology/admissibility.json": "cc6f567db3a5ef2816ee599ebd62843a9cfca5b5b5db2f434b780a517e863601",
+    "runs/stage2_review/v1/atlas.json": "6d40b7b9cf04e3c532b202759435ae35ce22bb9d2c2f7e0a60645bf01f4d820a",
+    "runs/stage2_review/v1/nuclei.json": "036b3f5c777c513e62821e4623ceda015951c910b2f575db1b0801955f77fc4d",
+    "runs/verification.sha256": "0979e5e51ba405bd2a3a3c885e0f0b92873357ed81fb2d375168b9c151eb1c22",
+    "stage2_review/regions.py": "e91a8592548489cfcd63f14121197dab16feafa84f611d7bc977499f730cdde1"
+  },
+  "patient_inference": false,
+  "plan": "eb8c12f75c1e0e1129b18d2371d34cb6491a5bb7217b2444a94fd1a12087829e",
+  "prior_audit": "cc59874d9c048d4db77fd3667f43b3eb4e1253ef15d7cc34bc1601d735e3dba2",
+  "status": "technical feasibility only",
+  "utc": "2026-12-24T07:07:17.336843+00:00"
+}

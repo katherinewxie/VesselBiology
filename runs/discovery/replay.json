@@ -1,0 +1,181 @@
+{
+  "array": "60830960",
+  "checked_additional_samples": 22,
+  "checked_sections": 20,
+  "digest": "19add880109dee32eb83d7639ccfdea98a5d2fe314b24892dc34ed43d66a7985",
+  "identical_files": {
+    "atlas_context.json": "20e9bedabc4a303c34d62131490560b44a86c19ed8e15698840b9ead9eebc927",
+    "context.json": "e7e937c36f34fbd95b164ac0324be33e76519726609dddb9f092e484a2906deb",
+    "context_local.json": "193557c983ad6c0cb04a52341ff17e0db94e90a417a76520857d063cadd86745",
+    "context_scale.json": "342b1a97fe020b02c05d32fa76d2597fa95601658a1fc2829b83144b834f398e",
+    "context_selection.json": "cfbb97d770233919207df0fe3b1b01b8b088a172c51aa2d2053ecde26ecd6e6b",
+    "neighbors.json": "bf072df7c2ee9b342fe6df6ffec7bdb64c4dc6534e96357b01469e36285fb8ee",
+    "ordering.json": "301705d362cdb685395074375ea7a2cf22e0bb75bd7b57ef07810200cef62bcd"
+  },
+  "job": "60830961",
+  "native_rna": "All positions, panel counts, strata, effects and intervals identical. Excluded section execution metadata and its dependent summary fingerprint.",
+  "part_digest": "d4d087e31ef3cb238f7eda81764f7916e24fd53501c7770d1c61c6c295a62f49",
+  "previous": {
+    "identical_files": {
+      "bands.tsv": "97f73fa2535ffa7cd33ed4e2e556b895ac429d64271a4d524217614331be20aa",
+      "donors.tsv": "9f91024cafbecea75203673e89faf9a81f02945727e47439ace471bc47ad4180",
+      "effects.tsv": "5ab62c934a78d0df94a70a3276dde53be39251ed56c4851ab616b97d6c4865f1",
+      "sensitivity.tsv": "72f4b11bc82a0277fe9aa3e50d3095a956c890ae1c1abe91c27627366a6f0982",
+      "views.npz": "1d5041aa4efd545e3169d5739e1bff844d535a90060f5e65ed2ded50c6735a39"
+    },
+    "same_measurements": {
+      "adhesion": {
+        "after": "7dd83f4a7ef97955ae5517f930cacf7be4175088f60461404fa5739114d92195",
+        "before": "21cc64a0968edeb07a9d2fdb6ca645fb5872c51506d511680ac805e19791dac5",
+        "changed_metadata": [
+          "receipts_sha256",
+          "sources"
+        ],
+        "unchanged_fields": [
+          "scenarios",
+          "scope",
+          "status"
+        ]
+      },
+      "molecules": {
+        "after": "3a9659bc8c97b2ff9b72086297dc548e864f95ec29440c0b60f3f47e2529a8a0",
+        "before": "6ece1b2c651fc499b8d8801fd35f4df168f790c19e520d00254d01f2c5cc73f3",
+        "changed_metadata": [
+          "receipts_sha256",
+          "sources"
+        ],
+        "unchanged_fields": [
+          "methods",
+          "results",
+          "scope",
+          "status",
+          "totals"
+        ]
+      },
+      "posthoc": {
+        "after": "ba1f0a580c51abad4f003b0cf786a06f18073f8886170a20d9cb59ad5f5a92ba",
+        "before": "cb54434723e3c0242a202c0084241a84dae4edc4d8661e7b40de64351310c4ea",
+        "changed_metadata": [
+          "receipts_sha256",
+          "sources"
+        ],
+        "unchanged_fields": [
+          "density",
+          "pairing",
+          "scope",
+          "status",
+          "tests"
+        ]
+      },
+      "protein": {
+        "after": "b7e99ab28f37f82794507de9b27dd6014f95ad279862f59b0bae4d4620814b3f",
+        "before": "284ad5656a531ae8b5e0aeca59b32b14f444c6f47c0cdbc956f5093876edddf7",
+        "changed_metadata": [
+          "sources"
+        ],
+        "unchanged_fields": [
+          "acquisition",
+          "agreement",
+          "dapi",
+          "design",
+          "donors",
+          "evidence",
+          "inventory_manifest_sha256",
+          "markers",
+          "private_output_manifest_sha256",
+          "qc",
+          "registration_manifest_sha256",
+          "schema",
+          "scope",
+          "sections",
+          "status"
+        ]
+      },
+      "summary": {
+        "after": "8948802189028f1d6b1e559a969149751056d2cd6ea0e2b56fae612a4a12b15f",
+        "before": "30c5ffb8abc038d6c16eb1bf398700642fec12b4df75ef553be9f258cd48788b",
+        "changed_metadata": [
+          "completed",
+          "elapsed_s",
+          "job",
+          "peak_mib",
+          "sealed_sections_sha256",
+          "sources"
+        ],
+        "unchanged_fields": [
+          "array",
+          "bands",
+          "donors",
+          "family",
+          "gate_modified",
+          "outputs",
+          "profile_support",
+          "python",
+          "schema",
+          "scope",
+          "sections",
+          "status",
+          "task",
+          "tests",
+          "totals"
+        ]
+      },
+      "verify": {
+        "after": "be55a700976ededd818e47159d1909579822ce3a854921ddc708f9f2170d08c7",
+        "before": "8536a56217583cd63ceeb1a9e36fbcaa61e429fafd7d40694ef67e7f4a4749fc",
+        "changed_metadata": [
+          "sources"
+        ],
+        "unchanged_fields": [
+          "analysis_centroids",
+          "assigned_centroids",
+          "checks",
+          "donor_comparisons",
+          "donors",
+          "limits",
+          "max_statistic_error",
+          "max_wall_distance_error_um",
+          "measurement_checks",
+          "nulls",
+          "primary_tests",
+          "retained_profiles",
+          "schema",
+          "section_comparisons",
+          "sections",
+          "sensitivity_reductions",
+          "status"
+        ]
+      },
+      "views": {
+        "after": "41bfe35a5a181478e67f7a6f7768ff3072e35a2ca53be37dac4bca905125b49e",
+        "before": "05cbc35e7e297a857c4e391b7f8389fb6dfec097b842ecbfd6f1039424357c1a",
+        "changed_metadata": [
+          "private_receipts",
+          "sources"
+        ],
+        "unchanged_fields": [
+          "channels",
+          "fields",
+          "outputs",
+          "pitch_um",
+          "scale",
+          "scope",
+          "side",
+          "status"
+        ]
+      }
+    }
+  },
+  "script": "99999151ce744c10831aa69b0c6873962fb6571f7881d8b59e92990ef6e4465b",
+  "signed_inputs": {
+    "results/discovery/atlas_context.json": "20e9bedabc4a303c34d62131490560b44a86c19ed8e15698840b9ead9eebc927",
+    "results/discovery/context.json": "e7e937c36f34fbd95b164ac0324be33e76519726609dddb9f092e484a2906deb",
+    "results/discovery/context_local.json": "193557c983ad6c0cb04a52341ff17e0db94e90a417a76520857d063cadd86745",
+    "results/discovery/context_scale.json": "342b1a97fe020b02c05d32fa76d2597fa95601658a1fc2829b83144b834f398e",
+    "results/discovery/context_selection.json": "cfbb97d770233919207df0fe3b1b01b8b088a172c51aa2d2053ecde26ecd6e6b",
+    "results/discovery/neighbors.json": "bf072df7c2ee9b342fe6df6ffec7bdb64c4dc6534e96357b01469e36285fb8ee",
+    "results/discovery/ordering.json": "301705d362cdb685395074375ea7a2cf22e0bb75bd7b57ef07810200cef62bcd",
+    "results/discovery/transcripts.json": "0e4fff738c6d38f06413e71374a8e51064c8c6bb3c92ec1f087e7d5a3919bebc"
+  },
+  "status": "verified"
+}

@@ -1,0 +1,14 @@
+{
+  "comparisons": 581,
+  "individual_entries": 3092,
+  "job": "60876330",
+  "n_tests": 5,
+  "outputs": {
+    "results/stage2_review/checks.tsv": "42df97a30f5931ffa8f1212513925231c8cf052f3720fd9ba5128e1ddca46283",
+    "results/stage2_review/donors.tsv": "a6a570f6462bb68de024888e19ead57d924c11c6c25a46e98650905d1e34d3be",
+    "results/stage2_review/evidence.json": "f098d28de0c6a9a73a90d59473b6d6ce8af4ef43915ad6f4e25c24c4cd3260bd",
+    "results/stage2_review/sensitivity.tsv": "f9085a5d482be921de0ae64480b9018342a8b41cc2f6cf20371162f81efd699e"
+  },
+  "produced": "2026-12-23T04:45:30+00:00",
+  "status": "complete"
+}

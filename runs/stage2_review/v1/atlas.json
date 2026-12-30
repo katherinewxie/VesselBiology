@@ -1,0 +1,15 @@
+{
+  "atlas_rows": 1654719,
+  "counts": 661590256,
+  "date": "2026-12-23T04:04:19+00:00",
+  "features": 4993,
+  "files": "60f55fd9f3a3ca52b4f3aa089662e09bbc246084fbd5a5e19fcdc26a103d1575",
+  "genes": "d81ea8ec177a2da610bc0fc2d7210105f5dbb924249bfa59967a7ac83516bc90",
+  "job": "60875914",
+  "matrix_entries": 444161347,
+  "metadata": "68b36fbfc99d21cae5218aae80e229af19de040815faf1c79464ad1342cebb0c",
+  "observations": 1583006,
+  "samples": 108,
+  "selection": "a028bd7b8d668f15249329966922e6b299f22e97dd06e8dcaee5cfe3c296d05a",
+  "sha256": "8b58e25b460afa1ed61249c97b7f2ec99e91781047dabf6d2c101cf597766c8a"
+}

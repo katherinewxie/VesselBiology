@@ -1,0 +1,358 @@
+{
+  "atlas_selection": {
+    "panel_label_conflicts": 9,
+    "people": 15,
+    "rows": 47,
+    "state_overlap": [
+      {
+        "both": 6,
+        "left": "L",
+        "people": [
+          10,
+          6
+        ],
+        "right": "NL",
+        "rows": [
+          10,
+          6
+        ]
+      },
+      {
+        "both": 6,
+        "left": "L",
+        "people": [
+          10,
+          6
+        ],
+        "right": "W12",
+        "rows": [
+          10,
+          6
+        ]
+      },
+      {
+        "both": 3,
+        "left": "L",
+        "people": [
+          10,
+          8
+        ],
+        "right": "Never",
+        "rows": [
+          10,
+          8
+        ]
+      },
+      {
+        "both": 4,
+        "left": "L",
+        "people": [
+          10,
+          4
+        ],
+        "right": "NL_res",
+        "rows": [
+          10,
+          4
+        ]
+      },
+      {
+        "both": 4,
+        "left": "L",
+        "people": [
+          10,
+          4
+        ],
+        "right": "W8",
+        "rows": [
+          10,
+          4
+        ]
+      },
+      {
+        "both": 2,
+        "left": "PastL",
+        "people": [
+          5,
+          2
+        ],
+        "right": "Relapse",
+        "rows": [
+          5,
+          2
+        ]
+      }
+    ],
+    "week12_table_labels": {
+      "Dupilumab": 5,
+      "Methotrexate": 1
+    }
+  },
+  "extension": {
+    "cache_roots": [
+      "S-BIAD3788",
+      "steele_rna",
+      "stage2_review"
+    ],
+    "limits": "Eight archived inventory items per region only. Region sharing, registration, scale, eligibility, tissue exclusions and blinded reference checks remain separate.",
+    "recorded_in_frozen_inventory": {
+      "additional_bytes": 4702767042,
+      "distinct_regions": 15,
+      "files": 120,
+      "fully_cached_regions": 0,
+      "shared_regions": 3,
+      "total_bytes": 4723910592,
+      "verified_files": 33,
+      "visit_rows": 18
+    },
+    "snapshot": {
+      "complete_regions": 0,
+      "content_digest": "85182228262ce237c5315c2629def8c2b0ba06bbd3a143cb66b9a76471f69ef8",
+      "missing": 57,
+      "missing_by_name": {
+        "gene_panel.json": 12,
+        "metrics_summary.csv": 15,
+        "morphology_focus_0000.ome.tif": 15,
+        "nucleus_boundaries.parquet": 15
+      },
+      "missing_bytes": 2848491010,
+      "regions": 15,
+      "total_bytes": 4723910592,
+      "verified": 63,
+      "verified_by_name": {
+        "cell_boundaries.parquet": 15,
+        "cells.parquet": 15,
+        "experiment.xenium": 15,
+        "gene_panel.json": 3,
+        "transcripts.parquet": 15
+      }
+    }
+  },
+  "frozen_metadata": "7d7c9f5dbc5087735721d8bb8f2e66fb0eb4eef896e05ef485915e8caf6af052",
+  "inputs": {
+    "biology/extension.py": "05e5d986ad43b8a862d10bd913cb8712099074ff1e2af2891b7c065c2d0d6b56",
+    "phase2_design/local.py": "85e754e10a569480550c0fbb3c2c5e1064819ccb093a79b0b50f412484c05f23",
+    "phase2_design/markers.json": "9294e5e1d43b5de8dd93f5a62d244bfade0b715a9cb0c1680c244c7be9eb4b0b",
+    "phase2_design/support.py": "5c414f868feeb087cd8d52379c71c3353475317ed64c52418f52ea1e8193ccdc",
+    "results/biology/direction2/candidates.tsv": "7c652b976de0c9ef10cb6dcebdedb1045048b6dbf20ee7f659a0157a1d348e80",
+    "results/biology/extension.json": "029e4a4e72039c420b8d2a73617bba8387ccc010f64d28c8c5798f9ba521c796"
+  },
+  "paired_imaging_links": {
+    "lesional": 0,
+    "nonlesional_unspecified": 2,
+    "relapse": 1,
+    "remission": 0
+  },
+  "panels": {
+    "EM39Y8": {
+      "n": 5101,
+      "present": [
+        "ACTA2",
+        "ADGRL4",
+        "ADRA2B",
+        "APLN",
+        "C7",
+        "CCL19",
+        "CCL21",
+        "CCL26",
+        "CCR7",
+        "CD1C",
+        "CD3E",
+        "CD3G",
+        "CD4",
+        "CD8A",
+        "CD8B",
+        "CDH11",
+        "CDH5",
+        "CLDN5",
+        "COL5A1",
+        "COL5A2",
+        "COMP",
+        "CXCL10",
+        "CXCL12",
+        "DPT",
+        "ERG",
+        "FAP",
+        "FLT4",
+        "HIF1A",
+        "ICAM1",
+        "IFIT2",
+        "IL13",
+        "IL1B",
+        "KDR",
+        "LAMP3",
+        "LEPR",
+        "LYVE1",
+        "MCAM",
+        "MITF",
+        "MLANA",
+        "MX1",
+        "OAS1",
+        "PDGFRA",
+        "PDGFRB",
+        "PDPN",
+        "PECAM1",
+        "PGK1",
+        "PI16",
+        "PKM",
+        "PLVAP",
+        "POSTN",
+        "PROX1",
+        "RGS5",
+        "SELE",
+        "SELP",
+        "SOX10",
+        "THBS1",
+        "TIE1",
+        "VCAM1"
+      ],
+      "sha256": "727dde4e581289f50a9ce2e83136dc9bf2a8e3a53d22098df31129792c9920ed"
+    },
+    "hAtlas_v1.1": {
+      "n": 5001,
+      "present": [
+        "ADGRL4",
+        "ADRA2B",
+        "APLN",
+        "CCL19",
+        "CCL26",
+        "CCR7",
+        "CD1C",
+        "CD3E",
+        "CD3G",
+        "CD4",
+        "CD8A",
+        "CD8B",
+        "CDH11",
+        "CDH5",
+        "CLDN5",
+        "COL5A1",
+        "COL5A2",
+        "COMP",
+        "CXCL10",
+        "CXCL12",
+        "DPT",
+        "ERG",
+        "FAP",
+        "FLT4",
+        "HIF1A",
+        "ICAM1",
+        "IFIT2",
+        "IL13",
+        "IL1B",
+        "KDR",
+        "LAMP3",
+        "LEPR",
+        "MCAM",
+        "MITF",
+        "MLANA",
+        "MX1",
+        "OAS1",
+        "PDGFRA",
+        "PDGFRB",
+        "PDPN",
+        "PECAM1",
+        "PGK1",
+        "PI16",
+        "PKM",
+        "PLVAP",
+        "POSTN",
+        "PROX1",
+        "RGS5",
+        "SELE",
+        "SELP",
+        "SOX10",
+        "THBS1",
+        "TIE1",
+        "VCAM1"
+      ],
+      "sha256": "a507dedd8ae03e6ef8f858c58b6149dbf43b80b0fcc841d32c85878e80167a5d"
+    },
+    "hSkin_v1": {
+      "n": 260,
+      "present": [
+        "ACTA2",
+        "CCL19",
+        "CCR7",
+        "CD3D",
+        "CD3E",
+        "CD3G",
+        "CD8A",
+        "CDH5",
+        "CLDN5",
+        "COL5A2",
+        "COL6A1",
+        "CXCL12",
+        "IL1B",
+        "LEPR",
+        "LUM",
+        "LYVE1",
+        "MITF",
+        "MLANA",
+        "MYH11",
+        "PDGFRA",
+        "PLVAP",
+        "PMEL",
+        "POSTN",
+        "PROX1",
+        "RGS5",
+        "S100B",
+        "SELE",
+        "VWF"
+      ],
+      "sha256": "3ed433d775ae81c67db57111781e3c7562226880f7e75e7bc4e632c4a3283c87"
+    }
+  },
+  "patient_effects": false,
+  "published": {
+    "exact_ad_label": {
+      "both": 4,
+      "broad_only": 2,
+      "left": "AD_Non-lesional_remission",
+      "people": [
+        9,
+        4
+      ],
+      "right": "AD_Relapse",
+      "rows": [
+        18,
+        8
+      ],
+      "same_site_label": 3
+    },
+    "people": 24,
+    "pre_recurrence": 3,
+    "psoriasis": {
+      "both": 4,
+      "broad_only": 4,
+      "left": "lesional",
+      "people": [
+        4,
+        4
+      ],
+      "right": "nonlesional_unspecified",
+      "rows": [
+        8,
+        38
+      ],
+      "same_site_label": 4
+    },
+    "rows": 151,
+    "withdrawal": {
+      "both": 6,
+      "broad_only": 2,
+      "left": "remission",
+      "people": [
+        9,
+        6
+      ],
+      "right": "relapse",
+      "rows": [
+        18,
+        11
+      ],
+      "same_site_label": 3
+    }
+  },
+  "purpose": "Metadata overlaps only. Rows may be technical replicates or serial levels. A repeated donor ID or an identical site string does not verify treatment, anatomical pairing or usability."
+}

@@ -1,0 +1,3093 @@
+roster	target	analysis	feature	donor	samples	log2
+all	F1	all	LEPR	V01	3	-0.6986557653564548
+all	F1	all	LEPR	V02	2	-1.8704653614530216
+all	F1	all	LEPR	V03	2	-1.2367056216513599
+all	F1	all	LEPR	V05	4	-2.3426294053411256
+all	F1	all	LEPR	V06	3	-0.7017580528166443
+all	F1	all	LEPR	V07	1	3.1420015616384585
+all	F1	all	LEPR	V08	1	-1.5819365725653118
+all	F1	all	LEPR	V09	2	-1.2749417693200973
+all	F1	all	LEPR	V10	2	-0.29603591117148953
+all	F1	all	LEPR	V11	3	-1.9959610519926525
+all	F1	all	LEPR	V12	2	-2.0748899325316468
+all	F1	all	LEPR	V13	2	-3.2960141843400286
+all	F1	all	LEPR	V14	4	-0.9004639145004638
+all	F1	all	LEPR	V15	2	-2.2874834686353713
+all	F1	all	LEPR	V16	2	-1.207630096521463
+all	F1	all	LEPR	V17	4	-0.4302919712599152
+all	F1	all	LEPR	V18	2	-2.305300670720776
+all	F1	all	LEPR	V19	3	-2.8216009590422657
+all	allocation	base	ADRA2B	V01	3	2.504629241110714
+all	allocation	base	ADRA2B	V02	2	2.626328767615273
+all	allocation	base	ADRA2B	V03	3	2.227978002355891
+all	allocation	base	ADRA2B	V04	3	2.1026566894597347
+all	allocation	base	ADRA2B	V05	4	2.153244272737299
+all	allocation	base	ADRA2B	V06	3	2.673660554485451
+all	allocation	base	ADRA2B	V07	3	2.3913272096953935
+all	allocation	base	ADRA2B	V08	2	3.1957577429978037
+all	allocation	base	ADRA2B	V09	2	2.445913777018018
+all	allocation	base	ADRA2B	V10	2	2.1961990852278315
+all	allocation	base	ADRA2B	V11	5	2.237588058510219
+all	allocation	base	ADRA2B	V12	2	1.8302608732170236
+all	allocation	base	ADRA2B	V13	4	2.2058052892802236
+all	allocation	base	ADRA2B	V14	5	2.4469298050727626
+all	allocation	base	ADRA2B	V15	3	2.684460892215453
+all	allocation	base	ADRA2B	V16	3	2.0305439765068716
+all	allocation	base	ADRA2B	V17	4	2.1624464210443852
+all	allocation	base	ADRA2B	V18	4	2.2343599375050096
+all	allocation	base	ADRA2B	V19	3	2.3200518844726203
+all	allocation	base	CCL26	V01	3	2.6678200228898103
+all	allocation	base	CCL26	V02	2	1.7328708549471474
+all	allocation	base	CCL26	V03	3	2.701643671966413
+all	allocation	base	CCL26	V04	3	1.8678374638000308
+all	allocation	base	CCL26	V05	4	1.4055823762339115
+all	allocation	base	CCL26	V06	3	3.345283503414988
+all	allocation	base	CCL26	V07	3	1.6256752194896926
+all	allocation	base	CCL26	V08	2	3.3208871653734673
+all	allocation	base	CCL26	V09	2	0.9373212992083236
+all	allocation	base	CCL26	V10	2	2.238584081224414
+all	allocation	base	CCL26	V11	5	2.0253064071595115
+all	allocation	base	CCL26	V12	2	1.386594630965487
+all	allocation	base	CCL26	V13	4	1.6068893819947667
+all	allocation	base	CCL26	V14	5	1.684517476126215
+all	allocation	base	CCL26	V15	3	2.5707354125120423
+all	allocation	base	CCL26	V16	3	1.6330609769726263
+all	allocation	base	CCL26	V17	4	2.1198787422392305
+all	allocation	base	CCL26	V18	4	1.893958522494525
+all	allocation	base	CCL26	V19	3	2.0687644255328794
+all	venule	all	SELE	V01	3	-0.36554159875752007
+all	venule	all	SELE	V02	2	3.299551215236086
+all	venule	all	SELE	V03	2	0.1998142648103573
+all	venule	all	SELE	V05	4	2.0294761684089515
+all	venule	all	SELE	V06	3	2.3486534393887433
+all	venule	all	SELE	V07	2	1.9422354682452987
+all	venule	all	SELE	V08	2	0.7496726611747622
+all	venule	all	SELE	V09	2	1.8601594181028918
+all	venule	all	SELE	V10	2	3.6844168986061527
+all	venule	all	SELE	V11	4	1.4115708960985558
+all	venule	all	SELE	V12	2	1.3658753032393212
+all	venule	all	SELE	V13	3	1.4683086888960057
+all	venule	all	SELE	V14	5	0.4846647519511336
+all	venule	all	SELE	V15	2	1.485098482247217
+all	venule	all	SELE	V16	2	1.6116329684825859
+all	venule	all	SELE	V17	4	1.4464469654412802
+all	venule	all	SELE	V18	4	0.42654078283675373
+all	venule	all	SELE	V19	3	1.1706739899845697
+all	venule	away	activation	V01	3	0.3160677941722147
+all	venule	away	activation	V02	1	0.8951007762817114
+all	venule	away	activation	V03	2	2.1106680805003406
+all	venule	away	activation	V05	3	1.221403877783996
+all	venule	away	activation	V06	3	1.171198611693224
+all	venule	away	activation	V07	2	0.5588525123830077
+all	venule	away	activation	V09	2	1.5736298731381204
+all	venule	away	activation	V10	1	1.617297642252721
+all	venule	away	activation	V11	2	0.8142301995771444
+all	venule	away	activation	V12	2	0.1676948517925628
+all	venule	away	activation	V14	3	0.7913019769912233
+all	venule	away	activation	V15	2	0.7903713117383747
+all	venule	away	activation	V16	1	1.140006340143043
+all	venule	away	activation	V17	4	0.12019719074174523
+all	venule	away	activation	V18	2	0.23365836161311687
+filtered	BEC	all	SELE	V02	2	3.219408465932464
+filtered	BEC	all	SELE	V03	3	0.6270503274323445
+filtered	BEC	all	SELE	V04	1	-2.5632429998588413
+filtered	BEC	all	SELE	V05	4	1.9527708401214414
+filtered	BEC	all	SELE	V06	3	2.465645062546762
+filtered	BEC	all	SELE	V09	2	1.8974971616551768
+filtered	BEC	all	SELE	V11	4	0.257468333534121
+filtered	BEC	all	SELE	V12	2	1.5524707070984527
+filtered	BEC	all	SELE	V13	2	0.5152905891601197
+filtered	BEC	all	SELE	V14	4	0.4057706415932958
+filtered	BEC	all	SELE	V15	2	1.389290067538909
+filtered	BEC	all	SELE	V16	2	1.8910367423031877
+filtered	BEC	all	SELE	V17	4	1.7214653028627371
+filtered	BEC	all	SELE	V18	4	0.5310047005127464
+filtered	BEC	all	SELE	V19	3	2.308284262434269
+filtered	BEC	all	T spill	V02	2	0.8540676627889356
+filtered	BEC	all	T spill	V03	3	1.1358127427169153
+filtered	BEC	all	T spill	V04	1	-0.07164622197597585
+filtered	BEC	all	T spill	V05	4	0.5933035795814671
+filtered	BEC	all	T spill	V06	3	-0.11596226793990894
+filtered	BEC	all	T spill	V09	2	0.01073719310093725
+filtered	BEC	all	T spill	V11	4	0.4837287556518454
+filtered	BEC	all	T spill	V12	2	1.200436648127664
+filtered	BEC	all	T spill	V13	2	1.5060655250564832
+filtered	BEC	all	T spill	V14	4	0.4759334609595667
+filtered	BEC	all	T spill	V15	2	0.012339690591441313
+filtered	BEC	all	T spill	V16	2	1.427977030251852
+filtered	BEC	all	T spill	V17	4	0.4008980052209576
+filtered	BEC	all	T spill	V18	4	1.4302050124183983
+filtered	BEC	all	T spill	V19	3	1.9089700744507565
+filtered	BEC	all	activation	V02	2	0.3446711360402151
+filtered	BEC	all	activation	V03	3	0.8753957424369009
+filtered	BEC	all	activation	V04	1	1.9260945383890442
+filtered	BEC	all	activation	V05	4	1.1410891111837576
+filtered	BEC	all	activation	V06	3	1.110385479166858
+filtered	BEC	all	activation	V09	2	0.630024091594734
+filtered	BEC	all	activation	V11	4	0.6786259174852123
+filtered	BEC	all	activation	V12	2	0.8490114500080109
+filtered	BEC	all	activation	V13	2	0.7161460424049219
+filtered	BEC	all	activation	V14	4	0.7412395968053318
+filtered	BEC	all	activation	V15	2	0.8577898647673139
+filtered	BEC	all	activation	V16	2	0.2529086236953469
+filtered	BEC	all	activation	V17	4	0.9311520527934494
+filtered	BEC	all	activation	V18	4	0.5395853410748153
+filtered	BEC	all	activation	V19	3	1.574727829423867
+filtered	BEC	all	identity	V02	2	-0.07560215334567454
+filtered	BEC	all	identity	V03	3	-0.04678128161222706
+filtered	BEC	all	identity	V04	1	0.6996078075024632
+filtered	BEC	all	identity	V05	4	-0.08361863836590408
+filtered	BEC	all	identity	V06	3	-0.3420116889954608
+filtered	BEC	all	identity	V09	2	-0.303641787995193
+filtered	BEC	all	identity	V11	4	-0.2770598890945605
+filtered	BEC	all	identity	V12	2	0.1623792564027365
+filtered	BEC	all	identity	V13	2	0.1542460316046477
+filtered	BEC	all	identity	V14	4	-0.08251618300828746
+filtered	BEC	all	identity	V15	2	0.027998208527837937
+filtered	BEC	all	identity	V16	2	0.11353652549556356
+filtered	BEC	all	identity	V17	4	0.0030158622891979375
+filtered	BEC	all	identity	V18	4	-0.4054211860838428
+filtered	BEC	all	identity	V19	3	0.07559200775535566
+filtered	BEC	all	rest	V02	2	1.4443950903649538
+filtered	BEC	all	rest	V03	3	0.3686525736998754
+filtered	BEC	all	rest	V04	1	2.5536017684290813
+filtered	BEC	all	rest	V05	4	1.1489334862135225
+filtered	BEC	all	rest	V06	3	0.7060693865394286
+filtered	BEC	all	rest	V09	2	0.24886151236200596
+filtered	BEC	all	rest	V11	4	0.3440143341531644
+filtered	BEC	all	rest	V12	2	0.6246612515015771
+filtered	BEC	all	rest	V13	2	0.8699025600039556
+filtered	BEC	all	rest	V14	4	0.8859452680768061
+filtered	BEC	all	rest	V15	2	0.5307666016671945
+filtered	BEC	all	rest	V16	2	-0.012067929797037136
+filtered	BEC	all	rest	V17	4	0.9547281875755916
+filtered	BEC	all	rest	V18	4	0.4819133276255114
+filtered	BEC	all	rest	V19	3	0.9682632649251385
+filtered	BEC	all	selectins	V02	2	-1.0787777107831507
+filtered	BEC	all	selectins	V03	3	1.527470641006776
+filtered	BEC	all	selectins	V04	1	1.4399881203272136
+filtered	BEC	all	selectins	V05	4	2.0692347020931705
+filtered	BEC	all	selectins	V06	3	1.3820018880448413
+filtered	BEC	all	selectins	V09	2	1.0101326627949747
+filtered	BEC	all	selectins	V11	4	0.9065018004087523
+filtered	BEC	all	selectins	V12	2	1.0214033193129162
+filtered	BEC	all	selectins	V13	2	0.5856824324194005
+filtered	BEC	all	selectins	V14	4	0.6033999447581238
+filtered	BEC	all	selectins	V15	2	0.9707703077891621
+filtered	BEC	all	selectins	V16	2	1.4063118554773
+filtered	BEC	all	selectins	V17	4	1.1372524099147776
+filtered	BEC	all	selectins	V18	4	-0.45291649294954384
+filtered	BEC	all	selectins	V19	3	2.2036678786897226
+filtered	BEC	away	SELE	V02	1	5.035907501350875
+filtered	BEC	away	SELE	V03	2	0.3519388053034137
+filtered	BEC	away	SELE	V05	3	-0.015558860204546962
+filtered	BEC	away	SELE	V06	3	2.4531950220780376
+filtered	BEC	away	SELE	V09	2	1.565472254497084
+filtered	BEC	away	SELE	V11	3	-1.013999795556639
+filtered	BEC	away	SELE	V12	2	2.4783111214201803
+filtered	BEC	away	SELE	V14	3	0.03250141273037621
+filtered	BEC	away	SELE	V15	2	1.1229629344647685
+filtered	BEC	away	SELE	V16	1	5.28421837736115
+filtered	BEC	away	SELE	V17	4	0.31496296245168776
+filtered	BEC	away	SELE	V18	3	0.25425265441855494
+filtered	BEC	away	SELE	V19	1	-3.0837457281745717
+filtered	BEC	away	T spill	V02	1	1.7046462498069839
+filtered	BEC	away	T spill	V03	2	0.07538931908703689
+filtered	BEC	away	T spill	V05	3	-1.067825929617448
+filtered	BEC	away	T spill	V06	3	-1.4272163139231682
+filtered	BEC	away	T spill	V09	2	-0.5458888315315857
+filtered	BEC	away	T spill	V11	3	-1.5809862186266124
+filtered	BEC	away	T spill	V12	2	1.0189049023115948
+filtered	BEC	away	T spill	V14	3	-0.11932277930617623
+filtered	BEC	away	T spill	V15	2	0.29375528828811004
+filtered	BEC	away	T spill	V16	1	-0.10832879954253229
+filtered	BEC	away	T spill	V17	4	0.10354523521091386
+filtered	BEC	away	T spill	V18	3	0.38757634445849626
+filtered	BEC	away	T spill	V19	1	1.3044062796621965
+filtered	BEC	away	activation	V02	1	0.9588772020212305
+filtered	BEC	away	activation	V03	2	1.7275821525542079
+filtered	BEC	away	activation	V05	3	1.0270905328780817
+filtered	BEC	away	activation	V06	3	1.1402872974364315
+filtered	BEC	away	activation	V09	2	1.6498161047552036
+filtered	BEC	away	activation	V11	3	-1.7611615773427438
+filtered	BEC	away	activation	V12	2	0.6044732370601023
+filtered	BEC	away	activation	V14	3	0.8418718397925936
+filtered	BEC	away	activation	V15	2	0.5602597850942534
+filtered	BEC	away	activation	V16	1	0.8895200937749074
+filtered	BEC	away	activation	V17	4	0.5368596828013633
+filtered	BEC	away	activation	V18	3	0.8167745176143991
+filtered	BEC	away	activation	V19	1	0.4119523153538883
+filtered	BEC	away	identity	V02	1	-0.2833533858133529
+filtered	BEC	away	identity	V03	2	-0.17686831236187378
+filtered	BEC	away	identity	V05	3	0.07002854589440928
+filtered	BEC	away	identity	V06	3	-0.20535146898073944
+filtered	BEC	away	identity	V09	2	-0.17302213008253212
+filtered	BEC	away	identity	V11	3	-0.19590004100910996
+filtered	BEC	away	identity	V12	2	0.2920701386678414
+filtered	BEC	away	identity	V14	3	0.268623937982732
+filtered	BEC	away	identity	V15	2	-0.07154573485025432
+filtered	BEC	away	identity	V16	1	-0.09642421938048464
+filtered	BEC	away	identity	V17	4	-0.16024492305686133
+filtered	BEC	away	identity	V18	3	-0.38133473225689735
+filtered	BEC	away	identity	V19	1	-0.02241479855911192
+filtered	BEC	away	rest	V02	1	1.804125836616328
+filtered	BEC	away	rest	V03	2	1.8232327141483602
+filtered	BEC	away	rest	V05	3	1.6275117113131101
+filtered	BEC	away	rest	V06	3	0.24757406855058517
+filtered	BEC	away	rest	V09	2	0.9707548651127799
+filtered	BEC	away	rest	V11	3	-1.6457559675224294
+filtered	BEC	away	rest	V12	2	0.12496349429734738
+filtered	BEC	away	rest	V14	3	0.8045804533609241
+filtered	BEC	away	rest	V15	2	0.4594838376313692
+filtered	BEC	away	rest	V16	1	-0.2610892163205471
+filtered	BEC	away	rest	V17	4	-0.4554362306917612
+filtered	BEC	away	rest	V18	3	0.9633542724446141
+filtered	BEC	away	rest	V19	1	0.07264936101534704
+filtered	BEC	away	selectins	V02	1	0.7161229753721811
+filtered	BEC	away	selectins	V03	2	1.2737993150801048
+filtered	BEC	away	selectins	V05	3	0.2901349516426934
+filtered	BEC	away	selectins	V06	3	1.5817842971447031
+filtered	BEC	away	selectins	V09	2	3.1279610390548935
+filtered	BEC	away	selectins	V11	3	-1.2560087722579576
+filtered	BEC	away	selectins	V12	2	0.8134052893827473
+filtered	BEC	away	selectins	V14	3	0.8516372638864502
+filtered	BEC	away	selectins	V15	2	0.5342603578296914
+filtered	BEC	away	selectins	V16	1	3.6215006545768786
+filtered	BEC	away	selectins	V17	4	0.9979250577559224
+filtered	BEC	away	selectins	V18	3	-0.6087464349556787
+filtered	BEC	away	selectins	V19	1	0.6849773821840974
+filtered	F1	all	LEPR	V02	2	-1.8704653614530216
+filtered	F1	all	LEPR	V03	2	-1.2367056216513599
+filtered	F1	all	LEPR	V05	4	-2.3426294053411256
+filtered	F1	all	LEPR	V06	3	-0.7017580528166443
+filtered	F1	all	LEPR	V09	2	-1.2749417693200973
+filtered	F1	all	LEPR	V11	2	-2.7630932188551354
+filtered	F1	all	LEPR	V12	2	-2.0748899325316468
+filtered	F1	all	LEPR	V13	1	-2.6499477093701884
+filtered	F1	all	LEPR	V14	3	-1.2021902812305603
+filtered	F1	all	LEPR	V15	2	-2.2874834686353713
+filtered	F1	all	LEPR	V16	2	-1.207630096521463
+filtered	F1	all	LEPR	V17	4	-0.4302919712599152
+filtered	F1	all	LEPR	V18	2	-2.305300670720776
+filtered	F1	all	LEPR	V19	3	-2.8216009590422657
+filtered	F1	all2	LEPR	V02	2	-2.230177448739302
+filtered	F1	all2	LEPR	V03	2	-3.000106716958846
+filtered	F1	all2	LEPR	V05	4	-2.12795564521578
+filtered	F1	all2	LEPR	V06	3	-0.62765418419501
+filtered	F1	all2	LEPR	V09	2	-1.131093458320954
+filtered	F1	all2	LEPR	V11	2	-3.206969366202851
+filtered	F1	all2	LEPR	V12	2	-2.2265321057410192
+filtered	F1	all2	LEPR	V13	1	-2.672310846409907
+filtered	F1	all2	LEPR	V14	3	-1.4998264388582505
+filtered	F1	all2	LEPR	V15	2	-0.6794346176901929
+filtered	F1	all2	LEPR	V16	2	-1.260418799469937
+filtered	F1	all2	LEPR	V17	4	-0.5108935858899686
+filtered	F1	all2	LEPR	V18	2	-2.205021789223503
+filtered	F1	all2	LEPR	V19	3	-3.578569452582053
+filtered	F1	all8	LEPR	V02	2	-3.4591404762742832
+filtered	F1	all8	LEPR	V03	2	-1.0053198398291041
+filtered	F1	all8	LEPR	V05	4	-2.1109149444720456
+filtered	F1	all8	LEPR	V06	3	-0.7368822359408654
+filtered	F1	all8	LEPR	V09	1	-0.8584449905506838
+filtered	F1	all8	LEPR	V11	2	-1.1057685383076703
+filtered	F1	all8	LEPR	V12	2	-0.7247831430840658
+filtered	F1	all8	LEPR	V13	1	0.0
+filtered	F1	all8	LEPR	V14	3	-1.22013271530574
+filtered	F1	all8	LEPR	V15	2	-2.342548095924417
+filtered	F1	all8	LEPR	V16	2	-1.4732051265501642
+filtered	F1	all8	LEPR	V17	4	-1.1468201610073647
+filtered	F1	all8	LEPR	V18	3	-2.9595104492732536
+filtered	F1	all8	LEPR	V19	3	-1.769868111495544
+filtered	F1	all_finer	LEPR	V02	2	-1.6027214817695687
+filtered	F1	all_finer	LEPR	V03	2	-1.1407321606879386
+filtered	F1	all_finer	LEPR	V05	3	-1.9738158227442721
+filtered	F1	all_finer	LEPR	V06	3	-0.5294109505904461
+filtered	F1	all_finer	LEPR	V09	1	-1.1485810341490572
+filtered	F1	all_finer	LEPR	V11	2	-1.7090478662378523
+filtered	F1	all_finer	LEPR	V12	2	-2.1889193671194733
+filtered	F1	all_finer	LEPR	V13	1	0.0
+filtered	F1	all_finer	LEPR	V14	3	-0.9218213066395237
+filtered	F1	all_finer	LEPR	V15	2	-0.754178244983015
+filtered	F1	all_finer	LEPR	V16	1	-2.277090797314253
+filtered	F1	all_finer	LEPR	V17	3	-1.8225975740806852
+filtered	F1	all_finer	LEPR	V18	1	-0.6011203982082451
+filtered	F1	all_finer	LEPR	V19	3	-2.642887731139796
+filtered	F1	all_local	LEPR	V02	1	-4.049874078540806
+filtered	F1	all_local	LEPR	V03	1	-2.9624722045290808
+filtered	F1	all_local	LEPR	V05	2	-1.6637087014522074
+filtered	F1	all_local	LEPR	V06	2	-1.1618374189257386
+filtered	F1	all_local	LEPR	V09	1	0.5202463646682728
+filtered	F1	all_local	LEPR	V11	1	-3.386196613762424
+filtered	F1	all_local	LEPR	V12	2	-2.959645736583787
+filtered	F1	all_local	LEPR	V13	1	0.0
+filtered	F1	all_local	LEPR	V16	1	0.0
+filtered	F1	all_local	LEPR	V17	2	0.0
+filtered	F1	all_local	LEPR	V18	1	-1.5287885136614814
+filtered	F1	all_local	LEPR	V19	2	-1.7140514085231464
+filtered	F1	all_local1000	LEPR	V02	2	-3.5496465860683206
+filtered	F1	all_local1000	LEPR	V03	1	-4.095282647054988
+filtered	F1	all_local1000	LEPR	V05	3	-1.418792073186835
+filtered	F1	all_local1000	LEPR	V06	3	-0.9609404691858531
+filtered	F1	all_local1000	LEPR	V09	1	0.16924121866378322
+filtered	F1	all_local1000	LEPR	V11	1	-4.986923308422449
+filtered	F1	all_local1000	LEPR	V12	2	-3.0803282900917837
+filtered	F1	all_local1000	LEPR	V13	1	-2.2462296430997637
+filtered	F1	all_local1000	LEPR	V14	2	-1.1584320638992436
+filtered	F1	all_local1000	LEPR	V16	2	0.2679579620309262
+filtered	F1	all_local1000	LEPR	V17	3	1.0181699568808098
+filtered	F1	all_local1000	LEPR	V18	1	-1.6125761253535895
+filtered	F1	all_local1000	LEPR	V19	2	-2.0681541491126687
+filtered	F1	all_markers	LEPR	V03	2	-1.9507016541451367
+filtered	F1	all_markers	LEPR	V05	1	0.013164995111484511
+filtered	F1	all_markers	LEPR	V06	2	-0.08985810392205512
+filtered	F1	all_markers	LEPR	V09	1	-3.006417966301781
+filtered	F1	all_markers	LEPR	V11	2	-3.25997434889618
+filtered	F1	all_markers	LEPR	V12	1	-4.93467792230317
+filtered	F1	all_markers	LEPR	V14	2	0.027474160326123376
+filtered	F1	all_markers	LEPR	V16	1	-4.064246906365169
+filtered	F1	all_markers	LEPR	V17	1	-1.2834046535912595
+filtered	F1	all_markers	LEPR	V19	2	-3.588385301241381
+filtered	F1	all_no_ties	LEPR	V02	2	-1.8704653614530216
+filtered	F1	all_no_ties	LEPR	V03	2	-1.2367056216513599
+filtered	F1	all_no_ties	LEPR	V05	4	-2.3426294053411256
+filtered	F1	all_no_ties	LEPR	V06	3	-0.7017580528166443
+filtered	F1	all_no_ties	LEPR	V09	2	-1.2749417693200973
+filtered	F1	all_no_ties	LEPR	V11	2	-2.7630932188551354
+filtered	F1	all_no_ties	LEPR	V12	2	-2.073559281553093
+filtered	F1	all_no_ties	LEPR	V13	1	-2.6499477093701884
+filtered	F1	all_no_ties	LEPR	V14	3	-1.2021902812305603
+filtered	F1	all_no_ties	LEPR	V15	2	-2.2874834686353713
+filtered	F1	all_no_ties	LEPR	V16	2	-1.207630096521463
+filtered	F1	all_no_ties	LEPR	V17	4	-0.4302919712599152
+filtered	F1	all_no_ties	LEPR	V18	2	-2.305300670720776
+filtered	F1	all_no_ties	LEPR	V19	3	-2.8216009590422657
+filtered	F1	all_raw_per_cell	LEPR	V02	2	-1.8862460273023491
+filtered	F1	all_raw_per_cell	LEPR	V03	2	-0.8784282804998212
+filtered	F1	all_raw_per_cell	LEPR	V05	4	-2.1294692122052874
+filtered	F1	all_raw_per_cell	LEPR	V06	3	-0.6545430245687202
+filtered	F1	all_raw_per_cell	LEPR	V09	2	-1.1863136188617038
+filtered	F1	all_raw_per_cell	LEPR	V11	2	-2.692314559516772
+filtered	F1	all_raw_per_cell	LEPR	V12	2	-1.6591590714196331
+filtered	F1	all_raw_per_cell	LEPR	V13	1	-2.6633592975021694
+filtered	F1	all_raw_per_cell	LEPR	V14	3	-0.8916528599975825
+filtered	F1	all_raw_per_cell	LEPR	V15	2	-2.2117147544869815
+filtered	F1	all_raw_per_cell	LEPR	V16	2	-1.1910497249456267
+filtered	F1	all_raw_per_cell	LEPR	V17	4	-0.4117296891807339
+filtered	F1	all_raw_per_cell	LEPR	V18	2	-2.325341878876264
+filtered	F1	all_raw_per_cell	LEPR	V19	3	-2.585734891100635
+filtered	F1	all_rna_yield	LEPR	V02	2	-1.379169975102876
+filtered	F1	all_rna_yield	LEPR	V03	2	-1.2495431938627053
+filtered	F1	all_rna_yield	LEPR	V05	4	-1.407328957023998
+filtered	F1	all_rna_yield	LEPR	V06	3	-0.8256172169826698
+filtered	F1	all_rna_yield	LEPR	V09	2	-1.2267990795494177
+filtered	F1	all_rna_yield	LEPR	V11	2	-2.7970041482290435
+filtered	F1	all_rna_yield	LEPR	V12	2	-2.0084723188509788
+filtered	F1	all_rna_yield	LEPR	V13	1	-2.405473566156862
+filtered	F1	all_rna_yield	LEPR	V14	3	-0.8306250999205678
+filtered	F1	all_rna_yield	LEPR	V15	2	-1.9315806261234867
+filtered	F1	all_rna_yield	LEPR	V16	2	-0.8226426702015124
+filtered	F1	all_rna_yield	LEPR	V17	4	-0.04994076080855653
+filtered	F1	all_rna_yield	LEPR	V18	2	-2.1485833225342246
+filtered	F1	all_rna_yield	LEPR	V19	3	-2.4320562452466428
+filtered	F1	away	LEPR	V02	2	-0.22038845002964863
+filtered	F1	away	LEPR	V03	2	-1.1598913163408933
+filtered	F1	away	LEPR	V05	1	-0.7225310102367596
+filtered	F1	away	LEPR	V06	3	0.18485815954224435
+filtered	F1	away	LEPR	V09	1	-0.7063236627219347
+filtered	F1	away	LEPR	V11	1	-4.991718805334976
+filtered	F1	away	LEPR	V12	1	-5.672030581989443
+filtered	F1	away	LEPR	V13	1	-1.6371051748871182
+filtered	F1	away	LEPR	V14	2	-2.400883657468806
+filtered	F1	away	LEPR	V15	2	-2.125263976474852
+filtered	F1	away	LEPR	V17	2	-1.511201455819407
+filtered	F1	away	LEPR	V19	1	-1.2038097335228357
+filtered	F1	away2	LEPR	V02	2	-1.0814128086923205
+filtered	F1	away2	LEPR	V03	2	-2.5699865822164996
+filtered	F1	away2	LEPR	V05	2	-1.321633186945231
+filtered	F1	away2	LEPR	V06	3	0.223482152276391
+filtered	F1	away2	LEPR	V09	1	-0.6039398655333256
+filtered	F1	away2	LEPR	V11	1	-4.623657206779694
+filtered	F1	away2	LEPR	V12	1	-5.534670068383008
+filtered	F1	away2	LEPR	V13	1	-1.614258287132121
+filtered	F1	away2	LEPR	V14	2	-1.815736564248659
+filtered	F1	away2	LEPR	V15	2	0.3281977595064789
+filtered	F1	away2	LEPR	V16	1	-2.706409694280078
+filtered	F1	away2	LEPR	V17	1	-1.3658030044044425
+filtered	F1	away8	LEPR	V02	1	0.0
+filtered	F1	away8	LEPR	V03	2	-1.1118866412540054
+filtered	F1	away8	LEPR	V05	2	-1.7430435774725324
+filtered	F1	away8	LEPR	V06	3	-0.13997131994943202
+filtered	F1	away8	LEPR	V09	1	-0.15284805792279466
+filtered	F1	away8	LEPR	V11	1	-0.4993263515286673
+filtered	F1	away8	LEPR	V12	1	0.44569773336198565
+filtered	F1	away8	LEPR	V13	1	0.0
+filtered	F1	away8	LEPR	V14	2	-2.1100088391829552
+filtered	F1	away8	LEPR	V15	2	-2.0507067942971267
+filtered	F1	away8	LEPR	V17	3	-1.8373695007896664
+filtered	F1	away8	LEPR	V19	3	-1.5155389549511
+filtered	F1	away_finer	LEPR	V02	1	-3.5104417407124515
+filtered	F1	away_finer	LEPR	V03	2	-1.2129228637646978
+filtered	F1	away_finer	LEPR	V05	1	0.6561068976470819
+filtered	F1	away_finer	LEPR	V06	2	0.2709974291864053
+filtered	F1	away_finer	LEPR	V09	1	-0.632117308294116
+filtered	F1	away_finer	LEPR	V11	1	-4.666079254846861
+filtered	F1	away_finer	LEPR	V15	1	0.0
+filtered	F1	away_local	LEPR	V03	1	-4.158513095728002
+filtered	F1	away_local	LEPR	V06	1	-0.2889983208073299
+filtered	F1	away_local	LEPR	V09	1	1.2789970869271952
+filtered	F1	away_local	LEPR	V19	1	-1.068652096912048
+filtered	F1	away_local1000	LEPR	V02	1	0.0
+filtered	F1	away_local1000	LEPR	V03	1	-4.509199097211633
+filtered	F1	away_local1000	LEPR	V06	1	-0.02851928781682104
+filtered	F1	away_local1000	LEPR	V09	1	1.288856942581192
+filtered	F1	away_local1000	LEPR	V11	1	-3.538994645731115
+filtered	F1	away_local1000	LEPR	V14	1	0.9285500430951763
+filtered	F1	away_local1000	LEPR	V17	1	0.0
+filtered	F1	away_local1000	LEPR	V19	1	-1.1342262590923409
+filtered	F1	away_markers	LEPR	V03	1	-1.9895391783138225
+filtered	F1	away_markers	LEPR	V05	1	0.6486758746225781
+filtered	F1	away_markers	LEPR	V06	2	0.4138886464736188
+filtered	F1	away_markers	LEPR	V11	1	-4.953192077521274
+filtered	F1	away_no_ties	LEPR	V02	2	-0.22038845002964863
+filtered	F1	away_no_ties	LEPR	V03	2	-1.1598913163408933
+filtered	F1	away_no_ties	LEPR	V05	1	-0.7225310102367596
+filtered	F1	away_no_ties	LEPR	V06	3	0.18485815954224435
+filtered	F1	away_no_ties	LEPR	V09	1	-0.7063236627219347
+filtered	F1	away_no_ties	LEPR	V11	1	-4.991718805334976
+filtered	F1	away_no_ties	LEPR	V12	1	-5.672030581989443
+filtered	F1	away_no_ties	LEPR	V13	1	-1.6371051748871182
+filtered	F1	away_no_ties	LEPR	V14	2	-2.400883657468806
+filtered	F1	away_no_ties	LEPR	V15	2	-2.125263976474852
+filtered	F1	away_no_ties	LEPR	V17	2	-1.511201455819407
+filtered	F1	away_no_ties	LEPR	V19	1	-1.2038097335228357
+filtered	F1	away_raw_per_cell	LEPR	V02	2	-0.1019437197831872
+filtered	F1	away_raw_per_cell	LEPR	V03	2	-0.6458564071506601
+filtered	F1	away_raw_per_cell	LEPR	V05	1	0.0
+filtered	F1	away_raw_per_cell	LEPR	V06	3	0.2505693955511858
+filtered	F1	away_raw_per_cell	LEPR	V09	1	-0.49401009016436576
+filtered	F1	away_raw_per_cell	LEPR	V11	1	-5.256066135521048
+filtered	F1	away_raw_per_cell	LEPR	V12	1	-5.367551125995355
+filtered	F1	away_raw_per_cell	LEPR	V13	1	-1.6462444758318415
+filtered	F1	away_raw_per_cell	LEPR	V14	2	-2.0054556186543113
+filtered	F1	away_raw_per_cell	LEPR	V15	2	-1.870571792390496
+filtered	F1	away_raw_per_cell	LEPR	V17	2	-1.4680267792516295
+filtered	F1	away_raw_per_cell	LEPR	V19	1	-0.46560222179679067
+filtered	F1	away_rna_yield	LEPR	V02	1	0.0
+filtered	F1	away_rna_yield	LEPR	V03	2	-1.4356985702598222
+filtered	F1	away_rna_yield	LEPR	V05	1	-0.20094898634945255
+filtered	F1	away_rna_yield	LEPR	V06	3	0.14211768447493325
+filtered	F1	away_rna_yield	LEPR	V09	1	0.11640492350180492
+filtered	F1	away_rna_yield	LEPR	V11	1	-5.036160087784525
+filtered	F1	away_rna_yield	LEPR	V12	1	-5.555084641254358
+filtered	F1	away_rna_yield	LEPR	V13	1	-1.6677472176512709
+filtered	F1	away_rna_yield	LEPR	V14	1	0.42712222347636397
+filtered	F1	away_rna_yield	LEPR	V15	1	-1.7919048168725336
+filtered	F1	away_rna_yield	LEPR	V17	1	-1.5947481839326516
+filtered	F1	away_rna_yield	LEPR	V19	1	-1.151732948470134
+filtered	F1	farther	LEPR	V03	2	-0.7326169277290149
+filtered	F1	farther	LEPR	V06	1	0.4162413996047721
+filtered	F1	farther	LEPR	V11	1	-4.17796313887025
+filtered	F1	farther	LEPR	V15	1	-1.502113306312949
+filtered	F1	nuclear	LEPR	V02	2	0.4508729115790797
+filtered	F1	nuclear	LEPR	V03	2	-1.332382464862803
+filtered	F1	nuclear	LEPR	V05	4	-1.875241939502664
+filtered	F1	nuclear	LEPR	V06	3	-0.10216738853036067
+filtered	F1	nuclear	LEPR	V09	2	-1.5630983716204403
+filtered	F1	nuclear	LEPR	V11	2	-3.634176998186869
+filtered	F1	nuclear	LEPR	V12	2	-1.8228842445043316
+filtered	F1	nuclear	LEPR	V13	1	0.0
+filtered	F1	nuclear	LEPR	V14	3	-1.8178796381694042
+filtered	F1	nuclear	LEPR	V15	2	-1.6164283521376686
+filtered	F1	nuclear	LEPR	V16	2	-0.09723038793320704
+filtered	F1	nuclear	LEPR	V17	4	-0.18699644945891264
+filtered	F1	nuclear	LEPR	V18	2	-0.9617890207125779
+filtered	F1	nuclear	LEPR	V19	3	-2.341228892261505
+filtered	F1	nuclear_away	LEPR	V02	2	0.7322822700537762
+filtered	F1	nuclear_away	LEPR	V03	2	-2.082939673757808
+filtered	F1	nuclear_away	LEPR	V05	1	-2.2782027910643534
+filtered	F1	nuclear_away	LEPR	V06	3	0.772756197674139
+filtered	F1	nuclear_away	LEPR	V09	1	-2.7483203153273896
+filtered	F1	nuclear_away	LEPR	V11	1	-4.389849865707277
+filtered	F1	nuclear_away	LEPR	V12	1	-5.374863165081044
+filtered	F1	nuclear_away	LEPR	V13	1	0.0
+filtered	F1	nuclear_away	LEPR	V14	2	-1.2617862687796726
+filtered	F1	nuclear_away	LEPR	V15	2	-0.7930105003332694
+filtered	F1	nuclear_away	LEPR	V17	2	-0.8179674995551122
+filtered	F1	nuclear_away	LEPR	V19	1	-1.2148494837265102
+filtered	F1	polygon	LEPR	V02	2	-0.22038845002964863
+filtered	F1	polygon	LEPR	V03	2	-1.1370823823542617
+filtered	F1	polygon	LEPR	V05	1	-0.01113272400557905
+filtered	F1	polygon	LEPR	V06	3	0.20297177327597374
+filtered	F1	polygon	LEPR	V09	1	-0.6466028058119009
+filtered	F1	polygon	LEPR	V11	1	-4.951511816377416
+filtered	F1	polygon	LEPR	V12	1	-5.834745424551514
+filtered	F1	polygon	LEPR	V14	1	-5.472571627198381
+filtered	F1	polygon	LEPR	V15	2	-2.125263976474852
+filtered	F1	polygon	LEPR	V17	2	-1.511201455819407
+filtered	allocation	all_cells	ADRA2B	V02	2	3.623475349823976
+filtered	allocation	all_cells	ADRA2B	V03	3	2.935392635588625
+filtered	allocation	all_cells	ADRA2B	V04	3	2.8661098482147214
+filtered	allocation	all_cells	ADRA2B	V05	4	2.61870364542502
+filtered	allocation	all_cells	ADRA2B	V06	3	3.467169870228053
+filtered	allocation	all_cells	ADRA2B	V09	2	3.211391614522775
+filtered	allocation	all_cells	ADRA2B	V11	4	2.8430638745209857
+filtered	allocation	all_cells	ADRA2B	V12	2	2.603170693531277
+filtered	allocation	all_cells	ADRA2B	V13	3	3.2538177275707914
+filtered	allocation	all_cells	ADRA2B	V14	4	3.363876620775359
+filtered	allocation	all_cells	ADRA2B	V15	3	3.3939307036530693
+filtered	allocation	all_cells	ADRA2B	V16	3	3.154986586442663
+filtered	allocation	all_cells	ADRA2B	V17	4	3.151194389658511
+filtered	allocation	all_cells	ADRA2B	V18	4	3.2829496049030418
+filtered	allocation	all_cells	ADRA2B	V19	3	3.286794475982461
+filtered	allocation	all_cells	CCL26	V02	2	1.173936737219659
+filtered	allocation	all_cells	CCL26	V03	3	5.020602127612411
+filtered	allocation	all_cells	CCL26	V04	3	3.017982124081357
+filtered	allocation	all_cells	CCL26	V05	4	0.790530774321384
+filtered	allocation	all_cells	CCL26	V06	3	5.042608834948565
+filtered	allocation	all_cells	CCL26	V09	2	1.0979093724424407
+filtered	allocation	all_cells	CCL26	V11	4	2.9699138859558927
+filtered	allocation	all_cells	CCL26	V12	2	1.8335130362744405
+filtered	allocation	all_cells	CCL26	V13	3	2.1060221929689997
+filtered	allocation	all_cells	CCL26	V14	4	2.203573283382648
+filtered	allocation	all_cells	CCL26	V15	3	4.108634306531083
+filtered	allocation	all_cells	CCL26	V16	3	2.911855943815597
+filtered	allocation	all_cells	CCL26	V17	4	2.544094703082768
+filtered	allocation	all_cells	CCL26	V18	4	2.870988954055079
+filtered	allocation	all_cells	CCL26	V19	3	3.789139459328807
+filtered	allocation	base	ADRA2B	V02	2	2.626328767615273
+filtered	allocation	base	ADRA2B	V03	3	2.227978002355891
+filtered	allocation	base	ADRA2B	V04	3	2.1026566894597347
+filtered	allocation	base	ADRA2B	V05	4	2.153244272737299
+filtered	allocation	base	ADRA2B	V06	3	2.673660554485451
+filtered	allocation	base	ADRA2B	V09	2	2.445913777018018
+filtered	allocation	base	ADRA2B	V11	4	2.2258495862900873
+filtered	allocation	base	ADRA2B	V12	2	1.8302608732170236
+filtered	allocation	base	ADRA2B	V13	3	2.2531762257552352
+filtered	allocation	base	ADRA2B	V14	4	2.5622002040219107
+filtered	allocation	base	ADRA2B	V15	3	2.684460892215453
+filtered	allocation	base	ADRA2B	V16	3	2.0305439765068716
+filtered	allocation	base	ADRA2B	V17	4	2.1624464210443852
+filtered	allocation	base	ADRA2B	V18	4	2.2343599375050096
+filtered	allocation	base	ADRA2B	V19	3	2.3200518844726203
+filtered	allocation	base	CCL26	V02	2	1.7328708549471474
+filtered	allocation	base	CCL26	V03	3	2.701643671966413
+filtered	allocation	base	CCL26	V04	3	1.8678374638000308
+filtered	allocation	base	CCL26	V05	4	1.4055823762339115
+filtered	allocation	base	CCL26	V06	3	3.345283503414988
+filtered	allocation	base	CCL26	V09	2	0.9373212992083236
+filtered	allocation	base	CCL26	V11	4	2.0082286179839666
+filtered	allocation	base	CCL26	V12	2	1.386594630965487
+filtered	allocation	base	CCL26	V13	3	1.4302634842346853
+filtered	allocation	base	CCL26	V14	4	1.668752377811111
+filtered	allocation	base	CCL26	V15	3	2.5707354125120423
+filtered	allocation	base	CCL26	V16	3	1.6330609769726263
+filtered	allocation	base	CCL26	V17	4	2.1198787422392305
+filtered	allocation	base	CCL26	V18	4	1.893958522494525
+filtered	allocation	base	CCL26	V19	3	2.0687644255328794
+filtered	allocation	both	ADRA2B	V02	2	3.0398431890574584
+filtered	allocation	both	ADRA2B	V03	3	2.5241042579299355
+filtered	allocation	both	ADRA2B	V04	3	2.2001479741534276
+filtered	allocation	both	ADRA2B	V05	4	2.4581813826520222
+filtered	allocation	both	ADRA2B	V06	3	2.750180422558943
+filtered	allocation	both	ADRA2B	V09	2	2.7200666226794747
+filtered	allocation	both	ADRA2B	V11	4	2.27275480588736
+filtered	allocation	both	ADRA2B	V12	2	1.9024357109001098
+filtered	allocation	both	ADRA2B	V13	3	2.52178906757044
+filtered	allocation	both	ADRA2B	V14	4	2.740617917958426
+filtered	allocation	both	ADRA2B	V15	3	2.8432881371157963
+filtered	allocation	both	ADRA2B	V16	3	2.1525274876697225
+filtered	allocation	both	ADRA2B	V17	4	2.3152844956953484
+filtered	allocation	both	ADRA2B	V18	4	2.264064376696629
+filtered	allocation	both	ADRA2B	V19	3	2.499372847012686
+filtered	allocation	both	CCL26	V02	2	-1.646867412938019
+filtered	allocation	both	CCL26	V03	3	2.85161536529768
+filtered	allocation	both	CCL26	V04	3	1.7993758374913713
+filtered	allocation	both	CCL26	V05	4	1.7299420790612945
+filtered	allocation	both	CCL26	V06	3	3.267820898915908
+filtered	allocation	both	CCL26	V09	2	1.2240006959855398
+filtered	allocation	both	CCL26	V11	4	1.9409041815498238
+filtered	allocation	both	CCL26	V12	2	1.6252233698893146
+filtered	allocation	both	CCL26	V13	3	1.6834704604625175
+filtered	allocation	both	CCL26	V14	4	1.3409687346498673
+filtered	allocation	both	CCL26	V15	3	2.319936301212966
+filtered	allocation	both	CCL26	V16	3	1.607327928620146
+filtered	allocation	both	CCL26	V17	4	1.9228595993016064
+filtered	allocation	both	CCL26	V18	4	1.6256039748570124
+filtered	allocation	both	CCL26	V19	3	1.9756302926994416
+filtered	allocation	depth	ADRA2B	V02	2	2.4716321317986036
+filtered	allocation	depth	ADRA2B	V03	3	2.5415248117672613
+filtered	allocation	depth	ADRA2B	V04	3	2.0100414112585536
+filtered	allocation	depth	ADRA2B	V05	4	2.6449566085548373
+filtered	allocation	depth	ADRA2B	V06	3	2.5885570316386906
+filtered	allocation	depth	ADRA2B	V09	2	2.5640669232903326
+filtered	allocation	depth	ADRA2B	V11	4	2.4865773940717273
+filtered	allocation	depth	ADRA2B	V12	2	2.1358833305611054
+filtered	allocation	depth	ADRA2B	V13	3	2.372421451849583
+filtered	allocation	depth	ADRA2B	V14	4	2.7516240962088627
+filtered	allocation	depth	ADRA2B	V15	3	2.481453605183617
+filtered	allocation	depth	ADRA2B	V16	3	2.1647800269259565
+filtered	allocation	depth	ADRA2B	V17	4	2.4331319359190737
+filtered	allocation	depth	ADRA2B	V18	4	2.467149659915715
+filtered	allocation	depth	ADRA2B	V19	3	2.384248924554045
+filtered	allocation	depth	CCL26	V02	2	1.861589540567028
+filtered	allocation	depth	CCL26	V03	3	2.614694826900898
+filtered	allocation	depth	CCL26	V04	3	2.091215030144987
+filtered	allocation	depth	CCL26	V05	4	1.5215568431815871
+filtered	allocation	depth	CCL26	V06	3	3.137666701509667
+filtered	allocation	depth	CCL26	V09	2	0.8917489025704651
+filtered	allocation	depth	CCL26	V11	4	2.1071155172991998
+filtered	allocation	depth	CCL26	V12	2	1.095088687199665
+filtered	allocation	depth	CCL26	V13	3	1.65622433816364
+filtered	allocation	depth	CCL26	V14	4	2.295979153766344
+filtered	allocation	depth	CCL26	V15	3	2.4280941723316065
+filtered	allocation	depth	CCL26	V16	3	1.874952037846343
+filtered	allocation	depth	CCL26	V17	4	2.5882973487547702
+filtered	allocation	depth	CCL26	V18	4	2.2145124902823987
+filtered	allocation	depth	CCL26	V19	3	2.393178754516321
+filtered	allocation	marker	ADRA2B	V02	2	2.1713971957401155
+filtered	allocation	marker	ADRA2B	V03	3	1.7368669047904293
+filtered	allocation	marker	ADRA2B	V04	3	1.4233344112744335
+filtered	allocation	marker	ADRA2B	V05	4	1.592393157689298
+filtered	allocation	marker	ADRA2B	V06	3	1.741553091072449
+filtered	allocation	marker	ADRA2B	V09	2	1.7465416375572285
+filtered	allocation	marker	ADRA2B	V11	4	1.2433717980157757
+filtered	allocation	marker	ADRA2B	V12	2	1.1811649033941634
+filtered	allocation	marker	ADRA2B	V13	3	1.765600016126222
+filtered	allocation	marker	ADRA2B	V14	4	1.6997048637255707
+filtered	allocation	marker	ADRA2B	V15	3	1.6118096812643967
+filtered	allocation	marker	ADRA2B	V16	3	1.2894442142965694
+filtered	allocation	marker	ADRA2B	V17	4	1.6096124771711104
+filtered	allocation	marker	ADRA2B	V18	4	1.3307472215596656
+filtered	allocation	marker	ADRA2B	V19	3	1.6229717236778958
+filtered	allocation	marker	CCL26	V02	2	-2.3581708687855607
+filtered	allocation	marker	CCL26	V03	3	1.8268407473317776
+filtered	allocation	marker	CCL26	V04	3	1.0531095459225002
+filtered	allocation	marker	CCL26	V05	4	1.0193624032270712
+filtered	allocation	marker	CCL26	V06	3	2.2179496577307867
+filtered	allocation	marker	CCL26	V09	2	0.3568690669995398
+filtered	allocation	marker	CCL26	V11	4	0.8958737596181299
+filtered	allocation	marker	CCL26	V12	2	1.1797351923224597
+filtered	allocation	marker	CCL26	V13	3	0.9451096931762041
+filtered	allocation	marker	CCL26	V14	4	0.9511804194213119
+filtered	allocation	marker	CCL26	V15	3	1.2168882048579193
+filtered	allocation	marker	CCL26	V16	3	0.8522171438936281
+filtered	allocation	marker	CCL26	V17	4	1.2836077494141498
+filtered	allocation	marker	CCL26	V18	4	0.8501680796666408
+filtered	allocation	marker	CCL26	V19	3	1.1997739748883547
+filtered	allocation	nuclear_all_cells	ADRA2B	V02	2	3.659552305809093
+filtered	allocation	nuclear_all_cells	ADRA2B	V03	3	2.954536462739513
+filtered	allocation	nuclear_all_cells	ADRA2B	V04	3	2.7286777280762027
+filtered	allocation	nuclear_all_cells	ADRA2B	V05	4	2.788821602921818
+filtered	allocation	nuclear_all_cells	ADRA2B	V06	3	3.4221772409869176
+filtered	allocation	nuclear_all_cells	ADRA2B	V09	2	3.2224997047890422
+filtered	allocation	nuclear_all_cells	ADRA2B	V11	4	2.8959963801666424
+filtered	allocation	nuclear_all_cells	ADRA2B	V12	2	2.6167564606834364
+filtered	allocation	nuclear_all_cells	ADRA2B	V13	3	3.179254943473799
+filtered	allocation	nuclear_all_cells	ADRA2B	V14	4	3.4044019075918888
+filtered	allocation	nuclear_all_cells	ADRA2B	V15	3	3.4176813216300563
+filtered	allocation	nuclear_all_cells	ADRA2B	V16	3	3.2004679571413455
+filtered	allocation	nuclear_all_cells	ADRA2B	V17	4	3.155206789211964
+filtered	allocation	nuclear_all_cells	ADRA2B	V18	4	3.3117953151826414
+filtered	allocation	nuclear_all_cells	ADRA2B	V19	3	3.206979984957282
+filtered	allocation	nuclear_all_cells	CCL26	V02	2	1.4593585645800016
+filtered	allocation	nuclear_all_cells	CCL26	V03	3	4.882199238719731
+filtered	allocation	nuclear_all_cells	CCL26	V04	3	2.9798583307592534
+filtered	allocation	nuclear_all_cells	CCL26	V05	4	1.0087282736826209
+filtered	allocation	nuclear_all_cells	CCL26	V06	3	4.966374295779474
+filtered	allocation	nuclear_all_cells	CCL26	V09	2	0.08440612913502563
+filtered	allocation	nuclear_all_cells	CCL26	V11	4	2.8741436375880607
+filtered	allocation	nuclear_all_cells	CCL26	V12	2	1.7966746036979568
+filtered	allocation	nuclear_all_cells	CCL26	V13	3	1.7922680233004957
+filtered	allocation	nuclear_all_cells	CCL26	V14	4	2.2598026504813644
+filtered	allocation	nuclear_all_cells	CCL26	V15	3	4.1190900703435815
+filtered	allocation	nuclear_all_cells	CCL26	V16	3	2.942774553469963
+filtered	allocation	nuclear_all_cells	CCL26	V17	4	2.6359695734131687
+filtered	allocation	nuclear_all_cells	CCL26	V18	4	2.868976445912687
+filtered	allocation	nuclear_all_cells	CCL26	V19	3	3.589882097303092
+filtered	allocation	nuclear_base	ADRA2B	V02	2	2.7475588870994874
+filtered	allocation	nuclear_base	ADRA2B	V03	3	2.3002354465364037
+filtered	allocation	nuclear_base	ADRA2B	V04	3	2.13854289789476
+filtered	allocation	nuclear_base	ADRA2B	V05	4	2.2964218287232017
+filtered	allocation	nuclear_base	ADRA2B	V06	3	2.8302081540085062
+filtered	allocation	nuclear_base	ADRA2B	V09	2	2.5700214789829907
+filtered	allocation	nuclear_base	ADRA2B	V11	4	2.3353544846450824
+filtered	allocation	nuclear_base	ADRA2B	V12	2	1.8939090371077316
+filtered	allocation	nuclear_base	ADRA2B	V13	3	2.4343175970935125
+filtered	allocation	nuclear_base	ADRA2B	V14	4	2.696085818837619
+filtered	allocation	nuclear_base	ADRA2B	V15	3	2.8103902829809138
+filtered	allocation	nuclear_base	ADRA2B	V16	3	2.1365579899742215
+filtered	allocation	nuclear_base	ADRA2B	V17	4	2.2878641463115734
+filtered	allocation	nuclear_base	ADRA2B	V18	4	2.335835255355965
+filtered	allocation	nuclear_base	ADRA2B	V19	3	2.29177620857019
+filtered	allocation	nuclear_base	CCL26	V02	2	1.7899618451850798
+filtered	allocation	nuclear_base	CCL26	V03	3	2.8423382065371374
+filtered	allocation	nuclear_base	CCL26	V04	3	1.9926581209907732
+filtered	allocation	nuclear_base	CCL26	V05	4	1.458369618934623
+filtered	allocation	nuclear_base	CCL26	V06	3	3.4781689231136266
+filtered	allocation	nuclear_base	CCL26	V09	2	0.019386709825163686
+filtered	allocation	nuclear_base	CCL26	V11	4	2.0550900776560344
+filtered	allocation	nuclear_base	CCL26	V12	2	1.2895357215300107
+filtered	allocation	nuclear_base	CCL26	V13	3	1.5184729378147042
+filtered	allocation	nuclear_base	CCL26	V14	4	1.8732241270352472
+filtered	allocation	nuclear_base	CCL26	V15	3	2.6860786412546576
+filtered	allocation	nuclear_base	CCL26	V16	3	1.7681187196563528
+filtered	allocation	nuclear_base	CCL26	V17	4	2.270089540879422
+filtered	allocation	nuclear_base	CCL26	V18	4	1.9589165767630314
+filtered	allocation	nuclear_base	CCL26	V19	3	2.137017436328201
+filtered	allocation	nuclear_both	ADRA2B	V02	2	3.1621980070423548
+filtered	allocation	nuclear_both	ADRA2B	V03	3	2.563911523135536
+filtered	allocation	nuclear_both	ADRA2B	V04	3	2.324665077438126
+filtered	allocation	nuclear_both	ADRA2B	V05	4	2.58501752679511
+filtered	allocation	nuclear_both	ADRA2B	V06	3	2.922608132911059
+filtered	allocation	nuclear_both	ADRA2B	V09	2	2.7902938452176014
+filtered	allocation	nuclear_both	ADRA2B	V11	4	2.3621609727761457
+filtered	allocation	nuclear_both	ADRA2B	V12	2	1.9467426577838365
+filtered	allocation	nuclear_both	ADRA2B	V13	3	2.6777137700925033
+filtered	allocation	nuclear_both	ADRA2B	V14	4	2.82007562821719
+filtered	allocation	nuclear_both	ADRA2B	V15	3	2.9657641496972498
+filtered	allocation	nuclear_both	ADRA2B	V16	3	2.2442210093722594
+filtered	allocation	nuclear_both	ADRA2B	V17	4	2.3948098150267194
+filtered	allocation	nuclear_both	ADRA2B	V18	4	2.3499994303061666
+filtered	allocation	nuclear_both	ADRA2B	V19	3	2.458768342746162
+filtered	allocation	nuclear_both	CCL26	V02	2	-0.879993628147696
+filtered	allocation	nuclear_both	CCL26	V03	3	3.00340641190754
+filtered	allocation	nuclear_both	CCL26	V04	3	1.9175696286687143
+filtered	allocation	nuclear_both	CCL26	V05	4	1.6074228671084407
+filtered	allocation	nuclear_both	CCL26	V06	3	3.422392304010993
+filtered	allocation	nuclear_both	CCL26	V09	2	0.40541043536473953
+filtered	allocation	nuclear_both	CCL26	V11	4	1.9471185002748368
+filtered	allocation	nuclear_both	CCL26	V12	2	1.107517625442289
+filtered	allocation	nuclear_both	CCL26	V13	3	2.0105595104306544
+filtered	allocation	nuclear_both	CCL26	V14	4	1.378224615341483
+filtered	allocation	nuclear_both	CCL26	V15	3	2.3578006229162813
+filtered	allocation	nuclear_both	CCL26	V16	3	1.7069367508285
+filtered	allocation	nuclear_both	CCL26	V17	4	1.9614383890317366
+filtered	allocation	nuclear_both	CCL26	V18	4	1.4887497497542845
+filtered	allocation	nuclear_both	CCL26	V19	3	1.998163634522146
+filtered	allocation	nuclear_depth	ADRA2B	V02	2	2.6315571606104498
+filtered	allocation	nuclear_depth	ADRA2B	V03	3	2.6662912684679423
+filtered	allocation	nuclear_depth	ADRA2B	V04	3	1.9947240909494086
+filtered	allocation	nuclear_depth	ADRA2B	V05	4	2.791644339511185
+filtered	allocation	nuclear_depth	ADRA2B	V06	3	2.6945127489883305
+filtered	allocation	nuclear_depth	ADRA2B	V09	2	2.6461145213728323
+filtered	allocation	nuclear_depth	ADRA2B	V11	4	2.57846268370492
+filtered	allocation	nuclear_depth	ADRA2B	V12	2	2.224910135238698
+filtered	allocation	nuclear_depth	ADRA2B	V13	3	2.581418957176503
+filtered	allocation	nuclear_depth	ADRA2B	V14	4	2.9158310156670817
+filtered	allocation	nuclear_depth	ADRA2B	V15	3	2.599418112939758
+filtered	allocation	nuclear_depth	ADRA2B	V16	3	2.216943823367788
+filtered	allocation	nuclear_depth	ADRA2B	V17	4	2.550898513989811
+filtered	allocation	nuclear_depth	ADRA2B	V18	4	2.562236313144191
+filtered	allocation	nuclear_depth	ADRA2B	V19	3	2.241320586723113
+filtered	allocation	nuclear_depth	CCL26	V02	2	1.8745201598377756
+filtered	allocation	nuclear_depth	CCL26	V03	3	2.857287091041327
+filtered	allocation	nuclear_depth	CCL26	V04	3	2.211995849267232
+filtered	allocation	nuclear_depth	CCL26	V05	4	1.8218380161720875
+filtered	allocation	nuclear_depth	CCL26	V06	3	3.2975605291214998
+filtered	allocation	nuclear_depth	CCL26	V09	2	-1.0386272997971882
+filtered	allocation	nuclear_depth	CCL26	V11	4	2.124160627423173
+filtered	allocation	nuclear_depth	CCL26	V12	2	1.087595530952893
+filtered	allocation	nuclear_depth	CCL26	V13	3	1.1528270082269545
+filtered	allocation	nuclear_depth	CCL26	V14	4	2.3424407455125307
+filtered	allocation	nuclear_depth	CCL26	V15	3	2.589688600862181
+filtered	allocation	nuclear_depth	CCL26	V16	3	2.0008051468032626
+filtered	allocation	nuclear_depth	CCL26	V17	4	2.704227909016384
+filtered	allocation	nuclear_depth	CCL26	V18	4	2.2366953341863303
+filtered	allocation	nuclear_depth	CCL26	V19	3	2.47318627253896
+filtered	allocation	nuclear_marker	ADRA2B	V02	2	2.257871899676166
+filtered	allocation	nuclear_marker	ADRA2B	V03	3	1.8333158127974243
+filtered	allocation	nuclear_marker	ADRA2B	V04	3	1.62305844998245
+filtered	allocation	nuclear_marker	ADRA2B	V05	4	1.7202993487770037
+filtered	allocation	nuclear_marker	ADRA2B	V06	3	1.9480088731821446
+filtered	allocation	nuclear_marker	ADRA2B	V09	2	1.7798909588971772
+filtered	allocation	nuclear_marker	ADRA2B	V11	4	1.3068217556259576
+filtered	allocation	nuclear_marker	ADRA2B	V12	2	1.2212233611482455
+filtered	allocation	nuclear_marker	ADRA2B	V13	3	1.8885269507171214
+filtered	allocation	nuclear_marker	ADRA2B	V14	4	1.7806199531694393
+filtered	allocation	nuclear_marker	ADRA2B	V15	3	1.7450815202567322
+filtered	allocation	nuclear_marker	ADRA2B	V16	3	1.3456832927732585
+filtered	allocation	nuclear_marker	ADRA2B	V17	4	1.7065361937881658
+filtered	allocation	nuclear_marker	ADRA2B	V18	4	1.417827109965273
+filtered	allocation	nuclear_marker	ADRA2B	V19	3	1.60365286386954
+filtered	allocation	nuclear_marker	CCL26	V02	2	-1.4022677037246083
+filtered	allocation	nuclear_marker	CCL26	V03	3	1.9921973487135871
+filtered	allocation	nuclear_marker	CCL26	V04	3	1.1488545498882516
+filtered	allocation	nuclear_marker	CCL26	V05	4	0.604692090026
+filtered	allocation	nuclear_marker	CCL26	V06	3	2.343951584705312
+filtered	allocation	nuclear_marker	CCL26	V09	2	-0.4467579361501501
+filtered	allocation	nuclear_marker	CCL26	V11	4	0.8983816443469976
+filtered	allocation	nuclear_marker	CCL26	V12	2	0.8375254163357285
+filtered	allocation	nuclear_marker	CCL26	V13	3	1.276877143044704
+filtered	allocation	nuclear_marker	CCL26	V14	4	1.1923735656454406
+filtered	allocation	nuclear_marker	CCL26	V15	3	1.332256516104516
+filtered	allocation	nuclear_marker	CCL26	V16	3	0.9212389956545705
+filtered	allocation	nuclear_marker	CCL26	V17	4	1.2589900262793432
+filtered	allocation	nuclear_marker	CCL26	V18	4	0.7638169490864413
+filtered	allocation	nuclear_marker	CCL26	V19	3	1.219125884917741
+filtered	allocation	nuclear_p1	ADRA2B	V02	2	2.5183686006326615
+filtered	allocation	nuclear_p1	ADRA2B	V03	3	1.5003888007021597
+filtered	allocation	nuclear_p1	ADRA2B	V04	3	1.7969890443397643
+filtered	allocation	nuclear_p1	ADRA2B	V05	4	2.1185624517572865
+filtered	allocation	nuclear_p1	ADRA2B	V06	3	2.8661010635586526
+filtered	allocation	nuclear_p1	ADRA2B	V09	2	2.499335497659824
+filtered	allocation	nuclear_p1	ADRA2B	V11	4	2.394798203709481
+filtered	allocation	nuclear_p1	ADRA2B	V12	2	1.9669400975013984
+filtered	allocation	nuclear_p1	ADRA2B	V13	3	2.2798600365654855
+filtered	allocation	nuclear_p1	ADRA2B	V14	4	2.4950107577202645
+filtered	allocation	nuclear_p1	ADRA2B	V15	3	2.681246122190106
+filtered	allocation	nuclear_p1	ADRA2B	V16	3	1.5733534624896175
+filtered	allocation	nuclear_p1	ADRA2B	V17	4	2.0453629599165337
+filtered	allocation	nuclear_p1	ADRA2B	V18	4	2.0966744631323
+filtered	allocation	nuclear_p1	ADRA2B	V19	3	1.681346570978291
+filtered	allocation	nuclear_p1	CCL26	V02	2	1.9652272013689949
+filtered	allocation	nuclear_p1	CCL26	V03	3	3.0272588308740622
+filtered	allocation	nuclear_p1	CCL26	V04	3	2.6067767691891643
+filtered	allocation	nuclear_p1	CCL26	V05	4	1.4717027934183882
+filtered	allocation	nuclear_p1	CCL26	V06	3	3.591236462836326
+filtered	allocation	nuclear_p1	CCL26	V09	2	0.20106978558274316
+filtered	allocation	nuclear_p1	CCL26	V11	4	2.3321384317353666
+filtered	allocation	nuclear_p1	CCL26	V12	2	1.3934754139629506
+filtered	allocation	nuclear_p1	CCL26	V13	3	1.6325099239994536
+filtered	allocation	nuclear_p1	CCL26	V14	4	2.2546021147169024
+filtered	allocation	nuclear_p1	CCL26	V15	3	2.8858819339211395
+filtered	allocation	nuclear_p1	CCL26	V16	3	2.0644040152337904
+filtered	allocation	nuclear_p1	CCL26	V17	4	2.674410941759431
+filtered	allocation	nuclear_p1	CCL26	V18	4	2.328618345991635
+filtered	allocation	nuclear_p1	CCL26	V19	3	2.580906081063216
+filtered	allocation	nuclear_p2	ADRA2B	V02	2	3.3402682855544783
+filtered	allocation	nuclear_p2	ADRA2B	V03	3	3.4241998595378456
+filtered	allocation	nuclear_p2	ADRA2B	V04	3	2.4723226552186963
+filtered	allocation	nuclear_p2	ADRA2B	V05	4	2.653993142662311
+filtered	allocation	nuclear_p2	ADRA2B	V06	3	2.4075555396490746
+filtered	allocation	nuclear_p2	ADRA2B	V09	2	2.685221802214186
+filtered	allocation	nuclear_p2	ADRA2B	V11	4	2.0732805952300044
+filtered	allocation	nuclear_p2	ADRA2B	V12	2	1.4867735812856384
+filtered	allocation	nuclear_p2	ADRA2B	V13	3	2.624824275975851
+filtered	allocation	nuclear_p2	ADRA2B	V14	4	3.124547833355935
+filtered	allocation	nuclear_p2	ADRA2B	V15	3	2.995682440206392
+filtered	allocation	nuclear_p2	ADRA2B	V16	3	3.1090307579440934
+filtered	allocation	nuclear_p2	ADRA2B	V17	4	2.723526544278475
+filtered	allocation	nuclear_p2	ADRA2B	V18	4	2.940063493697135
+filtered	allocation	nuclear_p2	ADRA2B	V19	3	3.059076834189012
+filtered	allocation	nuclear_p2	CCL26	V02	2	-0.3759873678256334
+filtered	allocation	nuclear_p2	CCL26	V03	3	0.38455482357253185
+filtered	allocation	nuclear_p2	CCL26	V04	3	-0.40936419785945116
+filtered	allocation	nuclear_p2	CCL26	V05	4	0.9927891610532573
+filtered	allocation	nuclear_p2	CCL26	V06	3	1.5296647892159307
+filtered	allocation	nuclear_p2	CCL26	V09	2	-0.4332161902708644
+filtered	allocation	nuclear_p2	CCL26	V11	4	-1.2542278597457297
+filtered	allocation	nuclear_p2	CCL26	V12	2	0.4184371426821736
+filtered	allocation	nuclear_p2	CCL26	V13	3	0.5922485880648088
+filtered	allocation	nuclear_p2	CCL26	V14	4	-1.628759235534563
+filtered	allocation	nuclear_p2	CCL26	V15	3	-1.221972529541346
+filtered	allocation	nuclear_p2	CCL26	V16	3	-0.4071720995140292
+filtered	allocation	nuclear_p2	CCL26	V17	4	-0.5140558447191607
+filtered	allocation	nuclear_p2	CCL26	V18	4	-0.8349358303358084
+filtered	allocation	nuclear_p2	CCL26	V19	3	-0.9122047942995342
+filtered	allocation	nuclear_t_remote	ADRA2B	V02	2	2.75733458590044
+filtered	allocation	nuclear_t_remote	ADRA2B	V03	3	2.212167655764354
+filtered	allocation	nuclear_t_remote	ADRA2B	V04	3	2.1031673861978475
+filtered	allocation	nuclear_t_remote	ADRA2B	V05	4	2.1769623743098063
+filtered	allocation	nuclear_t_remote	ADRA2B	V06	3	2.640109913639138
+filtered	allocation	nuclear_t_remote	ADRA2B	V09	2	2.5499865709057055
+filtered	allocation	nuclear_t_remote	ADRA2B	V11	4	2.43008908776021
+filtered	allocation	nuclear_t_remote	ADRA2B	V12	2	1.8447201415129981
+filtered	allocation	nuclear_t_remote	ADRA2B	V13	3	2.354342718154825
+filtered	allocation	nuclear_t_remote	ADRA2B	V14	4	2.6256151763851916
+filtered	allocation	nuclear_t_remote	ADRA2B	V15	3	2.6626665710921444
+filtered	allocation	nuclear_t_remote	ADRA2B	V16	3	2.044185375681818
+filtered	allocation	nuclear_t_remote	ADRA2B	V17	4	2.258460935230761
+filtered	allocation	nuclear_t_remote	ADRA2B	V18	4	2.282117264174461
+filtered	allocation	nuclear_t_remote	ADRA2B	V19	3	2.2356658714372846
+filtered	allocation	nuclear_t_remote	CCL26	V02	2	1.244157336495708
+filtered	allocation	nuclear_t_remote	CCL26	V03	3	2.7048995242033658
+filtered	allocation	nuclear_t_remote	CCL26	V04	3	1.8803351512682929
+filtered	allocation	nuclear_t_remote	CCL26	V05	4	1.00438803257946
+filtered	allocation	nuclear_t_remote	CCL26	V06	3	3.332148216376712
+filtered	allocation	nuclear_t_remote	CCL26	V09	2	0.45752037480773317
+filtered	allocation	nuclear_t_remote	CCL26	V11	4	2.054566548101229
+filtered	allocation	nuclear_t_remote	CCL26	V12	2	1.4658349489185716
+filtered	allocation	nuclear_t_remote	CCL26	V13	3	1.6493040310722658
+filtered	allocation	nuclear_t_remote	CCL26	V14	4	1.2676071187421538
+filtered	allocation	nuclear_t_remote	CCL26	V15	3	2.6994132781550415
+filtered	allocation	nuclear_t_remote	CCL26	V16	3	1.6970881502973612
+filtered	allocation	nuclear_t_remote	CCL26	V17	4	2.2506696602441716
+filtered	allocation	nuclear_t_remote	CCL26	V18	4	1.9106984013257997
+filtered	allocation	nuclear_t_remote	CCL26	V19	3	1.9315142680016881
+filtered	allocation	nuclear_without_endo	ADRA2B	V02	2	2.9398083996144146
+filtered	allocation	nuclear_without_endo	ADRA2B	V03	3	2.517217331536983
+filtered	allocation	nuclear_without_endo	ADRA2B	V04	3	2.299820363465945
+filtered	allocation	nuclear_without_endo	ADRA2B	V05	4	2.465678993988052
+filtered	allocation	nuclear_without_endo	ADRA2B	V06	3	3.0588301633177184
+filtered	allocation	nuclear_without_endo	ADRA2B	V09	2	2.8026198896174774
+filtered	allocation	nuclear_without_endo	ADRA2B	V11	4	2.69624476086239
+filtered	allocation	nuclear_without_endo	ADRA2B	V12	2	2.0286968806186008
+filtered	allocation	nuclear_without_endo	ADRA2B	V13	3	2.6520618677966246
+filtered	allocation	nuclear_without_endo	ADRA2B	V14	4	3.1433785290530203
+filtered	allocation	nuclear_without_endo	ADRA2B	V15	3	3.1161861801626665
+filtered	allocation	nuclear_without_endo	ADRA2B	V16	3	2.4063520083761687
+filtered	allocation	nuclear_without_endo	ADRA2B	V17	4	2.455293132298043
+filtered	allocation	nuclear_without_endo	ADRA2B	V18	4	2.471782615727607
+filtered	allocation	nuclear_without_endo	ADRA2B	V19	3	2.6218279139321927
+filtered	allocation	nuclear_without_endo	CCL26	V02	2	1.9171710126304726
+filtered	allocation	nuclear_without_endo	CCL26	V03	3	3.1630795176157127
+filtered	allocation	nuclear_without_endo	CCL26	V04	3	2.1556628097504653
+filtered	allocation	nuclear_without_endo	CCL26	V05	4	1.576015792401368
+filtered	allocation	nuclear_without_endo	CCL26	V06	3	3.911496445292645
+filtered	allocation	nuclear_without_endo	CCL26	V09	2	0.22097164789130547
+filtered	allocation	nuclear_without_endo	CCL26	V11	4	2.486856194856475
+filtered	allocation	nuclear_without_endo	CCL26	V12	2	1.244448696413215
+filtered	allocation	nuclear_without_endo	CCL26	V13	3	2.0464003914032376
+filtered	allocation	nuclear_without_endo	CCL26	V14	4	2.3961958262665783
+filtered	allocation	nuclear_without_endo	CCL26	V15	3	3.2134259235648397
+filtered	allocation	nuclear_without_endo	CCL26	V16	3	2.059227637694996
+filtered	allocation	nuclear_without_endo	CCL26	V17	4	2.5959978138418744
+filtered	allocation	nuclear_without_endo	CCL26	V18	4	2.182700512891654
+filtered	allocation	nuclear_without_endo	CCL26	V19	3	2.46242977683652
+filtered	allocation	p1	ADRA2B	V02	2	2.367701465594332
+filtered	allocation	p1	ADRA2B	V03	3	1.3963835486634835
+filtered	allocation	p1	ADRA2B	V04	3	1.7068078491188003
+filtered	allocation	p1	ADRA2B	V05	4	1.996405314025788
+filtered	allocation	p1	ADRA2B	V06	3	2.655753783872634
+filtered	allocation	p1	ADRA2B	V09	2	2.412733343066996
+filtered	allocation	p1	ADRA2B	V11	4	2.2935815446236356
+filtered	allocation	p1	ADRA2B	V12	2	1.8555534673660878
+filtered	allocation	p1	ADRA2B	V13	3	1.97661131054109
+filtered	allocation	p1	ADRA2B	V14	4	2.324500267191541
+filtered	allocation	p1	ADRA2B	V15	3	2.542004687391005
+filtered	allocation	p1	ADRA2B	V16	3	1.4011995616435036
+filtered	allocation	p1	ADRA2B	V17	4	1.8310138067348118
+filtered	allocation	p1	ADRA2B	V18	4	1.956170785657721
+filtered	allocation	p1	ADRA2B	V19	3	1.6985442235774526
+filtered	allocation	p1	CCL26	V02	2	1.9868478394949645
+filtered	allocation	p1	CCL26	V03	3	2.8740463965963006
+filtered	allocation	p1	CCL26	V04	3	2.5060885261590857
+filtered	allocation	p1	CCL26	V05	4	1.5756418931739682
+filtered	allocation	p1	CCL26	V06	3	3.4490159512094225
+filtered	allocation	p1	CCL26	V09	2	1.1759707393748506
+filtered	allocation	p1	CCL26	V11	4	2.258668117131558
+filtered	allocation	p1	CCL26	V12	2	1.6072858821830878
+filtered	allocation	p1	CCL26	V13	3	1.7549114675635922
+filtered	allocation	p1	CCL26	V14	4	2.0603397383233792
+filtered	allocation	p1	CCL26	V15	3	2.7667677565515048
+filtered	allocation	p1	CCL26	V16	3	1.9472036062893563
+filtered	allocation	p1	CCL26	V17	4	2.5433235806719403
+filtered	allocation	p1	CCL26	V18	4	2.3246968788067157
+filtered	allocation	p1	CCL26	V19	3	2.5343650260259047
+filtered	allocation	p2	ADRA2B	V02	2	3.304689635224375
+filtered	allocation	p2	ADRA2B	V03	3	3.365843423178725
+filtered	allocation	p2	ADRA2B	V04	3	2.4913526191782553
+filtered	allocation	p2	ADRA2B	V05	4	2.471949458555111
+filtered	allocation	p2	ADRA2B	V06	3	2.5960117023869924
+filtered	allocation	p2	ADRA2B	V09	2	2.4601126566869107
+filtered	allocation	p2	ADRA2B	V11	4	1.9524406607756477
+filtered	allocation	p2	ADRA2B	V12	2	1.6642289806537718
+filtered	allocation	p2	ADRA2B	V13	3	2.6449759792678016
+filtered	allocation	p2	ADRA2B	V14	4	3.0262766028432257
+filtered	allocation	p2	ADRA2B	V15	3	2.9976443385206952
+filtered	allocation	p2	ADRA2B	V16	3	3.0497269742133195
+filtered	allocation	p2	ADRA2B	V17	4	2.725345418132583
+filtered	allocation	p2	ADRA2B	V18	4	2.891213713963929
+filtered	allocation	p2	ADRA2B	V19	3	3.083997215051441
+filtered	allocation	p2	CCL26	V02	2	-0.8683500716090713
+filtered	allocation	p2	CCL26	V03	3	0.5290352798393866
+filtered	allocation	p2	CCL26	V04	3	-0.1848406924704221
+filtered	allocation	p2	CCL26	V05	4	0.39176132054980883
+filtered	allocation	p2	CCL26	V06	3	1.770402294322582
+filtered	allocation	p2	CCL26	V09	2	-1.0250318072417408
+filtered	allocation	p2	CCL26	V11	4	-0.32589441113461615
+filtered	allocation	p2	CCL26	V12	2	-0.2449785288634066
+filtered	allocation	p2	CCL26	V13	3	0.10388069220917319
+filtered	allocation	p2	CCL26	V14	4	-0.47888640574560465
+filtered	allocation	p2	CCL26	V15	3	-2.2330281249186306
+filtered	allocation	p2	CCL26	V16	3	-0.8119899949344831
+filtered	allocation	p2	CCL26	V17	4	-0.36941205191449217
+filtered	allocation	p2	CCL26	V18	4	-1.3152789349170497
+filtered	allocation	p2	CCL26	V19	3	-1.1304015517387964
+filtered	allocation	t_remote	ADRA2B	V02	2	2.624302510789329
+filtered	allocation	t_remote	ADRA2B	V03	3	2.084630766122827
+filtered	allocation	t_remote	ADRA2B	V04	3	2.0463511970305728
+filtered	allocation	t_remote	ADRA2B	V05	4	2.051393254646941
+filtered	allocation	t_remote	ADRA2B	V06	3	2.5759223852919853
+filtered	allocation	t_remote	ADRA2B	V09	2	2.4406944566998097
+filtered	allocation	t_remote	ADRA2B	V11	4	2.3182541915391015
+filtered	allocation	t_remote	ADRA2B	V12	2	1.8014532939638148
+filtered	allocation	t_remote	ADRA2B	V13	3	2.1676554921714084
+filtered	allocation	t_remote	ADRA2B	V14	4	2.4844089543170185
+filtered	allocation	t_remote	ADRA2B	V15	3	2.549856745344958
+filtered	allocation	t_remote	ADRA2B	V16	3	1.9506228543873074
+filtered	allocation	t_remote	ADRA2B	V17	4	2.1254770405221297
+filtered	allocation	t_remote	ADRA2B	V18	4	2.186416980074764
+filtered	allocation	t_remote	ADRA2B	V19	3	2.203588629346794
+filtered	allocation	t_remote	CCL26	V02	2	1.9077701882712228
+filtered	allocation	t_remote	CCL26	V03	3	2.627969097002051
+filtered	allocation	t_remote	CCL26	V04	3	1.7327838027260827
+filtered	allocation	t_remote	CCL26	V05	4	0.9097499038596126
+filtered	allocation	t_remote	CCL26	V06	3	3.2120054832601452
+filtered	allocation	t_remote	CCL26	V09	2	1.3321053953947588
+filtered	allocation	t_remote	CCL26	V11	4	2.0897230183419193
+filtered	allocation	t_remote	CCL26	V12	2	1.8040794821014043
+filtered	allocation	t_remote	CCL26	V13	3	1.3433003578679448
+filtered	allocation	t_remote	CCL26	V14	4	1.2001468611001007
+filtered	allocation	t_remote	CCL26	V15	3	2.554439278282487
+filtered	allocation	t_remote	CCL26	V16	3	1.5753621613001554
+filtered	allocation	t_remote	CCL26	V17	4	2.0348427849904187
+filtered	allocation	t_remote	CCL26	V18	4	1.8260808295027005
+filtered	allocation	t_remote	CCL26	V19	3	1.8809540334154224
+filtered	allocation	without_endo	ADRA2B	V02	2	2.845954381847567
+filtered	allocation	without_endo	ADRA2B	V03	3	2.4725884247278604
+filtered	allocation	without_endo	ADRA2B	V04	3	2.278067918194752
+filtered	allocation	without_endo	ADRA2B	V05	4	2.331177626425783
+filtered	allocation	without_endo	ADRA2B	V06	3	2.9262672516682278
+filtered	allocation	without_endo	ADRA2B	V09	2	2.801484174273788
+filtered	allocation	without_endo	ADRA2B	V11	4	2.63300318142645
+filtered	allocation	without_endo	ADRA2B	V12	2	2.040942596328074
+filtered	allocation	without_endo	ADRA2B	V13	3	2.471063433351593
+filtered	allocation	without_endo	ADRA2B	V14	4	3.0205454573164467
+filtered	allocation	without_endo	ADRA2B	V15	3	3.1251594842332153
+filtered	allocation	without_endo	ADRA2B	V16	3	2.3476548237936337
+filtered	allocation	without_endo	ADRA2B	V17	4	2.362929073789487
+filtered	allocation	without_endo	ADRA2B	V18	4	2.4083461892129763
+filtered	allocation	without_endo	ADRA2B	V19	3	2.633829605575166
+filtered	allocation	without_endo	CCL26	V02	2	1.895845435219055
+filtered	allocation	without_endo	CCL26	V03	3	3.1365493546965606
+filtered	allocation	without_endo	CCL26	V04	3	2.068735591073748
+filtered	allocation	without_endo	CCL26	V05	4	1.5869700197806142
+filtered	allocation	without_endo	CCL26	V06	3	3.8285732911679813
+filtered	allocation	without_endo	CCL26	V09	2	1.2294278654734825
+filtered	allocation	without_endo	CCL26	V11	4	2.5444695892379543
+filtered	allocation	without_endo	CCL26	V12	2	1.6596899035941228
+filtered	allocation	without_endo	CCL26	V13	3	2.008496415652779
+filtered	allocation	without_endo	CCL26	V14	4	2.420263517633857
+filtered	allocation	without_endo	CCL26	V15	3	3.174324450642138
+filtered	allocation	without_endo	CCL26	V16	3	1.927980173575093
+filtered	allocation	without_endo	CCL26	V17	4	2.482235875005235
+filtered	allocation	without_endo	CCL26	V18	4	2.147947478102069
+filtered	allocation	without_endo	CCL26	V19	3	2.4898195827762897
+filtered	venule	all	SELE	V02	2	3.299551215236086
+filtered	venule	all	SELE	V03	2	0.1998142648103573
+filtered	venule	all	SELE	V05	4	2.0294761684089515
+filtered	venule	all	SELE	V06	3	2.3486534393887433
+filtered	venule	all	SELE	V09	2	1.8601594181028918
+filtered	venule	all	SELE	V11	3	1.6178206689193926
+filtered	venule	all	SELE	V12	2	1.3658753032393212
+filtered	venule	all	SELE	V13	2	0.7523987946084619
+filtered	venule	all	SELE	V14	4	0.5126379473736998
+filtered	venule	all	SELE	V15	2	1.485098482247217
+filtered	venule	all	SELE	V16	2	1.6116329684825859
+filtered	venule	all	SELE	V17	4	1.4464469654412802
+filtered	venule	all	SELE	V18	4	0.42654078283675373
+filtered	venule	all	SELE	V19	3	1.1706739899845697
+filtered	venule	all	T spill	V02	2	0.9379203434031984
+filtered	venule	all	T spill	V03	2	0.25530390838071065
+filtered	venule	all	T spill	V05	4	0.11698166036675312
+filtered	venule	all	T spill	V06	3	-0.1978205631966957
+filtered	venule	all	T spill	V09	2	-0.15067470368886646
+filtered	venule	all	T spill	V11	3	-0.9034917244917996
+filtered	venule	all	T spill	V12	2	1.0277388477620741
+filtered	venule	all	T spill	V13	2	1.280463112560906
+filtered	venule	all	T spill	V14	4	0.389246148667345
+filtered	venule	all	T spill	V15	2	-0.29993841851805864
+filtered	venule	all	T spill	V16	2	2.1094614526969373
+filtered	venule	all	T spill	V17	4	0.9463189350188466
+filtered	venule	all	T spill	V18	4	2.1887893753926306
+filtered	venule	all	T spill	V19	3	2.2658910813357998
+filtered	venule	all	activation	V02	2	0.37244236873866277
+filtered	venule	all	activation	V03	2	0.8987903170473132
+filtered	venule	all	activation	V05	4	1.220501322037303
+filtered	venule	all	activation	V06	3	1.1202195781477204
+filtered	venule	all	activation	V09	2	0.64680501835676
+filtered	venule	all	activation	V11	3	0.9563398731606586
+filtered	venule	all	activation	V12	2	0.7371499937400358
+filtered	venule	all	activation	V13	2	0.9118578911748018
+filtered	venule	all	activation	V14	4	0.8097626692915091
+filtered	venule	all	activation	V15	2	0.9505645913896019
+filtered	venule	all	activation	V16	2	-0.07779715406512033
+filtered	venule	all	activation	V17	4	0.6862276283810143
+filtered	venule	all	activation	V18	4	0.4485505585535089
+filtered	venule	all	activation	V19	3	1.2003341667009193
+filtered	venule	all	identity	V02	2	0.0799126040949383
+filtered	venule	all	identity	V03	2	0.0784365720390879
+filtered	venule	all	identity	V05	4	0.03814344257043294
+filtered	venule	all	identity	V06	3	-0.20453940081882047
+filtered	venule	all	identity	V09	2	-0.24683893437160342
+filtered	venule	all	identity	V11	3	-0.023166009254359226
+filtered	venule	all	identity	V12	2	0.13842341351656925
+filtered	venule	all	identity	V13	2	0.1597327171676167
+filtered	venule	all	identity	V14	4	-0.1163464952705422
+filtered	venule	all	identity	V15	2	0.05303515287650515
+filtered	venule	all	identity	V16	2	-0.24772873582233182
+filtered	venule	all	identity	V17	4	-0.0048093550921491784
+filtered	venule	all	identity	V18	4	-0.4007040998467041
+filtered	venule	all	identity	V19	3	-0.011737182887864636
+filtered	venule	all	rest	V02	2	1.6870032449089165
+filtered	venule	all	rest	V03	2	1.0888262965108957
+filtered	venule	all	rest	V05	4	1.1453404883753262
+filtered	venule	all	rest	V06	3	0.723366492507231
+filtered	venule	all	rest	V09	2	0.11366787488517499
+filtered	venule	all	rest	V11	3	0.2071198078460416
+filtered	venule	all	rest	V12	2	0.7037658945154538
+filtered	venule	all	rest	V13	2	0.7689954745052705
+filtered	venule	all	rest	V14	4	1.007770842613959
+filtered	venule	all	rest	V15	2	0.6843788821656076
+filtered	venule	all	rest	V16	2	-0.5532077579307999
+filtered	venule	all	rest	V17	4	0.973590082889298
+filtered	venule	all	rest	V18	4	0.5281397492761044
+filtered	venule	all	rest	V19	3	1.0884288342219601
+filtered	venule	all	selectins	V02	2	-0.8652881473281432
+filtered	venule	all	selectins	V03	2	0.7234516497604946
+filtered	venule	all	selectins	V05	4	2.2352293474683407
+filtered	venule	all	selectins	V06	3	1.3473011218634416
+filtered	venule	all	selectins	V09	2	0.9001594090314764
+filtered	venule	all	selectins	V11	3	1.4150694877403633
+filtered	venule	all	selectins	V12	2	0.765873430197239
+filtered	venule	all	selectins	V13	2	0.9848622725119854
+filtered	venule	all	selectins	V14	4	0.6959637998096682
+filtered	venule	all	selectins	V15	2	1.0383784628488462
+filtered	venule	all	selectins	V16	2	0.8196983031277335
+filtered	venule	all	selectins	V17	4	0.8457266207344478
+filtered	venule	all	selectins	V18	4	-0.6884437124673223
+filtered	venule	all	selectins	V19	3	1.2225974545046707
+filtered	venule	all2	SELE	V02	2	3.185309033164586
+filtered	venule	all2	SELE	V03	2	-0.017672681196612472
+filtered	venule	all2	SELE	V05	4	2.1064340094437433
+filtered	venule	all2	SELE	V06	3	2.3736312437769325
+filtered	venule	all2	SELE	V09	2	1.322888275838999
+filtered	venule	all2	SELE	V11	3	1.0159028624512916
+filtered	venule	all2	SELE	V12	2	3.252763917698346
+filtered	venule	all2	SELE	V13	2	1.3343630611097104
+filtered	venule	all2	SELE	V14	4	0.5075735750462302
+filtered	venule	all2	SELE	V15	2	1.657504028642154
+filtered	venule	all2	SELE	V16	2	1.47496554383158
+filtered	venule	all2	SELE	V17	4	1.564686031695732
+filtered	venule	all2	SELE	V18	4	0.7687719232833948
+filtered	venule	all2	SELE	V19	3	0.9191694184746666
+filtered	venule	all2	T spill	V02	2	-0.5801034880761065
+filtered	venule	all2	T spill	V03	2	0.28674362529565856
+filtered	venule	all2	T spill	V05	4	0.48852898356520075
+filtered	venule	all2	T spill	V06	3	-0.17253563709709244
+filtered	venule	all2	T spill	V09	2	0.3562086108210945
+filtered	venule	all2	T spill	V11	3	-0.6760791363336223
+filtered	venule	all2	T spill	V12	2	0.5072701767261047
+filtered	venule	all2	T spill	V13	2	1.2700107478559801
+filtered	venule	all2	T spill	V14	4	0.40137644968524594
+filtered	venule	all2	T spill	V15	2	-0.6702961431063528
+filtered	venule	all2	T spill	V16	2	1.9771770317782356
+filtered	venule	all2	T spill	V17	4	1.153953778828682
+filtered	venule	all2	T spill	V18	4	1.9768264871614738
+filtered	venule	all2	T spill	V19	3	2.690533199143228
+filtered	venule	all2	activation	V02	2	0.3182044586300139
+filtered	venule	all2	activation	V03	2	0.7432598228816505
+filtered	venule	all2	activation	V05	4	1.0951702751296093
+filtered	venule	all2	activation	V06	3	1.30674442875312
+filtered	venule	all2	activation	V09	2	0.4063072264833645
+filtered	venule	all2	activation	V11	3	0.824259218468066
+filtered	venule	all2	activation	V12	2	0.6900832628609173
+filtered	venule	all2	activation	V13	2	1.031842567641487
+filtered	venule	all2	activation	V14	4	0.8414492320365026
+filtered	venule	all2	activation	V15	2	0.9130461582354252
+filtered	venule	all2	activation	V16	2	-0.09657359970807555
+filtered	venule	all2	activation	V17	4	0.6588798639080365
+filtered	venule	all2	activation	V18	4	0.6436225365646064
+filtered	venule	all2	activation	V19	3	1.1006827320016173
+filtered	venule	all2	identity	V02	2	0.22462225412048903
+filtered	venule	all2	identity	V03	2	0.032309311007447356
+filtered	venule	all2	identity	V05	4	-0.012001624084969853
+filtered	venule	all2	identity	V06	3	-0.23565371131655954
+filtered	venule	all2	identity	V09	2	-0.27459157188128575
+filtered	venule	all2	identity	V11	3	0.006540093835265039
+filtered	venule	all2	identity	V12	2	0.08408220806432941
+filtered	venule	all2	identity	V13	2	0.2252417926771552
+filtered	venule	all2	identity	V14	4	-0.24468387273745323
+filtered	venule	all2	identity	V15	2	0.0782342457308397
+filtered	venule	all2	identity	V16	2	-0.17635141478123922
+filtered	venule	all2	identity	V17	4	-0.015694027650168696
+filtered	venule	all2	identity	V18	4	-0.3021338127106763
+filtered	venule	all2	identity	V19	3	-0.138819928282021
+filtered	venule	all2	rest	V02	2	0.8299514765561641
+filtered	venule	all2	rest	V03	2	0.9278301243239426
+filtered	venule	all2	rest	V05	4	1.0508522243798608
+filtered	venule	all2	rest	V06	3	0.902758771583568
+filtered	venule	all2	rest	V09	2	0.2532634733791749
+filtered	venule	all2	rest	V11	3	0.06791370306587165
+filtered	venule	all2	rest	V12	2	0.3841279362964394
+filtered	venule	all2	rest	V13	2	0.5696191524370456
+filtered	venule	all2	rest	V14	4	1.0851270558862496
+filtered	venule	all2	rest	V15	2	0.6291718099098412
+filtered	venule	all2	rest	V16	2	-0.4012702053434021
+filtered	venule	all2	rest	V17	4	0.8803321229836094
+filtered	venule	all2	rest	V18	4	0.559694295610297
+filtered	venule	all2	rest	V19	3	1.2747820831803258
+filtered	venule	all2	selectins	V02	2	-0.22610036037617126
+filtered	venule	all2	selectins	V03	2	0.5723564736733463
+filtered	venule	all2	selectins	V05	4	2.421399197223726
+filtered	venule	all2	selectins	V06	3	1.5360598525863933
+filtered	venule	all2	selectins	V09	2	0.44438105034665704
+filtered	venule	all2	selectins	V11	3	1.2121971264928149
+filtered	venule	all2	selectins	V12	2	0.8723267076357292
+filtered	venule	all2	selectins	V13	2	1.5860882549061985
+filtered	venule	all2	selectins	V14	4	0.7117211053324108
+filtered	venule	all2	selectins	V15	2	1.005716911519219
+filtered	venule	all2	selectins	V16	2	0.6455886432578448
+filtered	venule	all2	selectins	V17	4	0.9451372328783988
+filtered	venule	all2	selectins	V18	4	0.18338668945384043
+filtered	venule	all2	selectins	V19	3	0.9902200190642106
+filtered	venule	all8	SELE	V02	2	2.112729515479053
+filtered	venule	all8	SELE	V03	2	0.6039490987480287
+filtered	venule	all8	SELE	V05	4	1.3808969965319369
+filtered	venule	all8	SELE	V06	3	2.358791799618283
+filtered	venule	all8	SELE	V09	2	4.009353802378298
+filtered	venule	all8	SELE	V11	2	-0.04659748198445479
+filtered	venule	all8	SELE	V12	2	0.9807283809762177
+filtered	venule	all8	SELE	V13	2	1.408843695088155
+filtered	venule	all8	SELE	V14	4	0.4402756394959589
+filtered	venule	all8	SELE	V15	2	1.7332705592873412
+filtered	venule	all8	SELE	V16	1	4.902482267862413
+filtered	venule	all8	SELE	V17	4	2.0791443318267238
+filtered	venule	all8	SELE	V18	4	1.0034017620827869
+filtered	venule	all8	SELE	V19	3	0.29207422242127484
+filtered	venule	all8	T spill	V02	2	-1.2884024245413381
+filtered	venule	all8	T spill	V03	2	0.36318057115516816
+filtered	venule	all8	T spill	V05	4	-0.9557010919632476
+filtered	venule	all8	T spill	V06	3	-0.456602377338277
+filtered	venule	all8	T spill	V09	2	-0.05052865261600287
+filtered	venule	all8	T spill	V11	2	1.2601173734017284
+filtered	venule	all8	T spill	V12	2	0.2502179866778097
+filtered	venule	all8	T spill	V13	2	0.6058137660256792
+filtered	venule	all8	T spill	V14	4	0.5777228120663734
+filtered	venule	all8	T spill	V15	2	0.047425438197758185
+filtered	venule	all8	T spill	V16	1	1.5585731260189981
+filtered	venule	all8	T spill	V17	4	0.844548475481171
+filtered	venule	all8	T spill	V18	4	2.202323498540255
+filtered	venule	all8	T spill	V19	3	2.5028925057829143
+filtered	venule	all8	activation	V02	2	-0.18606104000442997
+filtered	venule	all8	activation	V03	2	1.1062084463988933
+filtered	venule	all8	activation	V05	4	1.2210403761380972
+filtered	venule	all8	activation	V06	3	1.0656398741393642
+filtered	venule	all8	activation	V09	2	0.7077811490731422
+filtered	venule	all8	activation	V11	2	0.22648059104612384
+filtered	venule	all8	activation	V12	2	1.1636215265818104
+filtered	venule	all8	activation	V13	2	1.0432816964848435
+filtered	venule	all8	activation	V14	4	0.8881216719172187
+filtered	venule	all8	activation	V15	2	0.9474427799615266
+filtered	venule	all8	activation	V16	1	1.0143756311071046
+filtered	venule	all8	activation	V17	4	0.8204145274552491
+filtered	venule	all8	activation	V18	4	0.6359506237810149
+filtered	venule	all8	activation	V19	3	0.7419372645968368
+filtered	venule	all8	identity	V02	2	-0.14757835184050805
+filtered	venule	all8	identity	V03	2	0.049913112928783754
+filtered	venule	all8	identity	V05	4	0.026693550544011936
+filtered	venule	all8	identity	V06	3	-0.21998634841221257
+filtered	venule	all8	identity	V09	2	-0.17357932682004024
+filtered	venule	all8	identity	V11	2	-0.131221092037022
+filtered	venule	all8	identity	V12	2	0.15502715001602746
+filtered	venule	all8	identity	V13	2	0.1538935194142233
+filtered	venule	all8	identity	V14	4	-0.09774380575733743
+filtered	venule	all8	identity	V15	2	0.07168210870323871
+filtered	venule	all8	identity	V16	1	0.03393940512262853
+filtered	venule	all8	identity	V17	4	-0.03796738577552573
+filtered	venule	all8	identity	V18	4	-0.46027641912247275
+filtered	venule	all8	identity	V19	3	-0.11944022661247626
+filtered	venule	all8	rest	V02	2	1.8749039303028276
+filtered	venule	all8	rest	V03	2	1.2543241750420915
+filtered	venule	all8	rest	V05	4	0.9395117679292597
+filtered	venule	all8	rest	V06	3	0.7809411105739836
+filtered	venule	all8	rest	V09	2	-0.1300259366221454
+filtered	venule	all8	rest	V11	2	0.2562847691670995
+filtered	venule	all8	rest	V12	2	0.590265363897398
+filtered	venule	all8	rest	V13	2	0.8604505909579017
+filtered	venule	all8	rest	V14	4	1.0034130208680432
+filtered	venule	all8	rest	V15	2	0.744806113851688
+filtered	venule	all8	rest	V16	1	-0.455336127977663
+filtered	venule	all8	rest	V17	4	0.8505025676657818
+filtered	venule	all8	rest	V18	4	0.48921327507177625
+filtered	venule	all8	rest	V19	3	0.8587625050814144
+filtered	venule	all8	selectins	V02	2	-1.2742267192957109
+filtered	venule	all8	selectins	V03	2	0.9851248683162999
+filtered	venule	all8	selectins	V05	4	2.3638329270352187
+filtered	venule	all8	selectins	V06	3	1.2930805627054343
+filtered	venule	all8	selectins	V09	2	1.603220599320006
+filtered	venule	all8	selectins	V11	2	0.18411949578253783
+filtered	venule	all8	selectins	V12	2	1.5920369487564576
+filtered	venule	all8	selectins	V13	2	1.3375334508018866
+filtered	venule	all8	selectins	V14	4	0.8449413446455756
+filtered	venule	all8	selectins	V15	2	1.0927197500529204
+filtered	venule	all8	selectins	V16	1	2.842856573485549
+filtered	venule	all8	selectins	V17	4	2.0153520322020584
+filtered	venule	all8	selectins	V18	4	-0.05977211530030102
+filtered	venule	all8	selectins	V19	3	-0.5094798923400913
+filtered	venule	all_finer	SELE	V02	2	2.0260952625568938
+filtered	venule	all_finer	SELE	V03	2	0.4112397188100388
+filtered	venule	all_finer	SELE	V05	4	0.5708878722476276
+filtered	venule	all_finer	SELE	V06	3	1.6856387491559184
+filtered	venule	all_finer	SELE	V09	2	0.0
+filtered	venule	all_finer	SELE	V11	2	0.06545673698327703
+filtered	venule	all_finer	SELE	V12	2	1.0115156107107728
+filtered	venule	all_finer	SELE	V13	2	-0.0458131350451399
+filtered	venule	all_finer	SELE	V14	4	0.4974461827815566
+filtered	venule	all_finer	SELE	V15	2	0.6514076352485747
+filtered	venule	all_finer	SELE	V16	1	3.1799913131650905
+filtered	venule	all_finer	SELE	V17	4	1.0827969017957013
+filtered	venule	all_finer	SELE	V18	4	0.16956959372326344
+filtered	venule	all_finer	SELE	V19	3	0.5961662731816773
+filtered	venule	all_finer	T spill	V02	2	-1.2543137029309148
+filtered	venule	all_finer	T spill	V03	2	0.4491394038340384
+filtered	venule	all_finer	T spill	V05	4	0.44572865342022516
+filtered	venule	all_finer	T spill	V06	3	0.5413024404875368
+filtered	venule	all_finer	T spill	V09	2	0.29272648255262695
+filtered	venule	all_finer	T spill	V11	2	-0.2579412151251872
+filtered	venule	all_finer	T spill	V12	2	0.8921178445409054
+filtered	venule	all_finer	T spill	V13	2	1.9523056538440047
+filtered	venule	all_finer	T spill	V14	4	1.288234754085281
+filtered	venule	all_finer	T spill	V15	2	-0.6212451554299774
+filtered	venule	all_finer	T spill	V16	1	2.206506195215173
+filtered	venule	all_finer	T spill	V17	4	-0.10211775687535671
+filtered	venule	all_finer	T spill	V18	4	1.478832846255148
+filtered	venule	all_finer	T spill	V19	3	1.8129773588640428
+filtered	venule	all_finer	activation	V02	2	2.590712825684825
+filtered	venule	all_finer	activation	V03	2	1.4895940852973486
+filtered	venule	all_finer	activation	V05	4	0.9486304869854025
+filtered	venule	all_finer	activation	V06	3	1.042316126472537
+filtered	venule	all_finer	activation	V09	2	0.6646987471801595
+filtered	venule	all_finer	activation	V11	2	0.25068354829387707
+filtered	venule	all_finer	activation	V12	2	0.6435592828516621
+filtered	venule	all_finer	activation	V13	2	0.2217052208387586
+filtered	venule	all_finer	activation	V14	4	1.0943471135770833
+filtered	venule	all_finer	activation	V15	2	0.5416712941505002
+filtered	venule	all_finer	activation	V16	1	0.7071505281311644
+filtered	venule	all_finer	activation	V17	4	0.25904173301785466
+filtered	venule	all_finer	activation	V18	4	0.4582878047085648
+filtered	venule	all_finer	activation	V19	3	1.8481194423748537
+filtered	venule	all_finer	identity	V02	2	0.074739663315533
+filtered	venule	all_finer	identity	V03	2	0.0755831247593101
+filtered	venule	all_finer	identity	V05	4	-0.13482094900468478
+filtered	venule	all_finer	identity	V06	3	-0.11345094286258817
+filtered	venule	all_finer	identity	V09	2	-0.43980916377386015
+filtered	venule	all_finer	identity	V11	2	0.10757740841012278
+filtered	venule	all_finer	identity	V12	2	0.2363536355356056
+filtered	venule	all_finer	identity	V13	2	0.35324049787189776
+filtered	venule	all_finer	identity	V14	4	-0.12910178776490439
+filtered	venule	all_finer	identity	V15	2	0.03584072393367735
+filtered	venule	all_finer	identity	V16	1	0.042999746116454504
+filtered	venule	all_finer	identity	V17	4	-0.09689136157472784
+filtered	venule	all_finer	identity	V18	4	-0.5258208014077386
+filtered	venule	all_finer	identity	V19	3	-0.006402675984040864
+filtered	venule	all_finer	rest	V02	2	2.379513186878562
+filtered	venule	all_finer	rest	V03	2	1.9406608445240834
+filtered	venule	all_finer	rest	V05	4	0.9217248907982253
+filtered	venule	all_finer	rest	V06	3	0.49822172726545383
+filtered	venule	all_finer	rest	V09	2	0.8322171654840378
+filtered	venule	all_finer	rest	V11	2	0.5226512367446974
+filtered	venule	all_finer	rest	V12	2	1.324148011161165
+filtered	venule	all_finer	rest	V13	2	0.5000656597825872
+filtered	venule	all_finer	rest	V14	4	1.5162660844473324
+filtered	venule	all_finer	rest	V15	2	0.5342768296206991
+filtered	venule	all_finer	rest	V16	1	-0.34160207872108134
+filtered	venule	all_finer	rest	V17	4	0.7621577996016834
+filtered	venule	all_finer	rest	V18	4	0.6573124421210091
+filtered	venule	all_finer	rest	V19	3	3.383191441683662
+filtered	venule	all_finer	selectins	V02	2	1.484216711273505
+filtered	venule	all_finer	selectins	V03	2	0.8818125558817561
+filtered	venule	all_finer	selectins	V05	4	1.491158171223824
+filtered	venule	all_finer	selectins	V06	3	1.5632185835620707
+filtered	venule	all_finer	selectins	V09	2	1.3460938046772641
+filtered	venule	all_finer	selectins	V11	2	-0.02978840516838982
+filtered	venule	all_finer	selectins	V12	2	0.49374198961757393
+filtered	venule	all_finer	selectins	V13	2	-0.019662881387906284
+filtered	venule	all_finer	selectins	V14	4	0.7319032372902498
+filtered	venule	all_finer	selectins	V15	2	0.5800449732868485
+filtered	venule	all_finer	selectins	V16	1	2.1450771008254326
+filtered	venule	all_finer	selectins	V17	4	0.4494497956442524
+filtered	venule	all_finer	selectins	V18	4	-0.362836943199598
+filtered	venule	all_finer	selectins	V19	3	0.6170749698346429
+filtered	venule	all_local	SELE	V02	1	0.0
+filtered	venule	all_local	SELE	V03	2	-0.44668483476970133
+filtered	venule	all_local	SELE	V05	3	2.0447948417907376
+filtered	venule	all_local	SELE	V06	3	2.525279771580222
+filtered	venule	all_local	SELE	V09	1	2.528208386685419
+filtered	venule	all_local	SELE	V11	2	1.8656043809298095
+filtered	venule	all_local	SELE	V12	2	-0.3319355903593174
+filtered	venule	all_local	SELE	V13	2	0.4512192776018249
+filtered	venule	all_local	SELE	V14	3	-1.5011714155455185
+filtered	venule	all_local	SELE	V15	2	0.5167925737833124
+filtered	venule	all_local	SELE	V16	1	0.0
+filtered	venule	all_local	SELE	V17	4	0.3626267438052859
+filtered	venule	all_local	SELE	V18	3	0.44228966920984975
+filtered	venule	all_local	SELE	V19	2	4.0874638399499705
+filtered	venule	all_local	T spill	V02	1	2.9640046122875283
+filtered	venule	all_local	T spill	V03	2	-0.24346843035068114
+filtered	venule	all_local	T spill	V05	3	-0.3703808751823794
+filtered	venule	all_local	T spill	V06	3	-0.08254486083637896
+filtered	venule	all_local	T spill	V09	1	-0.7002609749709092
+filtered	venule	all_local	T spill	V11	2	-0.7984912391533202
+filtered	venule	all_local	T spill	V12	2	2.7172079356791596
+filtered	venule	all_local	T spill	V13	2	1.267728922165254
+filtered	venule	all_local	T spill	V14	3	1.7515974049920986
+filtered	venule	all_local	T spill	V15	2	-0.7753018145064485
+filtered	venule	all_local	T spill	V16	1	2.3030411921655025
+filtered	venule	all_local	T spill	V17	4	0.305803542253421
+filtered	venule	all_local	T spill	V18	3	0.25531208254068943
+filtered	venule	all_local	T spill	V19	2	-0.4408002331831312
+filtered	venule	all_local	activation	V02	1	2.8747937650682265
+filtered	venule	all_local	activation	V03	2	0.9370193559840808
+filtered	venule	all_local	activation	V05	3	1.5312892290092617
+filtered	venule	all_local	activation	V06	3	0.7280074257858513
+filtered	venule	all_local	activation	V09	1	0.8780955982345711
+filtered	venule	all_local	activation	V11	2	0.9869432718986104
+filtered	venule	all_local	activation	V12	2	-0.0030885740498388242
+filtered	venule	all_local	activation	V13	2	0.15983057740391446
+filtered	venule	all_local	activation	V14	3	-0.3574157356167767
+filtered	venule	all_local	activation	V15	2	0.756945596562326
+filtered	venule	all_local	activation	V16	1	-1.0196257825606168
+filtered	venule	all_local	activation	V17	4	0.6925995088547117
+filtered	venule	all_local	activation	V18	3	1.1877963061044072
+filtered	venule	all_local	activation	V19	2	2.88408413571397
+filtered	venule	all_local	identity	V02	1	-0.44646835326347883
+filtered	venule	all_local	identity	V03	2	-0.16926454258999876
+filtered	venule	all_local	identity	V05	3	0.25383984221767
+filtered	venule	all_local	identity	V06	3	-0.0004580141136230666
+filtered	venule	all_local	identity	V09	1	-0.19790004606218933
+filtered	venule	all_local	identity	V11	2	0.19261369182721866
+filtered	venule	all_local	identity	V12	2	0.236499675772544
+filtered	venule	all_local	identity	V13	2	0.04734927977690631
+filtered	venule	all_local	identity	V14	3	0.02104584582635709
+filtered	venule	all_local	identity	V15	2	0.10578867514891771
+filtered	venule	all_local	identity	V16	1	0.12440142570005838
+filtered	venule	all_local	identity	V17	4	-0.1562444678256129
+filtered	venule	all_local	identity	V18	3	-0.1746237511230223
+filtered	venule	all_local	identity	V19	2	0.06823815842928047
+filtered	venule	all_local	rest	V02	1	2.6187435120761897
+filtered	venule	all_local	rest	V03	2	0.7903368457187729
+filtered	venule	all_local	rest	V05	3	0.79068068403872
+filtered	venule	all_local	rest	V06	3	0.18686279790426766
+filtered	venule	all_local	rest	V09	1	-1.5824765150014408
+filtered	venule	all_local	rest	V11	2	0.49338370832021816
+filtered	venule	all_local	rest	V12	2	0.07200479598057535
+filtered	venule	all_local	rest	V13	2	-0.35848787926054626
+filtered	venule	all_local	rest	V14	3	0.3719368948835718
+filtered	venule	all_local	rest	V15	2	0.6460329131836314
+filtered	venule	all_local	rest	V16	1	-1.071519501157006
+filtered	venule	all_local	rest	V17	4	0.7400221762896277
+filtered	venule	all_local	rest	V18	3	1.7952459381847656
+filtered	venule	all_local	rest	V19	2	0.80650401206083
+filtered	venule	all_local	selectins	V02	1	1.7981448821498016
+filtered	venule	all_local	selectins	V03	2	1.1599871411539409
+filtered	venule	all_local	selectins	V05	3	3.3433863885556043
+filtered	venule	all_local	selectins	V06	3	1.2193253891125966
+filtered	venule	all_local	selectins	V09	1	3.9559187458108562
+filtered	venule	all_local	selectins	V11	2	2.364296715601409
+filtered	venule	all_local	selectins	V12	2	-0.029511935022520468
+filtered	venule	all_local	selectins	V13	2	0.8616373789917315
+filtered	venule	all_local	selectins	V14	3	-1.5981489945188034
+filtered	venule	all_local	selectins	V15	2	0.8746687423840163
+filtered	venule	all_local	selectins	V16	1	-0.7320042147312397
+filtered	venule	all_local	selectins	V17	4	1.5287883930899901
+filtered	venule	all_local	selectins	V18	3	0.38304156667031447
+filtered	venule	all_local	selectins	V19	2	4.94449674615638
+filtered	venule	all_local1000	SELE	V02	2	1.1657047741456066
+filtered	venule	all_local1000	SELE	V03	2	0.5277387349291784
+filtered	venule	all_local1000	SELE	V05	4	1.6955909912244795
+filtered	venule	all_local1000	SELE	V06	3	2.1731539989537896
+filtered	venule	all_local1000	SELE	V09	1	3.6309343232868514
+filtered	venule	all_local1000	SELE	V11	2	2.5160517954872295
+filtered	venule	all_local1000	SELE	V12	2	0.08316187953036096
+filtered	venule	all_local1000	SELE	V13	2	1.0089047593541067
+filtered	venule	all_local1000	SELE	V14	3	-0.8561280621559941
+filtered	venule	all_local1000	SELE	V15	2	1.0875485769778035
+filtered	venule	all_local1000	SELE	V16	1	2.8087974687560626
+filtered	venule	all_local1000	SELE	V17	4	1.2011640970066384
+filtered	venule	all_local1000	SELE	V18	4	0.20671529030506028
+filtered	venule	all_local1000	SELE	V19	2	3.997978220119931
+filtered	venule	all_local1000	T spill	V02	2	2.4137573318451437
+filtered	venule	all_local1000	T spill	V03	2	-0.00622211510130952
+filtered	venule	all_local1000	T spill	V05	4	-1.329972605649369
+filtered	venule	all_local1000	T spill	V06	3	0.2042390023836144
+filtered	venule	all_local1000	T spill	V09	1	-0.6974115775196719
+filtered	venule	all_local1000	T spill	V11	2	-0.8752027726772108
+filtered	venule	all_local1000	T spill	V12	2	3.116732719160186
+filtered	venule	all_local1000	T spill	V13	2	1.469767041336964
+filtered	venule	all_local1000	T spill	V14	3	1.4137832852368997
+filtered	venule	all_local1000	T spill	V15	2	-0.5479463438869266
+filtered	venule	all_local1000	T spill	V16	1	1.604951360192685
+filtered	venule	all_local1000	T spill	V17	4	0.20891201714018606
+filtered	venule	all_local1000	T spill	V18	4	2.0370593438945583
+filtered	venule	all_local1000	T spill	V19	2	1.0457771736995558
+filtered	venule	all_local1000	activation	V02	2	0.7709244413596548
+filtered	venule	all_local1000	activation	V03	2	1.0542052196677396
+filtered	venule	all_local1000	activation	V05	4	0.9432150978661313
+filtered	venule	all_local1000	activation	V06	3	0.6434335362215734
+filtered	venule	all_local1000	activation	V09	1	1.929823611156715
+filtered	venule	all_local1000	activation	V11	2	0.7153359438484299
+filtered	venule	all_local1000	activation	V12	2	0.2766601834125876
+filtered	venule	all_local1000	activation	V13	2	0.39171288978276053
+filtered	venule	all_local1000	activation	V14	3	0.15140094983437077
+filtered	venule	all_local1000	activation	V15	2	0.8985726074898941
+filtered	venule	all_local1000	activation	V16	1	-0.13980306928562988
+filtered	venule	all_local1000	activation	V17	4	0.7718068455678746
+filtered	venule	all_local1000	activation	V18	4	1.0242163628716012
+filtered	venule	all_local1000	activation	V19	2	2.9045727876712326
+filtered	venule	all_local1000	identity	V02	2	-0.015332572191069649
+filtered	venule	all_local1000	identity	V03	2	-0.18269680680225328
+filtered	venule	all_local1000	identity	V05	4	0.015068034681492
+filtered	venule	all_local1000	identity	V06	3	-0.020224603687224844
+filtered	venule	all_local1000	identity	V09	1	-0.09500358816690928
+filtered	venule	all_local1000	identity	V11	2	0.1682145634465755
+filtered	venule	all_local1000	identity	V12	2	0.11618767374590852
+filtered	venule	all_local1000	identity	V13	2	0.24716744837162083
+filtered	venule	all_local1000	identity	V14	3	0.04106411300575057
+filtered	venule	all_local1000	identity	V15	2	0.16123536000326294
+filtered	venule	all_local1000	identity	V16	1	-0.013747679144409664
+filtered	venule	all_local1000	identity	V17	4	-0.16844066970062987
+filtered	venule	all_local1000	identity	V18	4	-0.3977020206432835
+filtered	venule	all_local1000	identity	V19	2	-0.10570153806435721
+filtered	venule	all_local1000	rest	V02	2	2.5688312745261035
+filtered	venule	all_local1000	rest	V03	2	0.9185587016121247
+filtered	venule	all_local1000	rest	V05	4	1.5747886168277536
+filtered	venule	all_local1000	rest	V06	3	0.2331310974722106
+filtered	venule	all_local1000	rest	V09	1	0.45815007058173285
+filtered	venule	all_local1000	rest	V11	2	0.0035366690483385477
+filtered	venule	all_local1000	rest	V12	2	0.5337183546319135
+filtered	venule	all_local1000	rest	V13	2	-0.009177705767384997
+filtered	venule	all_local1000	rest	V14	3	0.22847987826242075
+filtered	venule	all_local1000	rest	V15	2	0.6192655488727286
+filtered	venule	all_local1000	rest	V16	1	-0.6908062467674526
+filtered	venule	all_local1000	rest	V17	4	1.3785018930604043
+filtered	venule	all_local1000	rest	V18	4	0.6112339048597755
+filtered	venule	all_local1000	rest	V19	2	3.001104781814491
+filtered	venule	all_local1000	selectins	V02	2	-1.4914054179678018
+filtered	venule	all_local1000	selectins	V03	2	1.1724639445118732
+filtered	venule	all_local1000	selectins	V05	4	1.4830177495568824
+filtered	venule	all_local1000	selectins	V06	3	0.8784372547601794
+filtered	venule	all_local1000	selectins	V09	1	5.62931826279705
+filtered	venule	all_local1000	selectins	V11	2	2.513733078158791
+filtered	venule	all_local1000	selectins	V12	2	0.16199849079844617
+filtered	venule	all_local1000	selectins	V13	2	1.0545140730852747
+filtered	venule	all_local1000	selectins	V14	3	-0.9694020526242847
+filtered	venule	all_local1000	selectins	V15	2	1.0621300344451305
+filtered	venule	all_local1000	selectins	V16	1	0.9507219336744673
+filtered	venule	all_local1000	selectins	V17	4	1.4690647475869276
+filtered	venule	all_local1000	selectins	V18	4	0.8036131110787785
+filtered	venule	all_local1000	selectins	V19	2	3.032594355631204
+filtered	venule	all_markers	SELE	V03	2	2.9227895753214357
+filtered	venule	all_markers	SELE	V05	1	2.6547088142584796
+filtered	venule	all_markers	SELE	V06	2	1.9835596419525525
+filtered	venule	all_markers	SELE	V09	1	-2.3024123518419106
+filtered	venule	all_markers	SELE	V11	2	-0.5656512888986274
+filtered	venule	all_markers	SELE	V12	1	2.8920159581329914
+filtered	venule	all_markers	SELE	V14	2	1.1734253308840283
+filtered	venule	all_markers	SELE	V15	2	0.7783392531365743
+filtered	venule	all_markers	SELE	V16	1	2.7303192392441753
+filtered	venule	all_markers	SELE	V17	1	0.9393268738998224
+filtered	venule	all_markers	SELE	V19	2	3.355662995213334
+filtered	venule	all_markers	T spill	V03	2	1.8878740794804654
+filtered	venule	all_markers	T spill	V05	1	0.7757485033418027
+filtered	venule	all_markers	T spill	V06	2	0.6671468832769779
+filtered	venule	all_markers	T spill	V09	1	0.21755875628338078
+filtered	venule	all_markers	T spill	V11	2	-0.8890953949126517
+filtered	venule	all_markers	T spill	V12	1	0.8718987356684095
+filtered	venule	all_markers	T spill	V14	2	0.4555533904898322
+filtered	venule	all_markers	T spill	V15	2	-2.2741955442301514
+filtered	venule	all_markers	T spill	V16	1	1.692693822364575
+filtered	venule	all_markers	T spill	V17	1	0.0871591345994253
+filtered	venule	all_markers	T spill	V19	2	1.2518986194157478
+filtered	venule	all_markers	activation	V03	2	1.2958631964491463
+filtered	venule	all_markers	activation	V05	1	2.1560297306574703
+filtered	venule	all_markers	activation	V06	2	1.1022035476794811
+filtered	venule	all_markers	activation	V09	1	0.9244802376376413
+filtered	venule	all_markers	activation	V11	2	1.121417126730699
+filtered	venule	all_markers	activation	V12	1	0.7296044154325162
+filtered	venule	all_markers	activation	V14	2	0.8620269849782867
+filtered	venule	all_markers	activation	V15	2	0.9152174489089111
+filtered	venule	all_markers	activation	V16	1	-0.15625612839594238
+filtered	venule	all_markers	activation	V17	1	-0.6794221101914955
+filtered	venule	all_markers	activation	V19	2	1.0478716912915182
+filtered	venule	all_markers	identity	V03	2	0.5547930583613174
+filtered	venule	all_markers	identity	V05	1	0.2134936076013837
+filtered	venule	all_markers	identity	V06	2	-0.12955790612534024
+filtered	venule	all_markers	identity	V09	1	-0.09682806841447955
+filtered	venule	all_markers	identity	V11	2	0.15123567632475832
+filtered	venule	all_markers	identity	V12	1	-0.043255244468676235
+filtered	venule	all_markers	identity	V14	2	0.15500686835047167
+filtered	venule	all_markers	identity	V15	2	-0.1755412756628712
+filtered	venule	all_markers	identity	V16	1	0.059842800272838635
+filtered	venule	all_markers	identity	V17	1	0.5658259405676093
+filtered	venule	all_markers	identity	V19	2	0.24296456116535103
+filtered	venule	all_markers	rest	V03	2	0.4477354635507238
+filtered	venule	all_markers	rest	V05	1	1.1239446806128521
+filtered	venule	all_markers	rest	V06	2	0.8689468841213628
+filtered	venule	all_markers	rest	V09	1	0.8424098731846658
+filtered	venule	all_markers	rest	V11	2	0.6616469119360546
+filtered	venule	all_markers	rest	V12	1	0.6754381334043495
+filtered	venule	all_markers	rest	V14	2	0.13755232061152445
+filtered	venule	all_markers	rest	V15	2	0.5667270392490455
+filtered	venule	all_markers	rest	V16	1	-1.189333507280059
+filtered	venule	all_markers	rest	V17	1	-0.10901170736351483
+filtered	venule	all_markers	rest	V19	2	0.6694768978726999
+filtered	venule	all_markers	selectins	V03	2	3.547808550662711
+filtered	venule	all_markers	selectins	V05	1	3.6094649600865045
+filtered	venule	all_markers	selectins	V06	2	1.1850019187749636
+filtered	venule	all_markers	selectins	V09	1	0.9844445551207514
+filtered	venule	all_markers	selectins	V11	2	1.3554068710220977
+filtered	venule	all_markers	selectins	V12	1	0.7529879863764007
+filtered	venule	all_markers	selectins	V14	2	1.286807680616317
+filtered	venule	all_markers	selectins	V15	2	1.0023850996160613
+filtered	venule	all_markers	selectins	V16	1	1.220325510154406
+filtered	venule	all_markers	selectins	V17	1	-1.3182328494459972
+filtered	venule	all_markers	selectins	V19	2	1.3485821006876246
+filtered	venule	all_no_ties	SELE	V02	2	3.299551215236086
+filtered	venule	all_no_ties	SELE	V03	2	0.1998142648103573
+filtered	venule	all_no_ties	SELE	V05	4	2.0294761684089515
+filtered	venule	all_no_ties	SELE	V06	3	2.3486534393887433
+filtered	venule	all_no_ties	SELE	V09	2	1.8601594181028918
+filtered	venule	all_no_ties	SELE	V11	3	1.6178206689193926
+filtered	venule	all_no_ties	SELE	V12	2	1.3658753032393212
+filtered	venule	all_no_ties	SELE	V13	2	0.7523987946084619
+filtered	venule	all_no_ties	SELE	V14	4	0.5126379473736998
+filtered	venule	all_no_ties	SELE	V15	2	1.485098482247217
+filtered	venule	all_no_ties	SELE	V16	2	1.6116329684825859
+filtered	venule	all_no_ties	SELE	V17	4	1.4464469654412802
+filtered	venule	all_no_ties	SELE	V18	4	0.42654078283675373
+filtered	venule	all_no_ties	SELE	V19	3	1.1706739899845697
+filtered	venule	all_no_ties	T spill	V02	2	0.9379203434031984
+filtered	venule	all_no_ties	T spill	V03	2	0.25530390838071065
+filtered	venule	all_no_ties	T spill	V05	4	0.11698166036675312
+filtered	venule	all_no_ties	T spill	V06	3	-0.1978205631966957
+filtered	venule	all_no_ties	T spill	V09	2	-0.15067470368886646
+filtered	venule	all_no_ties	T spill	V11	3	-0.9034917244917996
+filtered	venule	all_no_ties	T spill	V12	2	1.0277388477620741
+filtered	venule	all_no_ties	T spill	V13	2	1.280463112560906
+filtered	venule	all_no_ties	T spill	V14	4	0.389246148667345
+filtered	venule	all_no_ties	T spill	V15	2	-0.29993841851805864
+filtered	venule	all_no_ties	T spill	V16	2	2.1094614526969373
+filtered	venule	all_no_ties	T spill	V17	4	0.9463189350188466
+filtered	venule	all_no_ties	T spill	V18	4	2.1887893753926306
+filtered	venule	all_no_ties	T spill	V19	3	2.2658910813357998
+filtered	venule	all_no_ties	activation	V02	2	0.37244236873866277
+filtered	venule	all_no_ties	activation	V03	2	0.8987903170473132
+filtered	venule	all_no_ties	activation	V05	4	1.220501322037303
+filtered	venule	all_no_ties	activation	V06	3	1.1202195781477204
+filtered	venule	all_no_ties	activation	V09	2	0.64680501835676
+filtered	venule	all_no_ties	activation	V11	3	0.9563398731606586
+filtered	venule	all_no_ties	activation	V12	2	0.7371499937400358
+filtered	venule	all_no_ties	activation	V13	2	0.9118578911748018
+filtered	venule	all_no_ties	activation	V14	4	0.8097626692915091
+filtered	venule	all_no_ties	activation	V15	2	0.9505645913896019
+filtered	venule	all_no_ties	activation	V16	2	-0.07779715406512033
+filtered	venule	all_no_ties	activation	V17	4	0.6862276283810143
+filtered	venule	all_no_ties	activation	V18	4	0.4485505585535089
+filtered	venule	all_no_ties	activation	V19	3	1.2003341667009193
+filtered	venule	all_no_ties	identity	V02	2	0.0799126040949383
+filtered	venule	all_no_ties	identity	V03	2	0.0784365720390879
+filtered	venule	all_no_ties	identity	V05	4	0.03814344257043294
+filtered	venule	all_no_ties	identity	V06	3	-0.20453940081882047
+filtered	venule	all_no_ties	identity	V09	2	-0.24683893437160342
+filtered	venule	all_no_ties	identity	V11	3	-0.023166009254359226
+filtered	venule	all_no_ties	identity	V12	2	0.13842341351656925
+filtered	venule	all_no_ties	identity	V13	2	0.1597327171676167
+filtered	venule	all_no_ties	identity	V14	4	-0.1163464952705422
+filtered	venule	all_no_ties	identity	V15	2	0.05303515287650515
+filtered	venule	all_no_ties	identity	V16	2	-0.24772873582233182
+filtered	venule	all_no_ties	identity	V17	4	-0.0048093550921491784
+filtered	venule	all_no_ties	identity	V18	4	-0.4007040998467041
+filtered	venule	all_no_ties	identity	V19	3	-0.011737182887864636
+filtered	venule	all_no_ties	rest	V02	2	1.6870032449089165
+filtered	venule	all_no_ties	rest	V03	2	1.0888262965108957
+filtered	venule	all_no_ties	rest	V05	4	1.1453404883753262
+filtered	venule	all_no_ties	rest	V06	3	0.723366492507231
+filtered	venule	all_no_ties	rest	V09	2	0.11366787488517499
+filtered	venule	all_no_ties	rest	V11	3	0.2071198078460416
+filtered	venule	all_no_ties	rest	V12	2	0.7037658945154538
+filtered	venule	all_no_ties	rest	V13	2	0.7689954745052705
+filtered	venule	all_no_ties	rest	V14	4	1.007770842613959
+filtered	venule	all_no_ties	rest	V15	2	0.6843788821656076
+filtered	venule	all_no_ties	rest	V16	2	-0.5532077579307999
+filtered	venule	all_no_ties	rest	V17	4	0.973590082889298
+filtered	venule	all_no_ties	rest	V18	4	0.5281397492761044
+filtered	venule	all_no_ties	rest	V19	3	1.0884288342219601
+filtered	venule	all_no_ties	selectins	V02	2	-0.8652881473281432
+filtered	venule	all_no_ties	selectins	V03	2	0.7234516497604946
+filtered	venule	all_no_ties	selectins	V05	4	2.2352293474683407
+filtered	venule	all_no_ties	selectins	V06	3	1.3473011218634416
+filtered	venule	all_no_ties	selectins	V09	2	0.9001594090314764
+filtered	venule	all_no_ties	selectins	V11	3	1.4150694877403633
+filtered	venule	all_no_ties	selectins	V12	2	0.765873430197239
+filtered	venule	all_no_ties	selectins	V13	2	0.9848622725119854
+filtered	venule	all_no_ties	selectins	V14	4	0.6959637998096682
+filtered	venule	all_no_ties	selectins	V15	2	1.0383784628488462
+filtered	venule	all_no_ties	selectins	V16	2	0.8196983031277335
+filtered	venule	all_no_ties	selectins	V17	4	0.8457266207344478
+filtered	venule	all_no_ties	selectins	V18	4	-0.6884437124673223
+filtered	venule	all_no_ties	selectins	V19	3	1.2225974545046707
+filtered	venule	all_pure	SELE	V02	2	1.6926985422079952
+filtered	venule	all_pure	SELE	V03	2	0.6298899485792416
+filtered	venule	all_pure	SELE	V05	4	2.586586883051796
+filtered	venule	all_pure	SELE	V06	3	2.1753544594473477
+filtered	venule	all_pure	SELE	V09	2	3.4459733238346617
+filtered	venule	all_pure	SELE	V11	2	2.999468604587689
+filtered	venule	all_pure	SELE	V12	2	1.377295589502894
+filtered	venule	all_pure	SELE	V13	1	-0.11867155010792592
+filtered	venule	all_pure	SELE	V14	4	2.265063463450861
+filtered	venule	all_pure	SELE	V15	2	1.210719550614451
+filtered	venule	all_pure	SELE	V16	1	2.8059783847207704
+filtered	venule	all_pure	SELE	V17	4	1.4238545072414024
+filtered	venule	all_pure	SELE	V18	4	0.4853113644252488
+filtered	venule	all_pure	SELE	V19	3	1.4421158924476343
+filtered	venule	all_pure	T spill	V02	2	-0.566932329221292
+filtered	venule	all_pure	T spill	V03	2	0.5368316682699331
+filtered	venule	all_pure	T spill	V05	4	-0.496991112329824
+filtered	venule	all_pure	T spill	V06	3	-0.6229190397964772
+filtered	venule	all_pure	T spill	V09	2	-0.513628775366473
+filtered	venule	all_pure	T spill	V11	2	-0.6411369256391709
+filtered	venule	all_pure	T spill	V12	2	0.972086501777191
+filtered	venule	all_pure	T spill	V13	1	2.8031886032603865
+filtered	venule	all_pure	T spill	V14	4	0.1310884564607579
+filtered	venule	all_pure	T spill	V15	2	-0.4756473612227627
+filtered	venule	all_pure	T spill	V16	1	1.008745530483851
+filtered	venule	all_pure	T spill	V17	4	0.72183722663685
+filtered	venule	all_pure	T spill	V18	4	2.2244018697248538
+filtered	venule	all_pure	T spill	V19	3	2.2911057715734606
+filtered	venule	all_pure	activation	V02	2	-0.7001493196195259
+filtered	venule	all_pure	activation	V03	2	1.43098858103151
+filtered	venule	all_pure	activation	V05	4	1.6561445682328908
+filtered	venule	all_pure	activation	V06	3	1.0788661817044198
+filtered	venule	all_pure	activation	V09	2	0.7434341500367074
+filtered	venule	all_pure	activation	V11	2	1.0416339944277697
+filtered	venule	all_pure	activation	V12	2	0.9425581613051252
+filtered	venule	all_pure	activation	V13	1	-0.3334589234112324
+filtered	venule	all_pure	activation	V14	4	0.9144702241646914
+filtered	venule	all_pure	activation	V15	2	0.937580443491041
+filtered	venule	all_pure	activation	V16	1	0.02972919899906091
+filtered	venule	all_pure	activation	V17	4	0.6626036089375753
+filtered	venule	all_pure	activation	V18	4	0.7099332044005384
+filtered	venule	all_pure	activation	V19	3	1.1902372691731518
+filtered	venule	all_pure	identity	V02	2	0.11723701423892438
+filtered	venule	all_pure	identity	V03	2	0.04221217064654048
+filtered	venule	all_pure	identity	V05	4	0.0979792766650786
+filtered	venule	all_pure	identity	V06	3	-0.20211307743526316
+filtered	venule	all_pure	identity	V09	2	-0.19756453749805478
+filtered	venule	all_pure	identity	V11	2	0.055297524204082585
+filtered	venule	all_pure	identity	V12	2	0.07701351869693658
+filtered	venule	all_pure	identity	V13	1	0.4153197450962679
+filtered	venule	all_pure	identity	V14	4	-0.19868614024630188
+filtered	venule	all_pure	identity	V15	2	-0.0411152602624675
+filtered	venule	all_pure	identity	V16	1	-0.24594942872136646
+filtered	venule	all_pure	identity	V17	4	0.028093097454297004
+filtered	venule	all_pure	identity	V18	4	-0.34622699159219006
+filtered	venule	all_pure	identity	V19	3	0.08892061968078113
+filtered	venule	all_pure	rest	V02	2	1.0128008780519915
+filtered	venule	all_pure	rest	V03	2	1.7703027010084333
+filtered	venule	all_pure	rest	V05	4	1.6382443653406267
+filtered	venule	all_pure	rest	V06	3	0.6552852811142803
+filtered	venule	all_pure	rest	V09	2	0.10670341987355847
+filtered	venule	all_pure	rest	V11	2	0.8130632413967888
+filtered	venule	all_pure	rest	V12	2	0.6617185454203461
+filtered	venule	all_pure	rest	V13	1	-0.2183078098990358
+filtered	venule	all_pure	rest	V14	4	1.050684157634796
+filtered	venule	all_pure	rest	V15	2	0.49918609779559386
+filtered	venule	all_pure	rest	V16	1	-0.32742893659240274
+filtered	venule	all_pure	rest	V17	4	1.0468630802959034
+filtered	venule	all_pure	rest	V18	4	0.907014848333286
+filtered	venule	all_pure	rest	V19	3	1.3288619882561228
+filtered	venule	all_pure	selectins	V02	2	-2.200261048241316
+filtered	venule	all_pure	selectins	V03	2	1.1347187809148123
+filtered	venule	all_pure	selectins	V05	4	2.5230372577651208
+filtered	venule	all_pure	selectins	V06	3	1.3228188370842262
+filtered	venule	all_pure	selectins	V09	2	1.1350959614638871
+filtered	venule	all_pure	selectins	V11	2	1.1260021926246355
+filtered	venule	all_pure	selectins	V12	2	1.0472065347661352
+filtered	venule	all_pure	selectins	V13	1	-0.4005620773196988
+filtered	venule	all_pure	selectins	V14	4	1.3188679102715692
+filtered	venule	all_pure	selectins	V15	2	1.0662037650711849
+filtered	venule	all_pure	selectins	V16	1	0.6980600988333221
+filtered	venule	all_pure	selectins	V17	4	0.7356277618318592
+filtered	venule	all_pure	selectins	V18	4	-0.5548367970329682
+filtered	venule	all_pure	selectins	V19	3	1.1040670075733534
+filtered	venule	all_raw_per_cell	SELE	V02	2	3.4341246686682645
+filtered	venule	all_raw_per_cell	SELE	V03	2	0.44917449061441833
+filtered	venule	all_raw_per_cell	SELE	V05	4	2.302008830175293
+filtered	venule	all_raw_per_cell	SELE	V06	3	2.796575932918953
+filtered	venule	all_raw_per_cell	SELE	V09	2	2.0180416658728486
+filtered	venule	all_raw_per_cell	SELE	V11	3	1.5900738886050714
+filtered	venule	all_raw_per_cell	SELE	V12	2	2.6806238164472442
+filtered	venule	all_raw_per_cell	SELE	V13	2	1.5668280796819198
+filtered	venule	all_raw_per_cell	SELE	V14	4	1.1293102594358229
+filtered	venule	all_raw_per_cell	SELE	V15	2	2.1971285659878026
+filtered	venule	all_raw_per_cell	SELE	V16	2	2.4806399031000024
+filtered	venule	all_raw_per_cell	SELE	V17	4	1.7009202870812812
+filtered	venule	all_raw_per_cell	SELE	V18	4	0.5870208967895137
+filtered	venule	all_raw_per_cell	SELE	V19	3	1.7385685939984612
+filtered	venule	all_raw_per_cell	T spill	V02	2	1.2420543277646827
+filtered	venule	all_raw_per_cell	T spill	V03	2	0.6403201844498656
+filtered	venule	all_raw_per_cell	T spill	V05	4	0.7292489842457213
+filtered	venule	all_raw_per_cell	T spill	V06	3	0.13483736114307585
+filtered	venule	all_raw_per_cell	T spill	V09	2	0.2971467784987445
+filtered	venule	all_raw_per_cell	T spill	V11	3	-0.8194122267344838
+filtered	venule	all_raw_per_cell	T spill	V12	2	1.6629578674289114
+filtered	venule	all_raw_per_cell	T spill	V13	2	1.8712930314470937
+filtered	venule	all_raw_per_cell	T spill	V14	4	1.0576824576542085
+filtered	venule	all_raw_per_cell	T spill	V15	2	0.3705663248791249
+filtered	venule	all_raw_per_cell	T spill	V16	2	2.7599977800534514
+filtered	venule	all_raw_per_cell	T spill	V17	4	1.304834270819542
+filtered	venule	all_raw_per_cell	T spill	V18	4	2.3744287869250216
+filtered	venule	all_raw_per_cell	T spill	V19	3	2.7716943293482674
+filtered	venule	all_raw_per_cell	activation	V02	2	0.5830749321186535
+filtered	venule	all_raw_per_cell	activation	V03	2	1.209904060213663
+filtered	venule	all_raw_per_cell	activation	V05	4	1.959844987185142
+filtered	venule	all_raw_per_cell	activation	V06	3	1.4769170610661984
+filtered	venule	all_raw_per_cell	activation	V09	2	0.9995717875084238
+filtered	venule	all_raw_per_cell	activation	V11	3	1.1020574026082215
+filtered	venule	all_raw_per_cell	activation	V12	2	1.7956550127341653
+filtered	venule	all_raw_per_cell	activation	V13	2	1.6913155340586261
+filtered	venule	all_raw_per_cell	activation	V14	4	1.4679223700752733
+filtered	venule	all_raw_per_cell	activation	V15	2	1.6751589069753599
+filtered	venule	all_raw_per_cell	activation	V16	2	0.8965195604332181
+filtered	venule	all_raw_per_cell	activation	V17	4	1.0569727723582136
+filtered	venule	all_raw_per_cell	activation	V18	4	0.7251485227181524
+filtered	venule	all_raw_per_cell	activation	V19	3	1.986925824461886
+filtered	venule	all_raw_per_cell	identity	V02	2	0.19594228630054658
+filtered	venule	all_raw_per_cell	identity	V03	2	0.46130610499130303
+filtered	venule	all_raw_per_cell	identity	V05	4	0.6599276572364963
+filtered	venule	all_raw_per_cell	identity	V06	3	0.10400762985708811
+filtered	venule	all_raw_per_cell	identity	V09	2	0.1483666163070066
+filtered	venule	all_raw_per_cell	identity	V11	3	0.030584848499930522
+filtered	venule	all_raw_per_cell	identity	V12	2	1.127577779419797
+filtered	venule	all_raw_per_cell	identity	V13	2	1.1075536224137839
+filtered	venule	all_raw_per_cell	identity	V14	4	0.614144268201823
+filtered	venule	all_raw_per_cell	identity	V15	2	0.6673388881815208
+filtered	venule	all_raw_per_cell	identity	V16	2	0.6762875974764352
+filtered	venule	all_raw_per_cell	identity	V17	4	0.42254239496934703
+filtered	venule	all_raw_per_cell	identity	V18	4	-0.13467705338454133
+filtered	venule	all_raw_per_cell	identity	V19	3	0.6692031342761005
+filtered	venule	all_raw_per_cell	rest	V02	2	1.6234181719094507
+filtered	venule	all_raw_per_cell	rest	V03	2	1.425364198333154
+filtered	venule	all_raw_per_cell	rest	V05	4	1.8032533444333536
+filtered	venule	all_raw_per_cell	rest	V06	3	1.0107974257666508
+filtered	venule	all_raw_per_cell	rest	V09	2	0.5804148127461488
+filtered	venule	all_raw_per_cell	rest	V11	3	0.2883134224155572
+filtered	venule	all_raw_per_cell	rest	V12	2	1.6648047040526148
+filtered	venule	all_raw_per_cell	rest	V13	2	1.5001364828329973
+filtered	venule	all_raw_per_cell	rest	V14	4	1.7474470461511364
+filtered	venule	all_raw_per_cell	rest	V15	2	1.2831294805299143
+filtered	venule	all_raw_per_cell	rest	V16	2	0.24252538058819323
+filtered	venule	all_raw_per_cell	rest	V17	4	1.2823715711688621
+filtered	venule	all_raw_per_cell	rest	V18	4	0.6843414313968801
+filtered	venule	all_raw_per_cell	rest	V19	3	1.819286478704961
+filtered	venule	all_raw_per_cell	selectins	V02	2	-0.5179016553562569
+filtered	venule	all_raw_per_cell	selectins	V03	2	1.0155532960303488
+filtered	venule	all_raw_per_cell	selectins	V05	4	2.6858591488653376
+filtered	venule	all_raw_per_cell	selectins	V06	3	1.7282854584155374
+filtered	venule	all_raw_per_cell	selectins	V09	2	1.1943855397658503
+filtered	venule	all_raw_per_cell	selectins	V11	3	1.6144736222124543
+filtered	venule	all_raw_per_cell	selectins	V12	2	1.8613220916945683
+filtered	venule	all_raw_per_cell	selectins	V13	2	1.8046633271841597
+filtered	venule	all_raw_per_cell	selectins	V14	4	1.3114070249422847
+filtered	venule	all_raw_per_cell	selectins	V15	2	1.789564159279744
+filtered	venule	all_raw_per_cell	selectins	V16	2	1.7935540217581345
+filtered	venule	all_raw_per_cell	selectins	V17	4	1.2298494538281342
+filtered	venule	all_raw_per_cell	selectins	V18	4	-0.22784921951910053
+filtered	venule	all_raw_per_cell	selectins	V19	3	2.0686979838966497
+filtered	venule	all_rna_yield	SELE	V02	2	2.641149639490198
+filtered	venule	all_rna_yield	SELE	V03	2	0.4240626028849706
+filtered	venule	all_rna_yield	SELE	V05	4	2.2126999054946332
+filtered	venule	all_rna_yield	SELE	V06	3	2.483765505514833
+filtered	venule	all_rna_yield	SELE	V09	2	1.7211990689831318
+filtered	venule	all_rna_yield	SELE	V11	3	2.270109585329742
+filtered	venule	all_rna_yield	SELE	V12	2	-0.7241410393845003
+filtered	venule	all_rna_yield	SELE	V13	2	0.7982271731961272
+filtered	venule	all_rna_yield	SELE	V14	4	0.37349586927871237
+filtered	venule	all_rna_yield	SELE	V15	2	1.833972096992242
+filtered	venule	all_rna_yield	SELE	V16	2	0.4817281213104223
+filtered	venule	all_rna_yield	SELE	V17	4	1.4082819772902013
+filtered	venule	all_rna_yield	SELE	V18	4	0.2505542369691807
+filtered	venule	all_rna_yield	SELE	V19	2	2.0292120664908557
+filtered	venule	all_rna_yield	T spill	V02	2	-0.14460989124183765
+filtered	venule	all_rna_yield	T spill	V03	2	-0.09510914334679726
+filtered	venule	all_rna_yield	T spill	V05	4	-0.20183349753950885
+filtered	venule	all_rna_yield	T spill	V06	3	-0.00496921162760829
+filtered	venule	all_rna_yield	T spill	V09	2	-0.1315052672410867
+filtered	venule	all_rna_yield	T spill	V11	3	-0.5051327811684799
+filtered	venule	all_rna_yield	T spill	V12	2	1.3155842392733987
+filtered	venule	all_rna_yield	T spill	V13	2	1.0071812976309351
+filtered	venule	all_rna_yield	T spill	V14	4	0.013965347359575154
+filtered	venule	all_rna_yield	T spill	V15	2	0.02250119099899628
+filtered	venule	all_rna_yield	T spill	V16	2	1.6131271953342337
+filtered	venule	all_rna_yield	T spill	V17	4	0.17232907121786278
+filtered	venule	all_rna_yield	T spill	V18	4	2.402383822132634
+filtered	venule	all_rna_yield	T spill	V19	2	0.5469149729451233
+filtered	venule	all_rna_yield	activation	V02	2	2.0206197250840208
+filtered	venule	all_rna_yield	activation	V03	2	1.191119244583028
+filtered	venule	all_rna_yield	activation	V05	4	1.1440285272663326
+filtered	venule	all_rna_yield	activation	V06	3	0.7598375129114251
+filtered	venule	all_rna_yield	activation	V09	2	0.8472392690789381
+filtered	venule	all_rna_yield	activation	V11	3	0.8114587204321678
+filtered	venule	all_rna_yield	activation	V12	2	0.5728650407589467
+filtered	venule	all_rna_yield	activation	V13	2	0.9879410920528331
+filtered	venule	all_rna_yield	activation	V14	4	0.8670315655757866
+filtered	venule	all_rna_yield	activation	V15	2	1.186759246455054
+filtered	venule	all_rna_yield	activation	V16	2	-0.5252037870887732
+filtered	venule	all_rna_yield	activation	V17	4	0.6338579629446022
+filtered	venule	all_rna_yield	activation	V18	4	0.6034492825765757
+filtered	venule	all_rna_yield	activation	V19	2	1.4640267457605176
+filtered	venule	all_rna_yield	identity	V02	2	0.022824233561501955
+filtered	venule	all_rna_yield	identity	V03	2	0.05880844514495622
+filtered	venule	all_rna_yield	identity	V05	4	0.057717276354333075
+filtered	venule	all_rna_yield	identity	V06	3	-0.30838453072498334
+filtered	venule	all_rna_yield	identity	V09	2	-0.32419262279327377
+filtered	venule	all_rna_yield	identity	V11	3	-0.0463415691100497
+filtered	venule	all_rna_yield	identity	V12	2	0.1762897311324015
+filtered	venule	all_rna_yield	identity	V13	2	-0.044310790767804614
+filtered	venule	all_rna_yield	identity	V14	4	-0.14956121722413063
+filtered	venule	all_rna_yield	identity	V15	2	-0.11521922663583886
+filtered	venule	all_rna_yield	identity	V16	2	-0.37073133788195684
+filtered	venule	all_rna_yield	identity	V17	4	0.009501409849821951
+filtered	venule	all_rna_yield	identity	V18	4	-0.4585260868366319
+filtered	venule	all_rna_yield	identity	V19	2	-0.10377371700059776
+filtered	venule	all_rna_yield	rest	V02	2	2.562192715960598
+filtered	venule	all_rna_yield	rest	V03	2	1.30153640381065
+filtered	venule	all_rna_yield	rest	V05	4	0.9352120228103851
+filtered	venule	all_rna_yield	rest	V06	3	0.49873408615667697
+filtered	venule	all_rna_yield	rest	V09	2	0.27323992789298485
+filtered	venule	all_rna_yield	rest	V11	3	0.11666904927326259
+filtered	venule	all_rna_yield	rest	V12	2	0.31677567405346835
+filtered	venule	all_rna_yield	rest	V13	2	0.9620880124543625
+filtered	venule	all_rna_yield	rest	V14	4	1.3843660746356454
+filtered	venule	all_rna_yield	rest	V15	2	0.5089413017552223
+filtered	venule	all_rna_yield	rest	V16	2	-0.3461174290903648
+filtered	venule	all_rna_yield	rest	V17	4	0.9753580557168695
+filtered	venule	all_rna_yield	rest	V18	4	0.4225226910322454
+filtered	venule	all_rna_yield	rest	V19	2	0.7747717859848499
+filtered	venule	all_rna_yield	selectins	V02	2	0.5943247670747538
+filtered	venule	all_rna_yield	selectins	V03	2	1.0503229715040634
+filtered	venule	all_rna_yield	selectins	V05	4	1.8871797867090994
+filtered	venule	all_rna_yield	selectins	V06	3	0.9776226480791426
+filtered	venule	all_rna_yield	selectins	V09	2	1.0416037815882073
+filtered	venule	all_rna_yield	selectins	V11	3	1.1925857600620675
+filtered	venule	all_rna_yield	selectins	V12	2	0.712932317505167
+filtered	venule	all_rna_yield	selectins	V13	2	0.9485324006949107
+filtered	venule	all_rna_yield	selectins	V14	4	0.73001850537749
+filtered	venule	all_rna_yield	selectins	V15	2	1.414638788643365
+filtered	venule	all_rna_yield	selectins	V16	2	1.3851520836001754
+filtered	venule	all_rna_yield	selectins	V17	4	0.7670831873592158
+filtered	venule	all_rna_yield	selectins	V18	4	-0.41679972464607906
+filtered	venule	all_rna_yield	selectins	V19	2	2.2613551591890197
+filtered	venule	all_within_venule	SELE	V02	2	3.2988143038635087
+filtered	venule	all_within_venule	SELE	V03	2	0.17730975635894936
+filtered	venule	all_within_venule	SELE	V05	4	2.0177074749531325
+filtered	venule	all_within_venule	SELE	V06	3	2.2276413594133966
+filtered	venule	all_within_venule	SELE	V09	2	1.7836363363069325
+filtered	venule	all_within_venule	SELE	V11	2	1.9140631806081099
+filtered	venule	all_within_venule	SELE	V12	2	1.3173029896894588
+filtered	venule	all_within_venule	SELE	V13	2	1.062188342902926
+filtered	venule	all_within_venule	SELE	V14	4	0.7007817333029902
+filtered	venule	all_within_venule	SELE	V15	2	1.3495743099233164
+filtered	venule	all_within_venule	SELE	V16	2	1.658982479077646
+filtered	venule	all_within_venule	SELE	V17	4	1.4671309809083697
+filtered	venule	all_within_venule	SELE	V18	4	0.39168850898793334
+filtered	venule	all_within_venule	SELE	V19	3	1.0562787064076848
+filtered	venule	all_within_venule	T spill	V02	2	0.9298335314206926
+filtered	venule	all_within_venule	T spill	V03	2	0.7145080356111938
+filtered	venule	all_within_venule	T spill	V05	4	0.05763290108920649
+filtered	venule	all_within_venule	T spill	V06	3	-0.13592555439346277
+filtered	venule	all_within_venule	T spill	V09	2	-0.20887964245676563
+filtered	venule	all_within_venule	T spill	V11	2	-0.701917725052559
+filtered	venule	all_within_venule	T spill	V12	2	1.0413014049301288
+filtered	venule	all_within_venule	T spill	V13	2	1.2215441026741776
+filtered	venule	all_within_venule	T spill	V14	4	0.3209524052687913
+filtered	venule	all_within_venule	T spill	V15	2	-0.24130461196594388
+filtered	venule	all_within_venule	T spill	V16	2	1.9543785637954874
+filtered	venule	all_within_venule	T spill	V17	4	1.1116392077609465
+filtered	venule	all_within_venule	T spill	V18	4	2.0140052938300794
+filtered	venule	all_within_venule	T spill	V19	3	2.2082870569200126
+filtered	venule	all_within_venule	activation	V02	2	0.4155538115623555
+filtered	venule	all_within_venule	activation	V03	2	0.9218342651061006
+filtered	venule	all_within_venule	activation	V05	4	1.1584042005672663
+filtered	venule	all_within_venule	activation	V06	3	1.0975724294543676
+filtered	venule	all_within_venule	activation	V09	2	0.42352521855096553
+filtered	venule	all_within_venule	activation	V11	2	0.9932332263000101
+filtered	venule	all_within_venule	activation	V12	2	0.689214368542461
+filtered	venule	all_within_venule	activation	V13	2	1.2598862965279212
+filtered	venule	all_within_venule	activation	V14	4	0.9254786930325004
+filtered	venule	all_within_venule	activation	V15	2	0.8934261318607741
+filtered	venule	all_within_venule	activation	V16	2	0.5117935100800421
+filtered	venule	all_within_venule	activation	V17	4	0.7793200591920636
+filtered	venule	all_within_venule	activation	V18	4	0.4334142307849525
+filtered	venule	all_within_venule	activation	V19	3	1.2738542331532876
+filtered	venule	all_within_venule	identity	V02	2	0.06766734318436435
+filtered	venule	all_within_venule	identity	V03	2	-0.1886426224358783
+filtered	venule	all_within_venule	identity	V05	4	0.023023335867243415
+filtered	venule	all_within_venule	identity	V06	3	-0.2342316529331477
+filtered	venule	all_within_venule	identity	V09	2	-0.23231913291820172
+filtered	venule	all_within_venule	identity	V11	2	0.0534428063625247
+filtered	venule	all_within_venule	identity	V12	2	0.14269923865069148
+filtered	venule	all_within_venule	identity	V13	2	0.07859786400969851
+filtered	venule	all_within_venule	identity	V14	4	-0.1519867470132573
+filtered	venule	all_within_venule	identity	V15	2	0.1375488170752141
+filtered	venule	all_within_venule	identity	V16	2	-0.10195568686957462
+filtered	venule	all_within_venule	identity	V17	4	0.019267833444140972
+filtered	venule	all_within_venule	identity	V18	4	-0.4022781395439981
+filtered	venule	all_within_venule	identity	V19	3	-0.0013461411004901669
+filtered	venule	all_within_venule	rest	V02	2	1.9177607075033096
+filtered	venule	all_within_venule	rest	V03	2	1.11764763310961
+filtered	venule	all_within_venule	rest	V05	4	1.048949701636282
+filtered	venule	all_within_venule	rest	V06	3	0.8573287427509056
+filtered	venule	all_within_venule	rest	V09	2	-0.27643136957707415
+filtered	venule	all_within_venule	rest	V11	2	0.6477122289473339
+filtered	venule	all_within_venule	rest	V12	2	0.6763978846471614
+filtered	venule	all_within_venule	rest	V13	2	0.9564877992452114
+filtered	venule	all_within_venule	rest	V14	4	1.0400095500624922
+filtered	venule	all_within_venule	rest	V15	2	0.6664041296774612
+filtered	venule	all_within_venule	rest	V16	2	0.11064649495299861
+filtered	venule	all_within_venule	rest	V17	4	1.169430483094863
+filtered	venule	all_within_venule	rest	V18	4	0.5674837580922079
+filtered	venule	all_within_venule	rest	V19	3	1.2786651842666823
+filtered	venule	all_within_venule	selectins	V02	2	-0.8736312745936925
+filtered	venule	all_within_venule	selectins	V03	2	0.7708608558249341
+filtered	venule	all_within_venule	selectins	V05	4	2.2179554781454707
+filtered	venule	all_within_venule	selectins	V06	3	1.2697336020846686
+filtered	venule	all_within_venule	selectins	V09	2	0.8176812956943817
+filtered	venule	all_within_venule	selectins	V11	2	1.1575263837770327
+filtered	venule	all_within_venule	selectins	V12	2	0.7029962766450055
+filtered	venule	all_within_venule	selectins	V13	2	1.4236700920509608
+filtered	venule	all_within_venule	selectins	V14	4	0.8698565883741112
+filtered	venule	all_within_venule	selectins	V15	2	0.9641129908016395
+filtered	venule	all_within_venule	selectins	V16	2	0.8506455085862291
+filtered	venule	all_within_venule	selectins	V17	4	0.7903338252150698
+filtered	venule	all_within_venule	selectins	V18	4	-0.73918986508478
+filtered	venule	all_within_venule	selectins	V19	3	1.1937191467673878
+filtered	venule	away	SELE	V02	1	4.82614558731815
+filtered	venule	away	SELE	V03	2	0.36737928245603224
+filtered	venule	away	SELE	V05	3	-0.18818038605431223
+filtered	venule	away	SELE	V06	3	2.1612142949058852
+filtered	venule	away	SELE	V09	2	1.6439628161455673
+filtered	venule	away	SELE	V11	2	1.445522901154019
+filtered	venule	away	SELE	V12	2	2.204401521340108
+filtered	venule	away	SELE	V14	3	-0.17260059245172046
+filtered	venule	away	SELE	V15	2	1.3104483572846328
+filtered	venule	away	SELE	V16	1	5.288968564887908
+filtered	venule	away	SELE	V17	4	-0.09245266570790506
+filtered	venule	away	SELE	V18	2	0.35015783742998724
+filtered	venule	away	T spill	V02	1	1.407866915506575
+filtered	venule	away	T spill	V03	2	-0.15832375915216326
+filtered	venule	away	T spill	V05	3	-1.1514954066297232
+filtered	venule	away	T spill	V06	3	-1.4917701075417356
+filtered	venule	away	T spill	V09	2	-0.9350209843751299
+filtered	venule	away	T spill	V11	2	-0.9766049805856918
+filtered	venule	away	T spill	V12	2	2.2554707386992634
+filtered	venule	away	T spill	V14	3	-0.25832686004877936
+filtered	venule	away	T spill	V15	2	0.09719129663795201
+filtered	venule	away	T spill	V16	1	-0.7519533624250199
+filtered	venule	away	T spill	V17	4	0.4788867599818479
+filtered	venule	away	T spill	V18	2	-0.3601905095857163
+filtered	venule	away	activation	V02	1	0.8951007762817114
+filtered	venule	away	activation	V03	2	2.1106680805003406
+filtered	venule	away	activation	V05	3	1.221403877783996
+filtered	venule	away	activation	V06	3	1.171198611693224
+filtered	venule	away	activation	V09	2	1.5736298731381204
+filtered	venule	away	activation	V11	2	0.8142301995771444
+filtered	venule	away	activation	V12	2	0.1676948517925628
+filtered	venule	away	activation	V14	3	0.7913019769912233
+filtered	venule	away	activation	V15	2	0.7903713117383747
+filtered	venule	away	activation	V16	1	1.140006340143043
+filtered	venule	away	activation	V17	4	0.12019719074174523
+filtered	venule	away	activation	V18	2	0.23365836161311687
+filtered	venule	away	identity	V02	1	-0.25134082586758044
+filtered	venule	away	identity	V03	2	0.04815019531297307
+filtered	venule	away	identity	V05	3	-0.004581912471955811
+filtered	venule	away	identity	V06	3	-0.14919993807732798
+filtered	venule	away	identity	V09	2	-0.12333269372602165
+filtered	venule	away	identity	V11	2	0.08969531508711102
+filtered	venule	away	identity	V12	2	0.29706462903768815
+filtered	venule	away	identity	V14	3	0.20868563670693038
+filtered	venule	away	identity	V15	2	0.005764091221497646
+filtered	venule	away	identity	V16	1	-0.14837977594072838
+filtered	venule	away	identity	V17	4	-0.16558270278576293
+filtered	venule	away	identity	V18	2	-0.21411811508201878
+filtered	venule	away	rest	V02	1	1.5881223921408552
+filtered	venule	away	rest	V03	2	2.625964100863037
+filtered	venule	away	rest	V05	3	2.2914555648560837
+filtered	venule	away	rest	V06	3	0.23243159669596403
+filtered	venule	away	rest	V09	2	0.8519424788086216
+filtered	venule	away	rest	V11	2	0.8193369386075611
+filtered	venule	away	rest	V12	2	-0.361820884727784
+filtered	venule	away	rest	V14	3	0.8473567764343399
+filtered	venule	away	rest	V15	2	0.9823282706043168
+filtered	venule	away	rest	V16	1	-0.8522587565364159
+filtered	venule	away	rest	V17	4	0.1769081694538468
+filtered	venule	away	rest	V18	2	0.6425722651734438
+filtered	venule	away	selectins	V02	1	0.6791802241757583
+filtered	venule	away	selectins	V03	2	1.104555233512921
+filtered	venule	away	selectins	V05	3	0.12595397943496459
+filtered	venule	away	selectins	V06	3	1.502277171564766
+filtered	venule	away	selectins	V09	2	2.7144402089770123
+filtered	venule	away	selectins	V11	2	0.8654577653211883
+filtered	venule	away	selectins	V12	2	0.31332978300511494
+filtered	venule	away	selectins	V14	3	0.7056991905819
+filtered	venule	away	selectins	V15	2	0.5619110403579574
+filtered	venule	away	selectins	V16	1	2.7578936262989853
+filtered	venule	away	selectins	V17	4	0.4437944484055339
+filtered	venule	away	selectins	V18	2	0.020978560023707182
+filtered	venule	away2	SELE	V02	1	3.881564420865404
+filtered	venule	away2	SELE	V03	2	-0.24325795753795254
+filtered	venule	away2	SELE	V05	4	-0.23117058329447698
+filtered	venule	away2	SELE	V06	3	2.280042167801425
+filtered	venule	away2	SELE	V09	2	1.721525968288255
+filtered	venule	away2	SELE	V11	1	0.5380823059242976
+filtered	venule	away2	SELE	V12	2	3.027902215500461
+filtered	venule	away2	SELE	V14	4	-0.565969279830403
+filtered	venule	away2	SELE	V15	2	1.9852170028169227
+filtered	venule	away2	SELE	V16	1	5.085772065917342
+filtered	venule	away2	SELE	V17	2	-1.0931448017443541
+filtered	venule	away2	SELE	V18	2	0.7908449555318549
+filtered	venule	away2	T spill	V02	1	1.5219047344863204
+filtered	venule	away2	T spill	V03	2	-0.05384937950224092
+filtered	venule	away2	T spill	V05	4	-0.2895099703678059
+filtered	venule	away2	T spill	V06	3	-1.360155249373807
+filtered	venule	away2	T spill	V09	2	-0.43693278226506904
+filtered	venule	away2	T spill	V11	1	-0.2070246177903212
+filtered	venule	away2	T spill	V12	2	0.3458720413296429
+filtered	venule	away2	T spill	V14	4	-0.42786682115819663
+filtered	venule	away2	T spill	V15	2	0.007000864803147655
+filtered	venule	away2	T spill	V16	1	-0.7721025766863427
+filtered	venule	away2	T spill	V17	2	-1.9505078315779352
+filtered	venule	away2	T spill	V18	2	1.306551405377309
+filtered	venule	away2	activation	V02	1	-1.363148489556493
+filtered	venule	away2	activation	V03	2	1.829476160818281
+filtered	venule	away2	activation	V05	4	1.4581627333017124
+filtered	venule	away2	activation	V06	3	1.4891636701412259
+filtered	venule	away2	activation	V09	2	1.4000610370855489
+filtered	venule	away2	activation	V11	1	0.23881031584939533
+filtered	venule	away2	activation	V12	2	0.45553582566283046
+filtered	venule	away2	activation	V14	4	0.7920745991376354
+filtered	venule	away2	activation	V15	2	0.927829358035055
+filtered	venule	away2	activation	V16	1	0.9273497608007499
+filtered	venule	away2	activation	V17	2	-0.10587965221637344
+filtered	venule	away2	activation	V18	2	0.5831938497845044
+filtered	venule	away2	identity	V02	1	-0.2185350169948208
+filtered	venule	away2	identity	V03	2	0.07381559928410862
+filtered	venule	away2	identity	V05	4	0.16855469880365975
+filtered	venule	away2	identity	V06	3	-0.2319296871813862
+filtered	venule	away2	identity	V09	2	-0.12370380993246674
+filtered	venule	away2	identity	V11	1	-0.09145322411678158
+filtered	venule	away2	identity	V12	2	0.3030891138160985
+filtered	venule	away2	identity	V14	4	-0.057735309496831366
+filtered	venule	away2	identity	V15	2	0.09334586271552513
+filtered	venule	away2	identity	V16	1	-0.20733954519150877
+filtered	venule	away2	identity	V17	2	-0.619619491439255
+filtered	venule	away2	identity	V18	2	-0.23548599412721566
+filtered	venule	away2	rest	V02	1	-3.0873341937087155
+filtered	venule	away2	rest	V03	2	2.398053393290988
+filtered	venule	away2	rest	V05	4	2.094149964638027
+filtered	venule	away2	rest	V06	3	0.8216193312155374
+filtered	venule	away2	rest	V09	2	0.7506464042224148
+filtered	venule	away2	rest	V11	1	0.5029776973505544
+filtered	venule	away2	rest	V12	2	-0.5744321775031329
+filtered	venule	away2	rest	V14	4	0.9391293379343686
+filtered	venule	away2	rest	V15	2	0.83187359050089
+filtered	venule	away2	rest	V16	1	-1.0412040707712626
+filtered	venule	away2	rest	V17	2	1.7068853221241187
+filtered	venule	away2	rest	V18	2	0.589158164334635
+filtered	venule	away2	selectins	V02	1	-1.045202689320886
+filtered	venule	away2	selectins	V03	2	0.5049103104972269
+filtered	venule	away2	selectins	V05	4	0.04797177276560988
+filtered	venule	away2	selectins	V06	3	1.7597287082011344
+filtered	venule	away2	selectins	V09	2	2.4861706584487675
+filtered	venule	away2	selectins	V11	1	0.17051531085883498
+filtered	venule	away2	selectins	V12	2	0.745536544927363
+filtered	venule	away2	selectins	V14	4	0.6246489765733039
+filtered	venule	away2	selectins	V15	2	0.9362061450639791
+filtered	venule	away2	selectins	V16	1	2.5853828553850455
+filtered	venule	away2	selectins	V17	2	-0.21185877729312935
+filtered	venule	away2	selectins	V18	2	0.5164370903511811
+filtered	venule	away8	SELE	V02	1	4.539475526198872
+filtered	venule	away8	SELE	V03	2	0.9196088959168269
+filtered	venule	away8	SELE	V05	3	-0.6465429057774964
+filtered	venule	away8	SELE	V06	3	1.9805371426526346
+filtered	venule	away8	SELE	V09	1	3.553882165515059
+filtered	venule	away8	SELE	V11	1	1.1890680990776847
+filtered	venule	away8	SELE	V12	1	2.6099100893335154
+filtered	venule	away8	SELE	V14	3	-0.6641832279913644
+filtered	venule	away8	SELE	V15	2	1.6662279240608098
+filtered	venule	away8	SELE	V16	1	5.619992233980748
+filtered	venule	away8	SELE	V17	4	1.1444822253954487
+filtered	venule	away8	SELE	V18	1	4.08953685052109
+filtered	venule	away8	T spill	V02	1	1.3805634686172892
+filtered	venule	away8	T spill	V03	2	-0.1508747308893925
+filtered	venule	away8	T spill	V05	3	-1.6455656010773758
+filtered	venule	away8	T spill	V06	3	-1.7100485900307392
+filtered	venule	away8	T spill	V09	1	0.3785338806046993
+filtered	venule	away8	T spill	V11	1	-2.191266035160158
+filtered	venule	away8	T spill	V12	1	0.5401005707045418
+filtered	venule	away8	T spill	V14	3	1.0148149611171309
+filtered	venule	away8	T spill	V15	2	0.20941727977628233
+filtered	venule	away8	T spill	V16	1	-0.6494318538252499
+filtered	venule	away8	T spill	V17	4	-1.2899926031757165
+filtered	venule	away8	T spill	V18	1	-2.0591494473106966
+filtered	venule	away8	activation	V02	1	0.882896775302637
+filtered	venule	away8	activation	V03	2	2.3074503720824078
+filtered	venule	away8	activation	V05	3	0.5662907181012459
+filtered	venule	away8	activation	V06	3	1.0760013100168109
+filtered	venule	away8	activation	V09	1	1.843311932189122
+filtered	venule	away8	activation	V11	1	0.09004898806053425
+filtered	venule	away8	activation	V12	1	0.4850798145737835
+filtered	venule	away8	activation	V14	3	0.7864278090906659
+filtered	venule	away8	activation	V15	2	0.8567064359493911
+filtered	venule	away8	activation	V16	1	1.583617250860084
+filtered	venule	away8	activation	V17	4	0.4903879064406689
+filtered	venule	away8	activation	V18	1	2.899535703849189
+filtered	venule	away8	identity	V02	1	-0.44644727113082255
+filtered	venule	away8	identity	V03	2	0.07002311606574343
+filtered	venule	away8	identity	V05	3	0.18692426959775377
+filtered	venule	away8	identity	V06	3	-0.18361972252389105
+filtered	venule	away8	identity	V09	1	-0.06004807818987583
+filtered	venule	away8	identity	V11	1	-0.17765464879906404
+filtered	venule	away8	identity	V12	1	-0.33157024172010613
+filtered	venule	away8	identity	V14	3	0.19620900925063842
+filtered	venule	away8	identity	V15	2	0.059424426007165146
+filtered	venule	away8	identity	V16	1	0.06525856086437119
+filtered	venule	away8	identity	V17	4	-0.26425316000228655
+filtered	venule	away8	identity	V18	1	-0.22953147044732589
+filtered	venule	away8	rest	V02	1	3.1022111039447156
+filtered	venule	away8	rest	V03	2	2.3989250241382436
+filtered	venule	away8	rest	V05	3	1.0710045277062428
+filtered	venule	away8	rest	V06	3	0.6837154950800528
+filtered	venule	away8	rest	V09	1	1.0746190233149775
+filtered	venule	away8	rest	V11	1	0.22836050853964127
+filtered	venule	away8	rest	V12	1	-0.19178085516181084
+filtered	venule	away8	rest	V14	3	0.8378127316202479
+filtered	venule	away8	rest	V15	2	1.0424537379509913
+filtered	venule	away8	rest	V16	1	-0.34300253740619363
+filtered	venule	away8	rest	V17	4	0.06781051368608881
+filtered	venule	away8	rest	V18	1	1.232423822479546
+filtered	venule	away8	selectins	V02	1	0.4969195083571629
+filtered	venule	away8	selectins	V03	2	1.7402361780887279
+filtered	venule	away8	selectins	V05	3	-0.29051453369652774
+filtered	venule	away8	selectins	V06	3	1.2574256922288434
+filtered	venule	away8	selectins	V09	1	5.025201427684209
+filtered	venule	away8	selectins	V11	1	0.05633763267050177
+filtered	venule	away8	selectins	V12	1	1.0299166585620583
+filtered	venule	away8	selectins	V14	3	0.7150160306560913
+filtered	venule	away8	selectins	V15	2	0.8204201636153738
+filtered	venule	away8	selectins	V16	1	3.006359750101604
+filtered	venule	away8	selectins	V17	4	1.6700146875510722
+filtered	venule	away8	selectins	V18	1	5.284503145946753
+filtered	venule	away_finer	SELE	V02	1	0.0
+filtered	venule	away_finer	SELE	V03	1	-1.2177668119816378
+filtered	venule	away_finer	SELE	V05	1	0.0
+filtered	venule	away_finer	SELE	V06	2	0.5626254431172226
+filtered	venule	away_finer	SELE	V11	1	0.7001200612356728
+filtered	venule	away_finer	SELE	V12	1	2.070760155846367
+filtered	venule	away_finer	SELE	V14	1	-0.5511965338172076
+filtered	venule	away_finer	SELE	V15	2	1.1546391548901176
+filtered	venule	away_finer	SELE	V16	1	2.238835333238149
+filtered	venule	away_finer	SELE	V17	1	4.093675376338809
+filtered	venule	away_finer	SELE	V18	1	0.0
+filtered	venule	away_finer	T spill	V02	1	-2.1250452529274897
+filtered	venule	away_finer	T spill	V03	1	0.7350893043977451
+filtered	venule	away_finer	T spill	V05	1	-2.018951163184246
+filtered	venule	away_finer	T spill	V06	2	0.9510397065560191
+filtered	venule	away_finer	T spill	V11	1	-0.13094838459767635
+filtered	venule	away_finer	T spill	V12	1	1.461544573114948
+filtered	venule	away_finer	T spill	V14	1	-0.2889969244911789
+filtered	venule	away_finer	T spill	V15	2	-1.4480979946583656
+filtered	venule	away_finer	T spill	V16	1	0.0
+filtered	venule	away_finer	T spill	V17	1	-3.6651334506533497
+filtered	venule	away_finer	T spill	V18	1	1.2078692534272963
+filtered	venule	away_finer	activation	V02	1	1.9405044011609667
+filtered	venule	away_finer	activation	V03	1	0.6966798398225933
+filtered	venule	away_finer	activation	V05	1	-0.5348195911318959
+filtered	venule	away_finer	activation	V06	2	0.5695435239847879
+filtered	venule	away_finer	activation	V11	1	-0.13709320702346492
+filtered	venule	away_finer	activation	V12	1	0.16092785682106495
+filtered	venule	away_finer	activation	V14	1	0.25166344788301503
+filtered	venule	away_finer	activation	V15	2	0.7561110653351746
+filtered	venule	away_finer	activation	V16	1	0.08578216582891995
+filtered	venule	away_finer	activation	V17	1	0.9639134839237333
+filtered	venule	away_finer	activation	V18	1	1.1902834284668777
+filtered	venule	away_finer	identity	V02	1	-0.24762672498052957
+filtered	venule	away_finer	identity	V03	1	-0.40625938689111707
+filtered	venule	away_finer	identity	V05	1	-1.147496767194866
+filtered	venule	away_finer	identity	V06	2	-0.1991464552544945
+filtered	venule	away_finer	identity	V11	1	-0.02058997162607004
+filtered	venule	away_finer	identity	V12	1	0.13260759478237588
+filtered	venule	away_finer	identity	V14	1	0.4075062993872653
+filtered	venule	away_finer	identity	V15	2	0.22593250793056993
+filtered	venule	away_finer	identity	V16	1	-0.4162646160720467
+filtered	venule	away_finer	identity	V17	1	-0.11506669901006306
+filtered	venule	away_finer	identity	V18	1	-0.607513673193286
+filtered	venule	away_finer	rest	V02	1	1.8060116839413505
+filtered	venule	away_finer	rest	V03	1	1.123162177804743
+filtered	venule	away_finer	rest	V05	1	-3.0291355695454656
+filtered	venule	away_finer	rest	V06	2	-0.8342043786860085
+filtered	venule	away_finer	rest	V11	1	0.4927545220178291
+filtered	venule	away_finer	rest	V12	1	-1.2725444712385046
+filtered	venule	away_finer	rest	V14	1	-0.5687912030251658
+filtered	venule	away_finer	rest	V15	2	1.331665531290283
+filtered	venule	away_finer	rest	V16	1	-0.7130359027588332
+filtered	venule	away_finer	rest	V17	1	-0.13511523129419387
+filtered	venule	away_finer	rest	V18	1	1.4119003374468992
+filtered	venule	away_finer	selectins	V02	1	1.8060116839413505
+filtered	venule	away_finer	selectins	V03	1	0.4003228906587055
+filtered	venule	away_finer	selectins	V05	1	0.6080121238761536
+filtered	venule	away_finer	selectins	V06	2	0.9685227187372561
+filtered	venule	away_finer	selectins	V11	1	-0.303220994812832
+filtered	venule	away_finer	selectins	V12	1	0.5315961584469892
+filtered	venule	away_finer	selectins	V14	1	0.8236972192939502
+filtered	venule	away_finer	selectins	V15	2	0.6175263561843907
+filtered	venule	away_finer	selectins	V16	1	0.843499325525514
+filtered	venule	away_finer	selectins	V17	1	4.453400399098683
+filtered	venule	away_finer	selectins	V18	1	0.83349118776929
+filtered	venule	away_local	SELE	V03	1	-1.8407163682791847
+filtered	venule	away_local	SELE	V06	1	-0.321849310545605
+filtered	venule	away_local	SELE	V11	1	-1.4618889162474038
+filtered	venule	away_local	T spill	V03	1	-1.0127955212022521
+filtered	venule	away_local	T spill	V06	1	2.4350425465518293
+filtered	venule	away_local	T spill	V11	1	0.7674560951486968
+filtered	venule	away_local	activation	V03	1	0.07002820619334703
+filtered	venule	away_local	activation	V06	1	-0.34063070567382064
+filtered	venule	away_local	activation	V11	1	0.0063968682106549145
+filtered	venule	away_local	identity	V03	1	-0.3304271434067038
+filtered	venule	away_local	identity	V06	1	0.10902823690960903
+filtered	venule	away_local	identity	V11	1	0.3240209016160349
+filtered	venule	away_local	rest	V03	1	-0.5197427698382259
+filtered	venule	away_local	rest	V06	1	-0.6633944959788608
+filtered	venule	away_local	rest	V11	1	-0.11613267017136314
+filtered	venule	away_local	selectins	V03	1	0.7738848769798798
+filtered	venule	away_local	selectins	V06	1	-0.250301961957408
+filtered	venule	away_local	selectins	V11	1	0.04793940452257374
+filtered	venule	away_local1000	SELE	V02	1	0.0
+filtered	venule	away_local1000	SELE	V03	2	1.7877045755486891
+filtered	venule	away_local1000	SELE	V05	1	-2.0180582487097984
+filtered	venule	away_local1000	SELE	V06	1	0.3409448939645327
+filtered	venule	away_local1000	SELE	V11	1	-0.7035671162228387
+filtered	venule	away_local1000	SELE	V12	1	0.48646231602042916
+filtered	venule	away_local1000	SELE	V15	2	-0.1752901299032508
+filtered	venule	away_local1000	SELE	V16	1	2.4095088419473547
+filtered	venule	away_local1000	SELE	V17	1	1.2480304431693847
+filtered	venule	away_local1000	T spill	V02	1	0.0
+filtered	venule	away_local1000	T spill	V03	2	-0.7490912811673123
+filtered	venule	away_local1000	T spill	V05	1	-1.7171910289596466
+filtered	venule	away_local1000	T spill	V06	1	0.40309002751989276
+filtered	venule	away_local1000	T spill	V11	1	0.2255169130010336
+filtered	venule	away_local1000	T spill	V12	1	1.280993765720607
+filtered	venule	away_local1000	T spill	V15	2	-2.2996132279525003
+filtered	venule	away_local1000	T spill	V16	1	2.4853784458172985
+filtered	venule	away_local1000	T spill	V17	1	-0.8847081443564614
+filtered	venule	away_local1000	activation	V02	1	-1.239553285403703
+filtered	venule	away_local1000	activation	V03	2	2.9212069132480494
+filtered	venule	away_local1000	activation	V05	1	1.1405117563490406
+filtered	venule	away_local1000	activation	V06	1	0.1396743585178406
+filtered	venule	away_local1000	activation	V11	1	-0.7376103195779696
+filtered	venule	away_local1000	activation	V12	1	-0.3836157496771858
+filtered	venule	away_local1000	activation	V15	2	0.4883247244327841
+filtered	venule	away_local1000	activation	V16	1	0.1804756496654992
+filtered	venule	away_local1000	activation	V17	1	0.4484655671819741
+filtered	venule	away_local1000	identity	V02	1	-0.64308070023089
+filtered	venule	away_local1000	identity	V03	2	-0.43790938125206413
+filtered	venule	away_local1000	identity	V05	1	-0.29875285271671315
+filtered	venule	away_local1000	identity	V06	1	-0.0900122678655134
+filtered	venule	away_local1000	identity	V11	1	-0.019197411631612482
+filtered	venule	away_local1000	identity	V12	1	0.06880961414685592
+filtered	venule	away_local1000	identity	V15	2	0.10379743525509266
+filtered	venule	away_local1000	identity	V16	1	0.04265340686450272
+filtered	venule	away_local1000	identity	V17	1	-0.027296538921797682
+filtered	venule	away_local1000	rest	V02	1	-1.239553285403703
+filtered	venule	away_local1000	rest	V03	2	2.5493553899562773
+filtered	venule	away_local1000	rest	V05	1	3.968486323561019
+filtered	venule	away_local1000	rest	V06	1	-0.3623362054695461
+filtered	venule	away_local1000	rest	V11	1	-0.46764844571877195
+filtered	venule	away_local1000	rest	V12	1	-0.5565338668320932
+filtered	venule	away_local1000	rest	V15	2	1.2567401589188136
+filtered	venule	away_local1000	rest	V16	1	-0.18569309469070536
+filtered	venule	away_local1000	rest	V17	1	0.4072013283284903
+filtered	venule	away_local1000	selectins	V02	1	0.0
+filtered	venule	away_local1000	selectins	V03	2	2.906614539481286
+filtered	venule	away_local1000	selectins	V05	1	-2.8279745672119785
+filtered	venule	away_local1000	selectins	V06	1	0.24898067415879713
+filtered	venule	away_local1000	selectins	V11	1	-0.8029389542913977
+filtered	venule	away_local1000	selectins	V12	1	-0.2670050230177687
+filtered	venule	away_local1000	selectins	V15	2	0.3273672045754966
+filtered	venule	away_local1000	selectins	V16	1	0.6538922964506045
+filtered	venule	away_local1000	selectins	V17	1	0.47300864829560235
+filtered	venule	away_markers	SELE	V05	1	1.5420136721109374
+filtered	venule	away_markers	SELE	V06	2	2.366824865797086
+filtered	venule	away_markers	SELE	V11	1	2.861660270899802
+filtered	venule	away_markers	SELE	V15	1	0.021439089997319482
+filtered	venule	away_markers	SELE	V16	1	4.045124486623586
+filtered	venule	away_markers	T spill	V05	1	1.2848160316744426
+filtered	venule	away_markers	T spill	V06	2	-0.2857997417474243
+filtered	venule	away_markers	T spill	V11	1	0.6461558262432596
+filtered	venule	away_markers	T spill	V15	1	1.2593570013127426
+filtered	venule	away_markers	T spill	V16	1	2.966682590333244
+filtered	venule	away_markers	activation	V05	1	1.0727682115471793
+filtered	venule	away_markers	activation	V06	2	1.0738479718294516
+filtered	venule	away_markers	activation	V11	1	1.7710947103572754
+filtered	venule	away_markers	activation	V15	1	0.5744596119162104
+filtered	venule	away_markers	activation	V16	1	0.7818218938316821
+filtered	venule	away_markers	identity	V05	1	0.9221675213262132
+filtered	venule	away_markers	identity	V06	2	-0.12104366812326066
+filtered	venule	away_markers	identity	V11	1	-0.14946431947915895
+filtered	venule	away_markers	identity	V15	1	-0.05224623894039047
+filtered	venule	away_markers	identity	V16	1	0.10637066162696511
+filtered	venule	away_markers	rest	V05	1	0.4324516407044617
+filtered	venule	away_markers	rest	V06	2	-0.226825223972908
+filtered	venule	away_markers	rest	V11	1	1.1300279960072706
+filtered	venule	away_markers	rest	V15	1	0.6692912489767056
+filtered	venule	away_markers	rest	V16	1	-0.8830009311862839
+filtered	venule	away_markers	selectins	V05	1	2.468238384311894
+filtered	venule	away_markers	selectins	V06	2	1.4689250252545518
+filtered	venule	away_markers	selectins	V11	1	2.0089453800444192
+filtered	venule	away_markers	selectins	V15	1	0.5331986975149421
+filtered	venule	away_markers	selectins	V16	1	2.5417453189305474
+filtered	venule	away_no_ties	SELE	V02	1	4.82614558731815
+filtered	venule	away_no_ties	SELE	V03	2	0.36737928245603224
+filtered	venule	away_no_ties	SELE	V05	3	-0.18818038605431223
+filtered	venule	away_no_ties	SELE	V06	3	2.1612142949058852
+filtered	venule	away_no_ties	SELE	V09	2	1.6439628161455673
+filtered	venule	away_no_ties	SELE	V11	2	1.445522901154019
+filtered	venule	away_no_ties	SELE	V12	2	2.204401521340108
+filtered	venule	away_no_ties	SELE	V14	3	-0.17260059245172046
+filtered	venule	away_no_ties	SELE	V15	2	1.3104483572846328
+filtered	venule	away_no_ties	SELE	V16	1	5.288968564887908
+filtered	venule	away_no_ties	SELE	V17	4	-0.09245266570790506
+filtered	venule	away_no_ties	SELE	V18	2	0.35015783742998724
+filtered	venule	away_no_ties	T spill	V02	1	1.407866915506575
+filtered	venule	away_no_ties	T spill	V03	2	-0.15832375915216326
+filtered	venule	away_no_ties	T spill	V05	3	-1.1514954066297232
+filtered	venule	away_no_ties	T spill	V06	3	-1.4917701075417356
+filtered	venule	away_no_ties	T spill	V09	2	-0.9350209843751299
+filtered	venule	away_no_ties	T spill	V11	2	-0.9766049805856918
+filtered	venule	away_no_ties	T spill	V12	2	2.2554707386992634
+filtered	venule	away_no_ties	T spill	V14	3	-0.25832686004877936
+filtered	venule	away_no_ties	T spill	V15	2	0.09719129663795201
+filtered	venule	away_no_ties	T spill	V16	1	-0.7519533624250199
+filtered	venule	away_no_ties	T spill	V17	4	0.4788867599818479
+filtered	venule	away_no_ties	T spill	V18	2	-0.3601905095857163
+filtered	venule	away_no_ties	activation	V02	1	0.8951007762817114
+filtered	venule	away_no_ties	activation	V03	2	2.1106680805003406
+filtered	venule	away_no_ties	activation	V05	3	1.221403877783996
+filtered	venule	away_no_ties	activation	V06	3	1.171198611693224
+filtered	venule	away_no_ties	activation	V09	2	1.5736298731381204
+filtered	venule	away_no_ties	activation	V11	2	0.8142301995771444
+filtered	venule	away_no_ties	activation	V12	2	0.1676948517925628
+filtered	venule	away_no_ties	activation	V14	3	0.7913019769912233
+filtered	venule	away_no_ties	activation	V15	2	0.7903713117383747
+filtered	venule	away_no_ties	activation	V16	1	1.140006340143043
+filtered	venule	away_no_ties	activation	V17	4	0.12019719074174523
+filtered	venule	away_no_ties	activation	V18	2	0.23365836161311687
+filtered	venule	away_no_ties	identity	V02	1	-0.25134082586758044
+filtered	venule	away_no_ties	identity	V03	2	0.04815019531297307
+filtered	venule	away_no_ties	identity	V05	3	-0.004581912471955811
+filtered	venule	away_no_ties	identity	V06	3	-0.14919993807732798
+filtered	venule	away_no_ties	identity	V09	2	-0.12333269372602165
+filtered	venule	away_no_ties	identity	V11	2	0.08969531508711102
+filtered	venule	away_no_ties	identity	V12	2	0.29706462903768815
+filtered	venule	away_no_ties	identity	V14	3	0.20868563670693038
+filtered	venule	away_no_ties	identity	V15	2	0.005764091221497646
+filtered	venule	away_no_ties	identity	V16	1	-0.14837977594072838
+filtered	venule	away_no_ties	identity	V17	4	-0.16558270278576293
+filtered	venule	away_no_ties	identity	V18	2	-0.21411811508201878
+filtered	venule	away_no_ties	rest	V02	1	1.5881223921408552
+filtered	venule	away_no_ties	rest	V03	2	2.625964100863037
+filtered	venule	away_no_ties	rest	V05	3	2.2914555648560837
+filtered	venule	away_no_ties	rest	V06	3	0.23243159669596403
+filtered	venule	away_no_ties	rest	V09	2	0.8519424788086216
+filtered	venule	away_no_ties	rest	V11	2	0.8193369386075611
+filtered	venule	away_no_ties	rest	V12	2	-0.361820884727784
+filtered	venule	away_no_ties	rest	V14	3	0.8473567764343399
+filtered	venule	away_no_ties	rest	V15	2	0.9823282706043168
+filtered	venule	away_no_ties	rest	V16	1	-0.8522587565364159
+filtered	venule	away_no_ties	rest	V17	4	0.1769081694538468
+filtered	venule	away_no_ties	rest	V18	2	0.6425722651734438
+filtered	venule	away_no_ties	selectins	V02	1	0.6791802241757583
+filtered	venule	away_no_ties	selectins	V03	2	1.104555233512921
+filtered	venule	away_no_ties	selectins	V05	3	0.12595397943496459
+filtered	venule	away_no_ties	selectins	V06	3	1.502277171564766
+filtered	venule	away_no_ties	selectins	V09	2	2.7144402089770123
+filtered	venule	away_no_ties	selectins	V11	2	0.8654577653211883
+filtered	venule	away_no_ties	selectins	V12	2	0.31332978300511494
+filtered	venule	away_no_ties	selectins	V14	3	0.7056991905819
+filtered	venule	away_no_ties	selectins	V15	2	0.5619110403579574
+filtered	venule	away_no_ties	selectins	V16	1	2.7578936262989853
+filtered	venule	away_no_ties	selectins	V17	4	0.4437944484055339
+filtered	venule	away_no_ties	selectins	V18	2	0.020978560023707182
+filtered	venule	away_pure	SELE	V02	1	3.7350116449251782
+filtered	venule	away_pure	SELE	V03	2	0.24165686160506555
+filtered	venule	away_pure	SELE	V05	2	0.37752049218050043
+filtered	venule	away_pure	SELE	V06	3	2.0373218067919487
+filtered	venule	away_pure	SELE	V11	1	0.2723362619414537
+filtered	venule	away_pure	SELE	V12	1	2.033742432591469
+filtered	venule	away_pure	SELE	V14	1	4.189053886581759
+filtered	venule	away_pure	SELE	V15	2	1.2698208007376777
+filtered	venule	away_pure	SELE	V17	4	-0.2962056836745209
+filtered	venule	away_pure	SELE	V18	1	1.2170251616778027
+filtered	venule	away_pure	T spill	V02	1	0.46727449869404897
+filtered	venule	away_pure	T spill	V03	2	0.3387804807494368
+filtered	venule	away_pure	T spill	V05	2	-0.7353892987536703
+filtered	venule	away_pure	T spill	V06	3	-2.2402772722180457
+filtered	venule	away_pure	T spill	V11	1	-0.20336248762858863
+filtered	venule	away_pure	T spill	V12	1	2.3124349779998377
+filtered	venule	away_pure	T spill	V14	1	0.04818704055368252
+filtered	venule	away_pure	T spill	V15	2	-0.09451149535902875
+filtered	venule	away_pure	T spill	V17	4	0.8262917245793322
+filtered	venule	away_pure	T spill	V18	1	-2.393829492418814
+filtered	venule	away_pure	activation	V02	1	0.48162677875194654
+filtered	venule	away_pure	activation	V03	2	2.244168321179603
+filtered	venule	away_pure	activation	V05	2	2.1427308493367305
+filtered	venule	away_pure	activation	V06	3	1.1726767669313432
+filtered	venule	away_pure	activation	V11	1	0.19418548658608745
+filtered	venule	away_pure	activation	V12	1	0.14941767005373127
+filtered	venule	away_pure	activation	V14	1	0.7276681684117349
+filtered	venule	away_pure	activation	V15	2	0.9384700197104978
+filtered	venule	away_pure	activation	V17	4	0.0871439700004562
+filtered	venule	away_pure	activation	V18	1	1.1504432479545987
+filtered	venule	away_pure	identity	V02	1	-0.18082517371158874
+filtered	venule	away_pure	identity	V03	2	-0.2055589297229992
+filtered	venule	away_pure	identity	V05	2	-0.4962427045002846
+filtered	venule	away_pure	identity	V06	3	-0.12279600175022376
+filtered	venule	away_pure	identity	V11	1	-0.03790019978242706
+filtered	venule	away_pure	identity	V12	1	0.040231198607098805
+filtered	venule	away_pure	identity	V14	1	-0.8974073722481941
+filtered	venule	away_pure	identity	V15	2	-0.14113889835347818
+filtered	venule	away_pure	identity	V17	4	-0.09729525861753555
+filtered	venule	away_pure	identity	V18	1	-0.09751230430402268
+filtered	venule	away_pure	rest	V02	1	1.6054542790922808
+filtered	venule	away_pure	rest	V03	2	3.224058006542864
+filtered	venule	away_pure	rest	V05	2	3.1755365642471007
+filtered	venule	away_pure	rest	V06	3	0.046050290686748964
+filtered	venule	away_pure	rest	V11	1	0.6752922131555394
+filtered	venule	away_pure	rest	V12	1	-0.7077313193601799
+filtered	venule	away_pure	rest	V14	1	-1.0556658881847834
+filtered	venule	away_pure	rest	V15	2	0.6447891833423266
+filtered	venule	away_pure	rest	V17	4	-0.4105966788463349
+filtered	venule	away_pure	rest	V18	1	0.14527054702117795
+filtered	venule	away_pure	selectins	V02	1	0.07565658260691159
+filtered	venule	away_pure	selectins	V03	2	0.8522717348721291
+filtered	venule	away_pure	selectins	V05	2	0.6293061738126364
+filtered	venule	away_pure	selectins	V06	3	1.5487653260774958
+filtered	venule	away_pure	selectins	V11	1	0.06103100677076142
+filtered	venule	away_pure	selectins	V12	1	0.39195434088530623
+filtered	venule	away_pure	selectins	V14	1	4.267087575692003
+filtered	venule	away_pure	selectins	V15	2	1.0088904316409835
+filtered	venule	away_pure	selectins	V17	4	0.2667844705791579
+filtered	venule	away_pure	selectins	V18	1	1.6282233598181104
+filtered	venule	away_raw_per_cell	SELE	V02	1	4.727783802429317
+filtered	venule	away_raw_per_cell	SELE	V03	2	0.7628676015175091
+filtered	venule	away_raw_per_cell	SELE	V05	3	0.03180721455014712
+filtered	venule	away_raw_per_cell	SELE	V06	3	2.7724379159409547
+filtered	venule	away_raw_per_cell	SELE	V09	2	1.6635782714255436
+filtered	venule	away_raw_per_cell	SELE	V11	2	1.2533464260512728
+filtered	venule	away_raw_per_cell	SELE	V12	2	3.0772559059378386
+filtered	venule	away_raw_per_cell	SELE	V14	3	0.9229537721694392
+filtered	venule	away_raw_per_cell	SELE	V15	2	2.0190646799162346
+filtered	venule	away_raw_per_cell	SELE	V16	1	6.231115359710031
+filtered	venule	away_raw_per_cell	SELE	V17	4	0.3790811116418644
+filtered	venule	away_raw_per_cell	SELE	V18	2	0.5483402812107995
+filtered	venule	away_raw_per_cell	T spill	V02	1	1.4241060726752175
+filtered	venule	away_raw_per_cell	T spill	V03	2	0.4999767996308089
+filtered	venule	away_raw_per_cell	T spill	V05	3	-1.0256930439709577
+filtered	venule	away_raw_per_cell	T spill	V06	3	-1.281100950402636
+filtered	venule	away_raw_per_cell	T spill	V09	2	-0.31895014281760714
+filtered	venule	away_raw_per_cell	T spill	V11	2	-1.057513337534211
+filtered	venule	away_raw_per_cell	T spill	V12	2	3.1324400875273355
+filtered	venule	away_raw_per_cell	T spill	V14	3	0.5278429359367701
+filtered	venule	away_raw_per_cell	T spill	V15	2	0.796903563242393
+filtered	venule	away_raw_per_cell	T spill	V16	1	-0.3325621974567967
+filtered	venule	away_raw_per_cell	T spill	V17	4	0.7542326930625585
+filtered	venule	away_raw_per_cell	T spill	V18	2	0.21820176831896765
+filtered	venule	away_raw_per_cell	activation	V02	1	0.7119018877689628
+filtered	venule	away_raw_per_cell	activation	V03	2	2.565108364789592
+filtered	venule	away_raw_per_cell	activation	V05	3	1.7952850831147125
+filtered	venule	away_raw_per_cell	activation	V06	3	1.7008940361517446
+filtered	venule	away_raw_per_cell	activation	V09	2	2.088794919940362
+filtered	venule	away_raw_per_cell	activation	V11	2	1.0688660285920224
+filtered	venule	away_raw_per_cell	activation	V12	2	1.171179445669911
+filtered	venule	away_raw_per_cell	activation	V14	3	1.6980452262163477
+filtered	venule	away_raw_per_cell	activation	V15	2	1.4569267756545405
+filtered	venule	away_raw_per_cell	activation	V16	1	2.0691950086630726
+filtered	venule	away_raw_per_cell	activation	V17	4	0.6774072428031415
+filtered	venule	away_raw_per_cell	activation	V18	2	0.9501124819837536
+filtered	venule	away_raw_per_cell	identity	V02	1	-0.4811465787417171
+filtered	venule	away_raw_per_cell	identity	V03	2	0.6211988386807631
+filtered	venule	away_raw_per_cell	identity	V05	3	0.32864393380073853
+filtered	venule	away_raw_per_cell	identity	V06	3	0.3278913470597054
+filtered	venule	away_raw_per_cell	identity	V09	2	0.597726265136438
+filtered	venule	away_raw_per_cell	identity	V11	2	0.23212100793717355
+filtered	venule	away_raw_per_cell	identity	V12	2	1.3841806798873164
+filtered	venule	away_raw_per_cell	identity	V14	3	1.0781939461589984
+filtered	venule	away_raw_per_cell	identity	V15	2	0.5072271211471524
+filtered	venule	away_raw_per_cell	identity	V16	1	0.8900508075493327
+filtered	venule	away_raw_per_cell	identity	V17	4	0.39621862900139826
+filtered	venule	away_raw_per_cell	identity	V18	2	0.2918777175751857
+filtered	venule	away_raw_per_cell	rest	V02	1	1.0370912841589734
+filtered	venule	away_raw_per_cell	rest	V03	2	3.2407367690340108
+filtered	venule	away_raw_per_cell	rest	V05	3	2.82550952762935
+filtered	venule	away_raw_per_cell	rest	V06	3	0.706800043382922
+filtered	venule	away_raw_per_cell	rest	V09	2	1.41457655796813
+filtered	venule	away_raw_per_cell	rest	V11	2	0.9605900163165941
+filtered	venule	away_raw_per_cell	rest	V12	2	0.5055808223175127
+filtered	venule	away_raw_per_cell	rest	V14	3	1.6947167250918087
+filtered	venule	away_raw_per_cell	rest	V15	2	1.471692641548233
+filtered	venule	away_raw_per_cell	rest	V16	1	-0.014834896294367364
+filtered	venule	away_raw_per_cell	rest	V17	4	0.45328026555743584
+filtered	venule	away_raw_per_cell	rest	V18	2	1.143470243682237
+filtered	venule	away_raw_per_cell	selectins	V02	1	0.5853556562201325
+filtered	venule	away_raw_per_cell	selectins	V03	2	1.4848700230683534
+filtered	venule	away_raw_per_cell	selectins	V05	3	0.5917431567931142
+filtered	venule	away_raw_per_cell	selectins	V06	3	2.0441445394299866
+filtered	venule	away_raw_per_cell	selectins	V09	2	2.8744134214366115
+filtered	venule	away_raw_per_cell	selectins	V11	2	1.1615605103029425
+filtered	venule	away_raw_per_cell	selectins	V12	2	1.3206540643459423
+filtered	venule	away_raw_per_cell	selectins	V14	3	1.6663692224186013
+filtered	venule	away_raw_per_cell	selectins	V15	2	1.3034657667231158
+filtered	venule	away_raw_per_cell	selectins	V16	1	3.4402069788490377
+filtered	venule	away_raw_per_cell	selectins	V17	4	0.9983963717081982
+filtered	venule	away_raw_per_cell	selectins	V18	2	0.7843517530730973
+filtered	venule	away_rna_yield	SELE	V02	1	4.0948606381776536
+filtered	venule	away_rna_yield	SELE	V03	2	0.1102970585494315
+filtered	venule	away_rna_yield	SELE	V05	3	-0.0940316007945093
+filtered	venule	away_rna_yield	SELE	V06	3	2.12536858883998
+filtered	venule	away_rna_yield	SELE	V09	1	0.0
+filtered	venule	away_rna_yield	SELE	V11	1	1.4926204146523758
+filtered	venule	away_rna_yield	SELE	V12	1	2.188468620688771
+filtered	venule	away_rna_yield	SELE	V14	3	-0.16486241329731732
+filtered	venule	away_rna_yield	SELE	V15	2	1.5555580004933212
+filtered	venule	away_rna_yield	SELE	V16	1	3.316035188182451
+filtered	venule	away_rna_yield	SELE	V17	4	0.1348733639129984
+filtered	venule	away_rna_yield	SELE	V18	2	1.8634043159769158
+filtered	venule	away_rna_yield	T spill	V02	1	1.6089743073460396
+filtered	venule	away_rna_yield	T spill	V03	2	-0.09742748124775866
+filtered	venule	away_rna_yield	T spill	V05	3	-1.1021948371075831
+filtered	venule	away_rna_yield	T spill	V06	3	-1.278074419211982
+filtered	venule	away_rna_yield	T spill	V09	1	0.6178291982556674
+filtered	venule	away_rna_yield	T spill	V11	1	-0.9824686303829049
+filtered	venule	away_rna_yield	T spill	V12	1	2.1664985652156767
+filtered	venule	away_rna_yield	T spill	V14	3	-0.3776429862212057
+filtered	venule	away_rna_yield	T spill	V15	2	-1.4439377189601124
+filtered	venule	away_rna_yield	T spill	V16	1	-1.2278986683501356
+filtered	venule	away_rna_yield	T spill	V17	4	0.9656849681332171
+filtered	venule	away_rna_yield	T spill	V18	2	0.3439141784067514
+filtered	venule	away_rna_yield	activation	V02	1	1.0578347579229883
+filtered	venule	away_rna_yield	activation	V03	2	1.9725565067944766
+filtered	venule	away_rna_yield	activation	V05	3	0.9917834556348724
+filtered	venule	away_rna_yield	activation	V06	3	0.8433089381027985
+filtered	venule	away_rna_yield	activation	V09	1	3.121122803666929
+filtered	venule	away_rna_yield	activation	V11	1	0.6774202919182578
+filtered	venule	away_rna_yield	activation	V12	1	0.5136880604782333
+filtered	venule	away_rna_yield	activation	V14	3	0.7313035737169788
+filtered	venule	away_rna_yield	activation	V15	2	0.8731685294066032
+filtered	venule	away_rna_yield	activation	V16	1	0.7795623870246176
+filtered	venule	away_rna_yield	activation	V17	4	0.05780788491845268
+filtered	venule	away_rna_yield	activation	V18	2	1.1876402151555085
+filtered	venule	away_rna_yield	identity	V02	1	-0.33879024798799445
+filtered	venule	away_rna_yield	identity	V03	2	0.0307383715942868
+filtered	venule	away_rna_yield	identity	V05	3	-0.08652533600333812
+filtered	venule	away_rna_yield	identity	V06	3	-0.3088487283674714
+filtered	venule	away_rna_yield	identity	V09	1	-0.22901732740770336
+filtered	venule	away_rna_yield	identity	V11	1	-0.020170236490631068
+filtered	venule	away_rna_yield	identity	V12	1	0.05118967235912149
+filtered	venule	away_rna_yield	identity	V14	3	0.23626581942839306
+filtered	venule	away_rna_yield	identity	V15	2	0.08550699885859162
+filtered	venule	away_rna_yield	identity	V16	1	-0.5695065181697985
+filtered	venule	away_rna_yield	identity	V17	4	-0.08624862559760063
+filtered	venule	away_rna_yield	identity	V18	2	-0.0299997184109555
+filtered	venule	away_rna_yield	rest	V02	1	3.205366077498918
+filtered	venule	away_rna_yield	rest	V03	2	2.4090581846669292
+filtered	venule	away_rna_yield	rest	V05	3	2.208590706879884
+filtered	venule	away_rna_yield	rest	V06	3	-0.10294628740974761
+filtered	venule	away_rna_yield	rest	V09	1	2.6289945904747696
+filtered	venule	away_rna_yield	rest	V11	1	0.939056920464507
+filtered	venule	away_rna_yield	rest	V12	1	-0.8422933481421871
+filtered	venule	away_rna_yield	rest	V14	3	0.8448317157640504
+filtered	venule	away_rna_yield	rest	V15	2	0.8603956431769662
+filtered	venule	away_rna_yield	rest	V16	1	-0.5202991214905234
+filtered	venule	away_rna_yield	rest	V17	4	-0.7734983874083137
+filtered	venule	away_rna_yield	rest	V18	2	0.718928447941435
+filtered	venule	away_rna_yield	selectins	V02	1	0.6519421048284766
+filtered	venule	away_rna_yield	selectins	V03	2	0.7735265231450699
+filtered	venule	away_rna_yield	selectins	V05	3	-1.4527674921683662
+filtered	venule	away_rna_yield	selectins	V06	3	1.0603087715621806
+filtered	venule	away_rna_yield	selectins	V09	1	4.897248966870339
+filtered	venule	away_rna_yield	selectins	V11	1	0.6011082744557894
+filtered	venule	away_rna_yield	selectins	V12	1	0.8331620441167952
+filtered	venule	away_rna_yield	selectins	V14	3	0.5956411922409932
+filtered	venule	away_rna_yield	selectins	V15	2	0.7170469492413275
+filtered	venule	away_rna_yield	selectins	V16	1	4.710672317762702
+filtered	venule	away_rna_yield	selectins	V17	4	0.4865622530608424
+filtered	venule	away_rna_yield	selectins	V18	2	2.335990856604757
+filtered	venule	away_within_venule	SELE	V02	1	4.74540698615082
+filtered	venule	away_within_venule	SELE	V03	2	0.5200863441924629
+filtered	venule	away_within_venule	SELE	V05	3	-0.2210064179736461
+filtered	venule	away_within_venule	SELE	V06	3	2.014656307312709
+filtered	venule	away_within_venule	SELE	V09	2	1.6439628161455673
+filtered	venule	away_within_venule	SELE	V11	2	1.6232983192812611
+filtered	venule	away_within_venule	SELE	V12	2	2.183067781712218
+filtered	venule	away_within_venule	SELE	V14	2	0.13400772603433753
+filtered	venule	away_within_venule	SELE	V15	2	1.1761458272371943
+filtered	venule	away_within_venule	SELE	V16	1	4.81252387397256
+filtered	venule	away_within_venule	SELE	V17	4	0.031916004559209205
+filtered	venule	away_within_venule	SELE	V18	2	0.13838069751637538
+filtered	venule	away_within_venule	T spill	V02	1	1.3879026071919045
+filtered	venule	away_within_venule	T spill	V03	2	0.0020371290618413918
+filtered	venule	away_within_venule	T spill	V05	3	-1.1989421951955832
+filtered	venule	away_within_venule	T spill	V06	3	-1.2382240588744313
+filtered	venule	away_within_venule	T spill	V09	2	-0.9496547923173908
+filtered	venule	away_within_venule	T spill	V11	2	-1.5359748692242423
+filtered	venule	away_within_venule	T spill	V12	2	2.226032825668923
+filtered	venule	away_within_venule	T spill	V14	2	-0.2270070737216373
+filtered	venule	away_within_venule	T spill	V15	2	0.347981227560483
+filtered	venule	away_within_venule	T spill	V16	1	0.07743386952947631
+filtered	venule	away_within_venule	T spill	V17	4	-0.6346218935240713
+filtered	venule	away_within_venule	T spill	V18	2	-0.37057340646772174
+filtered	venule	away_within_venule	activation	V02	1	0.9233901134941862
+filtered	venule	away_within_venule	activation	V03	2	2.282874943290939
+filtered	venule	away_within_venule	activation	V05	3	1.1594769037226078
+filtered	venule	away_within_venule	activation	V06	3	1.1647147442175165
+filtered	venule	away_within_venule	activation	V09	2	1.263309296640612
+filtered	venule	away_within_venule	activation	V11	2	0.9592446384811689
+filtered	venule	away_within_venule	activation	V12	2	0.15797584796972977
+filtered	venule	away_within_venule	activation	V14	2	1.374706616815856
+filtered	venule	away_within_venule	activation	V15	2	0.6048070646987077
+filtered	venule	away_within_venule	activation	V16	1	2.2532235625586137
+filtered	venule	away_within_venule	activation	V17	4	0.32995437177782283
+filtered	venule	away_within_venule	activation	V18	2	0.0862125459861009
+filtered	venule	away_within_venule	identity	V02	1	-0.24662679433938448
+filtered	venule	away_within_venule	identity	V03	2	-0.10655542761475591
+filtered	venule	away_within_venule	identity	V05	3	-0.010268244462775447
+filtered	venule	away_within_venule	identity	V06	3	-0.14906993064467888
+filtered	venule	away_within_venule	identity	V09	2	0.11536767002086362
+filtered	venule	away_within_venule	identity	V11	2	0.10342251590717262
+filtered	venule	away_within_venule	identity	V12	2	0.2955176573532779
+filtered	venule	away_within_venule	identity	V14	2	0.49319262584413026
+filtered	venule	away_within_venule	identity	V15	2	0.03414373435405642
+filtered	venule	away_within_venule	identity	V16	1	0.3475038883415181
+filtered	venule	away_within_venule	identity	V17	4	-0.1743263446237544
+filtered	venule	away_within_venule	identity	V18	2	-0.31380478850286736
+filtered	venule	away_within_venule	rest	V02	1	1.9122547108451826
+filtered	venule	away_within_venule	rest	V03	2	2.9601994237367286
+filtered	venule	away_within_venule	rest	V05	3	2.2289853364605405
+filtered	venule	away_within_venule	rest	V06	3	0.4542291331940124
+filtered	venule	away_within_venule	rest	V09	2	0.2805762675546088
+filtered	venule	away_within_venule	rest	V11	2	0.8230420938391175
+filtered	venule	away_within_venule	rest	V12	2	-0.35571848130196215
+filtered	venule	away_within_venule	rest	V14	2	1.1617481072688203
+filtered	venule	away_within_venule	rest	V15	2	0.8402473587302595
+filtered	venule	away_within_venule	rest	V16	1	0.9606758474198951
+filtered	venule	away_within_venule	rest	V17	4	0.49743181141904835
+filtered	venule	away_within_venule	rest	V18	2	0.6232156710955494
+filtered	venule	away_within_venule	selectins	V02	1	0.6525358056860797
+filtered	venule	away_within_venule	selectins	V03	2	1.2435069111770316
+filtered	venule	away_within_venule	selectins	V05	3	0.07637655434535302
+filtered	venule	away_within_venule	selectins	V06	3	1.4173299169158151
+filtered	venule	away_within_venule	selectins	V09	2	2.8329069137431544
+filtered	venule	away_within_venule	selectins	V11	2	1.0520396054413412
+filtered	venule	away_within_venule	selectins	V12	2	0.2960707719851886
+filtered	venule	away_within_venule	selectins	V14	2	1.5235293661134217
+filtered	venule	away_within_venule	selectins	V15	2	0.5260566754956362
+filtered	venule	away_within_venule	selectins	V16	1	2.903938364341043
+filtered	venule	away_within_venule	selectins	V17	4	0.4466929035622539
+filtered	venule	away_within_venule	selectins	V18	2	-0.20659193583356167
+filtered	venule	farther	SELE	V06	1	-0.036714295368245706
+filtered	venule	farther	SELE	V11	1	1.4717830634486306
+filtered	venule	farther	T spill	V06	1	1.23286346611326
+filtered	venule	farther	T spill	V11	1	-5.212982927029854
+filtered	venule	farther	activation	V06	1	-0.06380183798645515
+filtered	venule	farther	activation	V11	1	-0.2106254630595145
+filtered	venule	farther	identity	V06	1	-0.4303570528872063
+filtered	venule	farther	identity	V11	1	0.05486463044885624
+filtered	venule	farther	rest	V06	1	-0.01400568444139033
+filtered	venule	farther	rest	V11	1	-0.8929928738546884
+filtered	venule	farther	selectins	V06	1	-0.07681319071119287
+filtered	venule	farther	selectins	V11	1	-0.05618261119403231
+filtered	venule	nuclear	SELE	V02	2	1.815105863126388
+filtered	venule	nuclear	SELE	V03	2	0.49284307272352323
+filtered	venule	nuclear	SELE	V05	4	2.271960973450743
+filtered	venule	nuclear	SELE	V06	3	3.4243885119722357
+filtered	venule	nuclear	SELE	V09	2	3.6425337734609062
+filtered	venule	nuclear	SELE	V11	3	1.5892393186822067
+filtered	venule	nuclear	SELE	V12	2	3.9667254232039406
+filtered	venule	nuclear	SELE	V13	2	0.5914962588447152
+filtered	venule	nuclear	SELE	V14	4	1.0261343854099318
+filtered	venule	nuclear	SELE	V15	2	1.5676820951496115
+filtered	venule	nuclear	SELE	V16	2	2.080141135045464
+filtered	venule	nuclear	SELE	V17	4	0.41620237942258453
+filtered	venule	nuclear	SELE	V18	4	-0.09584825611241107
+filtered	venule	nuclear	SELE	V19	3	2.0716748442459467
+filtered	venule	nuclear	T spill	V02	2	0.8033070885735093
+filtered	venule	nuclear	T spill	V03	2	1.134913712854762
+filtered	venule	nuclear	T spill	V05	4	0.8202296860790532
+filtered	venule	nuclear	T spill	V06	3	-1.434563994749544
+filtered	venule	nuclear	T spill	V09	2	-1.1056820191671006
+filtered	venule	nuclear	T spill	V11	3	-2.341529482807839
+filtered	venule	nuclear	T spill	V12	2	0.29399610223073847
+filtered	venule	nuclear	T spill	V13	2	2.3085376463592233
+filtered	venule	nuclear	T spill	V14	4	1.5988644903419396
+filtered	venule	nuclear	T spill	V15	2	-0.4583384441770173
+filtered	venule	nuclear	T spill	V16	2	0.6783347597744672
+filtered	venule	nuclear	T spill	V17	4	0.4756056618553077
+filtered	venule	nuclear	T spill	V18	4	1.2631560436735678
+filtered	venule	nuclear	T spill	V19	3	1.62339593816339
+filtered	venule	nuclear	activation	V02	2	-0.25523844284699354
+filtered	venule	nuclear	activation	V03	2	0.975405251209362
+filtered	venule	nuclear	activation	V05	4	1.1934397645300796
+filtered	venule	nuclear	activation	V06	3	1.4445156571201678
+filtered	venule	nuclear	activation	V09	2	0.08766704150919347
+filtered	venule	nuclear	activation	V11	3	1.024007669001296
+filtered	venule	nuclear	activation	V12	2	1.040515351603329
+filtered	venule	nuclear	activation	V13	2	0.9781520544080246
+filtered	venule	nuclear	activation	V14	4	0.8623303920167958
+filtered	venule	nuclear	activation	V15	2	1.1024814193513086
+filtered	venule	nuclear	activation	V16	2	0.2118524275094914
+filtered	venule	nuclear	activation	V17	4	0.27279367688497336
+filtered	venule	nuclear	activation	V18	4	0.5681407399645029
+filtered	venule	nuclear	activation	V19	3	1.374153115977527
+filtered	venule	nuclear	identity	V02	2	0.15547609799027806
+filtered	venule	nuclear	identity	V03	2	0.06448162511520754
+filtered	venule	nuclear	identity	V05	4	0.23061997925971545
+filtered	venule	nuclear	identity	V06	3	-0.2695947105138689
+filtered	venule	nuclear	identity	V09	2	-0.2841145785430973
+filtered	venule	nuclear	identity	V11	3	-0.07942956969280424
+filtered	venule	nuclear	identity	V12	2	0.1282566013705704
+filtered	venule	nuclear	identity	V13	2	0.2796461761245832
+filtered	venule	nuclear	identity	V14	4	-0.08991744883837931
+filtered	venule	nuclear	identity	V15	2	0.09473714340044856
+filtered	venule	nuclear	identity	V16	2	-0.04354759969316066
+filtered	venule	nuclear	identity	V17	4	0.06837831241228959
+filtered	venule	nuclear	identity	V18	4	-0.910884831200883
+filtered	venule	nuclear	identity	V19	3	-0.1410004242562715
+filtered	venule	nuclear	rest	V02	2	1.2009421229869783
+filtered	venule	nuclear	rest	V03	2	1.0954178228299278
+filtered	venule	nuclear	rest	V05	4	1.0678729012241788
+filtered	venule	nuclear	rest	V06	3	1.2931631423091152
+filtered	venule	nuclear	rest	V09	2	-0.1606769771012962
+filtered	venule	nuclear	rest	V11	3	0.4188133615643353
+filtered	venule	nuclear	rest	V12	2	0.33692324524541734
+filtered	venule	nuclear	rest	V13	2	0.914521620234897
+filtered	venule	nuclear	rest	V14	4	0.8388170256171548
+filtered	venule	nuclear	rest	V15	2	0.8471375314089331
+filtered	venule	nuclear	rest	V16	2	0.7231423463859625
+filtered	venule	nuclear	rest	V17	4	0.48088419367455404
+filtered	venule	nuclear	rest	V18	4	0.7169579520833705
+filtered	venule	nuclear	rest	V19	3	1.2260417828033894
+filtered	venule	nuclear	selectins	V02	2	-1.7030578668829282
+filtered	venule	nuclear	selectins	V03	2	0.8467139273762821
+filtered	venule	nuclear	selectins	V05	4	2.0811876964632767
+filtered	venule	nuclear	selectins	V06	3	1.5966391597150469
+filtered	venule	nuclear	selectins	V09	2	0.4227424511569644
+filtered	venule	nuclear	selectins	V11	3	1.177463596004517
+filtered	venule	nuclear	selectins	V12	2	1.551310863391069
+filtered	venule	nuclear	selectins	V13	2	1.0453560316504193
+filtered	venule	nuclear	selectins	V14	4	1.097150084646623
+filtered	venule	nuclear	selectins	V15	2	1.1977834983206197
+filtered	venule	nuclear	selectins	V16	2	1.9386398963430924
+filtered	venule	nuclear	selectins	V17	4	1.0344297474734396
+filtered	venule	nuclear	selectins	V18	4	-1.2568092285907801
+filtered	venule	nuclear	selectins	V19	3	1.3798610255611994
+filtered	venule	nuclear_away	SELE	V02	1	4.006610480093167
+filtered	venule	nuclear_away	SELE	V03	2	0.710336691949811
+filtered	venule	nuclear_away	SELE	V05	3	-0.43509336943000826
+filtered	venule	nuclear_away	SELE	V06	3	2.881052891101946
+filtered	venule	nuclear_away	SELE	V09	2	1.1467435078530468
+filtered	venule	nuclear_away	SELE	V11	2	1.4773091404425087
+filtered	venule	nuclear_away	SELE	V12	2	1.9712329924946352
+filtered	venule	nuclear_away	SELE	V14	3	0.21336603888883113
+filtered	venule	nuclear_away	SELE	V15	2	1.4955367832905346
+filtered	venule	nuclear_away	SELE	V16	1	4.344380078611474
+filtered	venule	nuclear_away	SELE	V17	4	-1.1591332261738283
+filtered	venule	nuclear_away	SELE	V18	2	0.45142984405249914
+filtered	venule	nuclear_away	T spill	V02	1	-2.0045988501063334
+filtered	venule	nuclear_away	T spill	V03	2	-2.289604113539313
+filtered	venule	nuclear_away	T spill	V05	3	-1.0545353600599483
+filtered	venule	nuclear_away	T spill	V06	3	-2.5143672497534095
+filtered	venule	nuclear_away	T spill	V09	2	-0.23574903336059205
+filtered	venule	nuclear_away	T spill	V11	2	-2.804038499777371
+filtered	venule	nuclear_away	T spill	V12	2	1.3702200862075335
+filtered	venule	nuclear_away	T spill	V14	3	0.4693105140167382
+filtered	venule	nuclear_away	T spill	V15	2	-0.460394032741877
+filtered	venule	nuclear_away	T spill	V16	1	-3.049185716234482
+filtered	venule	nuclear_away	T spill	V17	4	-1.5460011789424108
+filtered	venule	nuclear_away	T spill	V18	2	-0.6329790905225308
+filtered	venule	nuclear_away	activation	V02	1	1.5005623506985573
+filtered	venule	nuclear_away	activation	V03	2	1.981928589429053
+filtered	venule	nuclear_away	activation	V05	3	1.3202706463824303
+filtered	venule	nuclear_away	activation	V06	3	1.3398263311205791
+filtered	venule	nuclear_away	activation	V09	2	0.7226837532718817
+filtered	venule	nuclear_away	activation	V11	2	0.8828663113031379
+filtered	venule	nuclear_away	activation	V12	2	-0.5434743267334196
+filtered	venule	nuclear_away	activation	V14	3	1.0269580550371034
+filtered	venule	nuclear_away	activation	V15	2	1.0188397805915808
+filtered	venule	nuclear_away	activation	V16	1	1.2636095299512984
+filtered	venule	nuclear_away	activation	V17	4	-1.6748572719321049
+filtered	venule	nuclear_away	activation	V18	2	0.7194443112851999
+filtered	venule	nuclear_away	identity	V02	1	0.09624134477040652
+filtered	venule	nuclear_away	identity	V03	2	-0.09344157016836022
+filtered	venule	nuclear_away	identity	V05	3	0.2639632340131244
+filtered	venule	nuclear_away	identity	V06	3	-0.12784754864120595
+filtered	venule	nuclear_away	identity	V09	2	-0.1569284276741299
+filtered	venule	nuclear_away	identity	V11	2	0.15655445568218834
+filtered	venule	nuclear_away	identity	V12	2	0.35104406430863033
+filtered	venule	nuclear_away	identity	V14	3	0.005264798174334025
+filtered	venule	nuclear_away	identity	V15	2	0.06396272269877643
+filtered	venule	nuclear_away	identity	V16	1	-0.0551344028537023
+filtered	venule	nuclear_away	identity	V17	4	0.040534000199640124
+filtered	venule	nuclear_away	identity	V18	2	-0.5443500327467994
+filtered	venule	nuclear_away	rest	V02	1	2.683483401742236
+filtered	venule	nuclear_away	rest	V03	2	2.3520291836044267
+filtered	venule	nuclear_away	rest	V05	3	3.004536169179536
+filtered	venule	nuclear_away	rest	V06	3	0.6540264019033032
+filtered	venule	nuclear_away	rest	V09	2	0.3317017843955072
+filtered	venule	nuclear_away	rest	V11	2	1.5600550148225967
+filtered	venule	nuclear_away	rest	V12	2	-3.7643614599067705
+filtered	venule	nuclear_away	rest	V14	3	0.7855921171443013
+filtered	venule	nuclear_away	rest	V15	2	1.5668532308755059
+filtered	venule	nuclear_away	rest	V16	1	-0.940022678095366
+filtered	venule	nuclear_away	rest	V17	4	-1.1669505662171886
+filtered	venule	nuclear_away	rest	V18	2	1.1192323299886557
+filtered	venule	nuclear_away	selectins	V02	1	1.0702861668198222
+filtered	venule	nuclear_away	selectins	V03	2	1.157343319411368
+filtered	venule	nuclear_away	selectins	V05	3	-1.1731997918018797
+filtered	venule	nuclear_away	selectins	V06	3	1.66033922099847
+filtered	venule	nuclear_away	selectins	V09	2	1.8897213282935938
+filtered	venule	nuclear_away	selectins	V11	2	0.4658947062006477
+filtered	venule	nuclear_away	selectins	V12	2	0.10553043272922769
+filtered	venule	nuclear_away	selectins	V14	3	1.330533462580945
+filtered	venule	nuclear_away	selectins	V15	2	0.7769129489807062
+filtered	venule	nuclear_away	selectins	V16	1	5.500302489637356
+filtered	venule	nuclear_away	selectins	V17	4	-0.6816314902975639
+filtered	venule	nuclear_away	selectins	V18	2	-0.788531501655369
+filtered	venule	polygon	SELE	V02	1	4.669709822579104
+filtered	venule	polygon	SELE	V03	2	1.0684012777596352
+filtered	venule	polygon	SELE	V05	2	-1.117430842872631
+filtered	venule	polygon	SELE	V06	3	2.2038648216416843
+filtered	venule	polygon	SELE	V09	1	3.3623206469389273
+filtered	venule	polygon	SELE	V11	2	1.2573179618974963
+filtered	venule	polygon	SELE	V12	2	2.147332443732069
+filtered	venule	polygon	SELE	V14	1	-0.8615143011091408
+filtered	venule	polygon	SELE	V15	2	1.104532259927096
+filtered	venule	polygon	SELE	V16	1	5.54393751513995
+filtered	venule	polygon	SELE	V17	3	-0.19786574558359593
+filtered	venule	polygon	SELE	V18	2	-1.6889240122184739
+filtered	venule	polygon	T spill	V02	1	-3.3612009630340745
+filtered	venule	polygon	T spill	V03	2	-0.42839724461120765
+filtered	venule	polygon	T spill	V05	2	-2.2607869057471945
+filtered	venule	polygon	T spill	V06	3	-2.4974111663033915
+filtered	venule	polygon	T spill	V09	1	-2.6605587476425985
+filtered	venule	polygon	T spill	V11	2	-0.9473073765399298
+filtered	venule	polygon	T spill	V12	2	0.9412004407507297
+filtered	venule	polygon	T spill	V14	1	0.6768506487561546
+filtered	venule	polygon	T spill	V15	2	0.05019698219591617
+filtered	venule	polygon	T spill	V16	1	-0.19229714133522396
+filtered	venule	polygon	T spill	V17	3	-1.5439170985957276
+filtered	venule	polygon	T spill	V18	2	-0.20886262402086997
+filtered	venule	polygon	activation	V02	1	1.446933430012942
+filtered	venule	polygon	activation	V03	2	2.4968661837209076
+filtered	venule	polygon	activation	V05	2	0.23108415974211544
+filtered	venule	polygon	activation	V06	3	1.205548647805814
+filtered	venule	polygon	activation	V09	1	0.7370465564916768
+filtered	venule	polygon	activation	V11	2	0.8364671200061089
+filtered	venule	polygon	activation	V12	2	0.024721746879276613
+filtered	venule	polygon	activation	V14	1	0.3254003729414894
+filtered	venule	polygon	activation	V15	2	0.6195564641336333
+filtered	venule	polygon	activation	V16	1	1.3427319802734834
+filtered	venule	polygon	activation	V17	3	0.5289915893492271
+filtered	venule	polygon	activation	V18	2	-0.35049251796611536
+filtered	venule	polygon	identity	V02	1	-0.9122856302953641
+filtered	venule	polygon	identity	V03	2	-0.113699423843921
+filtered	venule	polygon	identity	V05	2	0.2586434347526805
+filtered	venule	polygon	identity	V06	3	-0.11824396046542417
+filtered	venule	polygon	identity	V09	1	-0.029715366357874702
+filtered	venule	polygon	identity	V11	2	0.08471962049619258
+filtered	venule	polygon	identity	V12	2	0.066054766160249
+filtered	venule	polygon	identity	V14	1	0.2577591782092194
+filtered	venule	polygon	identity	V15	2	0.032396287745731916
+filtered	venule	polygon	identity	V16	1	0.0957690159890219
+filtered	venule	polygon	identity	V17	3	-0.24455650992208955
+filtered	venule	polygon	identity	V18	2	-0.2801541234091344
+filtered	venule	polygon	rest	V02	1	-2.3695806268553206
+filtered	venule	polygon	rest	V03	2	2.590344313522085
+filtered	venule	polygon	rest	V05	2	0.5193297267965339
+filtered	venule	polygon	rest	V06	3	0.15394664537093433
+filtered	venule	polygon	rest	V09	1	-0.5657214973859839
+filtered	venule	polygon	rest	V11	2	0.8345700464674057
+filtered	venule	polygon	rest	V12	2	-0.36844565744571567
+filtered	venule	polygon	rest	V14	1	0.3422310893515768
+filtered	venule	polygon	rest	V15	2	0.9617222187827374
+filtered	venule	polygon	rest	V16	1	-0.26410269710632056
+filtered	venule	polygon	rest	V17	3	0.000500642057244797
+filtered	venule	polygon	rest	V18	2	0.4323959180467644
+filtered	venule	polygon	selectins	V02	1	2.3001291957237826
+filtered	venule	polygon	selectins	V03	2	1.928832232076151
+filtered	venule	polygon	selectins	V05	2	-0.04505615302722882
+filtered	venule	polygon	selectins	V06	3	1.6106214867541764
+filtered	venule	polygon	selectins	V09	1	1.552788078182537
+filtered	venule	polygon	selectins	V11	2	0.9032939599292822
+filtered	venule	polygon	selectins	V12	2	0.17216100264897488
+filtered	venule	polygon	selectins	V14	1	0.3000967094918466
+filtered	venule	polygon	selectins	V15	2	0.3683064114424559
+filtered	venule	polygon	selectins	V16	1	2.6042811041894325
+filtered	venule	polygon	selectins	V17	3	1.564011829439367
+filtered	venule	polygon	selectins	V18	2	-0.7952987160367477
+no_BK27	F1	all	LEPR	V02	2	-1.8704653614530216
+no_BK27	F1	all	LEPR	V03	2	-1.2367056216513599
+no_BK27	F1	all	LEPR	V05	4	-2.3426294053411256
+no_BK27	F1	all	LEPR	V06	3	-0.7017580528166443
+no_BK27	F1	all	LEPR	V09	2	-1.2749417693200973
+no_BK27	F1	all	LEPR	V11	2	-2.7630932188551354
+no_BK27	F1	all	LEPR	V12	2	-2.0748899325316468
+no_BK27	F1	all	LEPR	V13	1	-2.6499477093701884
+no_BK27	F1	all	LEPR	V14	3	-1.2021902812305603
+no_BK27	F1	all	LEPR	V15	2	-2.2874834686353713
+no_BK27	F1	all	LEPR	V17	4	-0.4302919712599152
+no_BK27	F1	all	LEPR	V18	2	-2.305300670720776
+no_BK27	F1	all	LEPR	V19	3	-2.8216009590422657
+no_BK27	allocation	base	ADRA2B	V02	2	2.626328767615273
+no_BK27	allocation	base	ADRA2B	V03	3	2.227978002355891
+no_BK27	allocation	base	ADRA2B	V04	3	2.1026566894597347
+no_BK27	allocation	base	ADRA2B	V05	4	2.153244272737299
+no_BK27	allocation	base	ADRA2B	V06	3	2.673660554485451
+no_BK27	allocation	base	ADRA2B	V09	2	2.445913777018018
+no_BK27	allocation	base	ADRA2B	V11	4	2.2258495862900873
+no_BK27	allocation	base	ADRA2B	V12	2	1.8302608732170236
+no_BK27	allocation	base	ADRA2B	V13	3	2.2531762257552352
+no_BK27	allocation	base	ADRA2B	V14	4	2.5622002040219107
+no_BK27	allocation	base	ADRA2B	V15	3	2.684460892215453
+no_BK27	allocation	base	ADRA2B	V17	4	2.1624464210443852
+no_BK27	allocation	base	ADRA2B	V18	4	2.2343599375050096
+no_BK27	allocation	base	ADRA2B	V19	3	2.3200518844726203
+no_BK27	allocation	base	CCL26	V02	2	1.7328708549471474
+no_BK27	allocation	base	CCL26	V03	3	2.701643671966413
+no_BK27	allocation	base	CCL26	V04	3	1.8678374638000308
+no_BK27	allocation	base	CCL26	V05	4	1.4055823762339115
+no_BK27	allocation	base	CCL26	V06	3	3.345283503414988
+no_BK27	allocation	base	CCL26	V09	2	0.9373212992083236
+no_BK27	allocation	base	CCL26	V11	4	2.0082286179839666
+no_BK27	allocation	base	CCL26	V12	2	1.386594630965487
+no_BK27	allocation	base	CCL26	V13	3	1.4302634842346853
+no_BK27	allocation	base	CCL26	V14	4	1.668752377811111
+no_BK27	allocation	base	CCL26	V15	3	2.5707354125120423
+no_BK27	allocation	base	CCL26	V17	4	2.1198787422392305
+no_BK27	allocation	base	CCL26	V18	4	1.893958522494525
+no_BK27	allocation	base	CCL26	V19	3	2.0687644255328794
+no_BK27	venule	all	SELE	V02	2	3.299551215236086
+no_BK27	venule	all	SELE	V03	2	0.1998142648103573
+no_BK27	venule	all	SELE	V05	4	2.0294761684089515
+no_BK27	venule	all	SELE	V06	3	2.3486534393887433
+no_BK27	venule	all	SELE	V09	2	1.8601594181028918
+no_BK27	venule	all	SELE	V11	3	1.6178206689193926
+no_BK27	venule	all	SELE	V12	2	1.3658753032393212
+no_BK27	venule	all	SELE	V13	2	0.7523987946084619
+no_BK27	venule	all	SELE	V14	4	0.5126379473736998
+no_BK27	venule	all	SELE	V15	2	1.485098482247217
+no_BK27	venule	all	SELE	V17	4	1.4464469654412802
+no_BK27	venule	all	SELE	V18	4	0.42654078283675373
+no_BK27	venule	all	SELE	V19	3	1.1706739899845697
+no_BK27	venule	away	activation	V02	1	0.8951007762817114
+no_BK27	venule	away	activation	V03	2	2.1106680805003406
+no_BK27	venule	away	activation	V05	3	1.221403877783996
+no_BK27	venule	away	activation	V06	3	1.171198611693224
+no_BK27	venule	away	activation	V09	2	1.5736298731381204
+no_BK27	venule	away	activation	V11	2	0.8142301995771444
+no_BK27	venule	away	activation	V12	2	0.1676948517925628
+no_BK27	venule	away	activation	V14	3	0.7913019769912233
+no_BK27	venule	away	activation	V15	2	0.7903713117383747
+no_BK27	venule	away	activation	V17	4	0.12019719074174523
+no_BK27	venule	away	activation	V18	2	0.23365836161311687

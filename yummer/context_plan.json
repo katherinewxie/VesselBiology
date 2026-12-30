@@ -1,0 +1,14 @@
+{
+  "id": "mouse-context-audit-1",
+  "stage": "Additional tissue comparability diagnostics chosen after seeing the geometry and DAPI maps. No fitting of vessel outcomes. These results cannot establish which compartments are anatomically equivalent.",
+  "nuclear": "Calculate the mean of resampled DAPI on supported pixels in each eligible 200 micrometre field. Within each section remove the brightest decile, then both outer deciles. Repeat the eligible area and continuous tissue plus density comparisons. Do not hand-pick the bright band or interpret brightness as pathology.",
+  "rna": "Aggregate all genic Q20 counts across cells by centroid in the same fields. Exclude all genes used for calling, exclusion, corroboration and prior tissue proxies, then align remaining gene names across sections. Signal may still reflect endothelium or effects of treatment. Use Hellinger distance on the full compositional vectors.",
+  "molecules_per_field": 10000,
+  "draws": 12,
+  "seed": 317602,
+  "reference": "Compare each field to its nearest field in the same section at least 400 micrometres away by field center, within 100 micrometres of its mean mask edge distance. Evaluate the nearest field in the opposite section with the same edge caliper. Use the average distance over repeated equal-depth samples without replacement, and separately all counts. No alignment of coordinates across samples.",
+  "min_separation_um": 400,
+  "edge_caliper_um": 100,
+  "quantile": 0.9,
+  "matching": "The reference limit is the smaller of the two 90th percentiles of within-section nearest distances. Compare maximum-cardinality one-to-one cross-section pairs within that limit and the edge caliper, breaking ties by minimum total distance. Report support, field coverage and unmatched differences. Report no paired estimate when there are no pairs. The threshold is a sensitivity choice. A lack of molecular similarity is not evidence of no biological effect."
+}

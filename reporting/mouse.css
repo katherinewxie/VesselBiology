@@ -1,0 +1,114 @@
+#mouse-study .mu-figure { padding: clamp(12px, 2vw, 24px) }
+#mouse-study .controls label:not(.mu-check) { display: flex; flex-direction: column; gap: .24rem }
+#mouse-study .mu-check { align-self: center; display: flex; flex-direction: row; align-items: center; gap: .5rem; text-transform: none; font-size: .9rem; letter-spacing: normal }
+#mouse-study .mu-check input { width: 1rem; height: 1rem; margin: 0; accent-color: #006e70 }
+#mouse-study .mu-columns, #mouse-study .mu-pair, #mouse-study .mu-focus { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px }
+#mouse-study .mu-side, #mouse-study .mu-focus > div, #mouse-study .mu-key { color: #e5edf1; background: #091724 }
+#mouse-study .mu-side { min-width: 0; padding: 14px 14px 16px; border-radius: 10px }
+#mouse-study .mu-key { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 14px 0; padding: 10px 14px; border-radius: 8px; font-size: .85rem; line-height: 1.45 }
+#mouse-study .mu-key span { display: inline-flex; align-items: center; gap: .44rem }
+#mouse-study .mu-key i { display: inline-block; width: .76rem; height: .76rem; background: #ffc754; border-radius: .12rem }
+#mouse-study .mu-key span:nth-child(2) i { background: #4cf6cd }
+#mouse-study .mu-key span:nth-child(3) i { background: #ff678b }
+#mouse-study .mu-key span:nth-child(4) i { background: #bd98ff }
+#mouse-study .mu-sub { display: flex; align-items: baseline; justify-content: space-between; gap: 4px 10px; flex-wrap: wrap; margin-bottom: 8px; font-size: .81rem; color: #c6d9e3; font-variant-numeric: tabular-nums }
+#mouse-study .mu-sub strong { color: white; font-size: 1.12rem }
+#mouse-study .mu-atlas { position: relative; cursor: crosshair; touch-action: manipulation }
+#mouse-study .mu-atlas:focus-visible { outline: 3px solid #ffc754; outline-offset: 3px }
+#mouse-study .mu-atlas span { position: absolute; display: block; width: calc(100% / 43); height: 6.25%; box-sizing: border-box; border: 2px solid #fff; box-shadow: 0 0 0 1.5px #091724; pointer-events: none }
+#mouse-study .mu-atlas img, #mouse-study .mu-pair canvas, #mouse-study .mu-focus canvas { display: block; width: 100%; height: auto; max-width: none; margin: 0 }
+#mouse-study .mu-pair { gap: 10px; font-size: .82rem; border-top: 1px solid #35485a; padding-top: 10px; margin-top: 8px }
+#mouse-study .mu-scale { display: flex; gap: .44rem; align-items: center; color: #c0dadd; font-size: .76rem; line-height: 1.5; padding: 2px 0 }
+#mouse-study .mu-scale i { display: inline-block; height: 2px; background: #f6fbff }
+#mouse-study .mu-half { width: calc(50% - 5px) }
+#mouse-study .mu-pair canvas, #mouse-study .mu-focus canvas { image-rendering: pixelated; margin-top: 5px }
+#mouse-study .mu-read, #mouse-study .mu-focus > div { color: #b8cfda; font-size: .84rem; line-height: 1.5; font-variant-numeric: tabular-nums }
+#mouse-study .mu-read b, #mouse-study .mu-focus strong { color: #fff }
+#mouse-study .mu-focus { grid-template-columns: repeat(4,minmax(0,1fr)); margin: 1rem 0; gap: 10px }
+#mouse-study .mu-focus > div { padding: 12px; border-radius: 8px }
+#mu-status:empty { display: none }
+#mu-plot { width: 100%; min-width: 0; height: 322px; margin-top: 12px }
+#mouse-biology .lead a { display:inline-block }
+#mu-definitions { margin:1.6rem 0; color:#294653 }
+#mu-definitions h3, #mu-definitions strong { color:var(--ink) }
+#mu-definitions p { margin:.65rem 0; max-width:none }
+#mu-definitions .mu-columns { gap:var(--space); margin:1.1rem 0; font-size:.96rem }
+#mu-definitions .mu-columns>div { display:flex; flex-direction:column; padding-top:.85rem; border-top:2px solid #abcac7 }
+#mu-definitions h4 { color:var(--teal); font-size:1.05rem; margin:0 0 .2rem }
+#mu-definitions .mu-columns p { margin:.42rem 0 .6rem }
+#mu-definitions .mu-columns .mu-genes { margin:auto 0 0; padding:.7rem .9rem; border-radius:.4rem; background:var(--soft) }
+#mu-definitions .mu-genes b { display:block; color:var(--teal); margin-bottom:.12rem; font-size:.88rem }
+#mu-definitions .mu-genes i { white-space:nowrap }
+#mu-definitions .table-wrap { container-type:normal }
+#mu-definitions th, #mu-definitions td { padding:.58rem clamp(.38rem,.75vw,.7rem) }
+#mu-definitions details { padding-bottom:0 }
+#mouse-study .table-wrap { overflow-x: auto; max-width: 100% }
+#mouse-study .controls label, #mouse-study .controls select { min-width: 0; max-width: 100% }
+#mouse-study caption { text-align: left; font-weight: 600; padding: .5rem 0 }
+@media(max-width: 780px) {
+  #mouse-study .mu-columns { grid-template-columns: 1fr }
+}
+@media(max-width: 780px), (min-width: 941px) and (max-width: 1130px) {
+  #mouse-study .mu-focus { grid-template-columns: repeat(2,minmax(0,1fr)) }
+}
+@media(max-width: 480px) {
+  #mouse-study .mu-side { padding: 10px }
+  #mouse-study .mu-pair, #mouse-study .mu-focus { gap: 6px }
+  #mouse-study .mu-focus > div { padding: 7px; font-size: .78rem }
+  #mouse-study .mu-key { gap: 5px 12px; padding: 8px 10px; font-size: .78rem }
+  #mouse-study .mu-atlas span { border-width: 1px }
+  #mouse-study .controls label:not(.mu-check), #mouse-study .controls select { width: 100% }
+}
+
+#mouse-study .mu-page { display:flex; gap:.65rem; align-items:center; justify-content:center; margin:.36rem 0 }
+#mouse-study .mu-page label { font-size:.84rem; font-variant-numeric:tabular-nums }
+#mouse-study .mu-page input, #mouse-study .mu-page button { color:white; background:#193341; border:1px solid #5d7887; border-radius:.3rem; text-align:center; padding:.18rem .4rem; min-height:2rem }
+#mouse-study .mu-page button { font-size:1.35rem; width:2.2rem; line-height:1 }
+#mouse-study .mu-page button:hover:not(:disabled) { background:#2a5361 }
+#mouse-study .mu-page input { width:4.25rem; margin:0 .2rem }
+#mouse-study .mu-large .mu-pair { grid-template-columns:1fr }
+#mouse-study .mu-large .mu-half { width:100% }
+#mouse-study .mu-large .mu-pair canvas { image-rendering:pixelated }
+@media(max-width:480px) { #mouse-study .mu-half {width:calc(50% - 3px)} }
+
+@media(max-width:690px) {
+  .mu-rates,.mu-rates caption,.mu-rates tbody { display:block }
+  .mu-rates thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+  .mu-rates tr { display:grid; grid-template-columns:minmax(0, .85fr) minmax(0, 1.15fr); margin:.9rem 0; border:1px solid #cdd9d7; border-radius:.5rem; overflow:hidden }
+  .mu-rates th, .mu-rates td { padding:.55rem .6rem; overflow-wrap:anywhere }
+  .mu-rates th { grid-column:1/-1 }
+  .mu-rates td:nth-last-child(-n+2) { border-bottom:0 }
+  .mu-rates td[data-label]::before { display:block; content:attr(data-label); color:var(--muted); font-size:.8rem; font-weight:600 }
+}
+
+.mu-method { margin:-.35rem 0 1rem; max-width:90ch; color:#385463 }
+#mouse-matching { padding:.6rem 0; border-bottom:1px solid var(--line) }
+#mouse-geometry .figure-head { margin-bottom:1rem }
+.mu-choices { display:flex; gap:.65rem 1rem; flex-wrap:wrap; min-width:0 }
+.mu-means { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); margin-bottom:.55rem; background:#f2f6f6; border-radius:.45rem; padding:.85rem 0 }
+.mu-means>div { display:flex; flex-direction:column; min-width:0; padding:0 1.15rem }
+.mu-means>div+div { border-left:1px solid #ccdada }
+.mu-means span { display:flex; align-items:center; gap:.48rem; font-size:.88rem; font-weight:550; color:#395461 }
+.mu-means i { flex:none; width:.66rem; height:.66rem; border-radius:50%; background:var(--teal) }
+.mu-means>div+div i { background:var(--rust); border-radius:0; transform:rotate(45deg); width:.55rem; height:.55rem }
+.mu-means strong { font-size:1.38rem; font-variant-numeric:tabular-nums }
+#mu-sensitive { color:var(--teal) }
+#mu-resistant { color:var(--rust) }
+#mu-thresholds .nsewdrag { cursor:pointer!important }
+#mu-directions,#mu-selection,#mu-tied { font-size:.91rem; font-weight:550; line-height:1.55; font-variant-numeric:tabular-nums }
+#mu-directions { margin:.55rem 0 .28rem }
+#mu-tied { color:#486071 }
+#mu-selection { max-width:none; padding:.72rem .9rem; background:var(--soft); border-radius:.45rem }
+#mu-balance { border:0; padding:.65rem 0 0 }
+#mu-features caption { color:var(--ink) }
+#mouse-maps .caption { margin-top:.6rem }
+@media (min-width:941px) {
+  #mouse .table-wrap { container-type:normal }
+  #mouse th,#mouse td { padding:.6rem clamp(.44rem,.8vw,.7rem) }
+}
+#mu-pair .mu-atlas span { z-index:1 }
+#mu-pair .mu-atlas>i { display:none; position:absolute; width:calc(100% / 43); height:6.25%; cursor:pointer; border:1px solid #91efff; box-shadow:inset 0 0 0 1px #152f3c; background:#91efff35 }
+#mu-pair.mu-marked .mu-atlas>i { display:block }
+.mu-gap { display:flex; align-items:center; justify-content:space-between; gap:.55rem; min-width:7rem; text-align:right }
+.mu-gap span { flex:1; height:.48rem; border-radius:.18rem; background:#dce6e6; overflow:hidden }
+.mu-gap i { display:block; height:100%; background:var(--teal) }

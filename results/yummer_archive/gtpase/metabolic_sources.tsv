@@ -1,0 +1,18 @@
+source	sample	gsm	experiment	lanes	title	kind	cells
+GSE279468	S72	GSM8571919	SRX26386510	20	Albino BrafCA/+; PtenΔ/+ tumor, replicate 1, scRNAseq	primary	4051
+GSE279468	S74	GSM8571921	SRX26386512	20	Albino BrafCA/+; PtenΔ/+ tumor, replicate 2, scRNAseq	primary	6030
+GSE279468	S76	GSM8571923	SRX26386518	20	Albino BrafCA/+; PtenΔ/+ tumor, replicate 3, scRNAseq	primary	1018
+GSE279468	S78	GSM8571925	SRX26386532	20	Albino BrafCA/+; PtenΔ/+ tumor, replicate 4, scRNAseq	primary	3905
+GSE279468	S104	GSM8571935	SRX26386538	4	Albino BrafCA/+ tumor, replicate 1, scRNAseq	primary	2392
+GSE279468	S107	GSM8571938	SRX26386541	8	Albino BrafCA/+ tumor, replicate 2, scRNAseq	primary	1688
+GSE279468	S111	GSM8571942	SRX26386555	4	Albino BrafCA/+ tumor, replicate 3, scRNAseq	primary	813
+GSE279468	S112	GSM8571943	SRX26386556	1	Black BrafCA/+; PtenΔ/+ Transplanted tumor (round 1), replicate 1, scRNAseq	transplant	335
+GSE279468	S113	GSM8571944	SRX26386557	1	Black BrafCA/+; PtenΔ/+ Transplanted tumor (round 2), replicate 1, scRNAseq	transplant	4406
+GSE279468	S115	GSM8571945	SRX26386560	1	Black BrafCA/+; PtenΔ/+ Transplanted tumor (round 2), replicate 2, scRNAseq	transplant	5115
+GSE279468	S116	GSM8571946	SRX26386554	1	Black BrafCA/+; PtenΔ/+ Transplanted tumor (round 1), replicate 2, scRNAseq	transplant	223
+GSE279468	S125	GSM8571947	SRX26386535	1	Albino BrafCA/+ Transplanted tumor (round 1), replicate 1, scRNAseq	transplant	38
+GSE279468	S126	GSM8571948	SRX26386523	1	Albino BrafCA/+ Transplanted tumor (round 1), replicate 2, scRNAseq	transplant	49
+GSE279468	S92	GSM8571960	SRX26386531	16	Black BrafCA/+; PtenΔ/+ tumor, replicate 1, scRNAseq	primary	2513
+GSE279468	S94	GSM8571962	SRX26386546	16	Black BrafCA/+; PtenΔ/+ tumor, replicate 2, scRNAseq	primary	35
+GSE279468	S96	GSM8571964	SRX26386548	16	Black BrafCA/+; PtenΔ/+ tumor, replicate 3, scRNAseq	primary	0
+GSE279468	S98	GSM8571966	SRX26386516	16	Black BrafCA/+; PtenΔ/+ tumor, replicate 4, scRNAseq	primary	0

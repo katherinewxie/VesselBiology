@@ -1,0 +1,386 @@
+{
+  "code": "272979f626d53a4db559df756100293f021480c600e314931386389bcbf7b6a2",
+  "grids": [
+    {
+      "common": {
+        "A_G": {
+          "band_change_fraction": 0.03471497102041434,
+          "band_changes": 77996,
+          "n": 2246754,
+          "over_10um": 272053,
+          "over_5um": 363221,
+          "per_section_shared_min_median_max": [
+            0.3163519250475772,
+            0.9701104076194453,
+            0.9967114808008511
+          ],
+          "shared": 196708,
+          "shared_fraction": 0.8754873511242456,
+          "tail": 224684
+        },
+        "A_H": {
+          "band_change_fraction": 0.03306726059016697,
+          "band_changes": 74294,
+          "n": 2246754,
+          "over_10um": 242442,
+          "over_5um": 326963,
+          "per_section_shared_min_median_max": [
+            0.5461865027082419,
+            0.9433023506488825,
+            0.9901507537688442
+          ],
+          "shared": 197525,
+          "shared_fraction": 0.8791235691014937,
+          "tail": 224684
+        },
+        "A_centroid": {
+          "band_change_fraction": 0.0447022682501066,
+          "band_changes": 100435,
+          "n": 2246754,
+          "over_10um": 48393,
+          "over_5um": 1374379,
+          "per_section_shared_min_median_max": [
+            0.9850172877449097,
+            0.9889126025626429,
+            0.9979505196896501
+          ],
+          "shared": 222499,
+          "shared_fraction": 0.9902752309910808,
+          "tail": 224684
+        },
+        "A_polygon": {
+          "band_change_fraction": 0.0015947451300854477,
+          "band_changes": 3583,
+          "n": 2246754,
+          "over_10um": 11,
+          "over_5um": 29,
+          "per_section_shared_min_median_max": [
+            0.996064541519087,
+            0.9983107688447551,
+            0.9996340213731518
+          ],
+          "shared": 224339,
+          "shared_fraction": 0.9984645101564864,
+          "tail": 224684
+        },
+        "G_H": {
+          "band_change_fraction": 0.015602954306523989,
+          "band_changes": 35056,
+          "n": 2246754,
+          "over_10um": 141874,
+          "over_5um": 167581,
+          "per_section_shared_min_median_max": [
+            0.494949494949495,
+            0.9694317359899116,
+            0.9984456236265209
+          ],
+          "shared": 206448,
+          "shared_fraction": 0.9188371223585124,
+          "tail": 224684
+        },
+        "G_centroid": {
+          "band_change_fraction": 0.07367295217901025,
+          "band_changes": 165525,
+          "n": 2246754,
+          "over_10um": 416423,
+          "over_5um": 1724154,
+          "per_section_shared_min_median_max": [
+            0.3158395549699898,
+            0.9683644103330763,
+            0.9938098462133669
+          ],
+          "shared": 196371,
+          "shared_fraction": 0.8739874668423208,
+          "tail": 224684
+        },
+        "G_polygon": {
+          "band_change_fraction": 0.03468515022116351,
+          "band_changes": 77929,
+          "n": 2246754,
+          "over_10um": 271693,
+          "over_5um": 361627,
+          "per_section_shared_min_median_max": [
+            0.3164983164983165,
+            0.9705644714910966,
+            0.9962278750362704
+          ],
+          "shared": 196704,
+          "shared_fraction": 0.8754695483434513,
+          "tail": 224684
+        },
+        "H_centroid": {
+          "band_change_fraction": 0.07220950758293966,
+          "band_changes": 162237,
+          "n": 2246754,
+          "over_10um": 378357,
+          "over_5um": 1722622,
+          "per_section_shared_min_median_max": [
+            0.5456741326306543,
+            0.9442063695512406,
+            0.9925628140703517
+          ],
+          "shared": 197194,
+          "shared_fraction": 0.8776503889907603,
+          "tail": 224684
+        },
+        "H_polygon": {
+          "band_change_fraction": 0.033047231695147755,
+          "band_changes": 74249,
+          "n": 2246754,
+          "over_10um": 241938,
+          "over_5um": 326308,
+          "per_section_shared_min_median_max": [
+            0.5461133069828722,
+            0.9432340166008936,
+            0.9899497487437185
+          ],
+          "shared": 197527,
+          "shared_fraction": 0.8791324704918908,
+          "tail": 224684
+        },
+        "polygon_centroid": {
+          "band_change_fraction": 0.04492436644154189,
+          "band_changes": 100934,
+          "n": 2246754,
+          "over_10um": 49630,
+          "over_5um": 1387439,
+          "per_section_shared_min_median_max": [
+            0.9846331156358048,
+            0.988831396066456,
+            0.9980969111403895
+          ],
+          "shared": 222507,
+          "shared_fraction": 0.9903108365526695,
+          "tail": 224684
+        }
+      },
+      "individual": {
+        "A_polygon": {
+          "band_change_fraction": 0.0015760565522665772,
+          "band_changes": 3699,
+          "n": 2346997,
+          "over_10um": 12,
+          "over_5um": 32,
+          "shared": 234353,
+          "shared_fraction": 0.9984832281676459,
+          "tail": 234709
+        },
+        "G_polygon": {
+          "band_change_fraction": 0.03666847470827944,
+          "band_changes": 84368,
+          "n": 2300832,
+          "over_10um": 301629,
+          "over_5um": 393746,
+          "shared": 199904,
+          "shared_fraction": 0.8687889784654165,
+          "tail": 230095
+        },
+        "H_polygon": {
+          "band_change_fraction": 0.034199597651792334,
+          "band_changes": 78489,
+          "n": 2295027,
+          "over_10um": 263355,
+          "over_5um": 350715,
+          "shared": 201986,
+          "shared_fraction": 0.8800634386723192,
+          "tail": 229513
+        }
+      },
+      "offset": 2,
+      "support": 3142404
+    },
+    {
+      "common": {
+        "A_G": {
+          "band_change_fraction": 0.034605032682530866,
+          "band_changes": 77760,
+          "n": 2247072,
+          "over_10um": 271877,
+          "over_5um": 363300,
+          "per_section_shared_min_median_max": [
+            0.31782207240216914,
+            0.9696114925088387,
+            0.9964244298415152
+          ],
+          "shared": 196797,
+          "shared_fraction": 0.8757548383077381,
+          "tail": 224717
+        },
+        "A_H": {
+          "band_change_fraction": 0.03289258199114225,
+          "band_changes": 73912,
+          "n": 2247072,
+          "over_10um": 242474,
+          "over_5um": 326826,
+          "per_section_shared_min_median_max": [
+            0.5500512970833944,
+            0.9432573142575759,
+            0.9901665663255067
+          ],
+          "shared": 197651,
+          "shared_fraction": 0.8795551738408754,
+          "tail": 224717
+        },
+        "A_centroid": {
+          "band_change_fraction": 0.04482143874339585,
+          "band_changes": 100717,
+          "n": 2247072,
+          "over_10um": 48536,
+          "over_5um": 1374996,
+          "per_section_shared_min_median_max": [
+            0.9827213822894169,
+            0.9891988718283717,
+            0.9980213982119303
+          ],
+          "shared": 222561,
+          "shared_fraction": 0.9904057102933912,
+          "tail": 224717
+        },
+        "A_polygon": {
+          "band_change_fraction": 0.0016390218025946655,
+          "band_changes": 3683,
+          "n": 2247072,
+          "over_10um": 15,
+          "over_5um": 29,
+          "per_section_shared_min_median_max": [
+            0.9964636542239685,
+            0.9983408619279859,
+            0.9995603107137623
+          ],
+          "shared": 224373,
+          "shared_fraction": 0.9984691856868861,
+          "tail": 224717
+        },
+        "G_H": {
+          "band_change_fraction": 0.015603416356930263,
+          "band_changes": 35062,
+          "n": 2247072,
+          "over_10um": 141812,
+          "over_5um": 167472,
+          "per_section_shared_min_median_max": [
+            0.49560310713762273,
+            0.9696754133671575,
+            0.9985952237607867
+          ],
+          "shared": 206550,
+          "shared_fraction": 0.91915609410948,
+          "tail": 224717
+        },
+        "G_centroid": {
+          "band_change_fraction": 0.07370168824140927,
+          "band_changes": 165613,
+          "n": 2247072,
+          "over_10um": 416440,
+          "over_5um": 1724411,
+          "per_section_shared_min_median_max": [
+            0.3168694122819874,
+            0.9694305491037383,
+            0.9945883262466177
+          ],
+          "shared": 196534,
+          "shared_fraction": 0.8745844773648633,
+          "tail": 224717
+        },
+        "G_polygon": {
+          "band_change_fraction": 0.03458055638626622,
+          "band_changes": 77705,
+          "n": 2247072,
+          "over_10um": 271563,
+          "over_5um": 361565,
+          "per_section_shared_min_median_max": [
+            0.31789535394987545,
+            0.9703274785361907,
+            0.9963277928102049
+          ],
+          "shared": 196795,
+          "shared_fraction": 0.8757459382245224,
+          "tail": 224717
+        },
+        "H_centroid": {
+          "band_change_fraction": 0.07219305834436991,
+          "band_changes": 162223,
+          "n": 2247072,
+          "over_10um": 378327,
+          "over_5um": 1723121,
+          "per_section_shared_min_median_max": [
+            0.5488598358163576,
+            0.9442401092946611,
+            0.9917720248846077
+          ],
+          "shared": 197342,
+          "shared_fraction": 0.8781801109840377,
+          "tail": 224717
+        },
+        "H_polygon": {
+          "band_change_fraction": 0.032852084846413464,
+          "band_changes": 73821,
+          "n": 2247072,
+          "over_10um": 241935,
+          "over_5um": 326137,
+          "per_section_shared_min_median_max": [
+            0.5499047339879818,
+            0.9431634455909239,
+            0.9909692956050572
+          ],
+          "shared": 197650,
+          "shared_fraction": 0.8795507237992676,
+          "tail": 224717
+        },
+        "polygon_centroid": {
+          "band_change_fraction": 0.04502659460845047,
+          "band_changes": 101178,
+          "n": 2247072,
+          "over_10um": 49797,
+          "over_5um": 1388209,
+          "per_section_shared_min_median_max": [
+            0.9820014398848093,
+            0.9891065795686693,
+            0.9981679613073429
+          ],
+          "shared": 222558,
+          "shared_fraction": 0.9903923601685676,
+          "tail": 224717
+        }
+      },
+      "individual": {
+        "A_polygon": {
+          "band_change_fraction": 0.0016110696377500758,
+          "band_changes": 3781,
+          "n": 2346888,
+          "over_10um": 17,
+          "over_5um": 32,
+          "shared": 234335,
+          "shared_fraction": 0.9984533315153943,
+          "tail": 234698
+        },
+        "G_polygon": {
+          "band_change_fraction": 0.03656844051941551,
+          "band_changes": 84157,
+          "n": 2301356,
+          "over_10um": 301572,
+          "over_5um": 393730,
+          "shared": 200030,
+          "shared_fraction": 0.8691552643356522,
+          "tail": 230143
+        },
+        "H_polygon": {
+          "band_change_fraction": 0.03403408680014324,
+          "band_changes": 78123,
+          "n": 2295434,
+          "over_10um": 263367,
+          "over_5um": 350579,
+          "shared": 202066,
+          "shared_fraction": 0.8802585895196317,
+          "tail": 229553
+        }
+      },
+      "offset": 0,
+      "support": 3143244
+    }
+  ],
+  "patient_effects": false,
+  "plan": "ae1b21164ab41986bed6074fdc1831ae3eb47b8e54034962b5b7f2b84fbfe46b",
+  "scope": "Post hoc check after very high overlap of Method A with raw cell outlines. Test whether the choice of geometry changes the farthest decile when using neural blood-only models. No choice of winner, ground truth, biological outcomes or new maps.",
+  "sections": 20,
+  "sources": "82d69559a29bfe11a8681cf4166cf87fd18f8bcaab7a01b368ef8e7d39ae053e"
+}

@@ -1,0 +1,18 @@
+{
+  "study": "yummer-response-within-1",
+  "timing": "Follow-up after observing increased joint RNA detection across sections, no selective depletion of division-positive neighbors on mask boundaries, and a negative association of division RNA rate with the IFN marker rule within fields at matched total depth. The previously measured changes motivated this analysis.",
+  "question": "Does the within-section interferon comparison depend on using the same limited RNA total for selection and outcome? Do interferon and division still co-occur when comparing nearby cells of similar size and background yield?",
+  "marker": "Use the previously defined IFN rule of at least three molecules across two genes. Measure the binary division rule and raw per-cell counts, avoiding division by a total that includes IFN genes. Use genes induced by gamma but not beta at the twofold criterion in the separate experiment as a non-overlapping check. They can also respond to other signals.",
+  "background": "Exclude all genes used in IFN, the 57 additional stimulation genes, division, synthesis, Ccl2, Ccl7, Cd274 and Igf2bp1 before calculating RNA yield. Keep cells with at least 100 remaining molecules. Match inside each section on 200 micrometre squares, background yield in bins of 50 molecules, and cell area. Compare group means using weights n0*n1/(n0+n1) over strata with both states. Primary estimates use all matched cells. Repeat at alternate field widths, narrower depth bins, using both tumor assignments, and contrasting the stronger IFN rule of at least five molecules across three genes with zero IFN counts. Omit 800 micrometre blocks to assess spatial sensitivity. No causal comparison or test of a treatment effect.",
+  "area_bins_um2": [50, 80, 120, 180],
+  "background_min": 100,
+  "settings": {
+    "primary": [200, 50],
+    "fine": [100, 50],
+    "broad": [400, 50],
+    "narrow": [200, 25],
+    "concordant": [200, 50],
+    "strict": [200, 50]
+  },
+  "macro_um": 800
+}

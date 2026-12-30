@@ -1,0 +1,311 @@
+{
+  "choices": {
+    "lo_BK21": 8,
+    "lo_BK23": 8,
+    "lo_BK27": 8,
+    "lo_BK30": 8,
+    "lo_BK39": 8,
+    "lo_BK51": 8,
+    "lo_CE3": 8,
+    "lo_CE4": 8,
+    "slide_X0072771": 8,
+    "slide_X0072869": 8
+  },
+  "key": "4e095753d8e9a92ad3a8f58318ea82f41ec22b6a415b351111cfdeee2792bf14",
+  "mode": "full",
+  "protocol_sha256": "5275e6ed1e613d95e5efbaca2cf25f8d5e5c2e5990b01c846b4fca46fdd952e9",
+  "tested_sections": [
+    "R68078C1",
+    "R68079C1",
+    "R68080C1",
+    "R68081C1",
+    "R68082C1",
+    "R68083C1",
+    "R68084C1",
+    "R68085C1",
+    "R68085C2",
+    "R68086C1",
+    "R68086C2",
+    "R68087C1",
+    "R68088C1",
+    "R68088C2",
+    "R68088C3",
+    "R68089C1",
+    "R68090C1",
+    "R68091C1",
+    "R68091C2",
+    "R68091C3"
+  ],
+  "validation": [
+    {
+      "design": "LODO",
+      "fold": "lo_BK21",
+      "gap_um": 2,
+      "selected": false,
+      "validation_donors": "BK23|BK51",
+      "validation_sections": "R68078C1|R68079C1|R68085C1|R68088C1|R68088C2|R68088C3",
+      "validation_wall_dice": 0.5193715962826643
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK21",
+      "gap_um": 4,
+      "selected": false,
+      "validation_donors": "BK23|BK51",
+      "validation_sections": "R68078C1|R68079C1|R68085C1|R68088C1|R68088C2|R68088C3",
+      "validation_wall_dice": 0.5201582102718194
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK21",
+      "gap_um": 8,
+      "selected": true,
+      "validation_donors": "BK23|BK51",
+      "validation_sections": "R68078C1|R68079C1|R68085C1|R68088C1|R68088C2|R68088C3",
+      "validation_wall_dice": 0.5211587100122985
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK23",
+      "gap_um": 2,
+      "selected": false,
+      "validation_donors": "BK21|BK27",
+      "validation_sections": "R68080C1|R68081C1|R68085C2|R68086C1|R68087C1",
+      "validation_wall_dice": 0.5448327264329575
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK23",
+      "gap_um": 4,
+      "selected": false,
+      "validation_donors": "BK21|BK27",
+      "validation_sections": "R68080C1|R68081C1|R68085C2|R68086C1|R68087C1",
+      "validation_wall_dice": 0.5458149098580536
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK23",
+      "gap_um": 8,
+      "selected": true,
+      "validation_donors": "BK21|BK27",
+      "validation_sections": "R68080C1|R68081C1|R68085C2|R68086C1|R68087C1",
+      "validation_wall_dice": 0.5469885367038714
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK27",
+      "gap_um": 2,
+      "selected": false,
+      "validation_donors": "BK30|BK51",
+      "validation_sections": "R68082C1|R68084C1|R68085C1|R68088C1|R68088C2|R68088C3",
+      "validation_wall_dice": 0.5825128557440984
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK27",
+      "gap_um": 4,
+      "selected": false,
+      "validation_donors": "BK30|BK51",
+      "validation_sections": "R68082C1|R68084C1|R68085C1|R68088C1|R68088C2|R68088C3",
+      "validation_wall_dice": 0.5832783625531492
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK27",
+      "gap_um": 8,
+      "selected": true,
+      "validation_donors": "BK30|BK51",
+      "validation_sections": "R68082C1|R68084C1|R68085C1|R68088C1|R68088C2|R68088C3",
+      "validation_wall_dice": 0.5841013315156397
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK30",
+      "gap_um": 2,
+      "selected": false,
+      "validation_donors": "BK39|CE3",
+      "validation_sections": "R68083C1|R68086C2|R68089C1|R68090C1",
+      "validation_wall_dice": 0.569577640246899
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK30",
+      "gap_um": 4,
+      "selected": false,
+      "validation_donors": "BK39|CE3",
+      "validation_sections": "R68083C1|R68086C2|R68089C1|R68090C1",
+      "validation_wall_dice": 0.5703155974173882
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK30",
+      "gap_um": 8,
+      "selected": true,
+      "validation_donors": "BK39|CE3",
+      "validation_sections": "R68083C1|R68086C2|R68089C1|R68090C1",
+      "validation_wall_dice": 0.5718574954674788
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK39",
+      "gap_um": 2,
+      "selected": false,
+      "validation_donors": "BK23|CE4",
+      "validation_sections": "R68078C1|R68079C1|R68091C1|R68091C2|R68091C3",
+      "validation_wall_dice": 0.459692722299862
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK39",
+      "gap_um": 4,
+      "selected": false,
+      "validation_donors": "BK23|CE4",
+      "validation_sections": "R68078C1|R68079C1|R68091C1|R68091C2|R68091C3",
+      "validation_wall_dice": 0.4602517079562292
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK39",
+      "gap_um": 8,
+      "selected": true,
+      "validation_donors": "BK23|CE4",
+      "validation_sections": "R68078C1|R68079C1|R68091C1|R68091C2|R68091C3",
+      "validation_wall_dice": 0.46108269059481466
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK51",
+      "gap_um": 2,
+      "selected": false,
+      "validation_donors": "BK27|CE3",
+      "validation_sections": "R68080C1|R68081C1|R68086C2|R68089C1|R68090C1",
+      "validation_wall_dice": 0.5709008254334064
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK51",
+      "gap_um": 4,
+      "selected": false,
+      "validation_donors": "BK27|CE3",
+      "validation_sections": "R68080C1|R68081C1|R68086C2|R68089C1|R68090C1",
+      "validation_wall_dice": 0.5718393732936922
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_BK51",
+      "gap_um": 8,
+      "selected": true,
+      "validation_donors": "BK27|CE3",
+      "validation_sections": "R68080C1|R68081C1|R68086C2|R68089C1|R68090C1",
+      "validation_wall_dice": 0.5732528776996206
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_CE3",
+      "gap_um": 2,
+      "selected": false,
+      "validation_donors": "BK30|CE4",
+      "validation_sections": "R68082C1|R68084C1|R68091C1|R68091C2|R68091C3",
+      "validation_wall_dice": 0.5228339817612961
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_CE3",
+      "gap_um": 4,
+      "selected": false,
+      "validation_donors": "BK30|CE4",
+      "validation_sections": "R68082C1|R68084C1|R68091C1|R68091C2|R68091C3",
+      "validation_wall_dice": 0.523371860237559
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_CE3",
+      "gap_um": 8,
+      "selected": true,
+      "validation_donors": "BK30|CE4",
+      "validation_sections": "R68082C1|R68084C1|R68091C1|R68091C2|R68091C3",
+      "validation_wall_dice": 0.5240253120981558
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_CE4",
+      "gap_um": 2,
+      "selected": false,
+      "validation_donors": "BK21|BK39",
+      "validation_sections": "R68083C1|R68085C2|R68086C1|R68087C1",
+      "validation_wall_dice": 0.5435095412464503
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_CE4",
+      "gap_um": 4,
+      "selected": false,
+      "validation_donors": "BK21|BK39",
+      "validation_sections": "R68083C1|R68085C2|R68086C1|R68087C1",
+      "validation_wall_dice": 0.5442911339817498
+    },
+    {
+      "design": "LODO",
+      "fold": "lo_CE4",
+      "gap_um": 8,
+      "selected": true,
+      "validation_donors": "BK21|BK39",
+      "validation_sections": "R68083C1|R68085C2|R68086C1|R68087C1",
+      "validation_wall_dice": 0.5455931544717294
+    },
+    {
+      "design": "slide",
+      "fold": "slide_X0072771",
+      "gap_um": 2,
+      "selected": false,
+      "validation_donors": "BK21",
+      "validation_sections": "R68085C2|R68086C1|R68087C1",
+      "validation_wall_dice": 0.5333945326259834
+    },
+    {
+      "design": "slide",
+      "fold": "slide_X0072771",
+      "gap_um": 4,
+      "selected": false,
+      "validation_donors": "BK21",
+      "validation_sections": "R68085C2|R68086C1|R68087C1",
+      "validation_wall_dice": 0.5341999623101731
+    },
+    {
+      "design": "slide",
+      "fold": "slide_X0072771",
+      "gap_um": 8,
+      "selected": true,
+      "validation_donors": "BK21",
+      "validation_sections": "R68085C2|R68086C1|R68087C1",
+      "validation_wall_dice": 0.5353013040884166
+    },
+    {
+      "design": "slide",
+      "fold": "slide_X0072869",
+      "gap_um": 2,
+      "selected": false,
+      "validation_donors": "BK27",
+      "validation_sections": "R68080C1|R68081C1",
+      "validation_wall_dice": 0.5562709202399319
+    },
+    {
+      "design": "slide",
+      "fold": "slide_X0072869",
+      "gap_um": 4,
+      "selected": false,
+      "validation_donors": "BK27",
+      "validation_sections": "R68080C1|R68081C1",
+      "validation_wall_dice": 0.5574298574059341
+    },
+    {
+      "design": "slide",
+      "fold": "slide_X0072869",
+      "gap_um": 8,
+      "selected": true,
+      "validation_donors": "BK27",
+      "validation_sections": "R68080C1|R68081C1",
+      "validation_wall_dice": 0.5586757693193262
+    }
+  ]
+}

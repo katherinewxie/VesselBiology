@@ -1,0 +1,31 @@
+{
+  "status": "Post hoc specificity checks prompted by secondary synthesis results in GSE208205 and GSE279468. These data have already been inspected with the original score. New culture challenge selected on design before inspecting its expression data. No new inferential family, resistance classifier, or estimate of cell-cycle phase.",
+  "question": "Do Rhoq and Rhoj track expression of a DNA-synthesis gene set specifically, and can different frequencies of cells carrying these RNAs account for the spatial Rhoj decline?",
+  "panel": [
+    "Hells",
+    "Uhrf1",
+    "Gmnn",
+    "Dhfr",
+    "Dnmt1",
+    "Rad51",
+    "Fen1",
+    "Cdc6",
+    "Brca1"
+  ],
+  "targets": [
+    "Cdc42",
+    "Rhoj",
+    "Rhoq"
+  ],
+  "detection": "Use detection of the target versus number of different detected genes in the nine-member set (omit Pclaf, unavailable under that symbol in some integrated batches). The number of other detected features excludes the set, targets and 99 nearest detection-matched background genes per target. Residualize by 20 equal-frequency bins of other detected features, tying equal complexity. Subtract the mean within each bin from the target indicator and each background indicator and the midrank of panel breadth. Compute Pearson correlations. Record the fraction of matched genes below the target and median background r. Match within sample and class. Exclude constant genes, mitochondrial, ribosomal, targets and panel genes. This fraction is descriptive. Gene coexpression and regulatory coupling preclude interpreting ranks as P values. For count matrices also compare absolute UMI counts within the same bins and compare after additional adjustment for total other molecules. The deposited Braf matrix only supports processed expression and detection.",
+  "controls": "In the eight qualifying primary Braf tumors compare cells detected for a neural crest or pigment marker and fewer than two competing signals, using the same markers as the previous test. For the six YUMMER tumors and two sections retain their tumor-like gates. Repeat with cells sorted within sample by detection of Mki67, and with no complexity adjustment. Retain low-information and failed tests, never pooling cells across samples for inference. Check each RNA omitted from the original 10-gene score in the primary tumors. Include the four major skin cell classes, as well as melanocytes, in the supplied atlas, using the common matrix. Restrict cross-library summaries to groups with at least 200 cells and at least ten positive and ten negative target cells. Repeat using subtype within the complexity bin in the atlas. Report multi-library summaries without treating library number as mouse number.",
+  "skin": [
+    "Fibroblast",
+    "Endothelial",
+    "Myeloid",
+    "Epidermal",
+    "Melanocyte"
+  ],
+  "spatial": "For each of the tumor-like cells in each local region, count detected synthesis genes out of 9. Use 0, 1 and 2 or more as bins. Estimate R/S and decompose R minus S into differences of RNA shares across bins and differences of rates within bins by averaging the two reference choices. Estimate conditional variation by resampling 800 µm blocks 5000 times. Repeat with all ten genes and nuclear or interior assignments where available. Do not assign G0 or S phase.",
+  "culture": "Orthogonal descriptive challenge in Mel-RM reporter-sorted cultures (GSE174520). Use all two cycling and two quiescent profiles on their supplied scale. Assess the ten-gene panel as a positive control, requiring a higher median for cycling for at least 8 of 10 genes. Ask if both quiescent values exceed both cycling values for RHOJ and RHOQ separately. No hypothesis test and no assumption of population or treatment generalization. Retain zeros and fail when an outcome cannot be assessed."
+}

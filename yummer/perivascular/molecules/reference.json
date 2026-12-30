@@ -1,0 +1,8 @@
+{
+  "timing": "Added after the first raw gradients and cell-based signature comparisons. This checks the same signals with an alternative outcome measurement in the same tissue.",
+  "source": "results/yummer/perivascular/panels.tsv",
+  "sizes": {"induced_strict": 52, "mitosis": 83, "gamma": 57},
+  "measure": "Use the exact gene lists, collapse all Q20 positions in the primary and outer-ring arms, repeat within 200 µm fields and the original disjoint tile pairs, and check Q30 and multi-cell landmarks separately. The four main estimates reuse the 800 µm resampling design. Compare per-gene directions and drop one panel member at a time.",
+  "offset": 0.05,
+  "note": "Only the median per-gene log2 ratio uses a 0.05 per-10k offset, matching the earlier reference summary. No other rate is offset. Gamma shares Nppb with induced_strict and Tubb3 with mitosis. These are general RNA programs with mixed sources, not direct measurements of the stimuli."
+}

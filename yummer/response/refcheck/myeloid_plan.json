@@ -1,0 +1,16 @@
+{
+  "id": "yummer-response-refcheck-myeloid-v1",
+  "timing": "Post hoc. Elevated Ccr2, reduced Mmp12, altered IFN response in the two sections and public myeloid cluster markers are known. This is a challenge to one mechanistic interpretation. No lineage tracing or drug-response replication.",
+  "question": "Is the resistant myeloid RNA pattern more consistent with a Ly6c2/Plac8-rich program than with a C1q-rich program derived independently of Ccr2 and Mmp12? Do the contrasting marker sets distinguish Ccr2-positive and Mmp12-positive segments within these sections?",
+  "references": "See GSE208205 and RNA marker discussions in https://pmc.ncbi.nlm.nih.gov/articles/PMC10478295/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC8982148/. These anchor transcripts are absent from the tissue panel. The training cells are the public myeloid proxy group in the broad cross-check.",
+  "definition": "Require >=3 Ly6c2 plus Plac8 molecules including at least one Ly6c2 and <=1 C1qa/b/c molecule for L. Require >=5 C1qa/b/c molecules from >=2 of these genes and zero Ly6c2 and Plac8 for Q. Omit obvious granulocyte RNA with >=2 Retnlg molecules. Keep all intermediate or unsupported cells out of training.",
+  "features": "Use the broad assay-eligible genes except the transferred lineage markers and stromal guards. Exclude all genes used in direct gates and readouts. Use the lower 20th percentile pooled expression by public sample, require >=1 per 10000, >=2x versus opposing 80th percentile, and >=2x versus the maximum of T, NK, tumor-proxy 80th percentile or the two prior skin pools. Apply 0.3 per 10000 in ratios. Rank by the smaller log ratio times square root of abundance. Use at most 10 genes per group. Repeat training separately for each held-out library, excluding its own fitted broad markers before computing the held-out summary.",
+  "evaluation": "Compare pooled rates within anchored cells per held-out tumor and rank cellular L/Q support by (L-Q)/(L+Q), with no evidence assigned score zero and ties half credit. Require at least three opposing markers per program and minimum held-out AUC >=0.70 before interpreting section patterns. Keep the rates of Ccr2 and Mmp12 in the public proxy groups as out-of-feature checks.",
+  "transfer": "Within frozen territories, evaluate each program per 10000 total panel molecules and their ratio by group. Use single-gate myeloid cells, all including mixed, independently transferred guarded cells and their single-gate intersection. Compare gene-wise directions and leave-one-feature-out L/Q ratios. Evaluate within-section Ccr2 and Mmp12 RNA detection with common 200 micrometre squares and library bins (<300, 300-599, 600-899, 900+). Weight strata by harmonic mean counts of positive and undetected cells. This is a descriptive RNA contrast.",
+  "k":10,
+  "prior":0.3,
+  "floor":1,
+  "ratio":2,
+  "base":["Ly6c2","Plac8","Retnlg","C1qa","C1qb","C1qc"],
+  "classes":["L","Q"]
+}

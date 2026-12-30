@@ -1,0 +1,43 @@
+{
+  "id": "mouse-blood-A-1",
+  "scope": "Exploratory comparison of two observed FFPE Xenium regions, one per label. Chosen after sample and panel QC. No independent validation, population inference or model selection.",
+  "order": ["yummer_tumor", "yummer_resistance"],
+  "labels": ["Yummer1.7 Drug Sensitive tumor", "Yummer1.7 Resistant tumor"],
+  "contrast": "Resistant minus sensitive and resistant divided by sensitive. Preserve separate estimates even when shared support is poor.",
+  "rule": {
+    "core": ["Pecam1", "Cdh5", "Erg", "Kdr", "Tie1", "Tek", "Egfl7"],
+    "unmeasured": ["Cldn5", "Robo4", "Adgrl4"],
+    "pan": ["Cdh5", "Tie1"],
+    "blood": ["Plvap", "Gja5", "Car4", "Sox17"],
+    "exclude": ["Prox1", "Flt4", "Pdpn", "Lyve1"],
+    "thresholds": "At least two distinct measured core genes, three core molecules, one pan molecule and either four core or one blood molecule. Exclude Prox1 and Flt4 together with Pdpn. Block ambiguous areas."
+  },
+  "checks": {
+    "held": ["Vwf", "Flt1", "Ecscr", "Clec14a", "Esam"],
+    "auxiliary": ["Nos3", "Dll4", "Sox18"],
+    "immune_mix": ["Ptprc", "Cd68", "Adgre1"],
+    "mural": ["Pdgfrb", "Cspg4", "Myh11", "Cnn1", "Des"]
+  },
+  "context": {
+    "immune": ["Ptprc", "Cd53", "Csf1r", "Cd3e", "Cd79a", "Adgre1", "Cd68"],
+    "matrix": ["Col1a1", "Col1a2", "Lum", "Pdgfra", "Col6a3"],
+    "epithelial": ["Epcam", "Cldn1", "Trp63", "Dsg1a", "Dsc3", "Krt2", "Krt71"],
+    "pigment": ["Mitf", "Sox10", "Dct", "Tyr", "Tyrp1", "Slc45a2"],
+    "muscle": ["Myh1", "Myh2", "Myh4"],
+    "fat": ["Adipoq", "Plin1"],
+    "cycling": ["Mki67", "Top2a"]
+  },
+  "geometry": "Frozen 1 micrometre lattice, modal donor gap 8 micrometres, all shape and nuclear obstruction rules unchanged. Use blood inputs alone and treat competing calls as uncertain. Keep a profile at 12 square micrometres. Separate direct polygon support from added pixels.",
+  "domain": "Largest connected component of ArborST tissue_grids. Use all cells for support. Include uncertain positions in the tissue denominator and report abstentions. Test all islands, inward trim, alternative support and segmentation.",
+  "primary": "Method A blood wall area divided by supported tissue area, percent. Compare the two realized domains, then standardize over shared contexts. Never use the vendor rectangle or summed cell areas as primary tissue.",
+  "secondary": "Profile density per square millimetre including solitary calls, separately multiple source cells, direct wall fraction, exterior contour density, proximity and fragmentation. Assign a component once at the wall pixel closest to its mean position. No 3D length, perfusion or vessel identity.",
+  "standardize": {
+    "tile_um": 200, "min_fraction": 0.6, "edge_breaks_um": [150,350],
+    "immune_breaks": [0.1,0.3], "matrix_breaks": [0.1,0.3], "epithelial_breaks": [0.1],
+    "min_tiles_each": 3,
+    "method": "Exact shared bins of area-mean distance to mask edge and fractions of all cells with at least two distinct genes and at least three molecules in each of the immune, matrix and epithelial sets. Use area-weighted densities in each bin and common weights proportional to A_s A_r/(A_s+A_r). Report coverage and balance. These bins cannot identify skin depth or cancer. No extrapolation."
+  },
+  "robustness": "Alternative 2 and 4 micrometre gaps, unlinked polygons, 3 distinct core genes, excluding immune mixtures, a held-out corroboration requirement, transcript thinning, spatial deletion, shifts and scales. Report loss of overlap. No significance tests treating fields as mice.",
+  "seed": 216917,
+  "thinning_draws": 20
+}

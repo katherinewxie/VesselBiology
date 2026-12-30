@@ -1,0 +1,998 @@
+{
+  "commit": "7359126074e5e02cf193361fc17a063c6032b03e",
+  "scope": "Internal. Downloads in the archived report. Some are selected rows or columns.",
+  "sha256": "e1d3369eee16f26a39c790dff0b459352cda0fd95d36184d602155c91b42867c",
+  "source": "reports/yummer.html",
+  "tables": {
+    "results/gtpase_skin_tumor/agreement.tsv": {
+      "bytes": 2327,
+      "label": "Overlap by lineage and region",
+      "rows": 32,
+      "sha256": "55bd94a2d97867241f74c465a4679e6a2768a78997af5a9290aeab842550bd5b"
+    },
+    "results/gtpase_skin_tumor/background.tsv": {
+      "bytes": 953,
+      "label": "B16 genomic controls",
+      "rows": 24,
+      "sha256": "85ac13ff6ff1583a4cd9221fa78ff4ccb73752ed4a23130b4c36a8969d4343c2"
+    },
+    "results/gtpase_skin_tumor/block_sensitivity.tsv": {
+      "bytes": 12862,
+      "label": "Spatial ranges and block omissions",
+      "rows": 93,
+      "sha256": "70955f7427c4a2d7d7a1535c890bb4450e8f291bb6fcbd05ab7997a39966973c"
+    },
+    "results/gtpase_skin_tumor/codetection.tsv": {
+      "bytes": 5294,
+      "label": "Cdc42 and Rhoj joint detection",
+      "rows": 131,
+      "sha256": "87c33c557a3accd1de81ea56b0a1275c7c7106b3107109f75fd7f1b43e52a2b5"
+    },
+    "results/gtpase_skin_tumor/contrasts.tsv": {
+      "bytes": 9260,
+      "label": "Gene contrasts and panel ranks",
+      "rows": 52,
+      "sha256": "3c79de533664990fb5fbf4d9f8b03e046e02ead70c60a71b54915eb2882d82a9"
+    },
+    "results/gtpase_skin_tumor/cross_labels.tsv": {
+      "bytes": 10121,
+      "label": "Cell labels inside and outside the region",
+      "rows": 200,
+      "sha256": "ea07ad4a7c95d44c092714d306714230d0b073e7a8c80ea256a1d8eaffd34cbc"
+    },
+    "results/gtpase_skin_tumor/decomposition.tsv": {
+      "bytes": 1081,
+      "label": "Cell-type mixture and rate components",
+      "rows": 16,
+      "sha256": "8ab9c8bc5687ea8e9a704304ea20d59d81f2a9570fa08012a1c21e14c1458fdf"
+    },
+    "results/gtpase_skin_tumor/depth.tsv": {
+      "bytes": 12151,
+      "label": "Depth bands",
+      "rows": 150,
+      "sha256": "1779a47cddd73d9eed63b924c079eb115579f6a230a2f091441d32b33d9a8751"
+    },
+    "results/gtpase_skin_tumor/extraction.tsv": {
+      "bytes": 1687,
+      "label": "Q20 assignment and controls",
+      "rows": 15,
+      "sha256": "40d9e00792969af7b83511ef96370a78e7ad617fcbf5a65aa7f2e916f70e1e85"
+    },
+    "results/gtpase_skin_tumor/landmarks.tsv": {
+      "bytes": 8540,
+      "label": "Blood wall and centroid sensitivity",
+      "rows": 64,
+      "sha256": "06b2266061b02b4b91d807a1496b1093fc74581418cdeb51df9e28f2209eb0af"
+    },
+    "results/gtpase_skin_tumor/lineages.tsv": {
+      "bytes": 27157,
+      "label": "Cell-type concentrations",
+      "rows": 262,
+      "sha256": "400c4e62204d6a4ff1ecdac3321289616dc2dbb55e647ab2147f8ea66f8951a2"
+    },
+    "results/gtpase_skin_tumor/map_bins.tsv": {
+      "bytes": 467957,
+      "label": "100 µm squares, all Q20 molecules",
+      "rows": 15585,
+      "sha256": "7c09a34c8fadbdbec69313f41aa099a42077f7b35080c28f60deaca888abf057"
+    },
+    "results/gtpase_skin_tumor/module_association.tsv": {
+      "bytes": 472637,
+      "label": "Within-cell screen and empirical tails",
+      "rows": 1877,
+      "sha256": "68c1a7f026bbfc401634c40c9073fb58124b92d083aa43930b94f4d434c0050f"
+    },
+    "results/gtpase_skin_tumor/module_contrasts.tsv": {
+      "bytes": 362896,
+      "label": "Module screen and empirical tails",
+      "rows": 1444,
+      "sha256": "f04c09213c72ece1e950ce019eed3fbe1e8d46b25b2f4ad981da1dce798dbbe8"
+    },
+    "results/gtpase_skin_tumor/module_levels.tsv": {
+      "bytes": 157739,
+      "label": "Module concentrations",
+      "rows": 1487,
+      "sha256": "f91ca39bc4f1d5ed094e3b90e96d9e79ef97ff0258674940cea7680ed1704527"
+    },
+    "results/gtpase_skin_tumor/programs.tsv": {
+      "bytes": 25291,
+      "label": "Tumor RNA programs by cell rule",
+      "rows": 432,
+      "sha256": "a7fa701f55d3bc4fa1e202aff87736c5b8e79597f2821402cd3b4ad0b470635c"
+    },
+    "results/gtpase_skin_tumor/quality_correlation.tsv": {
+      "bytes": 200,
+      "label": "Seven-section depth ranking",
+      "rows": 2,
+      "sha256": "b9d5e5ecdecd0ac2fbf175cdbbe3c86eb783f39dd8b242eb6162c9a74915dea0"
+    },
+    "results/gtpase_skin_tumor/recount.tsv": {
+      "bytes": 473,
+      "label": "Independent matrix recount",
+      "rows": 15,
+      "sha256": "329d5c3dbf125a4112d6dda3af22bfa0dd4951df203092f055935572743225de"
+    },
+    "results/gtpase_skin_tumor/robustness.tsv": {
+      "bytes": 9197,
+      "label": "Location, depth and nuclear checks",
+      "rows": 84,
+      "sha256": "45c47f5251215c947e2d97f0fcb4f2c65b69ce700ee9fd745df63e75e5742f7f"
+    },
+    "results/gtpase_skin_tumor/scale_check.tsv": {
+      "bytes": 2389,
+      "label": "Hypoxia RNA within cells and across fields",
+      "rows": 18,
+      "sha256": "6147601e971263acf78d551181b1f55d4fdfb3d553f6ac033a92469f4b31d7cf"
+    },
+    "results/gtpase_skin_tumor/scopes.tsv": {
+      "bytes": 30988,
+      "label": "Cells, counts and denominators",
+      "rows": 444,
+      "sha256": "5f988c1553bb06e30cad5d04c032c43ef1c20c7bc85f8da1ff2fc31668b5812b"
+    },
+    "results/gtpase_skin_tumor/sections.tsv": {
+      "bytes": 5667,
+      "label": "15 sections and quality flags",
+      "rows": 15,
+      "sha256": "8d5bcb11ec248c1a32d3a3e22516aeb274cc554583805ac67774590bb678c055"
+    },
+    "results/gtpase_skin_tumor/shared_states.tsv": {
+      "bytes": 3140,
+      "label": "Tumor states · joint calls",
+      "rows": 12,
+      "sha256": "70d4e159e6da87be709d7e337f09300cb34e72a419b3935406785294540b766f"
+    },
+    "results/gtpase_skin_tumor/skin_labels.tsv": {
+      "bytes": 11478,
+      "label": "Skin fibroblasts and epidermis",
+      "rows": 64,
+      "sha256": "168d3fb5b3b23dceaae206e39ee1cdf39b8b190b0ab104f19de7417db216a37e"
+    },
+    "results/gtpase_skin_tumor/skin_reference.tsv": {
+      "bytes": 401,
+      "label": "1,000 alternative denominators",
+      "rows": 28,
+      "sha256": "c7bfe263b3ad8e65d9dd567de35dcb772d2066506f3dd0aa06fa09d173105a76"
+    },
+    "results/gtpase_skin_tumor/state_decomposition.tsv": {
+      "bytes": 3133,
+      "label": "Tumor states · profile calls",
+      "rows": 12,
+      "sha256": "20b18627c5830ce90bd2fc3201c01c3ce4e330a8710f741ffdd201a4e26a952d"
+    },
+    "results/gtpase_skin_tumor/states.tsv": {
+      "bytes": 72815,
+      "label": "All marker states and parent counts",
+      "rows": 424,
+      "sha256": "1db05f4935e3191b632121f7eca9adb153588769a4d3e301ad39e93a189411a5"
+    },
+    "results/gtpase_skin_tumor/typing_validation.tsv": {
+      "bytes": 3019,
+      "label": "Classifier checks",
+      "rows": 32,
+      "sha256": "9e004c0e0134f13b5aa87f5643e6f983f4ef6fbd3706d829d46132e9cbf9b67c"
+    },
+    "results/gtpase_skin_tumor/vessel_distance.tsv": {
+      "bytes": 6821,
+      "label": "Endothelial centroid bands",
+      "rows": 70,
+      "sha256": "d47d32aeee2d4eaef999a0f282edfd02dfce27c24d78cf328b23ff9eabb1504d"
+    },
+    "results/gtpase_skin_tumor/within.tsv": {
+      "bytes": 4353,
+      "label": "Cell-type ratios in each section",
+      "rows": 47,
+      "sha256": "aed97f3e51a5b6b64e0bce72169c7eff94aa8bb31f5877a1cbd3656dbf535258"
+    },
+    "results/yummer_archive/gtpase/atlas_origin.tsv": {
+      "bytes": 6398,
+      "label": "Source library matches",
+      "rows": 16,
+      "sha256": "25a4b1e6cd204af6e803e6ed87f24f0a1952130c791aeb2ca1f482abbdbfc905"
+    },
+    "results/yummer_archive/gtpase/balance_libraries.tsv": {
+      "bytes": 48279,
+      "label": "RNA ratio inputs",
+      "rows": 360,
+      "sha256": "7b9bd540351595a1d8d9b2e34b41aa08a4e085903ea16831b8101f6e089d42bb"
+    },
+    "results/yummer_archive/gtpase/balance_subtypes.tsv": {
+      "bytes": 2796,
+      "label": "RNA ratios in atlas subtypes",
+      "rows": 21,
+      "sha256": "7476e713c92959b2c47e2c3fe072c95dd809b91acd1580345c1c2928352bdcd1"
+    },
+    "results/yummer_archive/gtpase/balance_tests.tsv": {
+      "bytes": 20953,
+      "label": "Single and paired RNA contrasts",
+      "rows": 108,
+      "sha256": "b9ee15f7ce9734015a0b998f50d03757cd5a2c2d00691623ccdc63a622c6b455"
+    },
+    "results/yummer_archive/gtpase/clone_targets.tsv": {
+      "bytes": 321434,
+      "label": "Drug-resistant YUMM lines",
+      "rows": 2970,
+      "sha256": "e65b500767a7984a79dbae258a1677fe7868beebb4f8d2ab48a245f7ab91e533"
+    },
+    "results/yummer_archive/gtpase/codetection.tsv": {
+      "bytes": 654948,
+      "label": "Co-detection controls",
+      "rows": 2908,
+      "sha256": "e450ed0e929fc5712860b7ded60b3855021007548002d27acf3090357915fef6"
+    },
+    "results/yummer_archive/gtpase/concordance.tsv": {
+      "bytes": 8448,
+      "label": "Cross-model rank correlations",
+      "rows": 78,
+      "sha256": "334cdc5ea73f0e9252bd28264b483a23c682d89ba0cf91dc6b3badb5fcffa540"
+    },
+    "results/yummer_archive/gtpase/context_sign.tsv": {
+      "bytes": 292417,
+      "label": "Within-library associations",
+      "rows": 1944,
+      "sha256": "5be4aad50c0c08979e87011643aa0396467914162d48fd035d80d7acf21f1aea"
+    },
+    "results/yummer_archive/gtpase/context_tests.tsv": {
+      "bytes": 109495,
+      "label": "Independent marker and depth checks",
+      "rows": 522,
+      "sha256": "3d115632d10f51eaf88a86b4899216717fafa2359e723fbee0ed445a668091fb"
+    },
+    "results/yummer_archive/gtpase/culture_annotation.tsv": {
+      "bytes": 194,
+      "label": "Mel-RM annotation coverage",
+      "rows": 3,
+      "sha256": "b00dd59702efdad1f28718388e32779fbaf64b344e4d5cd9b64726c0b2bd838b"
+    },
+    "results/yummer_archive/gtpase/culture_isoforms.tsv": {
+      "bytes": 24392,
+      "label": "Mel-RM mapped transcript measurements",
+      "rows": 408,
+      "sha256": "6fab6149d0253a7dfee3f7714533542858ffa0a0dbf342eaeb0c462e508054d5"
+    },
+    "results/yummer_archive/gtpase/culture_origin.tsv": {
+      "bytes": 287,
+      "label": "Mel-RM reporter gates and sample IDs",
+      "rows": 4,
+      "sha256": "d72fa71ac23aee9295efe138d139c03757e9faa3c4d9605302f96ce8f8b4c743"
+    },
+    "results/yummer_archive/gtpase/culture_projection.tsv": {
+      "bytes": 17539,
+      "label": "PV1 gene sets",
+      "rows": 500,
+      "sha256": "f55ace3742c332b3b222eb9acc725e764139fdf79380dee9b8a58ce3adb814a7"
+    },
+    "results/yummer_archive/gtpase/culture_reporter.tsv": {
+      "bytes": 5792,
+      "label": "Reporter-sorted cells and comparable genes",
+      "rows": 39,
+      "sha256": "4895960f23fe1973df05aa6f81abb0f479a38c59875a306a25c7bce637f174e2"
+    },
+    "results/yummer_archive/gtpase/culture_robust.tsv": {
+      "bytes": 7507,
+      "label": "Alternative culture gene sets",
+      "rows": 46,
+      "sha256": "ee116ad67ef7fca7e6a0a2047b7f4e202c6fa26581108b133f9287886dc68453"
+    },
+    "results/yummer_archive/gtpase/culture_samples.tsv": {
+      "bytes": 11839,
+      "label": "Measurements by culture",
+      "rows": 78,
+      "sha256": "bfba95f16cad996f25f441a70685f8fe1e05de5e1dcb506f8fdcb944211dfc7f"
+    },
+    "results/yummer_archive/gtpase/culture_tests.tsv": {
+      "bytes": 1461,
+      "label": "PV1 factorial tests",
+      "rows": 8,
+      "sha256": "8a13aff40f96e693ff7829cefa319eaf3d3bc23ae0d31fc55178335c04d71612"
+    },
+    "results/yummer_archive/gtpase/cycle_links.tsv": {
+      "bytes": 126914,
+      "label": "Detection associations by library and cell class",
+      "rows": 790,
+      "sha256": "12b8da5f7eccc1b3d454599d16428332462f127727a73f53ce738c016d7a6a15"
+    },
+    "results/yummer_archive/gtpase/cycle_mix.tsv": {
+      "bytes": 2600,
+      "label": "State composition and within-state RNA changes",
+      "rows": 8,
+      "sha256": "92c8419213d3eb754cb41aa1a9e86b6e83ba7ded63e13aaa0990dffb70549d03"
+    },
+    "results/yummer_archive/gtpase/cycle_omissions.tsv": {
+      "bytes": 9620,
+      "label": "DNA synthesis results after omitting one marker",
+      "rows": 264,
+      "sha256": "d5d0833f2d504902f47976c564d4bf8eaaab7da5e5bf8f1ca73ceda5a3d50f8e"
+    },
+    "results/yummer_archive/gtpase/cycle_reference.tsv": {
+      "bytes": 1575373,
+      "label": "Background genes matched on detection",
+      "rows": 17622,
+      "sha256": "0e93f75d4a4aedba5ef30a509a08bbd3231d5db16a084dd57387f6c552c373af"
+    },
+    "results/yummer_archive/gtpase/cycle_strata.tsv": {
+      "bytes": 4800,
+      "label": "Spatial rates by number of synthesis markers",
+      "rows": 24,
+      "sha256": "992ed928c765d965543ff80e305835356cb548f628be335542c77e00164d404e"
+    },
+    "results/yummer_archive/gtpase/cycle_summary.tsv": {
+      "bytes": 20413,
+      "label": "Synthesis markers in melanoma and skin",
+      "rows": 113,
+      "sha256": "ab510f082b3718c2672ef071ff8b4daf525ab71732ef06b851ef9e0959669f10"
+    },
+    "results/yummer_archive/gtpase/cycle_units.tsv": {
+      "bytes": 18270,
+      "label": "Detection controls and sample exclusions",
+      "rows": 292,
+      "sha256": "ba99a89729975b92f3081dc2ec0bb66eec6597eb7ad39ed0b34cb19975fe61e3"
+    },
+    "results/yummer_archive/gtpase/external_genes.tsv": {
+      "bytes": 53518,
+      "label": "All selected wound genes",
+      "rows": 160,
+      "sha256": "703db90184a36228bcf935ffe83479b98245b9fd78078c53d9038d7463f78c38"
+    },
+    "results/yummer_archive/gtpase/external_programs.tsv": {
+      "bytes": 2559,
+      "label": "Wound program tests",
+      "rows": 16,
+      "sha256": "de630a9718cbbd686e20d1fc9ec45874d7240c734a57829a14edc452c4c2da6f"
+    },
+    "results/yummer_archive/gtpase/fib_overlap.tsv": {
+      "bytes": 33718,
+      "label": "Fibroblast depth and state overlap",
+      "rows": 122,
+      "sha256": "651801fdcba0a4d27d231a0eeb99051330ab0773d110bfeaefe8d5f27c5798b0"
+    },
+    "results/yummer_archive/gtpase/fib_signs.tsv": {
+      "bytes": 15308,
+      "label": "One-molecule comparisons",
+      "rows": 160,
+      "sha256": "626dee2e491c9fdc60648cfbb4b5d012db0c3dc9a3c4cc00a58eda3386400ffd"
+    },
+    "results/yummer_archive/gtpase/geography_correlations.tsv": {
+      "bytes": 724,
+      "label": "Sorted fibroblast library correlations",
+      "rows": 6,
+      "sha256": "8a5ad6a872e4f7416bc26b7f1d683fcf5d03b9dbc62844d1a1e225677c05829f"
+    },
+    "results/yummer_archive/gtpase/geography_pairs.tsv": {
+      "bytes": 2734,
+      "label": "Day 3 changes per site and pair",
+      "rows": 12,
+      "sha256": "85bf6ccec6c4d4fab3ea0956806f68691535cd784d196d768a68a681888f152e"
+    },
+    "results/yummer_archive/gtpase/geography_profiles.tsv": {
+      "bytes": 5887,
+      "label": "Wound regions and sites, original measurements",
+      "rows": 30,
+      "sha256": "2ed041bc0fc1e6aa5ea010926bc0919dfd37a969c6a1141e47c31d68cf61900c"
+    },
+    "results/yummer_archive/gtpase/geography_results.tsv": {
+      "bytes": 7735,
+      "label": "Wound regions and sites, changes and omissions",
+      "rows": 50,
+      "sha256": "63d65e8336eac8386eaa7cae4a2724e419b023d8238a68dcbade82de615fae65"
+    },
+    "results/yummer_archive/gtpase/gradient_ranks.tsv": {
+      "bytes": 521,
+      "label": "Abundance-matched ranks",
+      "rows": 7,
+      "sha256": "30cb6804499d5af8f76805fe3b9186e01f25979f484fb7164914c964066a7ab1"
+    },
+    "results/yummer_archive/gtpase/independent_tests.tsv": {
+      "bytes": 49,
+      "label": "Two external wound checks",
+      "rows": 2,
+      "sha256": "9cad6e7a057119a0de4455c4d519638f66b81d684190d7fad13bdf8949db3fec"
+    },
+    "results/yummer_archive/gtpase/ko_focus.tsv": {
+      "bytes": 3934,
+      "label": "Rhoj knockout signals",
+      "rows": 10,
+      "sha256": "fa972d32cac8b83b14df7110045c36f0fa26fccc807b38222bed29b3ecd83c98"
+    },
+    "results/yummer_archive/gtpase/marker_robustness.tsv": {
+      "bytes": 54659,
+      "label": "Alternative covariates and panel omissions",
+      "rows": 486,
+      "sha256": "cabf2ec03e0010daca3909ad61e8c74225fee8ee4acda5ace9383312ed23d86c"
+    },
+    "results/yummer_archive/gtpase/melanoma_agreement.tsv": {
+      "bytes": 13670,
+      "label": "External melanoma associations",
+      "rows": 120,
+      "sha256": "e6ff9ce51d82c9d34cc01db5685711cbac071039f31008cbf95e6f05f616cd35"
+    },
+    "results/yummer_archive/gtpase/melanoma_context.tsv": {
+      "bytes": 75176,
+      "label": "Original within-cell comparisons in melanoma",
+      "rows": 872,
+      "sha256": "9106e708856f4e5bd1a8e5bbc3a5e59f9f86c2ec72d68ffc9557296dd33e796a"
+    },
+    "results/yummer_archive/gtpase/melanoma_rates.tsv": {
+      "bytes": 364225,
+      "label": "YUMMER tumor references",
+      "rows": 5346,
+      "sha256": "e3f072ea25f282d1bdde70c7a7717c6a061385a580ffc5f579571ce25dee8bb8"
+    },
+    "results/yummer_archive/gtpase/metabolic_samples.tsv": {
+      "bytes": 38124,
+      "label": "Associations by tumor, gene and analysis choice",
+      "rows": 188,
+      "sha256": "47d6d109e1fbe47f26a21d6235b88127b7e5f12490cc98d033e75719abb669f6"
+    },
+    "results/yummer_archive/gtpase/metabolic_sources.tsv": {
+      "bytes": 1971,
+      "label": "Braf melanoma library and barcode assignments",
+      "rows": 17,
+      "sha256": "7f03c8f01bd1afe2afecd06fea128d3dfc776b9b89320fed153cbfb3aa69cd22"
+    },
+    "results/yummer_archive/gtpase/metabolic_tests.tsv": {
+      "bytes": 3640,
+      "label": "Primary and secondary Braf melanoma tests",
+      "rows": 18,
+      "sha256": "0044a138f1614618c5ba7e832743d2b1c550e700e9cf028471db374878d7d844"
+    },
+    "results/yummer_archive/gtpase/micro_intervals.tsv": {
+      "bytes": 156300,
+      "label": "Block intervals for additional signals",
+      "rows": 700,
+      "sha256": "231532220e4b1b296dbc6fc15fa01287aec2bf1936412c667d3db6cf76891769"
+    },
+    "results/yummer_archive/gtpase/micro_matched.tsv": {
+      "bytes": 105549,
+      "label": "Matched myeloid and tumor rates",
+      "rows": 630,
+      "sha256": "0f5f2af820a6b9f71e005aa1bf4bb8863910ae609988d569dd352121f23f925b"
+    },
+    "results/yummer_archive/gtpase/micro_rates.tsv": {
+      "bytes": 320443,
+      "label": "Additional tumor and myeloid genes",
+      "rows": 3850,
+      "sha256": "c9f1cfb503fd15871570419f92acca95a1831f0e23ce56d942222a7e16d2960b"
+    },
+    "results/yummer_archive/gtpase/mix_matched.tsv": {
+      "bytes": 6641,
+      "label": "Myeloid RNA with common cell characteristics",
+      "rows": 56,
+      "sha256": "e19244d1d5f8cac8b91eea88c054092fc5339d53fc0264b32d0c829a5ac26cef"
+    },
+    "results/yummer_archive/gtpase/mix_myeloid.tsv": {
+      "bytes": 42831,
+      "label": "Myeloid RNA by Ccr2 class and assignment",
+      "rows": 140,
+      "sha256": "a9b40b502164d0bc1d9deef44f2c9caf34e0b69a7359cd7d8e6042e8589ff364"
+    },
+    "results/yummer_archive/gtpase/model_deltas.tsv": {
+      "bytes": 86464,
+      "label": "Reference shifts by gene",
+      "rows": 706,
+      "sha256": "dbb94dcb693215896b146497eeefbb7b91ee7b996e03fb0cba6cb8ce93ade3d8"
+    },
+    "results/yummer_archive/gtpase/multiplex_rates.tsv": {
+      "bytes": 481594,
+      "label": "Treated YUMMER counts by run, cell class and tag",
+      "rows": 7440,
+      "sha256": "eb9d2c5e227ec5a129120f6cccd0c262c5c019fef303fcbcbdfe188ed0162fcc"
+    },
+    "results/yummer_archive/gtpase/multiplex_runs.tsv": {
+      "bytes": 203,
+      "label": "Treated YUMMER runs and quality control",
+      "rows": 2,
+      "sha256": "494c6a81b067ccf1a7c8f49e357fae217212fe78af3cdc3f1bab9fb7cc3667e0"
+    },
+    "results/yummer_archive/gtpase/multiplex_tags.tsv": {
+      "bytes": 2198,
+      "label": "Hashtag assignments and uncertain cells",
+      "rows": 36,
+      "sha256": "91580c65e5da9d7ce164157eeac61ebc45f70d856fd6908b96f68d849b91c7d5"
+    },
+    "results/yummer_archive/gtpase/myeloid_contrasts.tsv": {
+      "bytes": 216193,
+      "label": "Depth-matched myeloid counts and rates",
+      "rows": 1216,
+      "sha256": "766336cb86a55b8baced9b0690718be0a5533568588ab3a79da588af5b0f694a"
+    },
+    "results/yummer_archive/gtpase/myeloid_summary.tsv": {
+      "bytes": 18267,
+      "label": "Myeloid comparisons across libraries",
+      "rows": 202,
+      "sha256": "0ce2a8b5c39c0690c3d5feea08820576f9b4b88cb69256c71cd137ae0ea6a730"
+    },
+    "results/yummer_archive/gtpase/near_difference.tsv": {
+      "bytes": 232299,
+      "label": "Near versus far contrasts",
+      "rows": 924,
+      "sha256": "0ba98fb96edda90e57df5ea8969daff06ad90b1a9d7786cc58410a94d07f40a1"
+    },
+    "results/yummer_archive/gtpase/near_sections.tsv": {
+      "bytes": 702421,
+      "label": "Near and far rates",
+      "rows": 1848,
+      "sha256": "fd3c68b1257939faf9e69dbf4fecd7d52c028aa19764cd9fdbe0241df8ca7b95"
+    },
+    "results/yummer_archive/gtpase/notch_blockade.tsv": {
+      "bytes": 47466,
+      "label": "Pooled comparison with and without DLL4 blockade",
+      "rows": 360,
+      "sha256": "ba775aa362e3ef2f9286f1b1030df8988ca7bbe8a1cbe208d798999d330adefb"
+    },
+    "results/yummer_archive/gtpase/notch_endothelium.tsv": {
+      "bytes": 35689,
+      "label": "Endothelial RNA in skin and sorted YUMMER samples",
+      "rows": 465,
+      "sha256": "edf08b5e205a7affbd09a38fef8db2faf21deebcf5b37c7a93b2cb9f8b49858d"
+    },
+    "results/yummer_archive/gtpase/notch_interventions.tsv": {
+      "bytes": 12001,
+      "label": "Sorted organ intervention comparisons",
+      "rows": 90,
+      "sha256": "3506b44363cff68d7a13953c12ef47ae0ffd859f752b1cc86bc0281e87a375c7"
+    },
+    "results/yummer_archive/gtpase/notch_local.tsv": {
+      "bytes": 18378,
+      "label": "Notch and response gene counts in the sections",
+      "rows": 252,
+      "sha256": "3bb89c85bdf2efa8cb25a9cc3fa0021b2f4ce9566eac9a9958fac5f1b59a0dce"
+    },
+    "results/yummer_archive/gtpase/notch_pools.tsv": {
+      "bytes": 67493,
+      "label": "Pooled endothelial counts after DLL4 blockade",
+      "rows": 720,
+      "sha256": "23db0380f4408e39270a853acfe188b1ff53e549b8021596f2d6f207777ef002"
+    },
+    "results/yummer_archive/gtpase/notch_samples.tsv": {
+      "bytes": 9529,
+      "label": "Sorted mouse organ profiles and library map",
+      "rows": 30,
+      "sha256": "b97e7c4fe935f66be83fdd9796b41d94327aff1e276a2db36dde41c450d88b28"
+    },
+    "results/yummer_archive/gtpase/notch_spatial.tsv": {
+      "bytes": 24102,
+      "label": "Notch and response gene spatial ratios",
+      "rows": 126,
+      "sha256": "45d5062b15a929d3c5e43dd10355eae9619fa58682f820a110f917784c8de4bf"
+    },
+    "results/yummer_archive/gtpase/paired_changes.tsv": {
+      "bytes": 10618,
+      "label": "Paired mouse changes",
+      "rows": 75,
+      "sha256": "1a1e0fc3be0d5f28200bfc7a7d43f2339f85926cffe1f378606cff26e393b6eb"
+    },
+    "results/yummer_archive/gtpase/paired_context.tsv": {
+      "bytes": 4763,
+      "label": "Independent day 3 mouse fibroblast groups",
+      "rows": 72,
+      "sha256": "3ff43026af805d6fbf8f4d60f68a50cd8d4ceda99a713446db89b54e7336148a"
+    },
+    "results/yummer_archive/gtpase/paired_origin.tsv": {
+      "bytes": 6962,
+      "label": "Paired skin library provenance",
+      "rows": 23,
+      "sha256": "6f6794db6a48cf25431d5bff5b9517f1684b167c2c06ab11a4952256053e6e88"
+    },
+    "results/yummer_archive/gtpase/paired_summary.tsv": {
+      "bytes": 35253,
+      "label": "Paired skin expression",
+      "rows": 152,
+      "sha256": "d9b90dc9984f15ac1a5874610afc8c2a97da6bdef530274826ea2c24e8621323"
+    },
+    "results/yummer_archive/gtpase/paired_tests.tsv": {
+      "bytes": 1062,
+      "label": "Paired test and sensitivities",
+      "rows": 11,
+      "sha256": "316f0e57a280a64788ed15f488f0ecf887cb1a1ef9f88bf324f336b31148649f"
+    },
+    "results/yummer_archive/gtpase/papilla_matched.tsv": {
+      "bytes": 10571,
+      "label": "Papilla and sheath state matching",
+      "rows": 60,
+      "sha256": "8cd1641730df67015c11adc8d8bac8a1c67945319113798c268d951e02475966"
+    },
+    "results/yummer_archive/gtpase/papilla_states.tsv": {
+      "bytes": 36231,
+      "label": "Papilla and sheath marker counts",
+      "rows": 480,
+      "sha256": "e1d6852c60853af50c76d9e1862125e9a4b5b83a1fa4048a30939769dc2e1257"
+    },
+    "results/yummer_archive/gtpase/profile_contrasts.tsv": {
+      "bytes": 145830,
+      "label": "Separate wall definitions",
+      "rows": 594,
+      "sha256": "83ea1ebea9f28f760c19bb5ea8863ae527eecfe6602ee175f3ed5e2242ed72a3"
+    },
+    "results/yummer_archive/gtpase/profile_mix.tsv": {
+      "bytes": 370,
+      "label": "Overlapping wall definitions",
+      "rows": 8,
+      "sha256": "a1f6a69c2a85104940248e87ad512da6d93eb4ec63ca0c136325b0ebd7bf2830"
+    },
+    "results/yummer_archive/gtpase/profile_shifts.tsv": {
+      "bytes": 156674,
+      "label": "Shifted vessel controls",
+      "rows": 864,
+      "sha256": "38ffe4130c5925da8f2dd0423377a38ada271b6a3ff5b86a93c0d2a9e8f2f1fe"
+    },
+    "results/yummer_archive/gtpase/projection_attribution.tsv": {
+      "bytes": 773020,
+      "label": "Gene-level contributions",
+      "rows": 2506,
+      "sha256": "b435abf9fefb44e46796294b14af0f59013a87b779d3c6808103694c7e340b75"
+    },
+    "results/yummer_archive/gtpase/projection_controls.tsv": {
+      "bytes": 2820,
+      "label": "Adjustment for other RNA signals",
+      "rows": 30,
+      "sha256": "085ebefcfbfc7d15c5339f348135e1680e985cba9dd81bfa5a9c930a56e92a4b"
+    },
+    "results/yummer_archive/gtpase/projection_labels.tsv": {
+      "bytes": 2654,
+      "label": "Arm abundance by reference cell label",
+      "rows": 18,
+      "sha256": "59093ad25b2fc13d9d01955c44e5bba8c3e9a60561e8c39206b8ed2900884847"
+    },
+    "results/yummer_archive/gtpase/projection_matched.tsv": {
+      "bytes": 1853,
+      "label": "Matched gene sets",
+      "rows": 15,
+      "sha256": "771f0967233ee1865133dae2153a0bb103e59a7b6633c75cf22f9d294a505c21"
+    },
+    "results/yummer_archive/gtpase/projection_tests.tsv": {
+      "bytes": 10362,
+      "label": "Gene list and chromosome sensitivity",
+      "rows": 99,
+      "sha256": "d8e47fddf0dd0eeb17ae2be2e63248f9272e393b8b7e4cc88f6c57f22eb022cb"
+    },
+    "results/yummer_archive/gtpase/regional_estimates.tsv": {
+      "bytes": 2257,
+      "label": "RNA correlations between disjoint sets of cells",
+      "rows": 21,
+      "sha256": "398a2d8af6d3273bd9755716b400a65bc0dcd9d4350f9080682ec72d7efb3296"
+    },
+    "results/yummer_archive/gtpase/regional_fields.tsv": {
+      "bytes": 32173,
+      "label": "Field coordinates and disjoint cell sums",
+      "rows": 381,
+      "sha256": "096de155084f251958b5821a6987ddf797f2a91c2166d18f97b7c4a795864571"
+    },
+    "results/yummer_archive/gtpase/regional_variants.tsv": {
+      "bytes": 112823,
+      "label": "Region size, covariate, split and depth checks",
+      "rows": 932,
+      "sha256": "e2695523ea5d6517b11c46d146b8e89593f1da7ec1adbc8332d2072c2aa68f59"
+    },
+    "results/yummer_archive/gtpase/repair_genes.tsv": {
+      "bytes": 78091,
+      "label": "Wound modules by source",
+      "rows": 800,
+      "sha256": "573bb6f7041a3c4570454a4f6052542184717fdaf230be6b844e1040edadebff"
+    },
+    "results/yummer_archive/gtpase/response_origin.tsv": {
+      "bytes": 10996,
+      "label": "Response sample metadata",
+      "rows": 115,
+      "sha256": "834d4855c61e045e80bf5cbaf7d0526351e6432fea0204108cee9a9d9b6a4681"
+    },
+    "results/yummer_archive/gtpase/serial_changes.tsv": {
+      "bytes": 13494,
+      "label": "Changes by mouse in the serial model",
+      "rows": 34,
+      "sha256": "d4bdcf861d4c18367487c1be8f38738c57298e6f37ac0de598ced96d417d2b41"
+    },
+    "results/yummer_archive/gtpase/serial_profiles.tsv": {
+      "bytes": 25476,
+      "label": "Serial biopsy signals",
+      "rows": 68,
+      "sha256": "f275114f29cf539b2a9d10e699ba82624051c3f0d1469e65e5fb65b2f2ddbe94"
+    },
+    "results/yummer_archive/gtpase/serial_tests.tsv": {
+      "bytes": 4106,
+      "label": "17 serial tumor pairs",
+      "rows": 24,
+      "sha256": "447ee876f870e46873823367c563765f3af1bd5288cd7e01bafdcb7d7db52264"
+    },
+    "results/yummer_archive/gtpase/skin_early.tsv": {
+      "bytes": 6300,
+      "label": "All 12 early comparisons",
+      "rows": 12,
+      "sha256": "e99e13e79693e9af2c2e8dbb1d4b8dfcdd31d1e73c947e111e6caf0b006b046d"
+    },
+    "results/yummer_archive/gtpase/skin_expression.tsv": {
+      "bytes": 2936330,
+      "label": "Skin targets by sample, library and cell class",
+      "rows": 13452,
+      "sha256": "f1f49fc7f8f40dc2e67d1679d5768ab22b94bee0c282821972354ec576367bd3"
+    },
+    "results/yummer_archive/gtpase/skin_features.tsv": {
+      "bytes": 1173616,
+      "label": "Features retained by each batch",
+      "rows": 21485,
+      "sha256": "222ba6ee7784dd65613edec5def52b10d0d7aebf8fba5f4bc2b976fe4ceb25a4"
+    },
+    "results/yummer_archive/gtpase/skin_mix.tsv": {
+      "bytes": 17773,
+      "label": "Composition and common support",
+      "rows": 81,
+      "sha256": "b2369e00c04f4f2fe5395ae9533532c6e69ff30d3fe2196f13d3fbe90f1a4386"
+    },
+    "results/yummer_archive/gtpase/skin_qc.tsv": {
+      "bytes": 1709,
+      "label": "Library size and QC",
+      "rows": 16,
+      "sha256": "81e6d9f355d8c15513fbc77a3a652d5785939725f5c15bc1c5c61cd5509f0af2"
+    },
+    "results/yummer_archive/gtpase/skin_replay.tsv": {
+      "bytes": 7040,
+      "label": "Count layer and denominator sensitivities",
+      "rows": 48,
+      "sha256": "1e009fda52b07c650f7b99e8b475566a1d2e841f8cabf463f1aeb4a4cef61ae7"
+    },
+    "results/yummer_archive/gtpase/skin_units.tsv": {
+      "bytes": 11097,
+      "label": "Skin expression by library",
+      "rows": 215,
+      "sha256": "357b774bf58fbe0450b8c79215da65570b02cf042cf51813206a717dde8819e5"
+    },
+    "results/yummer_archive/gtpase/sorted_changes.tsv": {
+      "bytes": 35066,
+      "label": "Sorted-cell controls and time points",
+      "rows": 280,
+      "sha256": "5662f7aba5e9d48465f74a28410e4b8f956aacc7b9ade78212f58d317b7e6e54"
+    },
+    "results/yummer_archive/gtpase/sorted_ec.tsv": {
+      "bytes": 37204,
+      "label": "Sorted endothelial references",
+      "rows": 693,
+      "sha256": "edc9bac4a5879c7439f1b5b5e2c08cc158f521fce0de6712b2c7e7b88780c3cc"
+    },
+    "results/yummer_archive/gtpase/sorted_profiles.tsv": {
+      "bytes": 22708,
+      "label": "Independent sorted cell profiles",
+      "rows": 18,
+      "sha256": "e25145c25338b4fcc61e155aa5539306f5dd2506dc0580c764914b52354a5796"
+    },
+    "results/yummer_archive/gtpase/sorted_tests.tsv": {
+      "bytes": 462,
+      "label": "Sorted-cell primary test",
+      "rows": 3,
+      "sha256": "21093201d1af0d71b2bcd09c7ef8762956a30d5cae7cf39ea13187f60bb9678d"
+    },
+    "results/yummer_archive/gtpase/spatial_groups.tsv": {
+      "bytes": 418665,
+      "label": "Spatial counts and detection",
+      "rows": 3528,
+      "sha256": "846460fbe1bd26576be80e0c16db0c22ab20e23647258e328a817602e1f0ccd7"
+    },
+    "results/yummer_archive/gtpase/spatial_intervals.tsv": {
+      "bytes": 211032,
+      "label": "Spatial block sensitivity",
+      "rows": 952,
+      "sha256": "eb71c91db17b12f408af0d6687995e5b228d8074a675ae353f813719dd41e91b"
+    },
+    "results/yummer_archive/gtpase/spatial_matched.tsv": {
+      "bytes": 76816,
+      "label": "Matched tumor rates",
+      "rows": 280,
+      "sha256": "af050fa26d23ae8f6975c36845971d70ca3c2a5f13d6ebe5effe13cb214f5026"
+    },
+    "results/yummer_archive/gtpase/spatial_mix.tsv": {
+      "bytes": 37640,
+      "label": "Territory composition",
+      "rows": 196,
+      "sha256": "49ebcaa27a6447248195c86b4b1ef44bdda1a0f570a1641421be8d55ac0b41e0"
+    },
+    "results/yummer_archive/gtpase/stroma_check.tsv": {
+      "bytes": 44085,
+      "label": "Stromal counts by source and assignment",
+      "rows": 648,
+      "sha256": "adfdec11e0d3d7cffd8a1ab810c0f12946af71e43b536ef1d96ce8d5a9eb540c"
+    },
+    "results/yummer_archive/gtpase/stroma_details.tsv": {
+      "bytes": 53864,
+      "label": "Stromal spatial assignment checks",
+      "rows": 324,
+      "sha256": "12b957bd0b5c00c9fc2ef8fbc09a0481b02175ef35cb355d947ebd1dc1c0d41a"
+    },
+    "results/yummer_archive/gtpase/stroma_effects.tsv": {
+      "bytes": 227367,
+      "label": "Within-library fibroblast RNA contrasts",
+      "rows": 856,
+      "sha256": "11e50f1a18eadc99cbbe7351af3d69d46638c480f3929c4936c6dc37a53ea736"
+    },
+    "results/yummer_archive/gtpase/stroma_intervals.tsv": {
+      "bytes": 4994,
+      "label": "Stromal profiles across original and tighter gates",
+      "rows": 30,
+      "sha256": "803d526132c7bc3f25423ad02902854afb2a226346cab053ec4950548b60b4a1"
+    },
+    "results/yummer_archive/gtpase/stroma_inventory.tsv": {
+      "bytes": 4846,
+      "label": "Fibroblast gate support and GTPase overlap",
+      "rows": 58,
+      "sha256": "d628768e46d7fabc818a91b4e0269499494e2417e4b42e507b79baf17ecee84e"
+    },
+    "results/yummer_archive/gtpase/stroma_sources.tsv": {
+      "bytes": 57199,
+      "label": "Compartment shares of stromal panel genes",
+      "rows": 972,
+      "sha256": "7cf14689fd014dcca836d9ed25b13d8ea116dc1d6a237cd26b3c806fe7b02a1c"
+    },
+    "results/yummer_archive/gtpase/stroma_spatial.tsv": {
+      "bytes": 3256,
+      "label": "Section stromal RNA counts",
+      "rows": 60,
+      "sha256": "bb8893e589f2e954dc6aba9f1dd8110e13db4c5a44ab08d20e4d23c362ebb794"
+    },
+    "results/yummer_archive/gtpase/stroma_test.tsv": {
+      "bytes": 75,
+      "label": "Rhoq and Rhoj transfer test in six tumors",
+      "rows": 1,
+      "sha256": "6ecacff590a8c07a43eee8e59c1f14bd506829e79736a631a4425744013e94d9"
+    },
+    "results/yummer_archive/gtpase/synthesis_alternate.tsv": {
+      "bytes": 3072,
+      "label": "Other cell rules and sex pools",
+      "rows": 36,
+      "sha256": "9d55cfc0fd6c1a327d788e3ec2a589392bd8cd3aae930a712923bfa067db49d0"
+    },
+    "results/yummer_archive/gtpase/synthesis_bins.tsv": {
+      "bytes": 1811783,
+      "label": "Counts and common weights for the detection comparisons",
+      "rows": 23583,
+      "sha256": "c1d0fdf1a0ac92b7bf1d81a0df5548cc3a658d22adcd96bc787cf1541672f044"
+    },
+    "results/yummer_archive/gtpase/synthesis_joint.tsv": {
+      "bytes": 1901,
+      "label": "Exploratory joint tests",
+      "rows": 9,
+      "sha256": "da49023f7d0cc1d0180dfbe3c802f694109f97131eb0f108996fb2c8e17554d6"
+    },
+    "results/yummer_archive/gtpase/synthesis_matched.tsv": {
+      "bytes": 13520,
+      "label": "Depth and state checks in paired skin",
+      "rows": 91,
+      "sha256": "df3b15124cb2315dc781e4c40c1f5cbb73d423ba404692131fa46b6e3163f7af"
+    },
+    "results/yummer_archive/gtpase/synthesis_rates.tsv": {
+      "bytes": 180558,
+      "label": "Detection rates for cells with zero or several markers",
+      "rows": 1052,
+      "sha256": "8d9a4991d04c3ac485f0df2d18427c1ceeea9eb0683bcdb9998b081c47171256"
+    },
+    "results/yummer_archive/gtpase/synthesis_studies.tsv": {
+      "bytes": 1967,
+      "label": "RNA ratios in six wound studies",
+      "rows": 18,
+      "sha256": "de6c73b60708b2fd4d0e60a19292614fe816763f069dce6b1d5f56b465683b62"
+    },
+    "results/yummer_archive/gtpase/transfer_bulk.tsv": {
+      "bytes": 17184,
+      "label": "Bulk response tests",
+      "rows": 65,
+      "sha256": "b190684b32c608f18062e27eda2dc085f613596462ca22de3858973a02982910"
+    },
+    "results/yummer_archive/gtpase/transfer_check.tsv": {
+      "bytes": 37756,
+      "label": "Cross-study label recovery",
+      "rows": 450,
+      "sha256": "4d75d0aa76883c2311203dfa028029308ff92fffda6ea683a6c54ee3fe847fa5"
+    },
+    "results/yummer_archive/gtpase/transfer_controls.tsv": {
+      "bytes": 5848,
+      "label": "Bulk model sensitivity",
+      "rows": 103,
+      "sha256": "f59d07f4520c3cb226a581f0dccf255c736ea4f3d15e5e99fce37c45b35b0663"
+    },
+    "results/yummer_archive/gtpase/transfer_libraries.tsv": {
+      "bytes": 2571,
+      "label": "Class prediction by library",
+      "rows": 66,
+      "sha256": "b39a2baccf2c842d90cdfeb44549031f26040eb2c5e1b2163699f3b3777ab9ef"
+    },
+    "results/yummer_archive/gtpase/transfer_panels.tsv": {
+      "bytes": 9987,
+      "label": "Bulk gene coverage",
+      "rows": 45,
+      "sha256": "bf11df4634742dab556f548a0d4148d3459a08c5e3db182ea8664846959bef0b"
+    },
+    "results/yummer_archive/gtpase/transfer_rank.tsv": {
+      "bytes": 384,
+      "label": "Bulk rank comparison",
+      "rows": 6,
+      "sha256": "b0f6e3b3a6b14d5ed111b3a9b8599c48bf4dbf4bd15590bd0886327e5d91a47c"
+    },
+    "results/yummer_archive/gtpase/transfer_samples.tsv": {
+      "bytes": 35529,
+      "label": "Bulk mouse profiles",
+      "rows": 115,
+      "sha256": "0cd6017aee989349e8461e88b8c6628ed9c2d7826a5b3e6471dfc1c9f4ff9995"
+    },
+    "results/yummer_archive/gtpase/validation_rates.tsv": {
+      "bytes": 117733,
+      "label": "External mouse and pool measurements",
+      "rows": 900,
+      "sha256": "3da0b7aaee3d46a49cb5fe11deb494dbf318d4c65e3c5a7a6f7c0bcd2a6c6137"
+    },
+    "results/yummer_archive/gtpase/validation_tests.tsv": {
+      "bytes": 99590,
+      "label": "External directional tests and sensitivities",
+      "rows": 432,
+      "sha256": "fda61a763cbfb13d593ede2ad8d95d94b8e893dd38bc3311be36fdf6b7595c6f"
+    },
+    "results/yummer_archive/perivascular/cells-per-area.tsv": {
+      "bytes": 69360,
+      "label": "perivascular · cells-per-area",
+      "rows": 708,
+      "sha256": "99303762a3395f9440437fa6964b290935aa515909cebf562d7194d7a75e3dcc"
+    },
+    "results/yummer_archive/perivascular/conditional-overlap.tsv": {
+      "bytes": 24323,
+      "label": "perivascular · conditional-overlap",
+      "rows": 50,
+      "sha256": "9edaa66d75e041945e99ba4906b06f3634cdf9f857a24bf2510dbe640b5f067e"
+    },
+    "results/yummer_archive/perivascular/marker-neighborhoods.tsv": {
+      "bytes": 178102,
+      "label": "perivascular · marker-neighborhoods",
+      "rows": 1204,
+      "sha256": "7688cb9680cd91bddb502adffa992ce5856d95250d081dfad02ae1bcac19a78a"
+    },
+    "results/yummer_archive/perivascular/perivascular-stains.tsv": {
+      "bytes": 78598,
+      "label": "perivascular · perivascular-stains",
+      "rows": 520,
+      "sha256": "970bee580bb3b9d6a3e1682a7e671468e20fe34073ab2a1e72d37ef67aa587ef"
+    },
+    "results/yummer_archive/perivascular/wall-distance-contrasts.tsv": {
+      "bytes": 100025,
+      "label": "perivascular · wall-distance-contrasts",
+      "rows": 128,
+      "sha256": "6f1c45a81d8bc471bdd97f9ee8e82a36486fe9f214c2699df52d1e1ad2ba127c"
+    },
+    "results/yummer_archive/perivascular/wall-distance-genes.tsv": {
+      "bytes": 321824,
+      "label": "perivascular · wall-distance-genes",
+      "rows": 5006,
+      "sha256": "496892c00729fa8514c44636729684d4a555008295cebda65972969320147c5c"
+    },
+    "results/yummer_archive/perivascular/wall-local-matches.tsv": {
+      "bytes": 93290,
+      "label": "perivascular · wall-local-matches",
+      "rows": 200,
+      "sha256": "01c83c5e815865737901d68b22f70cc586d2918ee48431601deaf13bd70571e5"
+    },
+    "results/yummer_archive/perivascular/wall-size-context.tsv": {
+      "bytes": 82598,
+      "label": "perivascular · wall-size-context",
+      "rows": 344,
+      "sha256": "63be1cf86a40cc6d0afbb77fbadce061a9ad385c75f140dd9a621f5449f621f8"
+    },
+    "results/yummer_archive/response/effects.tsv": {
+      "bytes": 83897,
+      "label": "response · effects",
+      "rows": 106,
+      "sha256": "71a65970f5f6e852c49a574c7070e512befb5d7b28593b35a1a77514d2da99d7"
+    },
+    "results/yummer_archive/response/yummer_gene_counts.tsv": {
+      "bytes": 682856,
+      "label": "response · yummer_gene_counts",
+      "rows": 5006,
+      "sha256": "34a346724caf9cc5f018de9d364d535791036aa95c537bef19ba22bece441aa7"
+    },
+    "results/yummer_archive/tumor/contrasts.tsv": {
+      "bytes": 132218,
+      "label": "tumor · contrasts",
+      "rows": 667,
+      "sha256": "28f3ba1b61c2805a9ab54939bc0a4c505355139a9657770b49a32842512e47b3"
+    },
+    "results/yummer_archive/whole/comparison.tsv": {
+      "bytes": 42724,
+      "label": "whole · comparison",
+      "rows": 182,
+      "sha256": "cad2c5d2d99d14f1345500ca246d00f71ef3cdd158242901bd2d03aa75dc839c"
+    }
+  }
+}

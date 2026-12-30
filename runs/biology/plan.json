@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "biology/lock.py": "df071b152edb39724a73f341e57f81bf677e0205debd0444986a1090d516d93c",
+    "configs/biology.yaml": "8fd4de8e4451e544c5a1701c150a66f4103990e0c42c4c050ed011b14e02ee1b",
+    "configs/protocol.yaml": "5275e6ed1e613d95e5efbaca2cf25f8d5e5c2e5990b01c846b4fca46fdd952e9",
+    "prompts/prompts/08_immune_organization.md": "21a7c39efa1c34f7c8e311e745eb59b78d2ee13daf01420f6070117bf14b912a",
+    "prompts/prompts/09_treatment_and_report.md": "0b4583546d9611b1ee42aed4b3481b42f4bf69ccce6952f09df511c98ea285d5",
+    "results/decision.json": "e44ecf50c6ebe5bb109788cc5b3b28b54f554a19554dcf9d2abdc0ae43a7410d",
+    "results/stage1_release.json": "a1721d5d701c35298a48a2ea63d5ca9c6d1ac9c2dd648213adacfa0a5c4b3398"
+  },
+  "scope": "Prospective design for two blood vessel questions. Calibration uses synthetic nulls only. Biological inference requires qualified measurements.",
+  "utc": "2026-12-20T06:50:40+00:00"
+}

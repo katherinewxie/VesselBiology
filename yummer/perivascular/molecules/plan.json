@@ -1,0 +1,51 @@
+{
+  "study": "yummer-raw-wall-gradients-1",
+  "timing": "Exploratory. Defined after the whole-region response, transcript, tumor-mask and Method A vascular analyses and before calculating this new wall-distance screen. There is one post-treatment section per label. Omissions, resampling, paired locations, checkerboards and technical controls measure sensitivity within this pair.",
+  "scope": "Locate RNA in the two frozen tumor regions relative to predicted blood-wall pixels. Use every Q20 genic position including unassigned transcripts. Do not move RNA to cell centroids. The earlier tumor mask and wall construction themselves depend on segmentation and RNA. This cannot establish cell identity, anatomical vessel identity, trafficking, signaling, perfusion, drug access, temporal order or resistance causality.",
+  "position": "Floor native x and y in micrometres and use the 1 µm grid in the original orientation. Primary distances are Euclidean, between pixel centers, to the nearest retained pixel of any frozen 8 µm Method A profile in the full supported section. Include only molecules and tissue area within the locked main tumor mask. Do not require the nearest wall to be within that mask.",
+  "bands_um": [0, 10, 25, 50, 100],
+  "primary": "Report the inclusive 0–25 µm, >25–50, >50–100, >100 bands. Compare 0–25 with >50–100. Use the ratio of per-10,000 genic molecule rates and the ratio of counts per mm². Each assigned or quality subset uses its own genic denominator. Compare the R near/far ratio to its S counterpart. Also report the separate rates and differences. Leave zero denominators missing. Flag contrasts with fewer than 20 marker molecules in either arm.",
+  "modules_from_response": ["T_core", "CD8", "cytotoxic", "myeloid", "IFN", "chemo_T", "division", "synthesis", "matrix", "mural", "adhesion", "glycolysis_hypoxia", "stress", "inhibitory", "processing", "chemo_myeloid", "scavenger", "inflammatory", "TGF"],
+  "extra_modules": {
+    "CD3": "Cd3d Cd3e Cd3g",
+    "basement": "Col4a1 Col4a2 Lama4 Lama5",
+    "contractile": "Tagln Myh11 Cnn1 Actg2",
+    "pericyte_RNA": "Cspg4 Pdgfrb Kcnj8 Abcc9 Notch3",
+    "fibroblast_RNA": "Col1a1 Col1a2 Lum Pdgfra Col14a1 Sfrp2 Cxcl14"
+  },
+  "individual": "Igf2bp1 Ccl2 Ccl7 Ccl12 Ccr2 Cxcl9 Cxcl10 Ifng Gzmb Prf1 Cd8a Cd8b1 Pdcd1 Cd274 Lgals9 Mki67 Top2a Mmp12 Arg1 Mrc1 Cxcl16 Cxcl12 Cxcr4 Cxcr3 Mmp13 Ngf Hmox1 Vegfa Vcam1 Icam1 Sele Selp Pdgfb Pdgfrb Cspg4 Myh11 Notch3 Angpt2 Apln Tagln Col1a1 Col1a2 Col4a1 Col4a2 Tnc Postn Fn1 Has2 Fap Mmp2 Hgf Timp1 Efnb2 Hif1a Slc2a1 Bmp2 Dmp1 Pcdh11x Map2 Csf1 Ptprc",
+  "exclusions": "Exclude the 15 blood-call and blocking genes, the eight corroborating endothelial genes in the earlier audit and the two mask panels from the exploratory ranking. No blood-call or blocking gene is an endpoint. Retain the tumor12 module as a composition diagnostic only. All raw rates pool compartments. Division and IFN RNA can arise in several cell populations. No gene panel proves cell lineage.",
+  "variants": "Always preserve geometry. Compare ≥2 and ≥4 source-cell components, retained direct wall pixels only, landmarks clipped to the region, 10–25 µm excluding every pixel within 10 µm, and 0–25 µm after excluding uncertain tissue and the wall itself. Repeat using the disjoint panel-B region, the mask intersection, and the old 100 µm erosion. Check Q30, assigned and nuclear Q20 reads, and a normalization excluding marker genes used in wall calls. Count negative-control probes, negative codewords and genomic controls independently.",
+  "local": {
+    "field_um": [100, 200, 400],
+    "primary_um": 200,
+    "min_area_um2": 2500,
+    "min_genic": 5000,
+    "description": "Keep near and far fractions in the same square when each meets area and count thresholds. Standardize each side to the same weights proportional to the harmonic mean of their actual areas. Shift origins by half a field in each dimension. Report support and effective field counts.",
+    "matching": "At the native 25 µm tumor grid, require over half a tile and ≥1000 genic calls in each candidate arm. Pair a near piece to a far piece in the same 400 µm block without replacement. Require center distance ≤150 µm, genic density ratio ≤1.25 and absolute tumor12 difference ≤50 per 10k. Maximize pair count before minimizing squared scaled distances. Report equal-pair-weighted rates. Repeat without the composition limit and in the >10–25 µm ring.",
+    "min_tile_area_um2": 313,
+    "min_tile_genic": 1000,
+    "pair_block_um": 400,
+    "distance_um": 150,
+    "density_ratio": 1.25,
+    "tumor_caliper": 50
+  },
+  "spatial": {
+    "blocks_um": [400, 800, 1200],
+    "draws": 3000,
+    "seed": 4896022,
+    "description": "For each section compare the entire domain with all single-block omissions around four grid origins. Independently resample whole 800 µm blocks at the native origin with replacement in each section. Report central 95% ranges for the two gradients and their ratio, with finite draws counted. These are conditional location sensitivities. Do not compute animal-level p values."
+  },
+  "shift": {
+    "radii_um": [125, 200],
+    "directions": 16,
+    "interior_um": 201,
+    "description": "Hold all outcome locations fixed at least 201 µm inside the same tumor mask. Read the original wall distance at locations offset by an integer translation in each of 16 directions for each radius. No wrapping or change to count locations. Compare with the unshifted gradient on the identical support. This is a positional diagnostic, not a randomization test of a treatment effect."
+  },
+  "discovery": {
+    "checkerboard_um": 600,
+    "min_per_arm": 60,
+    "min_per_half_arm": 10,
+    "description": "Consider the rest of the panel only after displaying the specified outcomes. Search for large R/S changes in near/far per-10k ratios with adequate counts across the four arms and both alternating spatial subsets. Record the entire search and check consistency in disjoint locations, the outer ring, Q30 and multi-cell landmarks. Any selected lead is post hoc and requires independent replication."
+  }
+}

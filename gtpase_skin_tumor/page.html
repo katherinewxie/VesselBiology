@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="ArborST gtpase_skin_tumor/report.py">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Cdc42 and Rhoj in mouse melanoma and skin · 15 Xenium sections · ArborST</title>
+<style>@@STYLE@@</style>
+</head>
+<body id="top">
+<a class="s-skip" href="#findings">Skip to findings</a>
+<header class="s-mast"><div class="s-wrap">
+  <a href="#top" class="s-home">Arbor<span>ST</span></a>
+  <nav aria-label="15-section study">
+    <a href="#findings">Findings</a><a href="#gt-compare">YUMMER</a><a href="#celltypes">Cell types</a>
+    <a href="#states">States</a><a href="#quality">Quality</a><a href="#maps">Maps</a>
+    <a href="#compare">Contrasts</a><a href="#pathways">Programs</a><a href="#robust">Checks</a>
+    <a href="#methods">Methods</a><a href="#limits">Next steps</a><a href="#xr-evidence">Data</a>
+  </nav>
+  <select id="st-jump" aria-label="Jump to a report section"><option value="">Jump to section</option></select>
+</div></header>
+<noscript>Enable JavaScript for the offline plots, section maps and data downloads.</noscript>
+<main>
+<header class="s-hero" id="findings"><div class="s-wrap">
+  <div class="s-eyebrow">Mouse atlas &nbsp; / &nbsp; 15 Xenium sections &nbsp; / &nbsp; Exploratory study</div>
+  <h1>Where do melanoma and skin express <i>Rhoj</i> and <i>Cdc42</i>?</h1>
+  <p>In all seven melanomas, endothelial cells have more <i>Rhoj</i> RNA per million transcripts than tumor-like cells. Yet tumor-like cells account for much of the signal. In resistant YUMMER1.7, these cells have about half the <i>Rhoj</i> concentration seen in sensitive tissue. Their <i>Cdc42</i> concentration is similar in both sections.</p>
+  <div class="s-facts">
+    <div><strong>@@YS@@ → @@YR@@ CPM</strong><p><b><i>Rhoj</i> in YUMMER1.7</b> · Profile-based calls across each section. The decrease persists with a second cell definition.</p></div>
+    <div><strong>@@EN@@×</strong><p><b>Endothelial / tumor <i>Rhoj</i></b> · Range of seven ratios within individual melanomas. Mural cells also carry substantial RNA.</p></div>
+    <div><strong>6 of 7 sections</strong><p><b>Myeloid / tumor <i>Cdc42</i></b> · Ratios of @@MY@@× with lower uncertainty bounds above one. The seventh estimate is imprecise.</p></div>
+  </div>
+  <p class="s-aside">One sensitive and one resistant YUMMER1.7 section. The agent for this pair is unspecified. RNA cannot establish enzyme activity, drug response or a mechanism of resistance. <i>Rhoq</i> is absent from this spatial panel.</p>
+  <a href="#gt-compare">Compare the cell definitions ↓</a> &nbsp; · &nbsp; <a href="#xr-evidence">Inspect the 30 tables ↓</a>
+</div></header>
+
+<section id="top-heat" class="s-part"><div class="s-wrap">
+  <div class="s-label">01 &nbsp; / &nbsp; Section overview</div>
+  <h2>Which cells carry the signal?</h2>
+  <p class="s-lead">The same gene can have a high concentration in a rare cell type and most of its molecules elsewhere. The table shows concentrations for each cell type. The <a href="#xr-origin">source comparison</a> asks how many molecules each group contributes.</p>
+  <figure>
+    <div class="s-tools"><div id="hg" class="s-toggle" role="group" aria-label="Overview gene"></div><div id="hkey" class="s-key"></div></div>
+    <div id="heat"></div>
+    <figcaption>Cells have ≥50 assigned, quality-filtered gene transcripts. Each entry is the target count per million panel gene transcripts (CPM) in that group. A dash means &lt;5,000 transcripts or no assignment. A zero is an observed zero. Hover or focus a value for counts. Scroll wide tables horizontally.</figcaption>
+  </figure>
+  <div class="s-halves">
+    <div><h3>Melanomas vary across models</h3>
+      <p>Tumor-like <i>Rhoj</i> spans @@B16@@ CPM in B16 and @@YUMM@@ in YUMM1.7, including sections labeled ARN22089. The resistant YUMMER1.7 value falls below both ranges. Model, sampling and RNA quality differ across sections.</p></div>
+    <div><h3>The skin comparison has less support</h3>
+      <p>Across four usable skin sections, fibroblast <i>Rhoj</i> spans @@SK_F@@ CPM and epidermis spans @@SK_E@@. Four further sections have too few molecules to interpret. The <a href="#xr-skin">separate wound atlas</a> lets us check the direction across single-cell libraries.</p></div>
+  </div>
+</div></section>
+
+@@COMPARE@@
+
+<section class="s-part" id="celltypes"><div class="s-wrap">
+  <div class="s-label">02 &nbsp; / &nbsp; Concentration and enrichment</div>
+  <h2>Within a section, the two genes favor different cell types</h2>
+  <div class="s-grid">
+    <div>
+      <h3>Compare like cells first</h3>
+      <p>Use the first plot to compare the same cell type in different sections. Endothelial profiles carry more <i>Rhoj</i> than the tumor cells around them. Myeloid profiles tend to have higher <i>Cdc42</i>. The genes differ in probe design and capture, so absolute comparisons between genes are descriptive.</p>
+      <p>Profiles pool evidence from many transcripts. We removed the target genes from classifier features. The vendor clusters used to seed some profiles could still reflect those genes indirectly.</p>
+    </div>
+    <figure><h3>RNA by model and section</h3>
+      <div class="s-tools"><label>Cell type<select id="ct" aria-controls="c1"></select></label><div class="s-key"><span class="s-mark">● Rhoj</span><span class="s-alt">◆ Cdc42</span></div></div>
+      <div id="c1" class="s-plot" role="group" aria-label="Concentration within each section"></div>
+      <figcaption>CPM, with the wider envelope of counting and 250 µm block intervals. Each group contributes ≥5,000 transcripts. <span id="c1info"></span></figcaption>
+    </figure>
+    <div>
+      <h3>Then compare lineages on the same tissue</h3>
+      <p>Within-section ratios reduce sensitivity to a common capture factor. Local preservation, cell depth and boundary errors can still differ. A ratio of one means the same target concentration in each group.</p>
+      <p><i>Rhoj</i> is detectable in both endothelial and mural cells. It cannot by itself identify a blood vessel. The reference tissues and tumor-like populations also express it.</p>
+    </div>
+    <figure><h3>Ratios within a section</h3>
+      <div class="s-tools"><label>Gene and comparison<select id="rt" aria-controls="c2"></select></label></div>
+      <div id="c2" class="s-plot" role="group" aria-label="Cell-type ratios within each section"></div>
+      <figcaption>Logarithmic scale. A half-count protects sparse ratios. Intervals combine counting uncertainty and joint resampling of occupied tissue blocks. Hover for counts and the number of blocks.</figcaption>
+    </figure>
+  </div>
+  <details><summary>Read concentrations and ratios with their denominators</summary><div id="ltab"></div><div id="wtab"></div></details>
+</div></section>
+
+<section class="s-part s-tint" id="states"><div class="s-wrap">
+  <div class="s-label">03 &nbsp; / &nbsp; Marker-defined states</div>
+  <h2>The state signal depends on the melanoma model</h2>
+  <p class="s-lead">Neural crest-like tumor cells have higher <i>Rhoj</i> than their parent population in sensitive YUMMER1.7 and control YUMM1.7. The other five intervals include equal expression. In resistant YUMMER1.7, only 45 <i>Rhoj</i> molecules support that state estimate.</p>
+  <figure>
+    <div class="s-tools">
+      <div class="s-toggle" id="sg" role="group" aria-label="State gene"></div>
+      <label>Parent cell type<select id="sct" aria-controls="c8"></select></label>
+      <label>Marker state<select id="sview" aria-controls="c8"></select></label>
+      <div class="s-key"><span class="s-mark">● State estimate</span><span class="s-match">━ 95% counting interval</span></div>
+    </div>
+    <p id="st-support" class="s-small" aria-live="polite"></p>
+    <div id="c8" class="s-plot" role="group" aria-label="State to parent log ratio and intervals"></div>
+    <figcaption>Each comparison uses all calls of the same parent type in that section, including the state itself. Zero denotes equal concentrations. Counting intervals condition on the observed labels and tissue. They omit spatial and animal variation.</figcaption>
+  </figure>
+  <div class="s-halves">
+    <div><h3>Sprouting is one possible source</h3>
+      <p>Tip or sprouting endothelial cells have @@EC@@ CPM of <i>Rhoj</i>. Mural states span @@MURAL@@ CPM. This overlap limits cell identification from one transcript. Any spatial association should also be checked in cells away from vascular and stromal neighbors.</p></div>
+    <div><h3>Low counts limit the arterial claim</h3>
+      <p>Only three arterial / Notch-high groups met the display rule. Their <i>Cdc42</i> counts are 1, 3 and 10. Each interval includes the endothelial parent concentration. These data leave a specific arterial enrichment unresolved.</p></div>
+  </div>
+  @@ARTERIAL@@
+  <details><summary>Review all supported named states in the seven melanomas</summary><div id="stab"></div></details>
+  <details><summary>How a state and its uncertainty were defined</summary>
+    <p>We required two detected markers and scored each gene list against the expectation for that cell’s depth using pooled frequencies in its model. The leading score had to exceed 2.5 and beat the next score by more than one. The classifier leaves the remainder unassigned. The figure requires ≥40 cells, ≥5,000 transcripts and a positive parent gene count. The <a href="#xr-origin">YUMMER decomposition</a> includes the remainder.</p>
+    <p class="s-equation">Marker score = (observed − expected) / √(expected + 0.5)</p>
+    <p>The state log₂ ratio uses a half-count in each rate. Conditional on the parent target count <i>N</i>, the fraction accounted for by the state has a Beta(<i>n</i> + ½, <i>N</i> − <i>n</i> + ½) posterior. Divide its 2.5th and 97.5th percentiles by the state’s share of all parent RNA to obtain the counting interval on a ratio scale.</p>
+  </details>
+</div></section>
+
+<section class="s-part" id="quality"><div class="s-wrap">
+  <div class="s-label">04 &nbsp; / &nbsp; Measurement quality</div>
+  <h2>RNA depth varies by almost two orders of magnitude</h2>
+  <p class="s-lead">Median assigned panel transcripts per segmented cell range from @@RANGE@@. More counts per cell can follow from better RNA recovery alone. The seven melanoma sections also show a strong inverse relationship between depth and <i>Cdc42</i> CPM.</p>
+  <div class="s-key"><span class="s-mark">● Rhoj</span><span class="s-alt">◆ Cdc42</span> &nbsp; Seven melanoma sections · all segmented cells</div>
+  <div class="s-halves">
+    <figure><h3>Molecules per cell</h3>
+      <div id="c3" class="s-plot" role="group" aria-label="Target counts per cell by median depth"></div>
+      <figcaption>Raw assigned molecules divided by all segmented cells. The two scales use exactly the same sections.</figcaption></figure>
+    <figure><h3>Molecules per million transcripts</h3>
+      <div id="c4" class="s-plot" role="group" aria-label="Assigned RNA concentration by median depth"></div>
+      <figcaption>Spearman ρ for <i>Cdc42</i> is @@RHOC@@ (two-sided <i>p</i> = @@PC@@). For <i>Rhoj</i> it is @@RHOR@@ (<i>p</i> = @@PR@@). All 5,040 rank permutations, with no adjustment.</figcaption></figure>
+  </div>
+  <p class="s-callout">Model and quality vary together. These descriptive rank tests assume exchangeable section ranks, which may fail here. They cannot isolate a depth effect or identify a treatment effect.</p>
+  <h3>Seven melanoma sections, four lower-depth skin sections and four quality checks</h3>
+  <p>Tier A requires ≥500 assigned molecules of each target and ≥10,000 cells with at least 50 transcripts. Tier B requires ≥25 of each target. Tier C contributes quality information only. All fifteen rows remain available for audit.</p>
+  <div id="qt"></div>
+  <details><summary>Inspect the B16 genomic controls</summary>
+    <p>In B16 control B, @@ART@@ of depth-eligible cells carry an artifact profile. Across B16 sections, these profiles have @@DNA@@ genomic control counts per million assigned panel molecules, compared with @@BG@@ for tumor profiles. The controls flag background risk. They cannot identify the binding substrate of an individual gene probe.</p>
+    <p>Tier labels reflect the two gene counts and the number of RNA-supported cells. Even tier A cannot establish comparable RNA preservation between sections. Background-adjusted and nuclear counts are sensitivity checks.</p>
+  </details>
+</div></section>
+
+<section class="s-part s-tint" id="maps"><div class="s-wrap">
+  <div class="s-label">05 &nbsp; / &nbsp; Spatial context</div>
+  <h2>Stroma shapes the resistant tissue map</h2>
+  <p class="s-lead">In resistant YUMMER1.7, local <i>Rhoj</i> concentration tracks the fibroblast share of typed RNA (ρ = @@RFIB@@) and varies inversely with tumor share (ρ = @@RTUM@@). An RNA-rich region can contain several sources.</p>
+  <figure>
+    <div class="s-tools">
+      <div id="mt" class="s-toggle" role="group" aria-label="Section set"></div>
+      <div id="mg" class="s-toggle" role="group" aria-label="Map gene"></div>
+      <div id="mkey" class="s-key"></div>
+    </div>
+    <div id="mp" aria-label="All Q20 transcripts including those outside cell boundaries"></div>
+    <output id="read" aria-live="polite"></output>
+    <figcaption>All Q20 gene transcripts, including unassigned molecules. Each map has a 1 mm scale bar. Each displayed 100 µm square has ≥20 transcripts and pools its eight neighbors. Pooled minimums are 5,000 for melanoma and 1,500 for skin. Gray squares in tier C sections show coverage only. Color saturates at the scale maximum. Blank areas lack support.</figcaption>
+  </figure>
+  <details><summary>Why the numbers use unsmoothed squares</summary>
+    <p>The descriptive correlations use unsmoothed 100 µm squares with ≥2,000 transcripts and typed cells. Adjacent squares can share the same tissue structures. The extra variation after subtracting Poisson counting noise in the resistant section is @@CVR@@ for <i>Rhoj</i> and @@CVC@@ for <i>Cdc42</i>, expressed as coefficients of variation. The maps use pooling only for display.</p>
+    <p>The tissue geometry, local RNA fraction and cell assignments all affect the map. Assigned-cell counts, nuclear counts and the intersection of the two tumor definitions provide complementary checks.</p>
+  </details>
+</div></section>
+
+<section class="s-part" id="compare"><div class="s-wrap">
+  <div class="s-label">06 &nbsp; / &nbsp; Between sections</div>
+  <h2>The YUMMER decrease is larger than the changes in the ARN22089 pairs</h2>
+  <p class="s-lead">For tumor-like <i>Rhoj</i>, matching cell depth leaves a resistant / sensitive ratio of @@DFOLD@@. Among 300 similarly abundant genes, @@YPCT@@ shift at least as far from their median change. This is a descriptive rank. Hundreds of unrelated features can move between sections.</p>
+  <figure>
+    <div class="s-tools">
+      <div class="s-toggle" id="fg" role="group" aria-label="Contrast gene"></div>
+      <label>Cell type<select id="fct" aria-controls="c5"></select></label>
+    </div>
+    <div class="s-key"><span class="s-mark">● Measured, 95% interval</span><span class="s-alt">◇ Depth-matched</span><span class="s-match">▬ Middle 95% of matched genes</span></div>
+    <div id="c5" class="s-plot" role="group" aria-label="Measured and depth-matched changes versus the panel"></div>
+    <figcaption>Log₂ concentration ratio for the first named section divided by the second. A value of −1 means half as much. An absent diamond indicates there was no sufficiently supported depth band in common. The gray band describes the panel genes.</figcaption>
+  </figure>
+  <div class="s-halves">
+    <div><h3>What the B16 controls tell us</h3>
+      <p>The two B16 controls differ by @@B16C@@× in tumor-like <i>Cdc42</i>. In YUMM1.7 the ARN22089 / control ratio is @@YUMMC@@×, yet @@ZPCT@@ of expression-matched genes shift at least as far from their median. Depth, handling and biological differences remain inseparable.</p></div>
+    <div><h3>Keep the response labels separate</h3>
+      <p>Each YUMMER1.7 response group has one section. YUMM1.7 is a separate model. ARN22089 annotations in the B16, YUMM1.7 and skin specimens do not identify the exposure, dose or timing for YUMMER1.7. We compare them separately.</p></div>
+  </div>
+  <details><summary>Review all 52 gene and cell-type contrasts</summary><div id="ctab"></div></details>
+</div></section>
+
+<section class="s-part s-tint" id="pathways"><div class="s-wrap">
+  <div class="s-label">07 &nbsp; / &nbsp; 43 gene sets</div>
+  <h2>The interferon signal spans multiple cell types</h2>
+  <p class="s-lead">The Hallmark interferon-γ response list rises @@IFN@@× across six eligible cell types in resistant YUMMER1.7. Several RNA programs change together. Their concentration can reflect immune recruitment, tumor state or preserved RNA. The screens below rank hypotheses.</p>
+  <figure>
+    <div class="s-tools"><label>Between-section gene set<select id="pm" aria-controls="c9"></select></label></div>
+    <p class="s-small" id="ptitle" aria-live="polite"></p>
+    <div class="s-key"><span class="s-mark">● All eligible cells</span><span class="s-alt">◇ Depth-matched</span><span class="s-match">▨ B16 control reference</span></div>
+    <div id="c9" class="s-plot" role="group" aria-label="Module changes relative to expression-matched sets"></div>
+    <figcaption>Scores express the log₂ change relative to the mean and standard deviation of 400 matched sets. Shading spans ±@@ZC@@ standard deviations, the 95th percentile of absolute tumor scores in the B16 control pair. Its maximum is @@ZMAX@@. The shading gives context across models and cell types. An extreme score alone cannot establish significance.</figcaption>
+  </figure>
+  <p>The two B16 controls differ by more than three reference standard deviations for @@CCTRL@@ of 43 tumor gene sets. B16 ARN22089 comparisons yield @@ACOUNT@@ versus control A and @@BCOUNT@@ versus control B. The YUMM1.7 comparison yields @@YCOUNT@@. The reference sets cannot estimate variability among animals.</p>
+  <details><summary>Inspect the selected set, gene counts and adjusted empirical tails</summary><div id="mtab"></div></details>
+  <h3>Does detection of a GTPase mark a different cell state?</h3>
+  <p>Within each section, compare cells with and without a detected target at similar RNA depth. In resistant tumor-like cells the sprouting score is @@TIP@@ log₂ units higher with <i>Rhoj</i> detection. The difference falls to @@TIP_FAR@@ away from stromal and endothelial cells. Proximity can contribute to an apparent tumor-cell association.</p>
+  <figure>
+    <div class="s-tools">
+      <div class="s-toggle" id="ag" role="group" aria-label="Association gene"></div>
+      <label>Cell type<select id="act" aria-controls="c10"></select></label>
+      <label>Within-section gene set<select id="am" aria-controls="c10"></select></label>
+    </div>
+    <p id="atitle" class="s-small" aria-live="polite"></p>
+    <div class="s-key"><span class="s-mark">● All eligible cells</span><span class="s-alt">◇ Tumor cells &gt;30 µm away</span></div>
+    <div id="c10" class="s-plot" role="group" aria-label="Log change comparing cells positive and negative for the selected gene"></div>
+    <figcaption>Positive means at least one assigned transcript. A negative cell can still express the gene. The tested gene is omitted from RNA depth and the denominator. Menus show only supported combinations. The restricted comparison uses distance to the nearest fibroblast, mural or endothelial profile center.</figcaption>
+  </figure>
+  <details><summary>Inspect positive and negative counts for this selection</summary><div id="atab"></div></details>
+  <h3>The hypoxia comparison changes direction across sections</h3>
+  <p>Four of seven tumor sections have a positive association between <i>Rhoj</i> detection and the Hallmark hypoxia list. YUMMER1.7 switches from a negative association in sensitive tissue to a small positive association in resistant tissue. The <a href="#xr-programs">comparison across gene lists and spatial fields</a> shows the limits of that pattern.</p>
+  @@HYP@@
+  <details><summary>Review set selection, null draws and multiple testing</summary>
+    <p>We fixed panel membership for the curated, Hallmark and Reactome sets. Level estimates require ≥50,000 group transcripts and ≥2,000 gene-set counts. Between-section contrasts require ≥100,000 total and ≥1,000 set counts on each side. Comparisons within sections require ≥150 target-positive cells and ≥1,000 set counts on the positive side. Each contributing depth band has &gt;20,000 transcripts in each arm. We weight log₂ ratios by minimum shared exposure.</p>
+    <p>Each of 400 reference sets samples distinct genes within that set from matching abundance deciles. The reference sets exclude both GTPases. Other genes can overlap the tested list and different draws can share genes. We center at the reference mean and count absolute deviations at least as large as observed. The empirical tail is (1 + count) / 401. Benjamini–Hochberg adjustment covers all rows and variants in each screen separately.</p>
+    <p><strong>No adjusted empirical tail is below 0.05.</strong> Normal-approximation scores and tails remain in the downloads for comparison. They can overstate the precision of extreme rankings. See the <a href="#xr-programs">archived and corrected analysis</a> for the exact minima, support changes and correction details.</p>
+  </details>
+</div></section>
+
+<section class="s-part" id="robust"><div class="s-wrap">
+  <div class="s-label">08 &nbsp; / &nbsp; Sensitivity checks</div>
+  <h2>The YUMMER gap survives stricter tumor calls</h2>
+  <p class="s-lead">Nuclear transcripts, confident profiles and cells away from potential stromal sources all give a lower tumor-like <i>Rhoj</i> concentration in resistant tissue. Even the ranges across nine similarly populated tiles in each section are disjoint. Each section still represents one specimen.</p>
+  <div id="rtab"></div>
+  <p class="s-small">S denotes sensitive and R resistant. Removing two <i>Rhoj</i>-rich vendor clusters is an asymmetric sensitivity check on S. Positional tiles split each section by x tertile, then y tertile within each x band. The table reports minima and maxima across tiles.</p>
+  <h3>Depth and local surroundings can act together</h3>
+  <div class="s-tools">
+    <div class="s-toggle" id="dg" role="group" aria-label="Tumor checks gene"></div>
+    <div class="s-key" id="series-key"></div>
+  </div>
+  <div class="s-halves">
+    <figure><h3>By tumor cell depth</h3>
+      <div id="c6" class="s-plot" role="group" aria-label="Concentration by assigned transcript depth band"></div>
+      <figcaption>Assigned gene transcripts per tumor cell. Sparse bands are omitted. Depth matching restricts the comparison to common bands.</figcaption></figure>
+    <figure><h3>By distance to an endothelial cell</h3>
+      <div id="c7" class="s-plot" role="group" aria-label="Concentration by distance to an endothelial center"></div>
+      <figcaption>Distance in µm from a tumor center to the nearest endothelial profile center. These bands pool depths. The <a href="#xr-origin">landmark check</a> also uses reconstructed blood wall evidence.</figcaption></figure>
+  </div>
+  <details><summary>Inspect depth and distance estimates with counts</summary><div id="btab"></div></details>
+  <h3>Do the two transcripts occur together?</h3>
+  <p>Across @@NCO@@ tumor populations with &gt;20 expected double detections, observed joint detection is @@CO@@× the expectation from independent Poisson sampling at each cell’s depth. Local variation, mixture and segmentation can all affect this ratio. It cannot establish antagonism between the proteins.</p>
+</div></section>
+
+<section class="s-part s-tint" id="methods"><div class="s-wrap">
+  <div class="s-label">09 &nbsp; / &nbsp; Design and verification</div>
+  <h2>How the evidence was assembled</h2>
+  <p>The study spans three B16, two YUMM1.7, two YUMMER1.7 and eight skin sections. Two workbooks and the panel definitions identify the samples and targets. We checked cell-matrix counts against assigned quality-filtered transcript records in every section. The <a href="#xr-evidence">data and code</a> include audit tables, the marker definitions and a reproduction guide. The source run and cell-level records stay in the authorized workspace.</p>
+  <p class="s-equation">CPM = 10⁶ × Σ target transcripts / Σ panel gene transcripts</p>
+  <p>We sum both counts over the stated cells or area before division. All Q20 estimates include unassigned RNA. The section estimates labeled assigned use all segmented cells. Cell typing starts at 50 assigned transcripts. This report uses the full gene panel as its denominator unless a view names a different set. CPM is a transcript fraction, so other highly expressed genes can alter it.</p>
+  <details><summary>Cell assignment and held-out profile checks</summary>
+    <p>Within each melanoma model and the pooled skin group, strong marker anchors and selected vendor clusters define reference profiles. We smooth each profile toward the group background, score the observed transcripts under a multinomial model, sum subprofile probabilities by type and keep top posterior ≥0.90. Remaining cells are ambiguous. These probabilities rely on model assumptions.</p>
+    <p>A seeded half-split fits profiles on one part of the reference cells and scores the others with the anchor marker genes suppressed. Precision and recall refer to those internal labels. Training and evaluation share sections, so these checks cannot rule out systematic errors or establish malignancy.</p>
+    <div id="vt"></div>
+  </details>
+  <details><summary>Counting intervals, depth bands and matched genes</summary>
+    <p>Gene CPM intervals combine exact Poisson counting limits and 1,000 bootstrap samples of occupied 250 µm squares for section and lineage estimates. Gene log₂ contrasts and lineage ratios use half-count regularization with an approximate counting interval. We use the outer limits of that interval and the spatial percentiles. State intervals follow the conditional calculation above. These uncertainty summaries characterize the sampled tissue. They do not measure variation across animals.</p>
+    <p>Gene contrasts use groups with ≥50,000 transcripts on each side and, outside skin, ≥50 cells per side. Depth bands start at 50, 100, 200, 400 and 800 assigned panel transcripts. The depth check averages gene fractions in common bands with &gt;20,000 transcripts per arm and a 0.2-count offset. Both sides use the same weights proportional to the smaller exposure in each band.</p>
+    <p>For each target we select the 300 other genes nearest in mean log₂ CPM across the two sections. We resolve equal distances in panel order. The calibrated change subtracts their median, and the descriptive rank counts absolute deviations from that median at least as large as the target’s deviation.</p>
+  </details>
+  <details><summary>Research context and interpretation</summary>
+    <p>Published experiments link RhoJ to <a rel="noreferrer" href="https://pubmed.ncbi.nlm.nih.gov/21148427/">endothelial motility</a>, <a rel="noreferrer" href="https://pubmed.ncbi.nlm.nih.gov/24928894/">focal adhesion turnover</a> and <a rel="noreferrer" href="https://pubmed.ncbi.nlm.nih.gov/23253891/">melanoma invasion</a>. These findings motivate distinguishing vascular from tumor-cell expression here.</p>
+    <p><a rel="noreferrer" href="https://pubmed.ncbi.nlm.nih.gov/35385746/">Jahid and colleagues</a> studied disruption of CDC42–effector interactions with ARN22089 in melanoma. Our tissue measurements cover RNA. They cannot determine target engagement, GTP loading, phosphorylation or the identity of the YUMMER exposure.</p>
+  </details>
+  <details><summary>Offline visualization license</summary><pre>@@LICENSE@@</pre></details>
+</div></section>
+
+<section class="s-part" id="limits"><div class="s-wrap">
+  <div class="s-label">10 &nbsp; / &nbsp; What would change the interpretation?</div>
+  <h2>Prioritize the tumor-cell result for replication</h2>
+  <ol>
+    <li><strong>Check the exposure and specimen records.</strong> Confirm treatment, timing, mouse identifiers, processing, depth and section relationships. Independent animals with balanced handling are needed to estimate the response association.</li>
+    <li><strong>Locate the remaining signal.</strong> An orthogonal readout of tumor lineage, fibroblast and endothelial identity alongside <i>Rhoj</i> would test whether the same tumor populations lose RNA. Verify <i>Rhoq</i> with a measurement that includes it.</li>
+    <li><strong>Separate abundance and activity.</strong> Compare the tumor <i>Rhoj</i> decrease, stable <i>Cdc42</i> and shifts in effector RNA to protein abundance, active GTPases and independent pathway readouts. The current evidence supports a candidate change in tumor state. It leaves the causal direction open.</li>
+  </ol>
+  <p>To review the same sections in the broader study, see the <a href="yummer.html#gt-compare">focused YUMMER report</a> and the <a href="index.html#gt-compare">investigator report</a>. The <a href="#xr-evidence">offline data selector</a> contains the complete aggregate tables.</p>
+</div></section>
+</main>
+<footer class="s-footer"><div class="s-wrap">ArborST &nbsp; / &nbsp; Internal mouse research &nbsp; · &nbsp; <a href="#top">Return to the overview ↑</a></div></footer>
+<script type="application/json" id="st-data">@@DATA@@</script>
+<script>@@PLOTLY@@</script>
+<script>@@PLOTS@@</script>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+{
+  "archive": "reports/methods/ArborST_methods.zip",
+  "archive_sha256": "2501b0fd9f990f4f4003a8d8a66b451d640bfb2abba15ddfc1b89d7ecc0fecf1",
+  "artifacts": {
+    "accounting": {
+      "bytes": 767,
+      "path": "runs/through-06-resources.tsv",
+      "sha256": "f51dc288455dfb66708f9cdb7d58aa6d87fff334ac3e4996ce51ca98cb94363e"
+    },
+    "benchmark_inspection": {
+      "bytes": 5893,
+      "path": "results/benchmark_inspection.json",
+      "sha256": "7bd8a94ce7624d253ac3c0941cc6202eef3c2dddabfa7d166fbdc021517e9474"
+    },
+    "bundle": {
+      "bytes": 155990302,
+      "path": "results/ArborST_bundle.zip",
+      "sha256": "4c1f675e35bf2b9aa8f2920e6cbde608d628c27bf6b6b4bc218acb4051dcae09"
+    },
+    "bundle_index": {
+      "bytes": 92366,
+      "path": "results/bundle/index.json",
+      "sha256": "d16812d56676f451865bf7dba3692739612ef82dcec34d7bd56c8487e1ac7076"
+    },
+    "bundle_verification": {
+      "bytes": 28579,
+      "path": "results/bundle/verification.json",
+      "sha256": "c7da369457253c627f74b5488049346183143df7e1fb8e9db717368ee2f87369"
+    },
+    "contour_inspection": {
+      "bytes": 36291,
+      "path": "results/contour_inspection.json",
+      "sha256": "45b17ddd064aa0ab50d32c49519c34d5a9b9e825cec47069478a03fcf21e0376"
+    },
+    "contour_reconciliation": {
+      "bytes": 74304,
+      "path": "results/contour_reconciliation.json",
+      "sha256": "a36f17f0213186b62aa647a4e783085c5ce2f3b4d9ab477bea8feb9be8d8bc1d"
+    },
+    "coverage": {
+      "bytes": 2542,
+      "path": "results/metrics/coverage.tsv",
+      "sha256": "1c813bfe5d6a7fb11ade452f9096e870067077e42ac34b0ae3352e162eda64ea"
+    },
+    "decision": {
+      "bytes": 138394,
+      "path": "results/decision.json",
+      "sha256": "e44ecf50c6ebe5bb109788cc5b3b28b54f554a19554dcf9d2abdc0ae43a7410d"
+    },
+    "estimates": {
+      "bytes": 1877295,
+      "path": "results/metrics/summary.tsv",
+      "sha256": "35bcbc4e6c26b6ff978f5944825028ad1a7a2ed4b45d1026787a4d85adf8796b"
+    },
+    "frozen_maps": {
+      "bytes": 1855,
+      "path": "results/metrics/freeze.json",
+      "sha256": "ae9ef3c96cabb3092cbb4311a2ac28bda75bd5775ba613802172f79c1c826259"
+    },
+    "inner_selection": {
+      "bytes": 5487,
+      "path": "results/metrics/selection.tsv",
+      "sha256": "c292698c79cbba23095096acf90b3c9f335d0a4f35b2a6890edb43be2a1e74de"
+    },
+    "observations": {
+      "bytes": 68667,
+      "path": "reports/methods/tables/quoted_values.tsv",
+      "sha256": "31189184c296dda3c117fdeaf1816208c66881014d95214af3e69340998a0f84"
+    },
+    "pdf": {
+      "bytes": 3456092,
+      "path": "reports/methods/ArborST_methods.pdf",
+      "sha256": "1ed2b50b2a8a37ccd294f6db121dd80bcc58455a1d0202a44524af8edb8e477d"
+    },
+    "permitted_use": {
+      "bytes": 1351,
+      "path": "reports/restricted_plan.md",
+      "sha256": "8aacb82b5b186e468b4e39d772524fac0f068c6bcf2d557d775e9d0213c7bd3d"
+    },
+    "protocol": {
+      "bytes": 14615,
+      "path": "configs/protocol.yaml",
+      "sha256": "5275e6ed1e613d95e5efbaca2cf25f8d5e5c2e5990b01c846b4fca46fdd952e9"
+    },
+    "rebuild": {
+      "bytes": 1033,
+      "path": "reports/methods/rebuild.json",
+      "sha256": "2ba3c5a4ab3b6f18462644436141efbc6528386253b512b8acfd1fa32e65d2d8"
+    },
+    "reference_inspection": {
+      "bytes": 7342,
+      "path": "results/reference_inspection.json",
+      "sha256": "55da181290399eee7ba60a2cf3f3c7de97b4dcc934a863a6709621a7778dec15"
+    },
+    "report_archive": {
+      "bytes": 10378495,
+      "path": "reports/methods/ArborST_methods.zip",
+      "sha256": "2501b0fd9f990f4f4003a8d8a66b451d640bfb2abba15ddfc1b89d7ecc0fecf1"
+    },
+    "tex": {
+      "bytes": 82273,
+      "path": "reports/methods/ArborST_methods.tex",
+      "sha256": "e1bf40797478e7e8b706caf085d14e64354f8ac64345b78f5c43edc21c0441ed"
+    },
+    "verification": {
+      "bytes": 14586,
+      "path": "reports/methods/verification.json",
+      "sha256": "dd90eabb738ddc5a5f2881b9b9c4e11506d8af5427e9ada6ca070c06959d776f"
+    }
+  },
+  "bundle": "results/ArborST_bundle.zip",
+  "bundle_sha256": "4c1f675e35bf2b9aa8f2920e6cbde608d628c27bf6b6b4bc218acb4051dcae09",
+  "byte_match": true,
+  "clean_rebuild": true,
+  "decision": "results/decision.json",
+  "decision_sha256": "e44ecf50c6ebe5bb109788cc5b3b28b54f554a19554dcf9d2abdc0ae43a7410d",
+  "deployment_allowed": false,
+  "endpoints": {
+    "blood_lumen": "pending",
+    "blood_profiles": "pending",
+    "caliber": "pending",
+    "lymphatic_lumen": "pending",
+    "lymphatics": "pending",
+    "perimeter_decomposition": "pending",
+    "radial_bands": "pending",
+    "segment_assignment": "pending"
+  },
+  "evidence_missing": [
+    "Verified independent reader contours, signed negatives and adjudications",
+    "Sufficient cohort coverage, including verified treatment timing and site for any paired use"
+  ],
+  "figures_redrawn": 7,
+  "format": "ArborST-interim-methods-v1",
+  "max_reload_error": 4.06801700592041e-06,
+  "measurement_status": "pending",
+  "mode": "full",
+  "model": {
+    "archive": "results/ArborST_bundle.zip",
+    "archive_sha256": "4c1f675e35bf2b9aa8f2920e6cbde608d628c27bf6b6b4bc218acb4051dcae09",
+    "atol": 0.0002,
+    "checkpoints": 60,
+    "decision_sha256": "e44ecf50c6ebe5bb109788cc5b3b28b54f554a19554dcf9d2abdc0ae43a7410d",
+    "deployment_allowed": false,
+    "folds": 10,
+    "index": "results/bundle/index.json",
+    "index_sha256": "d16812d56676f451865bf7dba3692739612ef82dcec34d7bd56c8487e1ac7076",
+    "max_abs": 4.06801700592041e-06,
+    "protocol_sha256": "5275e6ed1e613d95e5efbaca2cf25f8d5e5c2e5990b01c846b4fca46fdd952e9",
+    "status": "pending",
+    "verification": "results/bundle/verification.json",
+    "verification_sha256": "c7da369457253c627f74b5488049346183143df7e1fb8e9db717368ee2f87369"
+  },
+  "pages": 23,
+  "prediction_policy": {
+    "deployment_allowed": false,
+    "excluded_donors": [
+      "BK22",
+      "BK25"
+    ],
+    "held_out_lodo": {
+      "BK21": "lo_BK21",
+      "BK23": "lo_BK23",
+      "BK27": "lo_BK27",
+      "BK30": "lo_BK30",
+      "BK39": "lo_BK39",
+      "BK51": "lo_BK51",
+      "CE3": "lo_CE3",
+      "CE4": "lo_CE4"
+    },
+    "previously_seen": "use the fold excluding the entire donor from fitting, stopping, thresholding and method selection",
+    "proxy_screen_only": {
+      "lo_BK21": "abstain",
+      "lo_BK23": "abstain",
+      "lo_BK27": "abstain",
+      "lo_BK30": "abstain",
+      "lo_BK39": "abstain",
+      "lo_BK51": "abstain",
+      "lo_CE3": "abstain",
+      "lo_CE4": "abstain",
+      "slide_X0072771": "abstain",
+      "slide_X0072869": "abstain"
+    },
+    "reference_type": "registered_protein_proxy",
+    "required_reference": "independent_reader",
+    "slide_folds": "Stage I sensitivity analysis only",
+    "status": "pending",
+    "unseen": "with independent clearance only, average qualified fold probabilities with common inputs and apply the median locked threshold. Geometry uses the modal gap with a smaller-gap tie."
+  },
+  "protocol_sha256": "5275e6ed1e613d95e5efbaca2cf25f8d5e5c2e5990b01c846b4fca46fdd952e9",
+  "qualified": 0,
+  "receipt_sha256": {
+    "01": "e54d472550053dec1926f8fc46e4431deb6c784ef8ecee568a0733bdb984c874",
+    "02": "5f21d654d78a124536427c46157455f396e674d1ef2104ce25aa3d92767ce3ef",
+    "03": "8000439803e2560503aa08adf392a469683c3f04cf6685d5981440d87c7ba9d7",
+    "04": "26dbcabd307b4aaf5935d0c0595d7372fa0ecab5efe37880dd0545d04d145adc",
+    "05": "54bb0fcda3f9d387d3c0a221298bd532490a62324807929474a4af96bc7de3c3",
+    "06": "b7245bd1e487dd4bebc815b500f320708e04e679524b70fab7eba603b2f72898"
+  },
+  "reference_type": "registered_protein_proxy",
+  "reloads": 60,
+  "report": "reports/methods/ArborST_methods.pdf",
+  "report_sha256": "1ed2b50b2a8a37ccd294f6db121dd80bcc58455a1d0202a44524af8edb8e477d",
+  "sample": {
+    "challenge_fields": 64,
+    "donors": 8,
+    "frozen_sets": 800,
+    "primary_fields": 144,
+    "scored_sets": 595,
+    "selection_count": 0
+  },
+  "scope": "interim_methods",
+  "scope_note": "Same-section technical proxy comparison only. All biological analyses are closed.",
+  "stage_ii_allowed": false,
+  "study": "ArborST-I-v1",
+  "supported_cohorts": [],
+  "tex_passes": 3,
+  "unresolved_by_stage": {
+    "01": [
+      "Independent dermal review",
+      "Reconcile disputed donor, level, site and time metadata before any biological work"
+    ],
+    "02": [
+      "Human verification of landmark quality remains unavailable"
+    ],
+    "03": [
+      "Verified blinded reads, independent calibration and adjudication of discrepant reads",
+      "Confirmation of dermal exclusions and negative fields"
+    ],
+    "04": [
+      "Independent blinded outlines and caliber validation"
+    ],
+    "05": [
+      "Independent blinded contours for qualification"
+    ],
+    "06": [
+      "Verified independent reader contours, signed negatives and adjudications",
+      "Sufficient cohort coverage, including verified treatment timing and site for any paired use"
+    ]
+  },
+  "verified_readings": 0,
+  "verified_values": 942
+}

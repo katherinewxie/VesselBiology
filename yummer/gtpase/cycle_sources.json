@@ -1,0 +1,17 @@
+{
+  "accession": "GSE174520",
+  "files": {
+    "GSE174520_all.fpkm.txt.gz": "b79fa927def47909fc532c8ec4faea487fbe36b3ca36e0457293745a17e7ba1a",
+    "GSE174520_family.soft.gz": "973f0cf034115a60ff5a93b49c559f0d10a07993f546ffc5e3d07ceadc608128",
+    "wgEncodeGencodeAttrsV24.txt.gz": "1613d2e634caf7cd02fd726c0c8a2d1717e53d562963de132a8f5fbd7ed5085e",
+    "wgEncodeGencodeAttrsV36.txt.gz": "2098b0e7cd1ae412b1edfe93d267405175eadb63f63b9e8315b6bddda0a7c6be",
+    "wgEncodeGencodeAttrsV47.txt.gz": "bffad95dd13621c07e17ad16ffc5e6a784a478936a35821b10cf78f60833600e"
+  },
+  "mapping": "Use GENCODE 36 on GRCh38 near the date of deposit. Recheck every contrast with GENCODE 24 and 47 because the processed ENST file does not specify an annotation release. Omit ambiguous mappings. Record the mapped fraction. Combine ENST rows by gene on the supplied scale.",
+  "paper": "https://pubmed.ncbi.nlm.nih.gov/34646389/",
+  "versions": [
+    36,
+    24,
+    47
+  ]
+}

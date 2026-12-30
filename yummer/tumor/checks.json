@@ -1,0 +1,24 @@
+{
+  "id": "yummer-territory-checks-1",
+  "timing": "Additional exploratory checks after observing the primary endpoints and early spatial sensitivity. Keep boundaries fixed throughout, including the transcript downsampling. No choices based on maximizing vascular change.",
+  "trigger": "Per-area counts for held-out RNA and areas based on at least four cells were lower in the resistant sample despite more predicted profiles. Cell yield and concentrations of markers differed. Test spatial spread with chemistry and geometry separated.",
+  "depth": "Matching within the inferred region only for calibration. Rank all tumor-region cells by total assigned genic molecule count. Define the common target at each percentile as the lower of the two empirical quantiles. Use this map for every cell in its section. Subsample without replacement. Sample the exact joint marginal counts of the 15 call genes via sequential hypergeometric draws, rerun the standard blood screen and the full 8 µm geometry, then intersect with the original territory. Use 20 paired seeds, report full range and resulting counts. No cell receives extra molecules. This does not correct gene-specific detection.",
+  "spread": "Use distances from each tumor pixel to the nearest positive 1 µm pixel within the fixed domain. Repeat with no wall restriction, multiple source cells only, four or more only, and a disjoint vascular gene rule. Additional coordinate-only measurements use all Q20 genic localizations, irrespective of segmentation or whether the molecule was assigned. Record the fraction of area within 10, 25, 50 or 100 µm of two different markers from each of the held-out and core sets. Mask both origin and destination. Also report each gene count per area and per 10k genic molecules. Do not label RNA neighborhoods as vessels.",
+  "pairs": "Additional one-to-one field matching. Use maximum cardinality followed by minimum sum of squared differences divided by the squared caliper of each feature. Include no vascular measure. Compare tumor-edge distance, 12-gene score, cell density, immune and matrix features, then add median RNA. Repeat location-only, with DAPI exclusion and with a tighter window. If fewer than 10 pairs, flag low support. Count support across 800 µm squares. Do not interpret pairs as biological replicates.",
+  "calipers": {
+    "edge_um": 100,
+    "score": 15,
+    "cell_mm2": 2000,
+    "immune": 0.1,
+    "matrix": 0.1,
+    "median_counts": 120
+  },
+  "radii": [
+    10,
+    25,
+    50,
+    100
+  ],
+  "draws": 20,
+  "seed": 529993
+}

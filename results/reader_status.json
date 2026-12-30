@@ -1,0 +1,12 @@
+{
+  "awaiting_adjudication": 0,
+  "ledger_sha256": null,
+  "mode": "full",
+  "packet_count": 222,
+  "packets_sha256": "aced98ec6d701176f02a7faa6528b94fafad24e0b315a6c49b8ddab2d9ab4d6a",
+  "protocol_sha256": "5275e6ed1e613d95e5efbaca2cf25f8d5e5c2e5990b01c846b4fca46fdd952e9",
+  "resolved_fields": 0,
+  "status": "pending",
+  "use": "development fields for calibration and outer fields for held-out donor evaluation",
+  "verified_reads": 0
+}

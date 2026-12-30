@@ -1,0 +1,231 @@
+{
+  "H1": {
+    "after_holds": 5,
+    "best_sign": 0.0625,
+    "matched_away_reported_flip": 0.0625,
+    "recorded_pairs": 7
+  },
+  "H3": {
+    "ADRA2B": {
+      "direction": "lower",
+      "donors": 12,
+      "other_levels": {
+        "direction": "lower",
+        "donors": 4,
+        "reported_flip": 0.125,
+        "up": 0
+      },
+      "reported_flip": 0.0014648,
+      "up": 1
+    },
+    "contractile": {
+      "direction": "lower",
+      "donors": 12,
+      "other_levels": {
+        "direction": "lower",
+        "donors": 4,
+        "reported_flip": 0.125,
+        "up": 0
+      },
+      "reported_flip": 0.00048828,
+      "up": 0
+    },
+    "matrix": {
+      "direction": "higher",
+      "donors": 12,
+      "other_levels": {
+        "direction": "higher",
+        "donors": 4,
+        "reported_flip": 0.125,
+        "up": 4
+      },
+      "reported_flip": 0.00097656,
+      "up": 11
+    },
+    "remote_without_ADRA2B": {
+      "direction": "lower",
+      "donors": 11,
+      "reported_flip": 0.00097656,
+      "up": 0
+    },
+    "screen_q": {
+      "ADRA2B": 0.044951026086956516,
+      "COL4A1": 0.05556983397435898,
+      "EGFL6": 0.12337307446808511
+    }
+  },
+  "H4": {
+    "density_spans_zero": true,
+    "original": {
+      "direction": "lower",
+      "donors": 11,
+      "reported_flip": 0.0078125,
+      "up": 2
+    },
+    "strict": {
+      "direction": "higher",
+      "donors": 11,
+      "reported_flip": 0.0019531,
+      "up": 10
+    }
+  },
+  "allocation": {
+    "ADRA2B": {
+      "assigned": 4462,
+      "total": 5821
+    },
+    "CCL26": {
+      "assigned": 8478,
+      "total": 12625
+    },
+    "counts": {
+      "assigned": 15173378,
+      "total": 118615037
+    }
+  },
+  "clinical_estimate": false,
+  "expression": {
+    "all_states": 9137,
+    "all_states_enriched": 2,
+    "all_states_global": 18,
+    "all_states_venule": 2951,
+    "families": 56,
+    "genes": 3812,
+    "global": 58,
+    "local": 560,
+    "rows": 170045,
+    "unavailable": 0
+  },
+  "files": {
+    "claims_capillary": {
+      "flip_available": 16,
+      "min_bh_inside_file": 0.03125,
+      "rows": 16
+    },
+    "claims_capillary_strict": {
+      "flip_available": 18,
+      "min_bh_inside_file": 0.01171875,
+      "rows": 18
+    },
+    "claims_cuffs": {
+      "flip_available": 408,
+      "min_bh_inside_file": null,
+      "rows": 432
+    },
+    "claims_cuffs_gap2": {
+      "flip_available": 384,
+      "min_bh_inside_file": null,
+      "rows": 408
+    },
+    "claims_cuffs_gap8": {
+      "flip_available": 408,
+      "min_bh_inside_file": null,
+      "rows": 432
+    },
+    "claims_pericyte": {
+      "flip_available": 512,
+      "min_bh_inside_file": 0.05,
+      "rows": 512
+    },
+    "claims_pericyte_matched": {
+      "flip_available": 456,
+      "min_bh_inside_file": 0.034254807692307696,
+      "rows": 456
+    },
+    "ssc_cuffs": {
+      "flip_available": 8,
+      "min_bh_inside_file": 0.21875,
+      "rows": 8
+    }
+  },
+  "prior": {
+    "CCL19": {
+      "donors": 18,
+      "global_q": 0.0008134102575,
+      "lfc": 1.868,
+      "own_vs_max_other": 0.05244,
+      "p": 9.567e-09,
+      "positive": 18,
+      "q": 2.823e-05
+    },
+    "CD3E": {
+      "donors": 18,
+      "global_q": 0.08174787103960396,
+      "lfc": 1.055,
+      "own_vs_max_other": 0.01592,
+      "p": 9.711e-05,
+      "positive": 16,
+      "q": 0.01686
+    },
+    "ICAM1": {
+      "donors": 18,
+      "global_q": 0.18874456882911392,
+      "lfc": 0.6086,
+      "own_vs_max_other": 0.9149,
+      "p": 0.001402,
+      "positive": 16,
+      "q": 0.06894
+    },
+    "LEPR": {
+      "donors": 15,
+      "global_q": 0.0232005146875,
+      "lfc": -1.492,
+      "own_vs_max_other": 1.534,
+      "p": 9.768e-07,
+      "positive": 0,
+      "q": 0.0007536
+    },
+    "NFKB2": {
+      "donors": 18,
+      "global_q": 0.0997105975232198,
+      "lfc": 0.6194,
+      "own_vs_max_other": 0.5101,
+      "p": 0.0001892,
+      "positive": 17,
+      "q": 0.02147
+    },
+    "RELB": {
+      "donors": 18,
+      "global_q": 0.2048573622047244,
+      "lfc": 0.7024,
+      "own_vs_max_other": 0.4086,
+      "p": 0.001836,
+      "positive": 16,
+      "q": 0.07552
+    },
+    "SELE": {
+      "donors": 18,
+      "global_q": 0.0232005146875,
+      "lfc": 1.466,
+      "own_vs_max_other": 5.475,
+      "p": 1.829e-06,
+      "positive": 18,
+      "q": 0.002125
+    },
+    "SELP": {
+      "donors": 18,
+      "global_q": 0.08912475291828793,
+      "lfc": 0.9933,
+      "own_vs_max_other": 4.386,
+      "p": 0.0001347,
+      "positive": 17,
+      "q": 0.01806
+    },
+    "VCAM1": {
+      "donors": 18,
+      "global_q": 0.845407564513149,
+      "lfc": 0.1905,
+      "own_vs_max_other": 0.1204,
+      "p": 0.3229,
+      "positive": 9,
+      "q": 0.6323
+    }
+  },
+  "structure": {
+    "families": 4,
+    "global": 0,
+    "local": 13,
+    "rows": 464,
+    "unavailable": 8
+  }
+}

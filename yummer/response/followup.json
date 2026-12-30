@@ -1,0 +1,16 @@
+{
+  "study": "yummer-response-1-spatial",
+  "timing": "Exploratory, after the first cell, RNA and pathway screens. Higher R division, interferon response, T markers, Ccl2, Ccr2, Cxcl9/10 and Ngf and lower R stress, myeloid Mmp12 and Arg1 were known. No independent confirmation within this pair.",
+  "goals": [
+    "Evaluate whether cycling and immune signals occupy overlapping neighborhoods. Measure near and far tumor-like cell states and T access to the interior, using centroid distances and pre-existing 1 µm Method A blood wall.",
+    "Check whether tumor Ccl2 RNA is enriched around Ccr2-positive myeloid segments compared with nearby myeloid controls of similar RNA depth. Distinguish differences in source abundance from spatial preference. Assess Ccr2-positive myeloid state and Ccl7 as corroboration.",
+    "Check whether the Cxcl9/10 difference and T accumulation are accompanied by a change in spatial access to wall-proximal and interior tissue.",
+    "Stress-test within-group changes by equal counts per cell, equal weights per cell, shared RNA support, pre-existing matched fields, leave-one-block and alternate region choices."
+  ],
+  "resampling": "3,000 separate resamples per observed section, block width and grid origin. Quantiles of finite R minus S values. Grid shifts in either coordinate are half the block width. No between-mouse variance estimated. Omit one location in one section at a time.",
+  "detection": "For cells with at least k genic molecules, compute exact probability under a uniform k-molecule draw of detecting >=3 molecules across >=2 different marker genes for programs, >=1 for a single gene. Compare k=200 and 400 with full-cell results. Membership held fixed for this depth check.",
+  "tissue": "Use archived pairs matched on edge distance, tumor score, cell density, immune and matrix fractions and median RNA yield. Also check location and density alone. Use paired field-specific RNA rates with equal field-pair influence. Exclude a pair for a readout when either member has fewer than ten cells of the indicated group.",
+  "proximity": "Use ≥2 T genes including a CD3 gene and ≥3 transcripts as the primary T landmark. Retain mixed segments as landmarks. Use exclusive T and CD8+ T-marker subsets separately. Tumor and myeloid anchors are exclusive by default. Distances in micrometres use original coordinates. Exclude self. Use the frozen territory for both endpoints by default.",
+  "spatial_control": "For tumor-like cells within 50 µm of a T landmark, compare with cells 50–150 µm from their nearest T landmark. Condition on 200 µm square and broad count bin. For Ccr2+ myeloid anchors compare Ccr2-negative myeloid cells with equivalent controls and summarize tumor-like neighbors at 10–50 µm. Weight common strata by harmonic cell counts. Compare other radii and assignments. Spatial labels are descriptive and hold tissue and total counts fixed.",
+  "limitations": "A myeloid cell is a candidate recipient of CCL2, and its Ccr2 RNA is used as a spatial anchor only. RNA neither proves ligand transfer nor identifies the source of diffusing protein. No direction, antigen specificity, killing, viability, oxygen, genotype or drug exposure is directly measured."
+}

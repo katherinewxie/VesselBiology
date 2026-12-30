@@ -1,0 +1,185 @@
+{
+  "study": "ArborST blood wall renewal",
+  "status": "Exploratory follow-up on previously seen tissue",
+  "question": "Can multi-marker support for faint and interrupted CD31 improve the training target and donor-held-out reconstruction?",
+  "prior_decision": "The frozen Stage I release remains pending. This experiment cannot qualify a method or authorize inference about patients.",
+  "reference": "Use the original registered protein-v1 and fixed analysis domain for all inner and primary outer scores. Sensitivity analyses alone inspect revised labels or deliberately damaged signals.",
+  "cohort": {
+    "pilot": "R67770C1 on BK22. Guarded engineering rehearsals only.",
+    "full": "Exclude every BK22 section. Use the original 20 sections, eight donor folds and two scan folds. No outer donor for training, stopping or selection within a fold. All eight donors have been reviewed previously."
+  },
+  "methods": {
+    "G": "Blood-only B + RNA. Original protein-v1 walls.",
+    "H": "As G, revised soft wall target only.",
+    "J": "G with validation-selected spatial thresholds around A.",
+    "K": "H with validation-selected spatial thresholds around A."
+  },
+  "training": {
+    "labels": [
+      "blood_wall",
+      "blood_lumen"
+    ],
+    "predictors": [
+      "dapi",
+      "blood",
+      "lymphatic",
+      "PECAM1",
+      "CDH5",
+      "CLDN5"
+    ],
+    "inputs": "Blood and lymphatic endothelial call rasters retain their historical input definitions. No lymphatic predictions or objectives. Protein and outcomes excluded.",
+    "seeds": [
+      3788,
+      5171,
+      9029
+    ],
+    "epochs": 48,
+    "patience": 8,
+    "sampler": "Common draws, original blood positives and blood input hard negatives. E objective on two heads with original wall band multiplier. Keep original lumen target only where enabled.",
+    "stopping": "Original validation blood-wall loss at natural prevalence, per donor. Three-seed mean, same normalization within fold. Per-class cutoff by validation mean Dice as in archived fit.",
+    "target_recipe": "renewal/proxy.json"
+  },
+  "fusion": {
+    "radius_um": 2,
+    "bank": {
+      "base": [
+        null,
+        null,
+        null,
+        false
+      ],
+      "t1": [
+        0.5,
+        0.65,
+        0.9,
+        false
+      ],
+      "t2": [
+        0.15,
+        0.65,
+        0.95,
+        false
+      ],
+      "t3": [
+        0.05,
+        0.8,
+        0.95,
+        false
+      ],
+      "t4": [
+        0,
+        0.8,
+        0.99,
+        false
+      ],
+      "t5": [
+        0.05,
+        0.95,
+        1,
+        false
+      ],
+      "t6": [
+        0.15,
+        0.8,
+        0.99,
+        false
+      ],
+      "t7": [
+        0.35,
+        0.5,
+        0.8,
+        false
+      ],
+      "t8": [
+        0.15,
+        0.8,
+        0.99,
+        true
+      ],
+      "t9": [
+        0.35,
+        0.5,
+        0.8,
+        true
+      ]
+    },
+    "objective": {
+      "boundary_f1_5um": 0.6,
+      "wall_dice": 0.2,
+      "band_agreement": 0.2
+    },
+    "max_losses": {
+      "boundary_f1_5um": 0.01,
+      "wall_dice": 0.025,
+      "band_agreement": 0.015,
+      "band_recall": 0.03,
+      "absolute_relative_length_error": 0.05
+    },
+    "near_tie": 0.002,
+    "rule": "One per arm and fold on complete primary inner fields. Maximize objective among eligible, prefer earliest within near_tie of best. Loss in donor mean, except upward change in median absolute relative length error. Clean removes sub-42 square micrometre winners without original blood call support within 2 micrometres. Base inherits Dice cutoff."
+  },
+  "evaluation": {
+    "primary": "H minus G in 5 µm exterior boundary F1 on 144 original probability-sampled primary fields with donor held out, weighted within donor, donors weighted equally.",
+    "comparisons": [
+      [
+        "H",
+        "G"
+      ],
+      [
+        "J",
+        "G"
+      ],
+      [
+        "K",
+        "H"
+      ],
+      [
+        "K",
+        "J"
+      ],
+      [
+        "G",
+        "C"
+      ],
+      [
+        "H",
+        "C"
+      ],
+      [
+        "J",
+        "A"
+      ],
+      [
+        "K",
+        "A"
+      ],
+      [
+        "J",
+        "D"
+      ],
+      [
+        "K",
+        "D"
+      ],
+      [
+        "H",
+        "A"
+      ],
+      [
+        "G",
+        "A"
+      ]
+    ],
+    "secondary": "Wall Dice, 40 µm cell band agreement and recall, precision, perimeter error and diagnostic profile F1. Prespecified original methods A, C, D. Stress against ±1 µm contour shifts of reference and empirical registration errors, challenge and other eligible windows, held-out scans. Never optimize against these comparisons.",
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 5306,
+    "interval": "95% paired donor percentile. Median of within-donor changes for absolute relative length error and mean for other metrics. Exploratory, no selection from outer scores.",
+    "audit": "Measure wall support for added target pixels and unchanged nearby negatives in predictions after freeze. Do not count agreement with own target as validation."
+  },
+  "checks": {
+    "masks": "On the 20 sections, drop CD31 in regular vertical 3 and 6 µm strips every 64 µm. Rebuild protein-v1 after removal. Measure agreement of damaged v1 versus revised restoration with intact v1 wall on known pixels inside strips. Also check near-wall negative intrusion and a distance-only expansion control. This quantifies recoverability of known labels in an artificial challenge, not actual false-split rates.",
+    "held_out_marker": "Caveolin is never a training, selection or reconstruction input. Align at frozen transforms. Confirm CD31 resampling byte-for-byte. Compare newly supported pixels with unadded sites nearby matched by section, distance to original wall and original negative/unknown status. Contrast original walls and background, include a displaced-stain control. Caveolin is spatially correlated and not vessel-specific.",
+    "gaps": "Report support for the proposed additions at the reciprocal pairs ≤5 µm. Do not merge any IDs or assume the fragments should join."
+  },
+  "biology": "Prospective Stage II plan and synthetic/technical verification are separate from experimental predictions. Apply the original decision and per-endpoint evidence gates after the reconstruction study."
+}

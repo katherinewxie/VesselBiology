@@ -1,0 +1,75 @@
+{
+  "coverage": {
+    "dupilumab_labels": 9,
+    "dupilumab_labels_without_donor_hold": 5,
+    "identity_or_time_hold_donors": [
+      "BK21",
+      "BK22",
+      "BK25",
+      "BK30"
+    ],
+    "minimum_pairs": 6,
+    "other_therapy": {
+      "BK27": "methotrexate"
+    },
+    "outer_legacy_triads": 0,
+    "outer_lesion_week12_donors": 2,
+    "outer_lesion_week12_dupilumab_ids": [
+      "BK23"
+    ],
+    "outer_lesion_week12_dupilumab_label": 1,
+    "outer_lesion_week12_ids": [
+      "BK23",
+      "BK27"
+    ],
+    "outer_week12_donors": 2,
+    "primary_requires_nonlesion": false,
+    "published_triad_donors": 10,
+    "qualified_pairs": 0,
+    "same_fold_pairs": 2,
+    "same_run_pairs": 2,
+    "same_scan_pairs": 2,
+    "same_slide_pairs": 2,
+    "verified_exposure_site_time_pairs": 0
+  },
+  "deployment_allowed": false,
+  "digest": "6e78c86fb717b987ba4ec9a989bbc3ba344c66b47fd151c71881e9cb9748e245",
+  "direction": "direction2",
+  "effect": null,
+  "included_donors": 0,
+  "interval": null,
+  "next": "Obtain independently verified contours and signed negative fields, repeat qualification on fresh donors, and verify the required cohort and condition-specific error limits before reading outcomes.",
+  "patient_inference": false,
+  "primary": {
+    "adjusted": null,
+    "p_raw": null,
+    "test": "week12_minus_lesion",
+    "tested": false
+  },
+  "question": "paired week 12 minus baseline lesional T cells per mm of outer blood wall",
+  "reasons": [
+    "Independent blinded wall readings, signed negatives, adjudication and agreement estimates are missing.",
+    "The frozen selection policy supplied no qualified donor-excluded predictor. Revised weak supervision cannot qualify an endpoint.",
+    "Tissue QC, contour support and signed measurement errors by condition remain unverified.",
+    "Of 2 donor pairs with held-out maps, 1 carries a dupilumab label. At least 6 verified pairs are required.",
+    "Table 2 and the atlas label BK27 as methotrexate. No pair has independently verified exposure, matched biopsy site and visit timing.",
+    "Technical comparability and condition-specific measurement bias remain unresolved. The primary pair does not require a non-lesional visit."
+  ],
+  "required_endpoints": {
+    "blood_profiles": "pending",
+    "perimeter_decomposition": "pending",
+    "radial_bands": "pending"
+  },
+  "status": "unavailable",
+  "technical_work": "verified",
+  "units": "week 12 minus baseline lesion, T cells per mm of outer blood wall",
+  "withheld": [
+    "paired_N_over_L",
+    "paired_L_over_A",
+    "paired_N_over_A",
+    "log_component_difference",
+    "offset_model",
+    "residual_CCL19",
+    "residual_H20"
+  ]
+}

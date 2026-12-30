@@ -1,0 +1,20 @@
+{
+  "code": "89a2fd3633832ec36d50ae23bbc33b59f917230bdb6bb0a65c4428928bae6193",
+  "outputs": {
+    "alternatives": "b7671bac8381aa266064c7bea72662cb3c6b8c0b788fa91d40031b2ff8115376",
+    "arcs": "242f7eeaeb50e1e5b4f116f0786be41cbcfe3053ff18e5f1d2e65827fc83a835",
+    "diagnostic": "86b0176377c9614d4b216c6064941ec2a89c531c02bf6e3bf75f160772cb7b55",
+    "distance": "31e0872bec3cdaeb48a1a9fe89c55240c132871e74e0dd3dd6c96e3de2e50efe",
+    "il23_inventory": "0a833681e68eb4b2bbcefca93995ab8dcb827c2c7e7d71125b91c4ad95ecf157",
+    "injury": "2f6eb801130c3a5f245cc4323987b35f2bdf817f929c4298fc3195d2ad1bd42d",
+    "local": "e7b88d87ad6671d677dfe00aa8971b6270e773372798e47958222cf733cce188",
+    "melanoma": "3472da9af9fb649b0790d0c7c087531825ec89da7d2e1638e7ee8129ff4aecd8",
+    "normal": "02e357de861aa7b6b9442f7a703540768a3848dd5b34d2650f8e7bc9e84f55b4",
+    "pairing": "1b4abf76af27d8a5b04d0f07da6f7120e08a0a277b8223c44fdf7f55926b7e6e",
+    "points": "6343403d140efe4f32e57c85c00e7104a396a070ef46915f433fe0da9c402b93",
+    "steele_overlap": "a81ac5749d2d13374667e37e030b44df02b8354266e9f0ff3a683175dd43d5f0",
+    "support": "3781404a0a41fdbf60187a7ccb942cc46a7466bc472a82270bdc9f50d316cd7a"
+  },
+  "scope": "Replayed the frozen summaries. Metadata from existing caches, numerical aggregations from private worker outputs and analytical sign thresholds from the formula. No outcome estimation or external requests.",
+  "status": "verified"
+}

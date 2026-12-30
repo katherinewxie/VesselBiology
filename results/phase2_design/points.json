@@ -1,0 +1,124 @@
+{
+  "acquisitions": 41,
+  "categories": [
+    "Venular endothelial",
+    "Fibroblast",
+    "Mural",
+    "Other selected labels",
+    "Assigned outside selection",
+    "Unassigned"
+  ],
+  "code": "482d0d0e91767cd68da0025f4e8bed1aa639471bd155a9b971b03266c34d4adb",
+  "counts": {
+    "assigned_and_unknown": [
+      [
+        3555,
+        2,
+        6,
+        8,
+        0,
+        19
+      ],
+      [
+        208,
+        1640,
+        5793,
+        4069,
+        272,
+        2727
+      ],
+      [
+        0,
+        5945,
+        4751,
+        14824,
+        684,
+        4033
+      ],
+      [
+        0,
+        10554,
+        2138,
+        44908,
+        12330,
+        13022
+      ]
+    ],
+    "no_competitor": [
+      [
+        1116,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        535,
+        1932,
+        1261,
+        67,
+        0
+      ],
+      [
+        0,
+        2204,
+        1563,
+        4668,
+        200,
+        0
+      ],
+      [
+        0,
+        3733,
+        639,
+        13911,
+        3840,
+        0
+      ]
+    ],
+    "nuclear_interior1": [
+      [
+        1116,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        535,
+        1932,
+        1261,
+        67,
+        0
+      ],
+      [
+        0,
+        2204,
+        1563,
+        4668,
+        200,
+        0
+      ],
+      [
+        0,
+        3733,
+        639,
+        13911,
+        3842,
+        0
+      ]
+    ]
+  },
+  "patient_effects": false,
+  "plan": "50dcb3cb5c9dcf1737cad2c01668b08d58c67c7a5f6fa28f473d17ecde8be63b",
+  "radii_um": [
+    0,
+    5,
+    15
+  ],
+  "scope": "Post hoc denominator audit after the atlas-label retention recount. Technical counts only. Test whether the small share assigned to the proposed two compartments is specific to using whole cells for the neighborhood. No clinical, vessel, immune, directional or source inference."
+}

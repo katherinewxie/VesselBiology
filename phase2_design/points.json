@@ -1,0 +1,9 @@
+{
+  "scope": "Post hoc denominator audit after the atlas-label retention recount. Technical counts only. Test whether the small share assigned to the proposed two compartments is specific to using whole cells for the neighborhood. No clinical, vessel, immune, directional or source inference.",
+  "diagnostic": "86b0176377c9614d4b216c6064941ec2a89c531c02bf6e3bf75f160772cb7b55",
+  "geometry": "For every acquired Q20 CCL19 molecule, measure planar point distance in micrometers to the closest polygon of a selected VE3-labeled cell in this acquisition. Include singletons. Assign once, including unassigned molecules and those without a selected atlas annotation. No sample labels are transferred to molecules in shared regions. Use distance zero, (0,5], (5,15] and the remainder. Tabulate acquisition-level sums across the 41 acquisitions.",
+  "categories": ["Venular endothelial", "Fibroblast", "Mural", "Other selected labels", "Assigned outside selection", "Unassigned"],
+  "radii_um": [0, 5, 15],
+  "checks": "Require equality to the prior assigned, unassigned and pooled atlas totals. Recount unique named assignments with the instrument nuclear flag and at least 1 micrometer inside their own polygon. In a further stress test require no competing cell polygon, selected or not, within 1 micrometer. Report the fraction of all nearby molecules and also within retained assignments only. Label ambiguity remains. Interior filters select on shape.",
+  "assumption": "Distances use cell polygons, not vessel walls. All molecules close to a selected anchor are counted, without establishing tissue support, a complete vascular compartment, the source cell, the cell type, secretion, recruitment or interaction."
+}

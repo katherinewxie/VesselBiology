@@ -1,0 +1,232 @@
+{
+ "html": "reports/vessel_ensembles.html",
+ "html_sha256": "83e1bb61b0b755659296993a76041c79d0c958aabaa67ff0164d49669691d1ce",
+ "checker_sha256": "3cfaff08a3f40287de6cac81836fa39594b7f7684628f01a81ff693e3c8aeaf0",
+ "status": "verified",
+ "errors": [],
+ "retries": [],
+ "sizes": {
+  "1440": {
+   "screenshots": {
+    "summary": {
+     "sha256": "699aa3d8db1af690daface5188f6e149b2a0876cd4736c57418d09cacd8f46dd",
+     "size": [
+      1440,
+      960
+     ]
+    },
+    "veins": {
+     "sha256": "efd912829f290215cfd45f766b3b86232e991133d9ea7e8b4928a4bc2ade33bd",
+     "size": [
+      1440,
+      960
+     ]
+    },
+    "v-map": {
+     "sha256": "bcefa3868295e45942b0a542d5c94797d78ab1ec61f1eeaa0460349c5c0acfba",
+     "size": [
+      1440,
+      960
+     ]
+    },
+    "replication": {
+     "sha256": "9d096afd45592fa1d621255f5dc6ce75df4a6a1938380d0b38d680c4403b578d",
+     "size": [
+      1440,
+      960
+     ]
+    },
+    "field": {
+     "sha256": "6fe69c182bde897faf997dcdbaf6cb073ec75563ec725b0b066d81a7df43cb7c",
+     "size": [
+      1440,
+      960
+     ]
+    },
+    "nulls": {
+     "sha256": "14735773339eb150daeeb02ab21296c8272ccdd11ccbe44f7af001d2c80c8d02",
+     "size": [
+      1440,
+      960
+     ]
+    },
+    "methods": {
+     "sha256": "d62f30dd1c25a624ce05c84261ffc31c34e3de602b0fde9c43d5d1b37baebe22",
+     "size": [
+      1440,
+      960
+     ]
+    },
+    "next": {
+     "sha256": "86557590ff039970f34ef8d00588e10bd491957cb15406230fbe780283cf7ac6",
+     "size": [
+      1440,
+      960
+     ]
+    },
+    "files": {
+     "sha256": "251b5895cd61047697b36084d006902bb1bf582a8ddcdb49b7397fea617685c6",
+     "size": [
+      1440,
+      960
+     ]
+    }
+   },
+   "interactive": {
+    "errors": [],
+    "plots": {
+     "v-genes": 4,
+     "v-rates": 1,
+     "v-map": 4,
+     "v-donors": 3,
+     "v-forest": 1,
+     "v-field": 2
+    },
+    "viewport": [
+     1440,
+     960
+    ],
+    "links": {
+     "local": [
+      "index.html",
+      "vessel_biology.html",
+      "../vessel_ensembles/PLAN.md",
+      "../vessel_ensembles/CLAIMS.md",
+      "../vessel_ensembles/README.md",
+      "../outputs/vessel_ensembles/literature.md",
+      "../outputs/vessel_ensembles/atlas/claims_main.json",
+      "../outputs/vessel_ensembles/ssc/claims_main.json",
+      "../outputs/vessel_ensembles/scle/audit.json",
+      "../outputs/vessel_ensembles/scle/audit.tsv",
+      "../outputs/vessel_ensembles/atlas/rivals.json",
+      "../outputs/vessel_ensembles/atlas/cells_only.json",
+      "../outputs/vessel_ensembles/atlas/rules_a.json",
+      "../outputs/vessel_ensembles/atlas/muscular.tsv",
+      "../outputs/vessel_ensembles/atlas/rivals_rates.tsv",
+      "../outputs/vessel_ensembles/atlas/private_main.json",
+      "../outputs/vessel_ensembles/atlas/av.json",
+      "../outputs/vessel_ensembles/atlas/planned_gaps.json",
+      "../outputs/vessel_ensembles/atlas/planned_lesion.json"
+     ],
+     "anchors": 8
+    },
+    "nav": 8,
+    "details": 5,
+    "hover": true,
+    "requests": 0,
+    "values_checked": 154
+   }
+  },
+  "390": {
+   "screenshots": {
+    "summary": {
+     "sha256": "93a9fac533d8eb1e5d1ac69cde9dc1350f6d8e9e6ccc52b8f994050fcc9cb443",
+     "size": [
+      390,
+      844
+     ]
+    },
+    "veins": {
+     "sha256": "acfda3ce2148afdb278be1dbf4f565201dc860740628fd82b63bff83ddbea67f",
+     "size": [
+      390,
+      844
+     ]
+    },
+    "v-map": {
+     "sha256": "e8204e0aba8f380f274e7b65b1b960a6c6a3848c66c86880520ee83bf393ebf8",
+     "size": [
+      390,
+      844
+     ]
+    },
+    "replication": {
+     "sha256": "6820d363a113dd33275c3d19e839560bdff2ef8c3460f6d49d3c4ac2f4cebbc7",
+     "size": [
+      390,
+      844
+     ]
+    },
+    "field": {
+     "sha256": "3e1374805be370c15bf85c5b814d5e8c7595a3532a09eb4762a8c340b3f291df",
+     "size": [
+      390,
+      844
+     ]
+    },
+    "nulls": {
+     "sha256": "38bc7063dec3adc7fed485d14584fa6b0653c6c42720518cd291f550c1d72492",
+     "size": [
+      390,
+      844
+     ]
+    },
+    "methods": {
+     "sha256": "55ad88cdc939ca9f3408cfe4e521fc19fb640d447d3eb74e7630bc67c68fbf73",
+     "size": [
+      390,
+      844
+     ]
+    },
+    "next": {
+     "sha256": "2086acede7fdf931fc7c3b7199482d4abd1d074d7b67ace48331846b7e9f534b",
+     "size": [
+      390,
+      844
+     ]
+    },
+    "files": {
+     "sha256": "ce78ea9635abfef817b9e68bc98d996177a9c99f2fa47a6089305eabf61e5734",
+     "size": [
+      390,
+      844
+     ]
+    }
+   },
+   "interactive": {
+    "errors": [],
+    "plots": {
+     "v-genes": 4,
+     "v-rates": 1,
+     "v-map": 4,
+     "v-donors": 3,
+     "v-forest": 1,
+     "v-field": 2
+    },
+    "viewport": [
+     390,
+     844
+    ],
+    "links": {
+     "local": [
+      "index.html",
+      "vessel_biology.html",
+      "../vessel_ensembles/PLAN.md",
+      "../vessel_ensembles/CLAIMS.md",
+      "../vessel_ensembles/README.md",
+      "../outputs/vessel_ensembles/literature.md",
+      "../outputs/vessel_ensembles/atlas/claims_main.json",
+      "../outputs/vessel_ensembles/ssc/claims_main.json",
+      "../outputs/vessel_ensembles/scle/audit.json",
+      "../outputs/vessel_ensembles/scle/audit.tsv",
+      "../outputs/vessel_ensembles/atlas/rivals.json",
+      "../outputs/vessel_ensembles/atlas/cells_only.json",
+      "../outputs/vessel_ensembles/atlas/rules_a.json",
+      "../outputs/vessel_ensembles/atlas/muscular.tsv",
+      "../outputs/vessel_ensembles/atlas/rivals_rates.tsv",
+      "../outputs/vessel_ensembles/atlas/private_main.json",
+      "../outputs/vessel_ensembles/atlas/av.json",
+      "../outputs/vessel_ensembles/atlas/planned_gaps.json",
+      "../outputs/vessel_ensembles/atlas/planned_lesion.json"
+     ],
+     "anchors": 8
+    },
+    "nav": 8,
+    "details": 5,
+    "hover": true,
+    "requests": 0,
+    "values_checked": 154
+   }
+  }
+ }
+}

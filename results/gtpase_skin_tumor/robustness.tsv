@@ -1,0 +1,85 @@
+check	region	gene	cells	n	exposure	cpm	nuc_cpm	note	nuc_n	nuc_exposure
+tumor cells	yummer_tumor	Cdc42	63655	4291	52357769	81.9554	106.762		2472	23154297
+tumor cells, posterior >= 0.999	yummer_tumor	Cdc42	63287	4274	52220002	81.846	106.629		2463	23098729
+tumor cells > 30 um from stromal/endothelial centroids	yummer_tumor	Cdc42	42310	2817	34567524	81.4927	105.662		1645	15568576
+tumor cells without vendor clusters 7 and 9	yummer_tumor	Cdc42	53425	3598	43914601	81.9317	108.062	Rhoj-high Pdgfrb+/Dmp1+ states removed	2057	19035451
+tumor cells, range over 9 equal-count tiles	yummer_tumor	Cdc42	63655			82.6611		76-88		
+tumor cells	yummer_tumor	Rhoj	63655	18042	52357769	344.591	337.475		7814	23154297
+tumor cells, posterior >= 0.999	yummer_tumor	Rhoj	63287	17989	52220002	344.485	337.464		7795	23098729
+tumor cells > 30 um from stromal/endothelial centroids	yummer_tumor	Rhoj	42310	11324	34567524	327.591	321.288		5002	15568576
+tumor cells without vendor clusters 7 and 9	yummer_tumor	Rhoj	53425	13544	43914601	308.417	292.98	Rhoj-high Pdgfrb+/Dmp1+ states removed	5577	19035451
+tumor cells, range over 9 equal-count tiles	yummer_tumor	Rhoj	63655			348.291		266-428		
+tumor cells 200-800 tx, 0-50 um from endothelium	yummer_tumor	Cdc42	14669	636	7567316	84.0457	116.171		406	3494837
+tumor cells 200-800 tx, 0-50 um from endothelium	yummer_tumor	Rhoj	14669	2989	7567316	394.988	372.55		1302	3494837
+tumor cells 200-800 tx, 100-inf um from endothelium	yummer_tumor	Cdc42	4537	188	2365082	79.4898	103.396		113	1092885
+tumor cells 200-800 tx, 100-inf um from endothelium	yummer_tumor	Rhoj	4537	637	2365082	269.335	264.438		289	1092885
+tumor cells	yummer_resistance	Cdc42	42365	2410	30053290	80.1909	105.279		1282	12177189
+tumor cells, posterior >= 0.999	yummer_resistance	Cdc42	41729	2391	29835720	80.1388	105.321		1275	12105809
+tumor cells > 30 um from stromal/endothelial centroids	yummer_resistance	Cdc42	16685	934	11297588	82.6725	106.362		489	4597507
+tumor cells, range over 9 equal-count tiles	yummer_resistance	Cdc42	42365			77.2957		68-89		
+tumor cells	yummer_resistance	Rhoj	42365	4805	30053290	159.883	147.735		1799	12177189
+tumor cells, posterior >= 0.999	yummer_resistance	Rhoj	41729	4771	29835720	159.909	148.111		1793	12105809
+tumor cells > 30 um from stromal/endothelial centroids	yummer_resistance	Rhoj	16685	1751	11297588	154.989	152.909		703	4597507
+tumor cells, range over 9 equal-count tiles	yummer_resistance	Rhoj	42365			159.986		145-192		
+tumor cells 200-800 tx, 0-50 um from endothelium	yummer_resistance	Cdc42	17833	693	8585316	80.7192	107.564		380	3532781
+tumor cells 200-800 tx, 0-50 um from endothelium	yummer_resistance	Rhoj	17833	1426	8585316	166.098	159.365		563	3532781
+tumor cells 200-800 tx, 100-inf um from endothelium	yummer_resistance	Cdc42	387	23	191226	120.277	167.457		13	77632
+tumor cells 200-800 tx, 100-inf um from endothelium	yummer_resistance	Rhoj	387	22	191226	115.047	103.05		8	77632
+tumor cells	yum17_a39_4e_6623	Cdc42	117607	7889	24123600	327.024	352.653		4050	11484381
+tumor cells, posterior >= 0.999	yum17_a39_4e_6623	Cdc42	96111	7171	22040265	325.359	351.173		3704	10547520
+tumor cells > 30 um from stromal/endothelial centroids	yum17_a39_4e_6623	Cdc42	28439	1428	4342747	328.824	326.246		683	2093510
+tumor cells, range over 9 equal-count tiles	yum17_a39_4e_6623	Cdc42	117607			336.328		290-395		
+tumor cells	yum17_a39_4e_6623	Rhoj	117607	8216	24123600	340.579	281.687		3235	11484381
+tumor cells, posterior >= 0.999	yum17_a39_4e_6623	Rhoj	96111	7466	22040265	338.744	280.161		2955	10547520
+tumor cells > 30 um from stromal/endothelial centroids	yum17_a39_4e_6623	Rhoj	28439	1437	4342747	330.897	274.658		575	2093510
+tumor cells, range over 9 equal-count tiles	yum17_a39_4e_6623	Rhoj	117607			340.934		273-460		
+tumor cells 200-800 tx, 0-50 um from endothelium	yum17_a39_4e_6623	Cdc42	33236	3762	11914161	315.759	344.116		1912	5556269
+tumor cells 200-800 tx, 0-50 um from endothelium	yum17_a39_4e_6623	Rhoj	33236	4173	11914161	350.255	288.323		1602	5556269
+tumor cells	yumm17_arn22089_6e_10223	Cdc42	72910	2611	15761322	165.659	167.687		1344	8014940
+tumor cells, posterior >= 0.999	yumm17_arn22089_6e_10223	Cdc42	70977	2569	15550589	165.203	167.188		1325	7925200
+tumor cells > 30 um from stromal/endothelial centroids	yumm17_arn22089_6e_10223	Cdc42	27947	1032	6405117	161.121	163.982		509	3104005
+tumor cells, range over 9 equal-count tiles	yumm17_arn22089_6e_10223	Cdc42	72910			167.548		151-185		
+tumor cells	yumm17_arn22089_6e_10223	Rhoj	72910	5513	15761322	349.78	283.221		2270	8014940
+tumor cells, posterior >= 0.999	yumm17_arn22089_6e_10223	Rhoj	70977	5442	15550589	349.955	282.643		2240	7925200
+tumor cells > 30 um from stromal/endothelial centroids	yumm17_arn22089_6e_10223	Rhoj	27947	2441	6405117	381.102	307.345		954	3104005
+tumor cells, range over 9 equal-count tiles	yumm17_arn22089_6e_10223	Rhoj	72910			367.919		271-406		
+tumor cells 200-800 tx, 0-50 um from endothelium	yumm17_arn22089_6e_10223	Cdc42	19456	1019	6068369	167.92	171.273		573	3345541
+tumor cells 200-800 tx, 0-50 um from endothelium	yumm17_arn22089_6e_10223	Rhoj	19456	1874	6068369	308.814	248.091		830	3345541
+tumor cells 200-800 tx, 100-inf um from endothelium	yumm17_arn22089_6e_10223	Cdc42	7097	384	2528217	151.886	163.442		186	1138016
+tumor cells 200-800 tx, 100-inf um from endothelium	yumm17_arn22089_6e_10223	Rhoj	7097	1107	2528217	437.858	350.61		399	1138016
+tumor cells	b16_10724_tumor	Cdc42	15209	704	3599891	195.561	216.455		292	1349012
+tumor cells, posterior >= 0.999	b16_10724_tumor	Cdc42	14374	691	3525961	195.975	217.619		288	1323414
+tumor cells > 30 um from stromal/endothelial centroids	b16_10724_tumor	Cdc42	9051	395	1986145	198.878	244.051		183	749843
+tumor cells, range over 9 equal-count tiles	b16_10724_tumor	Cdc42	15209			199.924		165-248		
+tumor cells	b16_10724_tumor	Rhoj	15209	2034	3599891	565.017	468.491		632	1349012
+tumor cells, posterior >= 0.999	b16_10724_tumor	Rhoj	14374	1999	3525961	566.938	469.241		621	1323414
+tumor cells > 30 um from stromal/endothelial centroids	b16_10724_tumor	Rhoj	9051	1062	1986145	534.704	452.095		339	749843
+tumor cells, range over 9 equal-count tiles	b16_10724_tumor	Rhoj	15209			577.197		521-631		
+tumor cells 200-800 tx, 0-50 um from endothelium	b16_10724_tumor	Cdc42	3783	263	1402261	187.554	201.525		106	525990
+tumor cells 200-800 tx, 0-50 um from endothelium	b16_10724_tumor	Rhoj	3783	795	1402261	566.942	477.195		251	525990
+tumor cells 200-800 tx, 100-inf um from endothelium	b16_10724_tumor	Cdc42	564	56	231307	242.102	371.466		28	75377
+tumor cells 200-800 tx, 100-inf um from endothelium	b16_10724_tumor	Rhoj	564	139	231307	600.933	530.666		40	75377
+tumor cells	b16_21225_5e_3	Cdc42	57898	6848	51306975	133.471	170.717		3918	22950197
+tumor cells, posterior >= 0.999	b16_21225_5e_3	Cdc42	57168	6832	51232600	133.353	170.691		3913	22924520
+tumor cells > 30 um from stromal/endothelial centroids	b16_21225_5e_3	Cdc42	47350	5545	40585663	136.625	176.132		3236	18372578
+tumor cells, range over 9 equal-count tiles	b16_21225_5e_3	Cdc42	57898			132.723		116-155		
+tumor cells	b16_21225_5e_3	Rhoj	57898	28141	51306975	548.483	456.859		10485	22950197
+tumor cells, posterior >= 0.999	b16_21225_5e_3	Rhoj	57168	28107	51232600	548.616	456.847		10473	22924520
+tumor cells > 30 um from stromal/endothelial centroids	b16_21225_5e_3	Rhoj	47350	21493	40585663	529.571	443.324		8145	18372578
+tumor cells, range over 9 equal-count tiles	b16_21225_5e_3	Rhoj	57898			546.096		442-602		
+tumor cells 200-800 tx, 0-50 um from endothelium	b16_21225_5e_3	Cdc42	7349	486	3877978	125.323	162.347		280	1724704
+tumor cells 200-800 tx, 0-50 um from endothelium	b16_21225_5e_3	Rhoj	7349	2314	3877978	596.703	512.552		884	1724704
+tumor cells 200-800 tx, 100-inf um from endothelium	b16_21225_5e_3	Cdc42	5950	458	2881570	158.941	206.908		272	1314593
+tumor cells 200-800 tx, 100-inf um from endothelium	b16_21225_5e_3	Rhoj	5950	1324	2881570	459.472	406.97		535	1314593
+tumor cells	b16_3e_arn22089	Cdc42	16705	2024	16287251	124.269	155.53		939	6037427
+tumor cells, posterior >= 0.999	b16_3e_arn22089	Cdc42	16240	2016	16221276	124.281	155.572		936	6016503
+tumor cells > 30 um from stromal/endothelial centroids	b16_3e_arn22089	Cdc42	13320	1555	12486080	124.539	158.705		739	4656451
+tumor cells, range over 9 equal-count tiles	b16_3e_arn22089	Cdc42	16705			118.74		111-153		
+tumor cells	b16_3e_arn22089	Rhoj	16705	8385	16287251	514.82	445.554		2690	6037427
+tumor cells, posterior >= 0.999	b16_3e_arn22089	Rhoj	16240	8352	16221276	514.879	445.441		2680	6016503
+tumor cells > 30 um from stromal/endothelial centroids	b16_3e_arn22089	Rhoj	13320	6443	12486080	516.015	442.612		2061	4656451
+tumor cells, range over 9 equal-count tiles	b16_3e_arn22089	Rhoj	16705			503.605		441-600		
+tumor cells 200-800 tx, 0-50 um from endothelium	b16_3e_arn22089	Cdc42	1464	92	735894	125.018	165.134		42	254339
+tumor cells 200-800 tx, 0-50 um from endothelium	b16_3e_arn22089	Rhoj	1464	384	735894	521.814	452.152		115	254339
+tumor cells 200-800 tx, 100-inf um from endothelium	b16_3e_arn22089	Cdc42	2271	123	1012043	121.536	133.46		43	322193
+tumor cells 200-800 tx, 100-inf um from endothelium	b16_3e_arn22089	Rhoj	2271	500	1012043	494.05	453.145		146	322193

@@ -1,0 +1,48 @@
+{
+  "options_per_width": 2210,
+  "results": {
+    "1440": {
+      "html": "65facd9f5c10f229d054d683db0e3df79cf0de83e78e025ba47538fc5954aab1",
+      "job": "60899580",
+      "probe": "4fc09669cb5d358941b9e1c384ecf573db80464cf2cc3ba4fa52a869b90eadd6",
+      "result": {
+        "arcs": 12,
+        "errors": [],
+        "geometries": 20,
+        "groups": 81,
+        "molecules": 12,
+        "pairs": 1680,
+        "panels": 405,
+        "requests": 0,
+        "viewport": [
+          1440,
+          960
+        ]
+      },
+      "retries": [],
+      "script": "c124a5a2ccebb1fbd67474f5cd4abfba73d464b5f7353f7283ad7c9aebe740c1"
+    },
+    "360": {
+      "html": "65facd9f5c10f229d054d683db0e3df79cf0de83e78e025ba47538fc5954aab1",
+      "job": "60899580",
+      "probe": "4fc09669cb5d358941b9e1c384ecf573db80464cf2cc3ba4fa52a869b90eadd6",
+      "result": {
+        "arcs": 12,
+        "errors": [],
+        "geometries": 20,
+        "groups": 81,
+        "molecules": 12,
+        "pairs": 1680,
+        "panels": 405,
+        "requests": 0,
+        "viewport": [
+          360,
+          800
+        ]
+      },
+      "retries": [],
+      "script": "c124a5a2ccebb1fbd67474f5cd4abfba73d464b5f7353f7283ad7c9aebe740c1"
+    }
+  },
+  "status": "verified"
+}

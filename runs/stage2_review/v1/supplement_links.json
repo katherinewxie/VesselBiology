@@ -1,0 +1,14 @@
+{
+  "status": "verified",
+  "served_sha256": "e3fc567d7550af83c22d5514584bc1618282d168bef46ab3df3332a900b3d652",
+  "html_editions": {
+    "reports/index.html": "e3fc567d7550af83c22d5514584bc1618282d168bef46ab3df3332a900b3d652",
+    "reports/supplements/a_variants.html": "23f30e617a83654185202d537202b872c4bb623671ca04c70c35de65c2f56784",
+    "reports/supplements/index.html": "a6d5bc25ba8fbc05f4939948bb1487982f83a09d5f1845b029b0cea8414c4c02",
+    "reports/supplements/method_m.html": "c54bf535892c99a75376510606ec4d0d803b62299f9fc09ec7489bec3d301baf",
+    "reports/supplements/method_m_fields.html": "cd03883d30655a53deadfc3febf6974508e29de749f94afa61a3c11c78f9f298"
+  },
+  "loopback": "127.0.0.1",
+  "linked_files_checked": 462,
+  "denied_paths": 5
+}

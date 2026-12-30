@@ -1,0 +1,32 @@
+{
+  "study": "yummer-pv-1",
+  "scope": "Exploratory, no human inference. One post-treatment Xenium section per response label. Compare sensitive S with resistant R. The treatment, harvest times, biological pairing, starting tumors, exposure, viability and response definition are unknown. Do not call these gradients transport, immune trafficking, vessel function or drug effect.",
+  "timing": "Written before new measurements. Prior work showed an increased density of mainly small profiles in R, changes in tumor and immune markers, higher T-marker counts near walls in R, little support for T avoidance of cycling tumors and stronger CXCL9/10 RNA in some stromal cells. Masks and prior groups are locked. Other teams assess endothelial state, mural support and raw molecules independently.",
+  "region": "Use the 12-gene tumor-rich territory intersected with tissue support in each section. Same 1 µm nearest predicted blood-wall Euclidean distance for tissue and centroid pixels, flooring coordinates. Use all original Method A profiles within the tissue, including ones just outside this RNA-defined boundary. Assign ties once. Signed alternatives include the 35-gene region, 100 µm interior, direct pixels only, no solitary profiles, at least four source cells per profile, strict, extra-marker, immune-filtered, alternate wall detection and region-clipped walls.",
+  "bands": [
+    25,
+    50,
+    100
+  ],
+  "primary": "Compare 0–25 with (50,100] µm. Report (25,50] and >100 as context. Report the combined 0–50 region for continuity, including tissue area and all segments available to explain proximity. Also vary cutoff, omit 0–10 and near boundary, and remove possible endothelial sources from both labels and denominators in checks.",
+  "questions": [
+    "Do more immune sites fall close to the wall in R because more tissue lies close to a profile, or are immune markers disproportionately concentrated near walls? Does the increase extend away from the wall?",
+    "Do division and interferon RNA and their co-detection distinguish R from S preferentially around walls? Do prior Igf2bp1 and Ccl2 leads behave similarly? Does low-oxygen RNA vary with distance inside each section?",
+    "Do Ccr2-positive myeloid sites and T markers concentrate together near blood profiles or in adjacent tissue? Does chemokine RNA on a blood profile associate with more nearby T markers after accounting for local abundance and size?"
+  ],
+  "cell_rules": "Use the previously signed RNA gates and the archived independent reference labels. A T site passes the T gate even if mixed, a myeloid or tumor-like site passes only its own gate. CD8 is detected Cd8a or Cd8b1 within T markers. Ccr2-positive is at least one molecule among myeloid-only. Division and IFN rules require at least three molecules in two or more distinct genes of the prior disjoint 12 and 11 gene sets. Keep all near and far denominators. Distances may include overlapping segmentations, cells on the profile, and unresolved sides of vessels. Report thin evidence as such.",
+  "targets": {
+    "tumor": "division synthesis Mki67 IFN Ccl2 Ccl7 chemo_T Cd274 Igf2bp1 glycolysis_hypoxia Vegfa Axl apoptosis ERK_feedback processing stress survival Cxcl9 Cxcl10 Slc2a1 Hmox1 Lgals9",
+    "myeloid": "Ccr2 IFN Ccl2 Ccl7 chemo_T Arg1 Mrc1 Mmp12 Cd274 Cxcl9 Cxcl10 division Lgals9 inflammatory scavenger processing Csf1r Ptgs2 Vegfa Trem2",
+    "has_T": "CD8 cytotoxic inhibitory regulatory naive_memory Ifng Cxcr3 Cxcr6 IFN division Tcf7 Gzmb Prf1",
+    "all": "division IFN chemo_T Ccl2 Ccr2 T_core CD8 myeloid cytotoxic glycolysis_hypoxia Igf2bp1 Cxcl9 Cxcl10"
+  },
+  "composition": "Report densities per mm², abundance as a fraction of segments and within-group detection. For T, CD8-T and myeloid, compare observed and expected near fractions after conserving each 200 µm field's label count with a uniform draw among its cells. Standardize S and R to the same distance mix to assess extent attributable to the radial distribution. Use alternative gates and avoid interpreting absence as biological exclusion.",
+  "expression": "Measure RNA per 10,000 genic counts pooled within label, detection and program-positive shares. Compare differences between bands and between sections. Within each section weight both bands to common 200 µm square and background depth strata with n_near*n_far/(n_near+n_far), excluding state genes from background, optionally match area and edge distance. Report which observations are retained. Distinguish signals in tumor-like cells from differences in the immune fractions. Include alternative cell labels and the contribution of spatial regions. Compare all panel genes descriptively in abundant groups, separately label follow-ups prompted by these data.",
+  "uncertainty": "Within-section sensitivity only. Resample occupied 800 µm blocks independently by section, 3,000 draws with replacement for contrasts and differences in contrasts, plus drop each contributing block in turn. Label the conditional reference clearly. Repeat local matching at altered scale or with shifted origin. Neither fields, profiles, cells, nor resampled observations are biological replicates. Keep measures descriptive, avoid population hypothesis tests.",
+  "profile": "Separate the number of sites, opportunity to be close and intensity per profile. Assess whether T/myeloid and their joint neighborhoods cluster at profiles with detected CXCL9 or CXCL10 RNA among blood-source segments. Use competing size, location and depth controls, including a count-matched randomization where possible. Avoid a direct recruitment interpretation.",
+  "seed": 740361,
+  "draws": 3000,
+  "block_um": 800,
+  "field_um": 200
+}

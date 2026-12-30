@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "configs/biology.yaml": "8fd4de8e4451e544c5a1701c150a66f4103990e0c42c4c050ed011b14e02ee1b",
+    "discovery/labels.py": "deefb5c24393eaabef0d31356f5d69ee2ed8da87732982a1f568264fd47a974f",
+    "discovery/plan.json": "ed4eb458c5108f8cf413a7fdad7014472ee1b185344eecce087a313fec27b4c9",
+    "manifests/folds.tsv": "1caa6c8998d40eaf55eb2361e2f247088e702d791ae021d4632175cef73fb951",
+    "results/biology/technical/allocation.json": "2b05651cfff19a1c1f0419f986ad1ddf47b073e195a1325412ac1de123cc9187",
+    "results/decision.json": "e44ecf50c6ebe5bb109788cc5b3b28b54f554a19554dcf9d2abdc0ae43a7410d",
+    "results/metrics/frozen_predictions.tsv": "c354826fefc57a63e8f8459a7cc293a53756bc8c188e40c7912089b45505647f",
+    "runs/07.json": "af6563b157cdce502022bb9e798b4e16d8645119eee4b6bf446b4b79916282da",
+    "runs/biology/admissibility.json": "cc6f567db3a5ef2816ee599ebd62843a9cfca5b5b5db2f434b780a517e863601",
+    "runs/biology/plan.json": "cdc128d9b816f243b21f183661e53ed5ca501574492976154d0bd97fe878e294"
+  },
+  "recorded": "2026-12-20T21:29:39Z",
+  "scope": "Exploratory, conditional on archived blood geometry, distinct from both qualified clinical endpoints. Recorded after the original atlas, metadata audit and RNA extraction, before the local wall contrasts."
+}

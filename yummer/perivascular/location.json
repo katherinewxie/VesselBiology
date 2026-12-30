@@ -1,0 +1,7 @@
+{
+ "study":"pv-edge-follow-up",
+ "scope":"Exploratory after reading the GSE319706 study and measuring the region-level differences. The published study used anatomically defined margins in untreated tumors. These local RNA sections have neither the same annotation nor a known anatomical orientation. The main territory covers nearly all supported tissue in S and just over half in R. The map can include an artificial cut edge. Use the word 'boundary' throughout.",
+ "objective":"Check whether T proximity, EC Icam1, CXCL9/10, Aplnr and other responses are limited to a rim. Use the existing 25 µm grid distance to the closest unsupported bin (including outside the section), ≤500 versus >500 µm, vary 200, 300 and 400 µm. Also compare a simple tissue-distance rule restricted to the main tumor mask, the 35-gene alternate mask, omit a bright strip, and require a more selective blood gate. Retain halves separately, count markers, cellular and area support. Compare all and exclusive T calls, CD8 evidence, within-profile marker exposure vs random local allocation. Do not infer trafficking.",
+ "exploratory":"T and CCR2+ myeloid co-occurrence in R arose during initial adjacency analysis. Hold the identity of each myeloid neighbor fixed and test the reference after exchanging CCR2 status only among nearby myeloid sites. Assess number of independent targets, movement with the T rule and spatial concentration. Compare the analogous cycle reference in touching tumor-like cells. No causal or population inference.",
+ "seed":24216
+}

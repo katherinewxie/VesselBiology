@@ -1,0 +1,16 @@
+{
+ "frozen_utc": "2026-12-24T11:13:20+00:00",
+ "commit": "b068938ea411f525014ef47008692b4191561243",
+ "files": {
+  "vessel_biology/PLAN.md": "8e4fcf4eff7701a8c3e12de144d5d22e764c5f177736230af517a85dff303910",
+  "vessel_biology/plan.yaml": "337b79d2a96e4ac38ab3aee1fa43b82eff0505cce0167555f3b1fbceacd1667d",
+  "vessel_biology/data.py": "71c8c8260b1491ba905ab1c8308bbba8831c4eee5058f6e066548b7df583387a",
+  "vessel_biology/maps.py": "8bcb3099621ea53fa6e53ee9238728ecf4b0308a2fd3b127b9178a0e12079bc1",
+  "vessel_biology/measure.py": "8253256aab0fe45e5e5950a156bdeba56ee07e49026d083528c94cda59c4f318",
+  "vessel_biology/donor_stats.py": "9fed4083c87cbc8589228d8d1270dfdde9d7ea41a4d9dd9ac2d177f86e05a1b3",
+  "vessel_biology/analyze.py": "1925efcb02e2ec7fc23a5e90622cfece1deaad5dcdd89ce420b2ec6f67d25ac9",
+  "vessel_biology/screens.py": "189df5a2ff93d036cd33f4d09c8e72ad020f92bcc132c95a9648e2229b893440",
+  "vessel_biology/AMENDMENT1.md": "64a396c497fe9490c8fcf816ddde0808b343229fa537602e52fbfcd8c78cc66f",
+  "vessel_biology/controls.py": "dd5c6e1b3af12c76673f631544144663e8a3ce09eb124e19b457c0115856d02b"
+ }
+}

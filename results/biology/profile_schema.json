@@ -1,0 +1,289 @@
+{
+  "fields": [
+    {
+      "dtype": "string",
+      "meaning": "Study accession and immutable release version",
+      "name": "source",
+      "nullable": false
+    },
+    {
+      "dtype": "string",
+      "meaning": "Pseudonymous subject used for inference",
+      "name": "donor",
+      "nullable": false
+    },
+    {
+      "dtype": "string",
+      "meaning": "Nested specimen key",
+      "name": "biopsy",
+      "nullable": false
+    },
+    {
+      "dtype": "string",
+      "meaning": "Physical section identifier",
+      "name": "section",
+      "nullable": false
+    },
+    {
+      "dtype": "string",
+      "meaning": "Visible cross-section key within section",
+      "name": "profile_id",
+      "nullable": false
+    },
+    {
+      "dtype": "string",
+      "meaning": "Donor-excluded fitting and selection fold",
+      "name": "fold",
+      "nullable": false
+    },
+    {
+      "dtype": "string",
+      "meaning": "Frozen qualified model and threshold rule",
+      "name": "method",
+      "nullable": false
+    },
+    {
+      "dtype": "string",
+      "meaning": "Fingerprint of source map",
+      "name": "map_sha256",
+      "nullable": false
+    },
+    {
+      "dtype": "string",
+      "meaning": "Verified condition in the planned contrast",
+      "name": "condition",
+      "nullable": false
+    },
+    {
+      "dtype": "string",
+      "meaning": "Eligibility and exclusion record",
+      "name": "qc",
+      "nullable": false
+    },
+    {
+      "dtype": "int64",
+      "meaning": "Connected dermal region",
+      "name": "support_component",
+      "nullable": false
+    },
+    {
+      "dtype": "binary",
+      "meaning": "2D wall exterior in section micrometres",
+      "name": "outer_wkb",
+      "nullable": false
+    },
+    {
+      "dtype": "bool",
+      "meaning": "Truncation in the released prediction",
+      "name": "truncated",
+      "nullable": false
+    },
+    {
+      "dtype": "bool",
+      "meaning": "Contour lacks complete tissue support",
+      "name": "clipped",
+      "nullable": false
+    },
+    {
+      "dtype": "bool",
+      "meaning": "Intersects another profile",
+      "name": "intersecting",
+      "nullable": false
+    },
+    {
+      "dtype": "bool",
+      "meaning": "No assigned area in the primary band",
+      "name": "unusable_area",
+      "nullable": false
+    },
+    {
+      "dtype": "int64",
+      "meaning": "All assigned centroids in the primary band",
+      "name": "n_cells",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "Eligible external wall length in micrometres",
+      "name": "length_um",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "Assigned viable extravascular area at 40 micrometres",
+      "name": "area_um2",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "Profile centre x",
+      "name": "x_um",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "Profile centre y",
+      "name": "y_um",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "Epithelial depth",
+      "name": "depth_um",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "Nearest appendage distance",
+      "name": "appendage_um",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "Validated caliber where supported",
+      "name": "caliber_um",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "Matched 80 to 150 micrometre ring area",
+      "name": "background_area_mm2",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "T cells per square millimetre of matched ring",
+      "name": "background_t_mm2",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "Immune cells per square millimetre of matched ring",
+      "name": "inflammation",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "Positive fibroblasts divided by total, absent with no fibroblasts or unverified assay",
+      "name": "ccl19_fraction",
+      "nullable": true
+    },
+    {
+      "dtype": "string",
+      "meaning": "Independent endothelial subtype where resolved",
+      "name": "subtype",
+      "nullable": true
+    },
+    {
+      "dtype": "int64",
+      "meaning": "Unique 0 to 40 micrometre count, null when unassessable",
+      "name": "n_t",
+      "nullable": true
+    },
+    {
+      "dtype": "int64",
+      "meaning": "Unique 0 to 40 micrometre count, null when unassessable",
+      "name": "n_immune",
+      "nullable": true
+    },
+    {
+      "dtype": "int64",
+      "meaning": "Unique 0 to 40 micrometre count, null when unassessable",
+      "name": "n_dendritic",
+      "nullable": true
+    },
+    {
+      "dtype": "int64",
+      "meaning": "Unique 0 to 40 micrometre count, null when unassessable",
+      "name": "n_fibroblast",
+      "nullable": true
+    },
+    {
+      "dtype": "int64",
+      "meaning": "Unique 0 to 40 micrometre count, null when unassessable (CCL19-positive fibroblasts)",
+      "name": "n_ccl19",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "Assigned viable square micrometres in (0, 20]",
+      "name": "area_0_20_um2",
+      "nullable": true
+    },
+    {
+      "dtype": "int64",
+      "meaning": "Unique count in (0, 20] micrometres",
+      "name": "n_t_0_20",
+      "nullable": true
+    },
+    {
+      "dtype": "int64",
+      "meaning": "Unique count in (0, 20] micrometres",
+      "name": "n_immune_0_20",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "Assigned viable square micrometres in (20, 40]",
+      "name": "area_20_40_um2",
+      "nullable": true
+    },
+    {
+      "dtype": "int64",
+      "meaning": "Unique count in (20, 40] micrometres",
+      "name": "n_t_20_40",
+      "nullable": true
+    },
+    {
+      "dtype": "int64",
+      "meaning": "Unique count in (20, 40] micrometres",
+      "name": "n_immune_20_40",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "Assigned viable square micrometres in (40, 80]",
+      "name": "area_40_80_um2",
+      "nullable": true
+    },
+    {
+      "dtype": "int64",
+      "meaning": "Unique count in (40, 80] micrometres",
+      "name": "n_t_40_80",
+      "nullable": true
+    },
+    {
+      "dtype": "int64",
+      "meaning": "Unique count in (40, 80] micrometres",
+      "name": "n_immune_40_80",
+      "nullable": true
+    },
+    {
+      "dtype": "double",
+      "meaning": "Assigned viable square micrometres in (80, 150]",
+      "name": "area_80_150_um2",
+      "nullable": true
+    },
+    {
+      "dtype": "int64",
+      "meaning": "Unique count in (80, 150] micrometres",
+      "name": "n_t_80_150",
+      "nullable": true
+    },
+    {
+      "dtype": "int64",
+      "meaning": "Unique count in (80, 150] micrometres",
+      "name": "n_immune_80_150",
+      "nullable": true
+    }
+  ],
+  "key": [
+    "section",
+    "profile_id"
+  ],
+  "measurements_available": false,
+  "private_empty_file_sha256": "b6eb2fe1690f80dcd8328566d16624c79bd0e15fb88b47843be48f945a5f1ed1",
+  "reason": "No independently qualified profiles. The row count is not a biological observation.",
+  "rows": 0,
+  "status": "schema_only"
+}

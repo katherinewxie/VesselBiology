@@ -1,0 +1,79 @@
+{
+  "coverage": {
+    "baseline_lesion": {
+      "challenge_fields": 32,
+      "dermis_um2": 69415248,
+      "direct_atlas_drug_sections": 0,
+      "direct_atlas_time_sections": 0,
+      "frame_um2": 25231668,
+      "frame_windows": 886,
+      "level_or_repeat_disputes": 0,
+      "max_section_p90_registration_um": 1.03047577663351,
+      "median_field_depth_um": 265.74928283691406,
+      "outer_donors": 5,
+      "outer_sections": 8,
+      "panels": "hAtlas_v1.1",
+      "preservation": "freshfrozen",
+      "primary_fields": 72,
+      "primary_um2": 2043258,
+      "registered_dermis_um2": 40839212,
+      "resolved_levels": 8,
+      "runs": 1,
+      "scans": 2,
+      "shared_region_sections": 2,
+      "shared_scan_sections": 8,
+      "slides": 2,
+      "software": "xenium-3.3.0.1",
+      "supported_fraction": 0.5883320045186614,
+      "tissue_um2": 78260800,
+      "valid_tissue_um2": 48200093
+    },
+    "baseline_lesion_donors": 5,
+    "baseline_lesion_donors_without_donor_hold": 3,
+    "baseline_lesion_independently_untreated_verified": 0,
+    "baseline_nonlesion_donors": 0,
+    "interpretation": "Baseline AD coverage counts all therapies. Independent evidence of untreated status is absent. Unknown exposure is not an exclusion based on subsequent drug choice.",
+    "matched_baseline_donors": 0,
+    "minimum_donors": 6,
+    "qualified_donors": 0
+  },
+  "deployment_allowed": false,
+  "digest": "70493835e21ca6f5563159acbb75c1a45842c631ac6e59b22f068513da5d13ba",
+  "direction": "direction1",
+  "effect": null,
+  "included_donors": 0,
+  "interval": null,
+  "next": "Obtain independently verified contours and signed negative fields, repeat qualification on fresh donors, and verify the required cohort and condition-specific error limits before reading outcomes.",
+  "patient_inference": false,
+  "primary": {
+    "adjusted": null,
+    "p_raw": null,
+    "test": "excess_h20",
+    "tested": false
+  },
+  "question": "baseline lesional AD mean excess H20 over the conditional T-cell null",
+  "reasons": [
+    "Independent blinded wall readings, signed negatives, adjudication and agreement estimates are missing.",
+    "The frozen selection policy supplied no qualified donor-excluded predictor. Revised weak supervision cannot qualify an endpoint.",
+    "Tissue QC, contour support and signed measurement errors by condition remain unverified.",
+    "Only 5 baseline lesion donors have evaluation maps. At least 6 are needed before spatial and sparse-count screens.",
+    "3 remain without metadata conflicts. No independent baseline treatment checks are available.",
+    "0 matched baseline non-lesional comparators are available on held-out maps."
+  ],
+  "required_endpoints": {
+    "blood_profiles": "pending",
+    "radial_bands": "pending"
+  },
+  "status": "unavailable",
+  "technical_work": "verified",
+  "units": "H20 share above its conditional permutation mean",
+  "withheld": [
+    "excess_h20",
+    "immune_and_block_controls",
+    "CCL19_adjusted_rate_ratio",
+    "within_wall_arcs",
+    "subtype",
+    "dendritic",
+    "matched_baseline"
+  ]
+}

@@ -1,0 +1,10 @@
+# The final tab can encode an empty data column. Keep scientific tables byte-identical.
+*.tsv -text whitespace=-blank-at-eol
+*.psv -text whitespace=-blank-at-eol
+*.parquet binary
+*.npz binary
+*.webp binary
+*.zlib binary
+# Generated pages are self-contained and their receipts hash the exact bytes.
+reports/*.html -text
+reports/**/*.html -text

@@ -1,0 +1,33 @@
+{
+  "id": "yummer-response-refcheck-v1",
+  "timing": "Exploratory check of the section comparison. Prior pooled reference clusters, public cell-marker totals, the old spatial analyses and the response plan were known when drafting this procedure. No reference-assigned section contrasts had been calculated.",
+  "target": "Can markers learned in dissociated YUMMER tumors, disjoint from both tumor masks and every response gate and outcome, recover the direction of the observed lineage-specific differences?",
+  "source": "Use the six whole-tumor libraries from GSE208205. Public exercise status is not a drug-response phenotype. Learn broad expression proxies only. Use GSE129218 five-week skin as a competing background and its nine-week preparation as a held-out challenge. No test cell data are used to tune the markers.",
+  "anchors": {
+    "T": "Trac Trbc1 Trbc2",
+    "myeloid": "Lyz2 Tyrobp C1qa C1qb C1qc Fcer1g Lst1",
+    "myeloid_core": "Lyz2 C1qa C1qb C1qc Lst1",
+    "NK": "Nkg7 Ncr1 Klra8",
+    "tumor": "Pax3 Etv1 Nefl Nefm Rasgrf1 Chrna1 Nptxr Sema3a",
+    "matrix": "Col1a1 Col1a2 Lum Col14a1 Postn Col12a1 Tnc"
+  },
+  "proxy_labels": "Use 500 to 7500 detected genes, <=15% mitochondrial molecules and >=200 aligned molecules. T requires >=3 T receptor molecules, myeloid requires >=3 positive genes and >=6 molecules including >=2 core, NK requires Nkg7 >=3 and Ncr1 or Klra8. Resolve conflicts as unknown. Tumor requires >=2 of eight expressed genes, >=3 molecules, no T, <=2 myeloid molecules, no NK or strong matrix call. Use a separate neural-enriched proxy because pigment transcripts are rare. No gene in the transferred panel is used to anchor any class.",
+  "features": "For each class estimate the 20th percentile of its per-library pooled rates per 10000 eligible panel molecules. Compare with the largest competing 80th percentile or either skin pool (matrix and remainder). Add 0.3 per 10000 in ratios. Select up to 24 markers per class by log2 ratio times square root of abundance. Require >=1 per 10000 and ratio >=1.75, drop all genes in response gates, modules, individual outcomes, both tumor panels, anchor and common technical families. These exclusions apply to the alignment-only depth denominator too.",
+  "transfer": "Each gene votes with its molecule count capped at two. The winning lineage needs at least two distinct genes, three votes and at least twice the runner-up. Leave ties or weak cells unassigned. Check stricter support, an uncapped single vote per gene, reduced depth and leaving out each public tumor. NK is a competing proxy and is not a primary endpoint.",
+  "evaluation": "Report leave-one-library-out agreement and abstention on marker-defined public cells. Separately report unanchored cells, matrix-rich public cluster 18, normal skin and enrichment of unused gates in mapped Xenium groups. GSE208205 and GSE129218 also informed the frozen region masks. No external validation of resistance, malignancy or spatial accuracy is implied.",
+  "guard_check": "Additional check after seeing public-only held-out recall, weak NK transfer, ambiguous cluster 18 and the learned gene lists, before mapping Xenium. Some selected genes occur widely. Among the original calls, require at least one selected T backbone gene for T cells and two selected Fc or related genes for myeloid cells. For tumor-like calls require at least one selected gene outside the four generic or vascular-compatible markers Lmna, Ramp3, Nrp2 and Tjp1, then abstain with >=2 of the independent stromal or vascular markers, >=3 molecules and >=60 per 10000 eligible counts. These extra screens can also remove true mixed or atypical cells. Keep original results alongside them.",
+  "guard_genes": {
+    "T": "Cd2 Cd5 Cd6 Itk Themis",
+    "myeloid": "Cybb Spi1 Fcgr2b Fcgr3 Fcgr4 Ms4a7 Ly86 Clec4n Hck Cd300ld Csf2rb",
+    "generic": "Lmna Ramp3 Nrp2 Tjp1",
+    "stroma": "Podxl Fbn1 Eln Cdh13 Actg2 Tagln Mfap5 Sfrp1 Fbln2 Cav1 Cd34"
+  },
+  "sensitivity": "Use all centroids in each frozen main territory. Repeat on its intersection with the second panel, eroded core, whole tissue, a stronger marker rule, a binary rule, leave-one-library-out panels, and a common depth. For common depth, retain cells with >=200 eligible counts and draw exactly 200 molecules without replacement in each of eight runs. Report unthinned eligible cells too. State outcomes always use all original 5006-gene counts within each assignment and compare summed marker counts per 10000 assigned molecules.",
+  "seed": 618321,
+  "depth": 200,
+  "draws": 8,
+  "k": 24,
+  "floor": 1,
+  "ratio": 1.75,
+  "prior": 0.3
+}

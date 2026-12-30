@@ -1,0 +1,12 @@
+{
+  "scope": "Engineering only. Use archived A profile silhouettes on the same 20 held-out sections as biology.allocation. Read coordinates and frozen masks only. No clinical labels, cell identities or outcomes.",
+  "question": "How much archival geometry can support division into comparable lengths without relying on inferred links? How does variable available area affect expected occupancy for independent uniform placement?",
+  "length_um": [10, 20, 30],
+  "origins_in_bins": [0.0, 0.5],
+  "intensities": [0.25, 0.5, 1.0, 2.0, 4.0],
+  "band_um": 40,
+  "eligibility": "Begin with all technically assigned profiles. For arcs require a single outer ring, two or more source blood calls, a direct polygon fraction of one over the complete wall and enough length for at least two bins. For a strict sensitivity add four bins and archived ring class. These are support checks, not a decision to adopt a bin length or infer vessel completeness.",
+  "assignment": "For each threshold w use floor(L/w) equal bins. Attach every 1 square micrometer center in the primary exterior band to the closest point along the original contour under the archived allocation, including the fixed tie rule. Never reassign after restricting the eligible set.",
+  "area_null": "Within each section place round half up of the specified cells per bin times the number of bins independently with replacement over the eligible area. Compare exact expected occupied length under equal probability per bin versus probability proportional to available area. Include zero-area bins as a diagnostic. Pool expected lengths and denominators across sections. These mathematical expectations describe opportunity alone. They do not model patient T cells.",
+  "verification": "Require the exact previous area of each profile and the original total counts, area and length. Report zero-area bins, length-weighted support and area concentration. No testing or patient estimates."
+}

@@ -1,0 +1,17 @@
+contrast	feature	n	mean	lo	hi	pos	p_flip
+L-NL	capillary score	11	-0.66487	-0.98354	-0.33023	2	0.0078125
+L-NL	VE4_Cap share (published label)	11	-0.040604	-0.058147	-0.023641	1	0.0019531
+L-NL	EC per unit	11	-1.5157	-2.6761	-0.36402	3	0.03418
+L-NL	share of EC above uninflamed median	11	-0.12923	-0.20232	-0.05277	3	0.019531
+Post-L	capillary score	10	0.5515	0.17972	0.9435	7	0.025391
+Post-L	VE4_Cap share (published label)	10	0.046455	0.022174	0.07334	8	0.0078125
+Post-L	EC per unit	10	0.96416	0.24469	1.8465	8	0.033203
+Post-L	share of EC above uninflamed median	10	0.12162	0.035676	0.20917	8	0.03125
+Post-NL	capillary score	12	-0.13215	-0.39048	0.10574	5	0.35303
+Post-NL	VE4_Cap share (published label)	12	-0.0013856	-0.031913	0.026009	7	0.93115
+Post-NL	EC per unit	12	-0.63933	-2.1311	0.95127	3	0.45801
+Post-NL	share of EC above uninflamed median	12	-0.0081546	-0.075978	0.054731	7	0.82031
+PastL-Never	capillary score	8	-0.065499	-0.73994	0.50885	4	0.88281
+PastL-Never	VE4_Cap share (published label)	8	0.0036574	-0.025271	0.033694	4	0.8125
+PastL-Never	EC per unit	8	-1.1239	-2.3654	0.12632	3	0.17188
+PastL-Never	share of EC above uninflamed median	8	-0.0021277	-0.13454	0.12087	4	1

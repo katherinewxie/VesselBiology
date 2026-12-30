@@ -1,0 +1,156 @@
+{
+  "mapping": {
+    "GSM7291624": {
+      "column": "MF279",
+      "experiment": "SRX20210648",
+      "run": "SRR24422988"
+    },
+    "GSM7291625": {
+      "column": "MF280",
+      "experiment": "SRX20210649",
+      "run": "SRR24422987"
+    },
+    "GSM7291626": {
+      "column": "MF282",
+      "experiment": "SRX20210650",
+      "run": "SRR24422986"
+    },
+    "GSM7291627": {
+      "column": "MF284",
+      "experiment": "SRX20210651",
+      "run": "SRR24422985"
+    },
+    "GSM7291628": {
+      "column": "MF285",
+      "experiment": "SRX20210652",
+      "run": "SRR24422984"
+    },
+    "GSM7291629": {
+      "column": "MF287",
+      "experiment": "SRX20210653",
+      "run": "SRR24422983"
+    },
+    "GSM7291630": {
+      "column": "MF290",
+      "experiment": "SRX20210654",
+      "run": "SRR24422982"
+    },
+    "GSM7291631": {
+      "column": "MF291",
+      "experiment": "SRX20210655",
+      "run": "SRR24422981"
+    },
+    "GSM7291632": {
+      "column": "MF292",
+      "experiment": "SRX20210656",
+      "run": "SRR24422980"
+    },
+    "GSM7291633": {
+      "column": "MF294",
+      "experiment": "SRX20210657",
+      "run": "SRR24422979"
+    },
+    "GSM7291634": {
+      "column": "MF295",
+      "experiment": "SRX20210658",
+      "run": "SRR24422978"
+    },
+    "GSM7291635": {
+      "column": "MF296",
+      "experiment": "SRX20210659",
+      "run": "SRR24422977"
+    },
+    "GSM7291636": {
+      "column": "MF297",
+      "experiment": "SRX20210660",
+      "run": "SRR24422976"
+    },
+    "GSM7291637": {
+      "column": "MF299",
+      "experiment": "SRX20210661",
+      "run": "SRR24422975"
+    },
+    "GSM7291638": {
+      "column": "MF300",
+      "experiment": "SRX20210662",
+      "run": "SRR24422974"
+    },
+    "GSM7291639": {
+      "column": "MF301",
+      "experiment": "SRX20210663",
+      "run": "SRR24422973"
+    },
+    "GSM7291640": {
+      "column": "MF304",
+      "experiment": "SRX20210664",
+      "run": "SRR24422972"
+    },
+    "GSM7291641": {
+      "column": "MF305",
+      "experiment": "SRX20210665",
+      "run": "SRR24422971"
+    },
+    "GSM7291642": {
+      "column": "MF306",
+      "experiment": "SRX20210666",
+      "run": "SRR24422970"
+    },
+    "GSM7291643": {
+      "column": "MF309",
+      "experiment": "SRX20210667",
+      "run": "SRR24422969"
+    },
+    "GSM7291644": {
+      "column": "MF365",
+      "experiment": "SRX20210668",
+      "run": "SRR24422968"
+    },
+    "GSM7291645": {
+      "column": "MF367",
+      "experiment": "SRX20210669",
+      "run": "SRR24422967"
+    },
+    "GSM7291646": {
+      "column": "VC_RNA_23",
+      "experiment": "SRX20210670",
+      "run": "SRR24422966"
+    },
+    "GSM7291647": {
+      "column": "VC_RNA_25",
+      "experiment": "SRX20210671",
+      "run": "SRR24422965"
+    },
+    "GSM7291648": {
+      "column": "VC_RNA_26",
+      "experiment": "SRX20210672",
+      "run": "SRR24422964"
+    },
+    "GSM7291649": {
+      "column": "MF110",
+      "experiment": "SRX20210673",
+      "run": "SRR24422963"
+    },
+    "GSM7291650": {
+      "column": "MF113",
+      "experiment": "SRX20210674",
+      "run": "SRR24422962"
+    },
+    "GSM7291651": {
+      "column": "MF153",
+      "experiment": "SRX20210675",
+      "run": "SRR24422961"
+    },
+    "GSM7291652": {
+      "column": "MF156",
+      "experiment": "SRX20210676",
+      "run": "SRR24422960"
+    },
+    "GSM7291653": {
+      "column": "MF159",
+      "experiment": "SRX20210677",
+      "run": "SRR24422959"
+    }
+  },
+  "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=sra&id=27630808,27630807,27630806,27630805,27630804,27630803,27630802,27630801,27630800,27630799,27630798,27630797,27630796,27630795,27630794,27630793,27630792,27630791,27630790,27630789,27630788,27630787,27630786,27630785,27630784,27630783,27630782,27630781,27630780,27630779&rettype=full&retmode=xml",
+  "study": "PRJNA967006"
+}

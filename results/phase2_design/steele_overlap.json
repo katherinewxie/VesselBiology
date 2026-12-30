@@ -1,0 +1,25 @@
+{
+  "accessions": [
+    "S-BIAD2214",
+    "S-BIAD3788"
+  ],
+  "catalog_entries": {
+    "S-BIAD2214": 51,
+    "S-BIAD3788": 2346
+  },
+  "changed_size_by_file_type": {
+    "morphology.ome.tif": 1
+  },
+  "earlier_experiments": 3,
+  "earlier_unique_regions": 3,
+  "identical_experiment_records": 3,
+  "inputs_sha256": "e4264be1389fa1139195b70051f2219ffbd84c2042e7e89d4ef169e406fc7c89",
+  "limits": "No expression data or images compared. Matching acquisition records establish overlap, not identity of every file or later segmentation.",
+  "matched_path_size": 41,
+  "method": "Compare relative paths after removing the initial xenium/ from S-BIAD2214. Compare byte counts for listing entries and actual bytes plus ROI identifiers for experiment.xenium only.",
+  "unmatched_by_file_type": {
+    "cell_boundaries.csv.gz": 3,
+    "cells.csv.gz": 3,
+    "nucleus_boundaries.csv.gz": 3
+  }
+}

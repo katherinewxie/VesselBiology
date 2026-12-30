@@ -1,0 +1,87 @@
+{
+  "bytes": 104004093,
+  "extra_screenshots": 85,
+  "frozen_files": 205,
+  "generator_count": 71,
+  "html": "reports/index.html",
+  "layout_widths": [
+    360,
+    736,
+    1024,
+    1060,
+    1280
+  ],
+  "loopback_links": 419,
+  "patient_inference": false,
+  "portable_files": 567,
+  "prior_inputs": 371,
+  "receipts": {
+    "reporting/check_rna.py": "177f7043246a87811ac3b92e3f97628fd7b733cb0b5fb910035441c5348042dd",
+    "runs/illustrated/browser.json": "61e15c672c538c2637bbfc35e56c2f1b9a60781c67a8a621b244d6e57a4cd5d0",
+    "runs/illustrated/loopback.json": "c6486db18560f0001c34e1b59c616b5e5e861503a6e8a49e806db167ced778b9",
+    "runs/illustrated/report.json": "a2e4e656086acb097877952cc5958001ad22379f366032df31044be816cf2592",
+    "runs/rna_review/v1/release.json": "ac45a005310873b99150f40f84499fdf172cb99806453af8554928266395b7ac",
+    "runs/stage2_review/v1/audit.json": "cc59874d9c048d4db77fd3667f43b3eb4e1253ef15d7cc34bc1601d735e3dba2",
+    "runs/stage2_review/v1/jobs.tsv": "4122a324a90f2d24a9decd6b387137f6337d35263b6548b595c434b48c87a09e",
+    "runs/stage2_review/v1/layout.json": "2f168c0ef3f59027d36da60a2bbb747ef4a8de5c78f1acd2618f8190522c22cd",
+    "runs/stage2_review/v1/portable.json": "9973ccb6072bf31a2c23afadfa903867500c8180fd5e0ad785649c7b1e1e4c72",
+    "runs/stage2_review/v1/quality.json": "780b1b6fae4ebdd1e8bc5a2ccab84ee6fa7a56d60fbdf737bccde5470eaa9d24",
+    "runs/stage2_review/v1/summary.json": "c5fde4747411fcfbff1b1c20cbfb840b16b142b5fd99eea791a9d7dcfb3e5c49",
+    "runs/verification.sha256": "0979e5e51ba405bd2a3a3c885e0f0b92873357ed81fb2d375168b9c151eb1c22"
+  },
+  "sha256": "e3fc567d7550af83c22d5514584bc1618282d168bef46ab3df3332a900b3d652",
+  "sizes": {
+    "1440": {
+      "details": 96,
+      "errors": 0,
+      "external_requests": 0,
+      "navigation": 15,
+      "render_checks": 30,
+      "rna_planes": 3328,
+      "scores": 1872,
+      "screenshots": 89,
+      "size": [
+        1440,
+        960
+      ],
+      "tissue": {
+        "charts": 3,
+        "controls": 5,
+        "donorSettings": 15,
+        "fieldSettings": 20,
+        "focus": true,
+        "hover": true,
+        "localSettings": 3,
+        "tables": 8
+      }
+    },
+    "390": {
+      "details": 96,
+      "errors": 0,
+      "external_requests": 0,
+      "navigation": 15,
+      "render_checks": 30,
+      "rna_planes": 3328,
+      "scores": 1872,
+      "screenshots": 89,
+      "size": [
+        390,
+        844
+      ],
+      "tissue": {
+        "charts": 3,
+        "controls": 5,
+        "donorSettings": 15,
+        "fieldSettings": 20,
+        "focus": true,
+        "hover": true,
+        "localSettings": 3,
+        "tables": 8
+      }
+    }
+  },
+  "source_count": 433,
+  "stage_ii_allowed": false,
+  "stage_ii_exploratory": true,
+  "status": "verified"
+}
